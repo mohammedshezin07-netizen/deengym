@@ -1,5 +1,5 @@
 export const GITHUB_REPO = 'mohammedshezin07-netizen/deengym';
-export const CURRENT_APP_VERSION = '1.7.11';
+export const CURRENT_APP_VERSION = '1.7.12';
 
 const LAST_CHECK_KEY = 'deengym_last_update_check_at';
 const DISMISSED_VERSION_KEY = 'deengym_dismissed_update_version';

@@ -7,6 +7,8 @@ import {
   type ReactNode,
 } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
+import { Capacitor } from '@capacitor/core';
+import { Share } from '@capacitor/share';
 import {
   AlertCircle,
   ArrowDown,
@@ -15,6 +17,7 @@ import {
   Bell,
   Check,
   ChevronDown,
+  Copy,
   Database,
   Download,
   Dumbbell,
@@ -91,7 +94,12 @@ type AccordionKey =
   | 'privacy'
   | 'backup'
   | 'audio'
+  | 'share'
   | 'developer';
+
+const ANDROID_APK_URL =
+  'https://github.com/mohammedshezin07-netizen/deengym/releases/latest';
+const LIVE_PWA_URL = 'https://agnmt.vercel.app';
 
 const THEME_CHOICES: { id: AppTheme; label: string; swatches: [string, string, string] }[] = [
   { id: 'amoled', label: 'AMOLED Dark', swatches: ['#000000', '#0D0F12', '#10B981'] },
@@ -1249,6 +1257,23 @@ export function SettingsView({ settings, onClose }: SettingsViewProps) {
         />
       </AccordionRow>
 
+      {/* 10. Share DeenGym */}
+      <AccordionRow
+        icon={<Share2 className="h-4 w-4" />}
+        title="Share DeenGym"
+        summary="Android APK & Web App (iOS / Android)"
+        open={openKey === 'share'}
+        onToggle={() => toggleSection('share')}
+      >
+        <ShareDeenGymPanel
+          onCopied={(msg) => {
+            setDevToast(msg);
+            if (devToastTimerRef.current) window.clearTimeout(devToastTimerRef.current);
+            devToastTimerRef.current = window.setTimeout(() => setDevToast(null), 2200);
+          }}
+        />
+      </AccordionRow>
+
       {/* Hidden Developer Options (unlocked by tapping version footer 5 times) */}
       {settings.developerOptionsUnlocked && (
         <AccordionRow
@@ -1502,6 +1527,183 @@ function SwitchRow({
           style={{ transform: checked ? 'translateX(20px)' : 'translateX(0px)' }}
         />
       </button>
+    </div>
+  );
+}
+
+function ShareDeenGymPanel({ onCopied }: { onCopied: (msg: string) => void }) {
+  const handleCopy = async (url: string) => {
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(url);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      onCopied('Link copied');
+    } catch {
+      onCopied('Could not copy link');
+    }
+  };
+
+  const handleShare = async (title: string, text: string, url: string) => {
+    if (Capacitor.isNativePlatform()) {
+      try {
+        await Share.share({ title, text, url, dialogTitle: title });
+        return;
+      } catch {
+        // Fall through to clipboard copy if user cancels/unavailable
+      }
+    }
+    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title, text, url });
+        return;
+      } catch {
+        // Cancelled or unsupported -> fall back to copy
+      }
+    }
+    await handleCopy(url);
+  };
+
+  return (
+    <div className="space-y-3">
+      {/* Android */}
+      <div className="space-y-1.5">
+        <p className="text-[10px] font-bold uppercase tracking-wide" style={{ color: 'var(--muted)' }}>
+          Android
+        </p>
+
+        <div
+          className="flex items-center justify-between gap-2 rounded-xl px-3 py-2.5"
+          style={{ backgroundColor: 'var(--elevated)' }}
+        >
+          <div className="min-w-0">
+            <p className="text-xs font-semibold leading-tight">APK (Direct Install)</p>
+            <p className="mt-0.5 truncate text-[10px]" style={{ color: 'var(--muted)' }}>
+              Latest signed GitHub Release
+            </p>
+          </div>
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => void handleCopy(ANDROID_APK_URL)}
+              aria-label="Copy Android APK link"
+              className="tap-press flex h-8 w-8 items-center justify-center rounded-lg"
+              style={{ backgroundColor: 'var(--surface)', color: 'var(--muted)' }}
+            >
+              <Copy className="h-3.5 w-3.5" />
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                void handleShare(
+                  'DeenGym for Android',
+                  'Install DeenGym on Android (latest signed APK):',
+                  ANDROID_APK_URL,
+                )
+              }
+              aria-label="Share Android APK link"
+              className="tap-press inline-flex h-8 items-center gap-1 rounded-lg px-2.5 text-[11px] font-semibold"
+              style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }}
+            >
+              <Share2 className="h-3.5 w-3.5" />
+              <span>Share</span>
+            </button>
+          </div>
+        </div>
+
+        <div
+          className="flex items-center justify-between gap-2 rounded-xl px-3 py-2.5"
+          style={{ backgroundColor: 'var(--elevated)' }}
+        >
+          <div className="min-w-0">
+            <p className="text-xs font-semibold leading-tight">Web App (PWA)</p>
+            <p className="mt-0.5 truncate text-[10px]" style={{ color: 'var(--muted)' }}>
+              Open in Chrome → Install App
+            </p>
+          </div>
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => void handleCopy(LIVE_PWA_URL)}
+              aria-label="Copy Android Web App link"
+              className="tap-press flex h-8 w-8 items-center justify-center rounded-lg"
+              style={{ backgroundColor: 'var(--surface)', color: 'var(--muted)' }}
+            >
+              <Copy className="h-3.5 w-3.5" />
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                void handleShare(
+                  'DeenGym Web App',
+                  'Open DeenGym in Chrome and tap Install App:',
+                  LIVE_PWA_URL,
+                )
+              }
+              aria-label="Share Android Web App link"
+              className="tap-press inline-flex h-8 items-center gap-1 rounded-lg px-2.5 text-[11px] font-semibold"
+              style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }}
+            >
+              <Share2 className="h-3.5 w-3.5" />
+              <span>Share</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* iPhone (iOS) — Web App (PWA) ONLY */}
+      <div className="space-y-1.5 border-t pt-2.5" style={{ borderColor: 'var(--hairline, var(--border))' }}>
+        <p className="text-[10px] font-bold uppercase tracking-wide" style={{ color: 'var(--muted)' }}>
+          iPhone (iOS)
+        </p>
+
+        <div
+          className="flex items-center justify-between gap-2 rounded-xl px-3 py-2.5"
+          style={{ backgroundColor: 'var(--elevated)' }}
+        >
+          <div className="min-w-0">
+            <p className="text-xs font-semibold leading-tight">Web App (PWA)</p>
+            <p className="mt-0.5 text-[10px]" style={{ color: 'var(--muted)' }}>
+              Open in Safari → Share → Add to Home Screen
+            </p>
+          </div>
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => void handleCopy(LIVE_PWA_URL)}
+              aria-label="Copy iPhone Web App link"
+              className="tap-press flex h-8 w-8 items-center justify-center rounded-lg"
+              style={{ backgroundColor: 'var(--surface)', color: 'var(--muted)' }}
+            >
+              <Copy className="h-3.5 w-3.5" />
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                void handleShare(
+                  'DeenGym for iPhone',
+                  'Open in Safari → Share → Add to Home Screen:',
+                  LIVE_PWA_URL,
+                )
+              }
+              aria-label="Share iPhone Web App link"
+              className="tap-press inline-flex h-8 items-center gap-1 rounded-lg px-2.5 text-[11px] font-semibold"
+              style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }}
+            >
+              <Share2 className="h-3.5 w-3.5" />
+              <span>Share</span>
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
