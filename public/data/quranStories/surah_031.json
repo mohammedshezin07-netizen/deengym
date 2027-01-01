@@ -1,0 +1,232 @@
+{
+  "surahNumber": 31,
+  "name": "سُورَةُ لُقۡمَانَ",
+  "englishName": "Luqman",
+  "meaning": "Luqman",
+  "revelation": "Meccan",
+  "totalVerses": 34,
+  "headline": "The Wise Book and Luqman",
+  "summary": "Full zero-truncation storybook covering all 34 verses of Surah Luqman (Luqman) across 3 rich episodes.",
+  "tags": [
+    "prophets"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Wise Book and Luqman",
+      "verseRange": "31:1 – 31:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Al-Kitab Al-Hakeem": {
+          "term": "Al-Kitab Al-Hakeem",
+          "arabic": "الْكِتَابِ الْحَكِيمِ",
+          "meaning": "The Wise Book filled with ultimate truth, clarity, and perfection in every single command."
+        },
+        "Zakah": {
+          "term": "Zakah",
+          "arabic": "الزَّكَاةَ",
+          "meaning": "The obligatory charity given from one's wealth to purify the soul and help those in need."
+        },
+        "Hikmah": {
+          "term": "Hikmah",
+          "arabic": "الْحِكْمَةَ",
+          "meaning": "Profound wisdom, deep understanding of religion, and the ability to place things in their proper place."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to Deen and Discipline, my dear friend. Tonight, let us settle beneath the gentle glow of our lantern and open our hearts to Surah Luqman, a magnificent chapter filled with profound guidance, breathtaking reminders of creation, and timeless wisdom. We begin our journey with mysterious and majestic letters that sound like a soothing key unlocking the treasures of divine speech. Allah opens this chapter by drawing our full attention to {{term:Al-Kitab Al-Hakeem}}, reminding us that these verses are not ordinary words written by human hands. They descend directly from the Lord of the worlds as a pure, unfailing light for anyone seeking truth in a confusing world."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to authentic commentary from classical scholars like Ibn Kathir, Surah Luqman was revealed in Makkah during a period when the early Muslims faced intense mockery and opposition. The disbelievers sought every distraction to turn people away from the Quran, often paying singers or purchasing stories solely to drown out the divine message. In response, these opening verses arrived to establish the immense value of divine guidance, contrasting those who honor the Quran with those who trade in idle talk, while introducing the legendary figure of Luqman as an embodiment of gratitude and practical wisdom."
+        },
+        {
+          "type": "quote",
+          "verseRef": "31:2 - 31:3",
+          "text": "These are the Verses of the Wise Book. A guide and a mercy for the righteous.",
+          "note": "The Quran is not just a book of rules; it is a living mercy meant to heal and direct our hearts."
+        },
+        {
+          "type": "narrative",
+          "text": "As we continue through the opening passage, Allah describes the exact traits of those who benefit from this divine mercy. They are people whose faith is not just a quiet thought in the back of their minds, but a vibrant, active reality in their daily routines. They establish the daily prayers with care, they purify their wealth through {{term:Zakah}}, and their hearts possess an unshakeable certainty regarding the Hereafter. They do not live merely for today; they look toward tomorrow with clear vision. Because of this sincere alignment, Allah places them firmly upon true guidance, promising them ultimate success while others wander aimlessly in doubt."
+        },
+        {
+          "type": "narrative",
+          "text": "Then, the tone shifts briefly to expose a stark contrast found in human behavior across every generation. Allah points out that among people, there are those who trade in distracting tales and idle entertainment, intending without knowledge to lead others away from the path of God while mocking His signs. When the verses of the Quran are recited to such a person, he turns away in arrogant pride, acting as if he never heard them at all, as though his ears were completely deaf. For this arrogant resistance, a painful and humiliating punishment awaits. Yet for those who simply believe and perform good deeds, marvelous rewards are promised in the Gardens of Bliss, where they will dwell forever under the true, unbreakable promise of the Mighty and Wise Creator."
+        },
+        {
+          "type": "quote",
+          "verseRef": "31:10",
+          "text": "He created the heavens without pillars that you can see, and placed stabilizers on earth lest it shifts with you...",
+          "note": "Look around at the universe; every single detail testifies to the unmatched power and care of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "Following this heart-searching contrast, Allah invites us to lift our gaze and look around at the breathtaking universe we inhabit. He reminds us that He created the vast heavens above us without any visible pillars holding them up, displaying a structural mastery beyond human imagination. He placed firm, steadfast mountains upon the earth to stabilize it so it does not shake beneath our feet, and He scattered every kind of living creature across its landscapes. Then, He sent down life-giving water from the sky, causing pairs of noble, beautiful plants to sprout from the soil. This marvelous universe is the undeniable handiwork of Allah. He challenges anyone to show what other false gods or human powers have ever created, declaring clearly that wrongdoers are deeply lost in obvious error."
+        },
+        {
+          "type": "narrative",
+          "text": "This brings us right to the beloved namesake of this entire Surah: the wise sage, Luqman. Allah tells us that He specifically endowed Luqman with {{term:Hikmah}}, granting him profound insight, deep spiritual maturity, and the ability to speak words that penetrate straight to the heart. And what was the very core, the foundation of all the wisdom given to Luqman? It was a simple, powerful command: Give thanks to Allah. Whoever shows true gratitude and appreciation does so entirely for the benefit of his own soul, because gratitude preserves blessings and draws us closer to our Creator. And whoever turns away in ingratitude should remember that Allah is entirely free of all need, completely self-sufficient, and eternally worthy of all praise."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about this deeply as you close your eyes tonight, my friend. In a world full of noise, distraction, and empty chatter, Allah has gifted us the Wise Book as a clear compass. Whether we look at the invisible pillars of the sky or the quiet gratitude beating inside our chests, everything calls us back to recognizing our Lord. Let us choose to be among those who listen with humble ears, pray with attentive hearts, and walk through life overflowing with genuine gratitude."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you face daily distractions or idle talk, do you find yourself drifting away from what matters, or does your heart remain anchored in gratitude to Allah?",
+          "encouragement": "May your heart always recognize the immense blessing of divine guidance and respond with quiet, beautiful thankfulness."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Wise Advice of a Father",
+      "verseRange": "31:13 – 31:24",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "shirk": {
+          "term": "Shirk",
+          "arabic": "شِرْك",
+          "meaning": "To associate partners with Allah, which is described in the Quran as a grave injustice."
+        },
+        "taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَى",
+          "meaning": "God-consciousness and inner awareness of Allah's presence in every private moment."
+        },
+        "sabur": {
+          "term": "Sabur",
+          "arabic": "صَبْر",
+          "meaning": "Beautiful, persevering patience that remains steadfast through trials and tribulations."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet circle under the shade of the ancient olive tree in Deen & Discipline. In our last gathering, we met Luqman the Wise, a man granted deep insight and gratitude. Now, we lean in closely to listen to the private {{term:shirk}} lessons he whispered to his beloved son. He begins with the most fundamental truth of existence: 'O my son, do not associate anything with Allah, for idolatry is a terrible wrong.' Luqman understood that when a human heart directs its ultimate love, fear, and worship toward anything created, it misplaces its deepest devotion. This is why associating partners with the Creator is called a supreme injustice—it wrongs both the soul, which was made to fly high toward the Divine, and the Creator, who gives every breath of life."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the early days of Islam in Makkah, tensions ran extraordinarily high within family homes. Many young companions, such as Sa'd ibn Abi Waqqas, accepted Islam eagerly, while their mothers fiercely opposed them. Sa'd's mother swore she would neither eat nor drink until he abandoned his faith, testing his loyalty to the limit. It was in this precise emotional climate that Allah revealed verses guiding believers on how to honor parents while remaining entirely firm in faith."
+        },
+        {
+          "type": "quote",
+          "verseRef": "31:13",
+          "text": "O my son, do not associate [anything] with Allah. Indeed, association [with him] is great injustice.",
+          "note": "A father's first and most crucial priority is protecting his child's connection with the Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Immediately after speaking of the supreme rights of Allah, Luqman's lesson—echoed by divine revelation—turns directly to the rights of the mother and father. Allah reminds us of the profound sacrifice inherent in motherhood, carrying a child through weakness upon weakness, followed by two years of nurturing and weaning. Because of this monumental sacrifice, Allah commands us to show gratitude first to Him, and then to our parents. Yet, a crucial boundary is drawn: if parents strive to force their child into {{term:shirk}}—something outside divine knowledge—the child must refuse that command. Even in refusal, however, there is no harshness allowed. The Quran instructs the believer to accompany parents in this worldly life with kindness and honor, following the path of those who constantly turn back in repentance to their Lord."
+        },
+        {
+          "type": "narrative",
+          "text": "Luqman then resumes his intimate counsel, painting a vivid picture of divine awareness that instills deep {{term:taqwa}} in a young heart. He tells his son that even if a deed—whether good or bad—were as tiny as a single mustard seed, hidden inside solid rock, scattered across the vastness of the heavens, or buried deep within the earth, Allah will bring it forth into the light. Nothing is hidden from the All-Subtle, All-Acquainted. Building upon this immense accountability, Luqman gives practical commands for daily living: establish regular prayer, actively advocate righteousness, forbid evil when you see it, and bear whatever hardships befall you with resilient {{term:sabur}}. These, he notes, are among the most honorable and demanding traits a human being can cultivate."
+        },
+        {
+          "type": "quote",
+          "verseRef": "31:24",
+          "text": "We grant them enjoyment for a little; then We will force them to a massive punishment.",
+          "note": "Worldly comfort is fleeting, but the divine reckoning is certain and absolute."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving from inward spiritual discipline to outward social behavior, Luqman warns against human arrogance. He advises his son not to turn his cheek away from people in haughty contempt, nor to walk proudly and boastfully across the earth, because Allah truly does not love anyone who is self-deluded and boastful. Instead, he teaches physical and vocal moderation: walk with a balanced stride and lower your voice when you speak, reminding him with a powerful parable that the most disagreeable of all sounds is the harsh, unmeasured braying of donkeys. True dignity requires quiet confidence, humility, and gentle speech rather than loud, empty noise to demand attention."
+        },
+        {
+          "type": "narrative",
+          "text": "Expanding our perspective outward, the Surah asks us to open our eyes and reflect upon the universe. Do we not see how Allah has placed at our service everything in the skies and on the earth, showering us with countless blessings, both apparent and unapparent? Yet, astonishingly, some people still argue and dispute about Allah without any knowledge, guidance, or illuminating scripture. When they are invited to follow what Allah has revealed, they proudly reply that they will only follow the traditions and customs of their ancestors—even if Satan is actively inviting them toward the agonizing punishment of the blazing fire."
+        },
+        {
+          "type": "narrative",
+          "text": "In contrast to those who blindly follow blind tradition, the Quran highlights the immense security of the one who submits their whole face and heart to Allah while striving as a doer of good. Such a person has firmly grasped the most trustworthy handle that will never snap. The ultimate outcome of all matters rests with Allah alone. Therefore, the Prophet and every believer are comforted: do not let the stubborn disbelief of others sadden your heart. To Allah is their ultimate return, and He will inform them of every single action they performed, for He intimately knows the deepest secrets hidden within human chests. He grants them temporary enjoyment for a little while in this fleeting world, but eventually compels them toward a severe and inescapable torment."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small, daily interactions can you practice speaking more gently and walking with greater humility today, just as Luqman advised his son?",
+          "encouragement": "May your steps today reflect grace, and may your heart remain firmly anchored in gratitude to your Creator."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Vastness of His Words and Wisdom",
+      "verseRange": "31:25 – 31:34",
+      "readMinutes": 5,
+      "scene": "makkah_hills",
+      "vocab": {
+        "ocean_ink": {
+          "term": "Bahr",
+          "arabic": "بَحْر",
+          "meaning": "A vast body of water used metaphorically to portray the infinite wisdom and words of God."
+        },
+        "sincere_prayer": {
+          "term": "Ikhlas",
+          "arabic": "إِخْلَاص",
+          "meaning": "Devoting one's worship and calling upon God alone with a pure and undivided heart."
+        },
+        "five_keys": {
+          "term": "Mafatih al-Ghayb",
+          "arabic": "مَفَاتِحُ الْغَيْب",
+          "meaning": "The five hidden keys of the unseen knowledge belonging exclusively to God."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet circle beneath the lantern light in Deen & Discipline. As we reach the final part of Surah Luqman, we look closely at how the Quran turns our gaze from human advice to divine majesty. Think about standing under the open sky of Makkah where the early believers listened to these verses. When people were asked who created the towering heavens and the earth, even the disbelievers acknowledged that God is the sole Creator. Yet, they turned away in their daily choices. God reminds us that all praise belongs to Him alone, even though most people lack true awareness of His infinite greatness."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Tafsir scholars like Ibn Kathir explain that the polytheists of Makkah readily admitted that Allah created the universe when pressed by logic, yet they continued to associate partners with Him in worship. Surah Luqman addresses this fundamental contradiction, shifting their focus from fleeting worldly idols to the absolute ownership, boundless knowledge, and majestic self-sufficiency of the Creator who possesses everything in the heavens and the earth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "31:25",
+          "text": "And if you asked them, 'Who created the heavens and earth?' they would surely say, 'Allah.' Say, '[All] praise is [due] to Allah'; but most of them do not know.",
+          "note": "A clear acknowledgment of the Creator that highlights the contradiction of worshipping anything besides Him."
+        },
+        {
+          "type": "narrative",
+          "text": "To emphasize just how vast and limitless His divine knowledge is, the Quran offers a breathtaking image. Imagine if every tree standing upon the earth became a writing pen, and every ocean served as ink, replenished by seven more oceans after them. Even then, the words and wisdom of God would never run out. Our{{term:ocean_ink}} metaphor shows that human language and writing can never capture the fullness of His majesty. He is Exalted in Might and completely Wise in all His decrees, holding every single detail of creation together without ever growing weary or exhausted."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses then draw our attention to the astonishing scale of divine power. Your initial creation and your ultimate resurrection on the Day of Judgment are effortless for God; they are simply like the creation of a single soul. He hears every whisper and sees every hidden motion. Have you ever watched how He gently merges the night into the day and the day into the night? He subjects the sun and the moon, each running its course for a specified term, fully cognizant of everything you do. God is the absolute Reality, while whatever people call upon besides Him is pure falsehood. He is the Most High, the Grand."
+        },
+        {
+          "type": "quote",
+          "verseRef": "31:34",
+          "text": "Indeed, Allah [alone] has knowledge of the Hour and sends down the rain and knows what is in the wombs. And no soul perceives what it will earn tomorrow, and no soul perceives in what land it will die. Indeed, Allah is Knowing and Acquainted.",
+          "note": "These five hidden keys of the unseen remind us of our complete dependence on the All-Knowing Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the ships sailing smoothly across the ocean by the grace and favor of God, serving as clear signs for anyone who is patient and grateful. Yet, human nature is tested on the open sea. When massive waves rise around them like dark canopies overhead, they forget every false idol and call upon God with{{term:sincere_prayer}}, dedicating their worship entirely to Him. But the moment He safely delivers them back to dry land, some of them waver, returning to their old ways. Only the treacherous and ungrateful reject such clear divine signs."
+        },
+        {
+          "type": "narrative",
+          "text": "The surah issues a powerful call to all of humanity: fear your Lord and dread a Day when no father can help his child, and no child can help his parent in the slightest way. The promise of God is absolute truth, so let not worldly life deceive you, and do not let smooth illusions trick you about His mercy. Finally, the surah concludes by listing the{{term:five_keys}} of the unseen that belong to Him alone: knowledge of the final Hour, the sending down of rain, what rests inside the wombs, what any soul will earn tomorrow, and the exact land where it will die. He alone is All-Knowing and Well-Informed."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close Surah Luqman in our offline journey today, carry these lessons with you into the noise of everyday life. Whenever you feel overwhelmed by tomorrow or worried about the unknown, remember that the One who commands the oceans, guides the ships, and knows every falling raindrop holds your entire story in His gentle hands. Trust in His wisdom, stay grateful through every high and low, and let His guidance illuminate your path."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When facing uncertainty about tomorrow, how can remembering the All-Knowing Creator bring true peace to your heart today?",
+          "encouragement": "May His infinite wisdom comfort your soul and keep your steps steady on the straight path."
+        }
+      ]
+    }
+  ]
+}

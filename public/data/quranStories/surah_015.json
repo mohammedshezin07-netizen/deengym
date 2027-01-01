@@ -1,0 +1,600 @@
+{
+  "surahNumber": 15,
+  "name": "سُورَةُ الحِجۡرِ",
+  "englishName": "Al-Hijr",
+  "meaning": "The Rock",
+  "revelation": "Meccan",
+  "totalVerses": 99,
+  "headline": "The Light That Never Fades",
+  "summary": "Full zero-truncation storybook covering all 99 verses of Surah Al-Hijr (The Rock) across 8 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Light That Never Fades",
+      "verseRange": "15:1 – 15:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Tanzil": {
+          "term": "Tanzil",
+          "arabic": "تَنْزِيل",
+          "meaning": "The act of sending down revelation from the Divine to the heart of the Prophet."
+        },
+        "Qalb": {
+          "term": "Qalb",
+          "arabic": "قَلْب",
+          "meaning": "The spiritual heart that acts as the center of human perception and faith."
+        },
+        "Ajal": {
+          "term": "Ajal",
+          "arabic": "أَجَل",
+          "meaning": "A specific, fixed term or deadline decreed by Allah for every living soul and nation."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of light, to our quiet corner in the app. Imagine us sitting together under the warm glow of a lantern, far away from the rushing world. Today, we begin our journey into Surah Al-Hijr. These verses are a gentle reminder of the power of the Divine message. It begins with 'Alif, Lam, Ra'—a whisper of mystery that commands our full attention. This is the {{term:Tanzil}}, a revelation that turns the ink of the written word into a clear guide for our souls. As we sit here, let the chaos of the outside fade. You are here to reconnect, to breathe, and to let the words of the Creator wash over your heart. We are not just reading; we are listening to a conversation that has echoed through the corridors of time, intended specifically for you."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Hijr was revealed during a period of immense trial in Makkah. The Prophet Muhammad (peace be upon him) was facing intense opposition from the Quraysh, who not only rejected his message but openly mocked his sanity. They were emboldened by their worldly wealth and status, blind to the reality of the hereafter. These verses were revealed to comfort the Prophet, reminding him that the ridicule he faced was no different from the opposition that previous messengers faced from their own stubborn communities. It serves as a historical mirror: the patterns of arrogance in the past are the very same ones we witness today, and Allah provides this context to soothe the heart of the believer who feels alone in their faith."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:1",
+          "text": "Alif, Lam, Ra. These are the Verses of the Book; a Quran that makes things clear.",
+          "note": "The mystery of these letters is an invitation to pause and recognize that this wisdom is truly from beyond our reach."
+        },
+        {
+          "type": "narrative",
+          "text": "The opening verses paint a poignant picture of the human condition. Many who choose to turn away from the truth live in a state of distraction, obsessed with what they can touch and see. They eat, they enjoy, and they fill their minds with empty hopes, thinking this life is all there is. Yet, the Quran tells us that one day, they will realize their mistake. It is a sobering thought—to be so caught up in the temporary that we miss the eternal. We must nurture our {{term:Qalb}} to ensure we do not fall into the trap of mere enjoyment. True peace comes when our hearts are aligned with the Creator, rather than being lulled by the fleeting pleasures of this world that eventually slip through our fingers like desert sand."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the nations of the past. Each had its own {{term:Ajal}}, a specific time written for them before they were called back to their Lord. No nation could rush their end, nor could they beg for a single moment more. We are all living within the timelines set by the One who knows the beginning and the end. The disbelievers of Makkah would mockingly ask why the Prophet did not bring angels to prove his truth, or why they could not see the divine realm directly. They wanted a spectacle, but Allah explains that the angels do not descend for games or to satisfy the whims of the arrogant. When they appear, it is only with absolute truth, and for those who still reject it, there is no second chance. It is a call for us to take the truth seriously while we still have breath."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:12",
+          "text": "Thus We slip it into the hearts of the guilty.",
+          "note": "When a heart repeatedly chooses denial, it begins to harden against the truth, making it increasingly difficult to see the light."
+        },
+        {
+          "type": "narrative",
+          "text": "The preservation of this message is a miracle in itself. Allah promises to guard the Quran, ensuring that every letter and every meaning remains protected from corruption. This is a promise that has been kept for over fourteen hundred years. Think of the thousands of hearts that have memorized it, and the millions of homes where it rests on a shelf. You are a part of that ongoing history by simply choosing to open it today. The struggle you might feel when people do not understand your devotion is not new. Every messenger who came before was met with laughter and mockery. Yet, they stayed true. They remained steadfast, knowing that the ultimate judgment lies with the One who created them."
+        },
+        {
+          "type": "narrative",
+          "text": "We often worry about the opinions of others, or why the path of faith seems so lonely in a world that prioritizes the material. However, the Quran reminds us that rejection is often a reflection of the state of the heart, not the weakness of the message. The guilt mentioned in these verses comes from a persistent choice to deny the obvious signs of a Creator. It is like a seed of doubt that, once planted, grows into a thick barrier. Our job is not to force anyone to believe, but to keep our own hearts soft, receptive, and grateful. When we realize that our life is on a set timeline, we naturally shift our focus from being seen by people to being accepted by Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first episode, let the weight of these words settle within you. Life is not meant to be a distracted sprint toward a finish line we cannot control. It is a walk of faith under the watchful gaze of our Creator. The stories of the past are not just history—they are lessons for our present moment. Every time we choose reflection over mindless distraction, we are strengthening our connection to the divine truth that has been preserved for us. You are never truly alone, even if those around you fail to see the beauty in your journey. Stay firm, keep your heart open, and remember that the One who authored the book is the same One who is currently guiding your steps through every single day."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small area of my life have I been too focused on 'distraction' rather than seeking the clarity of the truth?",
+          "encouragement": "Take a deep breath and offer a silent prayer for a heart that stays grounded in what is truly eternal."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Signs Within the Vast Heavens",
+      "verseRange": "15:13 – 15:24",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Rujum": {
+          "term": "Rujum",
+          "arabic": "رُجُوم",
+          "meaning": "These are the celestial projectiles or shooting stars used as a protective guard against eavesdropping devils."
+        },
+        "Mizan": {
+          "term": "Mizan",
+          "arabic": "مِيزَان",
+          "meaning": "The perfect, delicate balance and measure that Allah has established in every aspect of His creation."
+        },
+        "Al-Warith": {
+          "term": "Al-Warith",
+          "arabic": "الْوَارِث",
+          "meaning": "The Inheritor, a name of Allah meaning the One who remains when all else passes away."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "As the sun dips below the golden horizon, imagine we are sitting together on the dunes, watching the first silver stars emerge. We often wonder why some people walk past the truth as if it is invisible. In this segment of Surah Al-Hijr, Allah describes those who turn away from His signs. They do not believe in the message, even though the stories of the ancients are laid out like open books before them. Their hearts have grown so stubborn that they would not accept the truth even if the heavens opened wide. They would claim that their eyes were simply playing tricks on them or that they were victims of some dark magic. It is a reminder for us to keep our hearts soft and open, so we do not become like those who ignore the clear{{term:Rujum}} of truth in their own lives."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed in Makkah during a period of intense rejection by the Quraysh. The leaders of Makkah were not merely doubting; they were actively mocking the Prophet Muhammad (peace be upon him). They demanded miraculous signs that suited their own whims, yet Allah reminds them that even if He provided the ultimate miracle—a staircase to the heavens—their arrogance would lead them to call it an illusion. The Tafsir scholars note that this passage serves to contrast the stubbornness of humanity with the beautiful, ordered consistency of the universe that Allah has created for our reflection."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:13",
+          "text": "They do not believe in it, though the ways of the ancients have passed away.",
+          "note": "We must learn from the history of those who came before us instead of repeating their prideful mistakes."
+        },
+        {
+          "type": "narrative",
+          "text": "Look up at the night sky. Allah tells us that He has placed constellations in the heavens, turning the dark void into a masterpiece for those who watch with an observant heart. This is not just a random scattering of light; it is a fortress. Allah has protected the high heavens from every outcast devil who tries to steal a fragment of divine news. If one tries to listen, they are chased away by a bright, piercing flash of light. This shows us that Allah is in absolute control, both of the infinite cosmos above and the tiny details of our daily existence. His protection is perfect, and His creation is meant to spark awe in our souls as we contemplate the divine {{term:Mizan}} of the universe."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, turn your gaze back to the earth beneath us. Allah has spread the ground and anchored it with mountains to keep it steady. In this vast space, He has caused everything to grow in a perfect, well-balanced measure. From the smallest blade of grass to the towering trees, every resource is provided. It is not just for us humans; He provides for all living things, even those we do not feed or care for ourselves. This humbles us, doesn’t it? We often think we are the providers, but in reality, everything comes from the unseen stores of our Creator, released into the world exactly when and where they are needed most."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:24",
+          "text": "And We know those of you who go forward, and We know those who lag behind.",
+          "note": "Allah is always watching our progress, encouraging us to strive toward Him with sincerity."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the wind and the rain. Allah describes the winds as fertilizing agents, carrying the invisible promise of life across the land. When the water falls from the sky, it provides us with the drink that sustains our very existence. And yet, He reminds us of a crucial truth: we are not the ones who store this water. We are not the masters of the earth. We are merely guests who depend entirely on His generosity. He is the Giver of life and the Bringer of death, and when everything else eventually fades, He is {{term:Al-Warith}}, the Inheritor, who remains forever. This realization should fill our hearts with gratitude every time we take a simple sip of water."
+        },
+        {
+          "type": "narrative",
+          "text": "This passage ends with a gentle but firm reminder that nothing escapes the knowledge of our Lord. He knows who among us is moving forward toward goodness and who is lagging behind. He sees our struggles and our efforts to grow. By understanding that our livelihoods and our very lives are measured by His divine wisdom, we can let go of the anxiety that grips our hearts. Instead of worrying about what we lack, we can focus on being the people who move forward, actively seeking His pleasure in the quiet moments of our day, trusting that He provides everything in its right time."
+        },
+        {
+          "type": "narrative",
+          "text": "As we sit here as the stars brighten, let this episode settle in your spirit. Whether it is the heavens that are guarded or the earth that is sustained, everything is connected by Allah’s plan. You are not alone, and you are not provided for by coincidence. Every provision you receive is a sign of His care. May we be of those who look at the sky and see the signs, look at the earth and see the gifts, and look into our own hearts to see the desire to move forward toward our Lord, leaving behind the baggage of the past."
+        },
+        {
+          "type": "narrative",
+          "text": "Reflecting on these verses, we realize that our life on earth is a journey of balance. Just as Allah has balanced the mountains and the rain, He has balanced our trials and our blessings. If we feel like we are lagging behind, remember that He is the Inheritor who gives life; it is never too late to turn back, to pray, and to realign our hearts with His purpose. Let us walk into the coming night with a renewed sense of wonder at the world He has built for us, feeling the warmth of His providence in every breath we take."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Look around your room or outside right now—what is one thing that exists in perfect measure that you usually take for granted?",
+          "encouragement": "Pause for a moment, take a deep breath, and say Alhamdulillah for that simple, perfect blessing."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Clay and the Fire",
+      "verseRange": "15:25 – 15:36",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Sajdah": {
+          "term": "Sajdah",
+          "arabic": "سجدة",
+          "meaning": "The act of prostration where one places their forehead on the ground in humble submission to Allah."
+        },
+        "Iblees": {
+          "term": "Iblees",
+          "arabic": "إبليس",
+          "meaning": "The name of the entity who disobeyed Allah, known also as Shaytan, who was once among the jinn."
+        },
+        "Fitrah": {
+          "term": "Fitrah",
+          "arabic": "فطرة",
+          "meaning": "The natural, innate disposition of a human being to recognize and incline toward the truth of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of reflection. Imagine the stillness of a desert night, where the stars above remind us of the vastness of Allah’s creation. Today, we step into a deeper mystery, beginning with a promise of justice. Allah tells us that even though the world seems scattered and temporary, He will gather everyone together in the end. He is the Wise, the Knowing, and nothing escapes His sight. This {{term:Sajdah}} of the heart, where we recognize His authority over our lives, helps us find peace in the chaos of our daily routines. As we explore how humanity was formed, we realize that our origin is humble, yet our potential is truly grand."
+        },
+        {
+          "type": "historical",
+          "title": "The Context of Creation",
+          "text": "These verses take us back to the dawn of existence. According to Ibn Kathir and other scholars, this passage recounts the story of Adam (AS) and the arrogance of Iblees. It was revealed to comfort the Prophet Muhammad (SAW) during a time of immense pressure from the Quraysh. By reminding the believers of the origin of humanity and the beginning of the adversary's rebellion, Allah highlights that opposition to the truth is not new. It serves as a reminder that the path of faith has always been challenged by those who let pride cloud their judgment, grounding our struggles in the long history of human existence."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:25",
+          "text": "And indeed, your Lord will gather them; indeed, He is Wise and Knowing.",
+          "note": "Knowing that Allah gathers all things gives us peace that no deed or life is ever truly lost."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah describes the creation of the human being with vivid imagery: from clay, from molded, altered mud. This humble beginning is meant to keep us grounded. In contrast, the jinn were created from a scorching, piercing fire. These two creations represent different elements and different destinies. While we often think of our physical forms as just skin and bone, we carry a piece of the divine within us, a gift that sets us apart. This {{term:Fitrah}} or innate disposition to goodness is what connects us back to our Creator. Even when we feel weak, we are reminded that our worth does not come from our physical strength, but from the spirit that Allah Himself breathed into us."
+        },
+        {
+          "type": "narrative",
+          "text": "The atmosphere in the heavens shifted when Allah announced His intention to create a human being. The angels, pure and obedient, were told that once the human was proportioned and the spirit breathed into him, they should bow in respect. This command was not an act of worship toward Adam (AS), but an act of obedience toward Allah, acknowledging the honor He had bestowed upon this new creation. The angels complied immediately, their devotion absolute. However, there was one who stood apart, watching with a heart that had grown cold. {{term:Iblees}}, once perhaps elevated in his status among the jinn, allowed pride to blind him to the wisdom of his Master’s decree."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:36",
+          "text": "He said, ‘My Lord, reprieve me until the Day they are resurrected.’",
+          "note": "Even in his fall, Iblees dared to request time, showing how ego blinds one to the reality of mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "The dialogue that follows between Allah and Iblees is chillingly instructive. Allah, who knows what is in every heart, asked why he refused to join those who prostrated. Iblees, instead of seeking forgiveness, doubled down on his arrogance. He declared that he would never bow to a creature made of clay. He saw only the mud, not the divine soul, not the wisdom, and certainly not the command of his Creator. It is a cautionary tale for us today; how often do we judge others based on their outward appearance or status, forgetting that every person is a creation of Allah, holding potential and sacred value that we might not see?"
+        },
+        {
+          "type": "narrative",
+          "text": "Because of his defiance, Iblees was cast out, labeled an outcast with a curse upon him until the Day of Judgment. It is a profound lesson on the consequence of arrogance. Iblees was not punished for a lack of knowledge, but for an excess of pride. He looked at the instruction from Allah and decided his own logic was superior. When he was expelled, he did not repent; he asked for a reprieve. He requested time until the Day of Resurrection, wishing to lead others down the same path of ruin. This marks the beginning of our struggle against the whisperings of arrogance, a battle that continues in our hearts every day."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let us hold onto the lesson of the clay and the fire. We are made from the earth, which should keep us humble, yet we are endowed with the spirit of Allah, which should keep us hopeful. When life makes us feel small or unimportant, remember the honor Allah placed on our creation. When life makes us feel proud or superior, remember the fall of Iblees, who let one moment of arrogance destroy his entire future. May we walk through our days with our heads bowed in gratitude and our hearts lifted by the trust placed in us. Let us carry this awareness into our interactions, treating every person as a vessel of divine creation."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what moments do you find it hardest to be humble, and how can remembering your 'clay' origin help you soften your heart?",
+          "encouragement": "You are a reflection of Allah's artistry; carry that honor with grace today."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "The Path of Sincere Hearts",
+      "verseRange": "15:37 – 15:48",
+      "readMinutes": 7,
+      "scene": "olive_tree",
+      "vocab": {
+        "Mukhlasin": {
+          "term": "Mukhlasin",
+          "arabic": "مُخْلَصِينَ",
+          "meaning": "Those whom Allah has purified and chosen specifically for His service."
+        },
+        "Fitnah": {
+          "term": "Fitnah",
+          "arabic": "فِتْنَة",
+          "meaning": "A trial or a test designed to see if a person remains firm in their faith."
+        },
+        "Jannah": {
+          "term": "Jannah",
+          "arabic": "جَنَّة",
+          "meaning": "The ultimate home of eternal peace and beauty promised to the believers."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine us sitting under the shade of an ancient olive tree, the breeze cooling the air as we turn the pages of our digital book. We are exploring the intense dialogue between the Creator and Iblees. After his arrogance led to his expulsion, Iblees requested a reprieve. Allah said, ‘You are of those reprieved until the Day of the time appointed.’ This reveals something profound about our existence. Our life on earth is a temporary {{term:Fitnah}}, a testing ground where the enemy of humanity has been granted a window of time to whisper and suggest. Yet, Iblees admits his own failure before he even begins; he acknowledges that his influence has limits, particularly when it comes to the true believers. As we reflect on this scene, remember that while the whispers of the shaytan feel loud, they are ultimately powerless against a heart that is anchored in truth."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period, a time of immense struggle for the Prophet Muhammad and his early followers. The believers were facing severe opposition, mocking, and pressure from the Quraysh leaders who wished to lure them away from the message of Tawheed. This passage serves as a divine reassurance. By detailing the nature of the shaytan—his pride, his empty threats, and his ultimate inability to touch the sincere servants—Allah was fortifying the hearts of the Muslims. It taught them that although the path of faith might involve hardship, it is the only path that leads to safety, while the path of disobedience is a trap that leads to a fire with seven gates, each designated for those who chose to follow the whisperings of arrogance over the light of guidance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:37",
+          "text": "Allah said, ‘So indeed, you are of those reprieved until the Day of the time well-known.’",
+          "note": "Even the enemy of mankind moves only within the limits set by the All-Knowing Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Iblees, blinded by his own malice, tries to justify his rebellion by claiming that Allah led him astray. He vows to decorate and glamorize worldly desires for humanity, making the forbidden look sweet and the difficult look unbearable. He intends to lead everyone away from the straight path. However, he immediately draws a line—a line of defeat. He knows he cannot deceive the {{term:Mukhlasin}}, those sincere servants whom Allah has chosen and purified. These are the people whose hearts are so deeply connected to their Lord that the tricks of the shaytan fall flat. They see through the glitter of this world because they are focused on the eternal light of the next. To be among these chosen ones is our greatest aspiration, a state of being where our intentions remain pure regardless of the external chaos."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah responds to this dark vow with clarity and authority. He tells Iblees that the path back to His presence is a straight, unwavering road. It is a path that requires intentional steps and a humble spirit. Regarding the servants of Allah, He tells Iblees plainly: ‘Over My servants you have no authority.’ This is a breathtaking promise of protection. It means that as long as we hold tight to our devotion, the shaytan has no power to force us into sin. He is limited to mere suggestions, to whispers that we can choose to reject. The only ones who fall into his trap are those who willingly follow his path of deviation. It is a reminder that our greatest defense is our own free will, exercised in obedience to the One who sustains us."
+        },
+        {
+          "type": "narrative",
+          "text": "The conversation shifts from the struggles of this world to the final destination. Allah warns that Hell is the gathering place for those who chose the whispers over the truth. It is described as having seven gates, each with an assigned class of people who followed the path of arrogance. It is a heavy reality, but one that serves as a necessary anchor for our moral compass. We are here to make choices, and those choices carry eternal weight. By understanding the gravity of these gates, we are motivated to cherish the grace we have been given. We are invited to turn away from that path, to seek the forgiveness that covers all our past mistakes, and to walk firmly toward the gates of mercy instead of the gates of regret."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:48",
+          "text": "No fatigue will touch them therein, nor from it will they ever be removed.",
+          "note": "In the presence of Allah, all our earthly exhaustion fades into eternal, uninterrupted peace."
+        },
+        {
+          "type": "narrative",
+          "text": "But look at the beautiful transition in the verses! From the warning of the fire, we are suddenly transported to the gardens and springs of {{term:Jannah}}. The righteous are described entering this place of peace and absolute security. Imagine the relief! After a lifetime of struggling against one’s own ego, against the whispers of Iblees, and against the trials of life, finally entering a state where no harm can ever reach you again. This is the ultimate promise. Allah describes how He will remove any resentment that might have lingered in their hearts from their time in the world. They will be like brothers and sisters on thrones facing one another, unified in love, with no more competition, no more jealousy, and no more sorrow. Every emotional burden will be washed away as if it never existed."
+        },
+        {
+          "type": "narrative",
+          "text": "What a stunning vision of the afterlife—a place where no fatigue will ever touch the soul again. In this life, we grow tired, we grow discouraged, and we often feel like we are carrying heavy weights on our chests. But in those gardens, that weight is lifted entirely. The promise that we will never be asked to leave is the final comfort; it is the ultimate home we were created for. As we sit here under our olive tree, let us realize that this journey is worth every bit of patience. Our trials are temporary, but the peace promised by our Lord is permanent. Let us strive to be among those who walk the straight path, guided by faith, comforted by brotherhood, and protected by the One who loves us more than a mother loves her child."
+        },
+        {
+          "type": "narrative",
+          "text": "To wrap up today's journey through these verses, think about the company you keep. The Quran tells us that the inhabitants of Jannah will be brothers and sisters facing each other in peace. This starts now. By building communities rooted in kindness, by forgiving those who have hurt us, and by clearing our own hearts of resentment, we are practicing the life of the people of paradise. You do not have to wait for the next life to experience the peace of brotherhood. Start today by reaching out with a kind word or a sincere prayer for someone you found difficult to get along with. Let the light of these verses guide your interactions, turning your daily life into a reflection of the peace you hope to attain in the hereafter."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Is there a resentment or a grudge currently weighing down your heart that you can release today for the sake of Allah?",
+          "encouragement": "Letting go for the sake of Allah is the quickest way to find the peace your heart truly craves."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "The Guest of Mercy",
+      "verseRange": "15:49 – 15:60",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Rahmah": {
+          "term": "Rahmah",
+          "arabic": "رَحْمَة",
+          "meaning": "This refers to the boundless, nurturing mercy and compassion that Allah showers upon His creation."
+        },
+        "Bisharah": {
+          "term": "Bisharah",
+          "arabic": "بِشَارَة",
+          "meaning": "This is a term for good news that brings joy and relief to the heart of a believer."
+        },
+        "Qunut": {
+          "term": "Qunut",
+          "arabic": "قُنُوط",
+          "meaning": "This describes a state of deep hopelessness or despair regarding the grace of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Sit close, dear friend. As the sun sets behind the rugged hills of Makkah, we reflect on a beautiful shift in the tone of our Surah. After the warnings of the previous passages, Allah now pulls the curtain back to reveal the true nature of His relationship with us. He instructs His Prophet to remind every single servant that He is the source of all forgiveness and mercy. Yet, this {{term:Rahmah}} is balanced by the reality that His punishment is the most painful one, a sobering truth meant to keep our hearts walking in the right direction. It is a reminder that while the gates of His grace are always wide open, we must approach them with a healthy sense of humility and fear, balancing our love for Him with the respect He truly deserves."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, such as Ibn Kathir, note that these verses were revealed to restore hope and provide clarity during a time when the Prophet (peace be upon him) and his followers were being mocked by those who rejected the message. By highlighting the story of Prophet Ibrahim (Abraham), Allah demonstrates that His messengers have always faced skepticism and trials. This transition from the general mercy of Allah to the specific narrative of the angels visiting Ibrahim serves as a divine comfort: just as Ibrahim was granted ease after his trials, so too will the believers find their own relief in the unfolding of Allah’s plan."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:49",
+          "text": "Inform My servants that I am the Forgiver, the Merciful.",
+          "note": "Allah begins by emphasizing His mercy before mentioning His justice to comfort the trembling heart."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, imagine the home of Prophet Ibrahim. It is a place of peace, yet it is about to host unexpected guests. These are not ordinary travelers; they are angels sent on a divine mission. When they enter his home, they greet him with the beautiful word of peace. However, Ibrahim is cautious. He is a man of discernment and realizes these visitors are not ordinary humans, and he feels a wave of fear. The angels quickly soothe him, bringing a {{term:Bisharah}} that seems impossible to his human eyes. They speak of a son, a boy endowed with great knowledge, to be born in his old age. It is a moment of pure wonder, where the limits of the physical world are pushed aside by the decree of the Creator who breathes life into everything."
+        },
+        {
+          "type": "narrative",
+          "text": "Ibrahim, though faithful, is human, and he cannot help but express his amazement. He asks how such news can be true when his hair has turned white and the strength of youth has long since faded. The angels remind him that he should never be among those who fall into {{term:Qunut}}. Ibrahim, the Khalil—the Friend of Allah—reaffirms his absolute trust, stating that only those who have wandered away from the truth would ever lose hope in the mercy of their Lord. It is a profound lesson for us; even when our circumstances seem fixed or impossible, we must remember that the One who sustains the universe is never limited by the seasons of our lives or the aging of our bones."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:60",
+          "text": "Except for his wife. We have determined that she will be of those who lag behind.",
+          "note": "A sobering reminder that even the closest proximity to righteousness does not guarantee salvation without faith and action."
+        },
+        {
+          "type": "narrative",
+          "text": "Once the good news of the child is delivered, the atmosphere in Ibrahim’s home shifts once again. The mission of these messengers is far more grave than just delivering glad tidings to a prophet. Ibrahim asks them directly about their true purpose. They respond with a heavy weight in their words—they have been sent to a people who have lived in total defiance of all goodness. They are a sinful people whose time for correction has passed. The angels speak of judgment, but they also bring a message of protection for the family of Lut. It is a delicate moment of separation; the angels identify those who will be saved and those who, due to their own choices, have chosen to remain in the path of the coming destruction."
+        },
+        {
+          "type": "narrative",
+          "text": "The story takes a turn toward the sorrowful regarding the wife of Lut. Despite being the spouse of a prophet, her heart had aligned itself with the people of sin rather than the light of faith. Her refusal to leave the corruption behind meant that she would stay behind to face the consequences. This is not meant to make us cruel, but to make us deeply reflective. It teaches us that our ultimate destination is tied to the path we choose in our hearts, regardless of the names of the people we walk beside. The decree of Allah regarding her is final, serving as a reminder that every soul must eventually account for its own orientation and its own private loyalties."
+        },
+        {
+          "type": "narrative",
+          "text": "As you move through your day, carry these lessons close to your chest. Remember that you serve a Lord who is merciful, and that His mercy is a vast ocean compared to the small worries of your life. When you feel that your hopes are aging or that your dreams have grown old, remember the house of Ibrahim and the promise of the angels. Hope is not a passive feeling; it is an act of trust in the One who causes life to spring from the dry earth. Stay firm in your faith, keep your eyes on the path, and never allow the shadows of the world to convince you that your Lord has forgotten you. You are held in His mercy, and that is where your peace begins."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one dream or hope you have given up on that you might need to bring before Allah again today?",
+          "encouragement": "Allah is the Giver of life to all things; nothing is too difficult for Him to restore."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 6,
+      "title": "The Night of Urgent Departure",
+      "verseRange": "15:61 – 15:72",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Guests": {
+          "term": "Dayf",
+          "arabic": "ضَيْف",
+          "meaning": "A person who visits or stays in one's home with the right to be protected and honored."
+        },
+        "Guidance": {
+          "term": "Huda",
+          "arabic": "هُدًى",
+          "meaning": "The divine light and direction that leads the human heart away from error toward the truth."
+        },
+        "Blindness": {
+          "term": "Amala",
+          "arabic": "عَمَه",
+          "meaning": "A state of spiritual confusion or blindness where one loses the ability to perceive right from wrong."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of reflection, dear friend. Today, we step into a moment of profound tension in the story of Prophet Lut (peace be upon him). Imagine the hush of a desert evening. The {{term:Guests}} arrive, appearing as handsome young men, yet Lut does not recognize them as angels. His heart is heavy, burdened by the persistent wickedness of his people. In those days, his town was lost to darkness, and every visitor represented a new trial for his spirit. As he greets them, his concern is immediate—not for himself, but for the safety and sanctity of those he has welcomed under his roof. He is the guardian of a small spark of light in a city consumed by its own shadows, and he feels the weight of his responsibility to protect the integrity of his home."
+        },
+        {
+          "type": "historical",
+          "title": "The Context of the Message",
+          "text": "These verses recount the arrival of angels sent to both test Lut (peace be upon him) and deliver a divine decree of judgment upon the inhabitants of Sodom. Scholars explain that these angels took on human form to test the limits of the people's corruption. The community of Sodom was known for widespread transgression and a complete rejection of the truth. When the angels arrived, Lut was deeply distressed because he knew his people would seek to harm his visitors. This historical moment serves as a somber reminder of the consequences of rejecting clear warnings and losing one's moral compass, emphasizing that divine help often arrives when the trial is most severe."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:61-62",
+          "text": "And when the envoys came to the family of Lot. He said, “You are a people unknown to me.”",
+          "note": "Lut expresses his deep worry, as he does not recognize these visitors and fears for their safety among his wicked neighbors."
+        },
+        {
+          "type": "narrative",
+          "text": "The atmosphere shifts as the visitors reveal their true nature. They offer comfort, explaining that they bring the very truth the people were disputing and denying. They are bearers of {{term:Guidance}}, sent with a clear, unshakable message. They command Lut to take his family and depart under the cover of darkness. They instruct him to walk ahead and ensure no one looks back, for the destruction of the city is set for the early morning light. This is not merely an evacuation; it is a spiritual separation from a people who have crossed the line of no return. Lut is told to follow the command exactly, trusting that the dawn will bring an end to the long trial he has endured with such patience and grace."
+        },
+        {
+          "type": "narrative",
+          "text": "But notice how the chaos of the city tries to reach the tranquility of his home. The townsfolk, blinded by their own desires, discover the visitors and arrive at his door, filled with twisted joy. Lut stands firm, shielding his guests, pleading with the men to fear Allah and refrain from such shameful behavior. He even points toward his own daughters as a lawful alternative, urging them to choose a path of honor. Yet, the people are far too deep in their {{term:Blindness}}. They reject his words, questioning why he would interfere with their pursuit of his guests. Their obsession has clouded their judgment so completely that they cannot see the tragedy about to unfold before their very eyes, nor the warnings of the Prophet standing right before them."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:72",
+          "text": "By your life, they were blundering in their drunkenness.",
+          "note": "Allah speaks to the Prophet Muhammad, confirming the utter confusion and loss of reality that the people of Lut suffered due to their sins."
+        },
+        {
+          "type": "narrative",
+          "text": "It is a chilling scene to visualize. The people of the town are described as being in a state of intoxication—not just of wine, but of arrogance and rebellion against the Creator. They are, quite literally, wandering blindly through life, unable to distinguish between a sacred guest and a prey. Lut is exhausted, his heart aching for his people, but he knows that the time for dialogue has passed. He has done his duty, warned them repeatedly, and protected his household until the final moment. The contrast here is stark: the messengers are calm and purposeful, while the transgressors are erratic and lost in their own wild, self-destructive impulses, unaware that their end is approaching with the rising sun."
+        },
+        {
+          "type": "narrative",
+          "text": "As we sit here, let this story wash over your heart. It teaches us about the absolute necessity of guarding our boundaries and our faith, even when we are surrounded by a society that has lost its way. Lut (peace be upon him) remained righteous in a place of deep moral decay, proving that environment does not dictate our character if we hold tightly to the truth. When the command for him to leave came, he obeyed without hesitation. He did not look back. He trusted the path laid out by the Almighty, even when it meant leaving his home behind. It is a powerful reminder that our ultimate loyalty is to the truth, even when it feels like we are standing entirely alone against the crowd."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the grace within these verses. The angels did not arrive to destroy without first giving Lut the chance to escape. Allah is always the Most Merciful, even in times of severe consequence. For those who remain steadfast in their commitment to good, there is always a way out, always a path of light, even in the darkest nights of our lives. As you prepare to close this app for the evening, think of the steadfastness of Lut. Think of how he kept his house in order and his faith intact. May we be people who recognize the truth when it arrives, who stand for what is right with courage, and who never look back in regret when we are walking the path that the Almighty has chosen for us."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what area of your life do you need to stop 'looking back' and instead focus on the path of truth the Almighty has commanded for you?",
+          "encouragement": "Trust that your departure from a situation that compromises your soul is always the beginning of a better, protected future."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 7,
+      "title": "Lessons From The Fallen Cities",
+      "verseRange": "15:73 – 15:84",
+      "readMinutes": 7,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Sayhah": {
+          "term": "Sayhah",
+          "arabic": "الصَّيْحَةُ",
+          "meaning": "A deafening, terrifying blast or shriek sent as a divine punishment."
+        },
+        "Mutawassimin": {
+          "term": "Mutawassimin",
+          "arabic": "الْمُتَوَسِّمِينَ",
+          "meaning": "Those who possess the keen insight to read signs and perceive deep truths."
+        },
+        "Thamud": {
+          "term": "Thamud",
+          "arabic": "ثَمُود",
+          "meaning": "An ancient civilization known for carving magnificent homes into solid rock."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of reflection. As we turn the pages of Surah Al-Hijr together, we find ourselves standing before the solemn accounts of nations that came before us. History is not just a collection of dates or dusty ruins; it is a living classroom for the heart. Allah reminds us that when humanity turns its back on the truth and embraces arrogance, the consequences ripple through time. We begin with the fate of the people of Lot, those who were submerged in their own corruption. As the dawn light touched the horizon, a terrifying {{term:Sayhah}} seized them. It was a moment of sudden stillness followed by absolute devastation. The divine decree left no room for doubt or delay. By understanding these stories, we become among the {{term:Mutawassimin}}, those who have the spiritual vision to see the patterns of history and align their lives with the mercy of their Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed to the Prophet Muhammad (peace be upon him) during the late Makkan period, a time when the early Muslims were facing intense ridicule and rejection from the elite of Quraysh. By recounting the destruction of the people of Lot, the people of the Woods, and the people of the Rock (Thamud), Allah was providing comfort and perspective. These were not random stories; they were a direct address to those who thought their wealth, power, and high-status city walls would make them immune to divine justice. Tafsir scholars like Ibn Kathir explain that referencing the 'existing road' serves as a reminder to the Arabs of the Hijaz that these ruined, cursed landscapes were visible landmarks along their frequent trade routes. It was a tangible warning that the paths of the past are lessons for the present, designed to soften hearts that had become hardened by pride and disbelief."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:73",
+          "text": "So the shriek seized them at sunrise.",
+          "note": "When the sun rose, it did not bring warmth, but the end of a long period of arrogance."
+        },
+        {
+          "type": "narrative",
+          "text": "The destruction of that city was complete and absolute. Allah tells us that He turned it upside down, making the highest parts the lowest. To emphasize the severity of the judgment, stones of baked clay were rained down upon them. Imagine the fragility of our own worldly constructs when faced with such power. These events are not just stories for children; they are deep, heavy signs for those who reflect. We often feel that our modern cities, our technology, and our personal accomplishments make us untouchable, but the Quran points out that those cities of old are situated on an established road—a path well-traveled by many. They are there, still visible as a haunting warning, serving as a sign for the believers who choose to look closely. We are invited to see that true security is never found in walls of stone or clay, but only in the protection of our Sustainer."
+        },
+        {
+          "type": "narrative",
+          "text": "The narrative continues with the people of the Woods, or the companions of the thicket, who were known for their corruption and their rejection of justice. They, too, were wrongdoers who thought they could escape the reach of truth. Allah did not let their sins pass by; He took retribution, and like the others, their history is clearly documented. Then, our attention turns to the companions of {{term:Thamud}}, a civilization so skilled they carved their homes directly into the heart of the mountains. They felt incredibly secure within those granite walls, believing their labor had earned them a permanent home. They were given clear signs, yet they turned away, choosing to mock the messengers rather than listen. They grew distant from the light of guidance, prioritizing their own comfort over the urgent call of the truth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:84",
+          "text": "So nothing availed them from what they used to earn.",
+          "note": "All the labor of the world cannot save a person when the time for accountability finally arrives."
+        },
+        {
+          "type": "narrative",
+          "text": "The end for the people of the Rock was as sudden as it was for the others. The same terrifying blast came at early morning, a time when one usually feels most secure in their daily routines. Can you imagine the contrast between their confidence in their mountain fortresses and the reality of that moment? Everything they had worked for—the stone carvings, the wealth, the status, and the security they felt they had earned—disappeared in an instant. It availed them nothing. Their earnings could not purchase an extra moment of life, nor could their carved mountains protect them from the command of Allah. It is a humbling reminder for all of us who spend our days building up our own small worlds, that our true focus must always remain on what will truly matter when the sun rises on the final day."
+        },
+        {
+          "type": "narrative",
+          "text": "As we sit here with these verses, we must ask ourselves what we are building today. Are we like those ancient nations, putting our faith in the material things we carve out of this world? Or are we building a home in our hearts through prayer, patience, and kindness? The accounts of the people of Lot and the people of the Rock are not meant to keep us in fear, but to keep us in awareness. We are travelers on a road, and the signs are clear for those who stop to look. When we feel the weight of the world, let us remember these verses. Let us choose to be among those who read the signs of the past and use them to navigate toward a more meaningful, humble, and spiritual life before the sun sets on our own time here."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, dear reader, remember that the Quran is a lamp in the darkness. Even though these verses speak of ancient destruction, they are full of life-giving advice. They teach us that true strength is found in acknowledging our weakness before the Almighty. They teach us that wealth and pride are hollow defenses against the passage of time. As you go about your week, look at the world around you—not just with your eyes, but with your heart. Notice the signs of Allah in the patterns of life and the lessons of the past. May your heart be a place of reflection and your life be a testimony of gratitude. Let these words settle into your spirit, and may you find deep, lasting peace in the simple recognition that we all return to the One who gave us everything."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you were to look at the 'mountains' you are currently building in your life—your status, job, or home—are you relying on them for security more than you rely on your connection to Allah?",
+          "encouragement": "Trusting in Allah brings a peace that no building or bank account can ever provide."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 8,
+      "title": "Finding Certainty in the Divine",
+      "verseRange": "15:85 – 15:99",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Sab'an": {
+          "term": "Sab'an min al-Mathani",
+          "arabic": "سَبْعًا مِنَ الْمَثَانِي",
+          "meaning": "This refers to the seven verses of Surah Al-Fatihah, which are recited repeatedly in every unit of prayer."
+        },
+        "Safa": {
+          "term": "Safh",
+          "arabic": "صَفْح",
+          "meaning": "A beautiful form of forgiveness that is graceful and free from resentment or blaming."
+        },
+        "Yaqin": {
+          "term": "Yaqin",
+          "arabic": "يَقِين",
+          "meaning": "The ultimate certainty of the truth, often referring to death in the context of the end of worldly struggle."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear seeker, to the final station of our journey through Surah Al-Hijr. As we settle into the quiet of this space, imagine the world around you fading away until only the truth of the Divine remains. Allah begins this final passage by grounding our hearts in reality: He did not create the vast heavens, the solid earth, and everything that breathes and pulses between them as a playground for chaos. Every atom was brought into existence in truth and for a noble purpose. Because the Hour of Reckoning is an absolute certainty, Allah counsels the Prophet—and by extension, all of us—to practice {{term:Safa}}. This is not just letting go; it is a gracious, beautiful forgiveness that overlooks the faults of others with a calm, expansive heart. When the noise of the world feels overwhelming, remember that your Lord is the All-Knowing Creator who observes every flicker of your intent and every hidden struggle you carry."
+        },
+        {
+          "type": "historical",
+          "title": "The Weight of the Prophet’s Burden",
+          "text": "These verses were revealed during the challenging period in Makkah when the believers were few and the opposition from the Quraish was at its peak. The Prophet Muhammad was deeply saddened by the ridicule he faced and the worldliness of the elite who rejected his message. Allah sent these verses to comfort him, reminding him that the treasures granted to the disbelievers are fleeting, while the gift of the Quran is eternal. The mention of the 'separators' refers to those who cherry-picked parts of previous scriptures or labeled the Quran with disparaging titles to confuse the people. This passage serves as a divine balm, shifting the focus from the mockery of men to the unfailing support of the Creator."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:85",
+          "text": "We did not create the heavens and the earth, and what lies between them, except with truth. The Hour is coming, so forgive with gracious forgiveness.",
+          "note": "Forgiveness is a mark of the strong who see the bigger picture of the hereafter."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah reminds His Messenger of the incredible blessing he has been given: the {{term:Sab'an}}, the seven verses of the Opening that we recite in our prayers, and the entirety of the Grand Quran. This is a treasure that renders the worldly wealth of the disbelievers small and insignificant. Do not cast your eyes longingly toward the temporary enjoyments of those who reject the truth, for their comfort is a test, not a reward. Instead, lower your wing to the believers—a beautiful metaphor for humbleness, kindness, and gentle care toward those who share your faith. Say clearly, as the Prophet did, that you are a warner, a guide pointing toward the path of salvation, refusing to be distracted by those who try to slice the truth into pieces to suit their own desires."
+        },
+        {
+          "type": "narrative",
+          "text": "The path of truth has always faced opposition, and those who try to make the Quran obsolete—ignoring the parts that challenge their ego—will surely be held to account. By your Lord, every soul will eventually face a moment of total transparency where their actions are presented back to them. This can feel daunting, but it is a promise of justice for the oppressed and a call to accountability for the arrogant. Allah instructs the Prophet to proclaim his message openly and clearly, turning away from the stubborn polytheists who refuse to listen. You are not responsible for the guidance of the entire world; you are only responsible for delivering the truth with integrity. The burden of changing hearts belongs to Allah alone, and He is sufficient for you against all the noise of the mockers."
+        },
+        {
+          "type": "narrative",
+          "text": "We know that your heart feels heavy, and your chest grows tight when people mock what you hold dear. It is a human reaction to feel pain when the truth is distorted or ridiculed. However, the solution to this emotional strain is not to argue with the foolish, but to turn toward the Source of all peace. When you feel that tightness, do not let it pull you into despair. Instead, glorify the praise of your Lord, bow down in prayer, and prostrate before Him. In the act of sujud, the soul finds its proper place—submitting to the One who is truly great, effectively shrinking the size of your problems until they become manageable under the vastness of His mercy."
+        },
+        {
+          "type": "quote",
+          "verseRef": "15:99",
+          "text": "And worship your Lord in order to attain certainty.",
+          "note": "Consistency in worship is the bridge that leads the heart to total tranquility."
+        },
+        {
+          "type": "narrative",
+          "text": "The final command in this Surah is one of the most comforting instructions in the entire Quran: worship your Lord until the {{term:Yaqin}} arrives. This does not mean worship until you finish a task or until a certain age; it means maintaining your connection with Allah until the very moment of departure from this world. Death is called the certainty because it is the one moment when every veil is lifted and the truth we discussed in the opening verses becomes undeniable. By maintaining this consistent worship, you prepare yourself for that encounter, turning your life into a steady, rhythmic walk toward the Divine. Your prayers, your gratitude, and your prostrations are the very things that will meet you with warmth when that day of transition finally dawns."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this final episode, look at your life through the lens of these verses. Are you carrying unnecessary weight because you are watching the successes of others? Let go of that gaze and fix your eyes on the seven verses of the Fatihah, the guidance of the Quran, and the comfort of your prostration. The mockers may speak, and the world may change, but the promise of Allah remains unshaken. You are enough because He is your Guardian. You are safe because He is your Sustainer. Walk with this confidence today, knowing that your small, consistent acts of worship are building a home for your soul that no storm can ever touch."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life feels overwhelming or people dismiss your values, how can you use prayer (prostration) to replace your anxiety with that deep, inner certainty?",
+          "encouragement": "Your prostration is the closest you can get to the source of all peace; let it be your refuge today."
+        }
+      ]
+    }
+  ]
+}

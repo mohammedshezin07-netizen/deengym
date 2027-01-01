@@ -1,0 +1,89 @@
+{
+  "surahNumber": 95,
+  "name": "سُورَةُ التِّينِ",
+  "englishName": "At-Tin",
+  "meaning": "The Fig",
+  "revelation": "Meccan",
+  "totalVerses": 8,
+  "headline": "The Beauty of Human Worth",
+  "summary": "Full zero-truncation storybook covering all 8 verses of Surah At-Tin (The Fig) across 1 rich episode.",
+  "tags": [
+    "short",
+    "gratitude"
+  ],
+  "scene": "olive_tree",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Beauty of Human Worth",
+      "verseRange": "95:1 – 95:8",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Fitrah": {
+          "term": "Fitrah",
+          "arabic": "فِطْرَة",
+          "meaning": "The natural, pure state of goodness that Allah placed within every human being at birth."
+        },
+        "Taqwim": {
+          "term": "Taqwim",
+          "arabic": "تَقْوِيم",
+          "meaning": "The balanced, upright, and excellent form and nature with which Allah fashioned humanity."
+        },
+        "Din": {
+          "term": "Din",
+          "arabic": "دِين",
+          "meaning": "The complete way of life, belief system, and account of our actions before Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine sitting beneath the shade of an ancient olive tree, the breeze cooling the air as the sun begins to dip below the horizon. Today, we open the book of our hearts to reflect upon a beautiful chapter, Surah At-Tin. Allah begins this sacred passage by swearing by the most blessed places and symbols on earth: the fig and the olive, Mount Sinai, and the secure city of Makkah. These oaths are not just geographical; they are anchors for our souls. They remind us of the lands where revelation descended and prophets stood firm. By calling upon these sites, Allah draws our attention to the physical reality of our world and the spiritual light that has graced it, preparing our minds to contemplate the profound truth of our own existence and our innate {{term:Fitrah}}."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir often note that this Surah was revealed to reassure the Prophet Muhammad (peace be upon him) and his early followers in Makkah. During a time of immense social pressure, where truth was being rejected by those in power, these verses came to affirm that human worth is not defined by worldly status or current popularity. It serves as a reminder that the path of the prophets—from the olive-laden lands of the Levant to the sacred hills of Makkah—has always been the path of truth, and those who remain steadfast in faith and righteousness will never be forgotten by the Almighty, regardless of how the world treats them."
+        },
+        {
+          "type": "quote",
+          "verseRef": "95:1-3",
+          "text": "By the fig and the olive, and Mount Sinai, and this secure city.",
+          "note": "Allah swears by these blessed lands to remind us that He is the Witness over all history and truth."
+        },
+        {
+          "type": "narrative",
+          "text": "After establishing these divine oaths, Allah speaks to the core of our identity. He tells us that He created man in the best of {{term:Taqwim}}, or stature. Think about the complexity of the human spirit, the depth of our intellect, and our ability to choose good over evil. We are not mere accidents; we are masterpieces of design. Yet, the verse warns us that we can descend to the lowest of the low. This happens when we neglect our souls, abandon our moral compass, and allow our desires to dim the light within us. It is a sobering reminder that while we have the potential to reach the highest heavens, our choices determine whether we rise to our true capacity or fall far beneath the grace we were given."
+        },
+        {
+          "type": "narrative",
+          "text": "But look at the mercy contained in the next promise! Allah does not leave us in despair. There is a way to remain at our best, and that is through the beauty of belief and the consistent performance of good deeds. When a person aligns their life with their Creator, they are granted a reward that is never interrupted—a reward that is constant and abundant. This life is a journey, and faith is the lantern that keeps our path clear. As we walk through our days, we are constantly being shaped. By choosing the righteous path, we ensure that our potential is not wasted but instead invested into an eternal, everlasting benefit that follows us long after our time in this world concludes."
+        },
+        {
+          "type": "quote",
+          "verseRef": "95:8",
+          "text": "Is not Allah the most just of judges?",
+          "note": "A powerful question that invites us to trust His perfect wisdom in all matters of justice."
+        },
+        {
+          "type": "narrative",
+          "text": "The Surah continues by asking a sharp, reflective question: What could possibly lead you to deny the {{term:Din}} and the final Recompense? When we see the perfection of our creation and the balance of the universe, how can the heart doubt that there is a day when every action will be weighed with absolute fairness? The denial of truth often comes from the ego or the desire for immediate comfort, but a reflective heart sees the evidence everywhere. To reject the final meeting with Allah is to ignore the very logic of a moral life. Everything we do matters, and knowing that we will return to the source of all life should give us a profound sense of purpose in everything we undertake."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, we arrive at the closing verse, which asks if Allah is not the Wisest of the wise. This is a comforting conclusion that invites us to let go of our anxieties regarding worldly injustice. Sometimes, we witness people doing wrong and seemingly getting away with it. We might feel discouraged or wonder if our patience is worth it. But this verse settles the heart. It reminds us that Allah is the ultimate Judge, and His wisdom encompasses every secret intention and every hidden struggle. We can live with peace, knowing that nothing escapes His sight and that the scales of justice are held by the One whose mercy and wisdom are infinite. We are safe in His decree."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, carry the weight of these verses into your day. You are designed with intention and purpose, capable of great nobility, and watched over by the most Just Judge. When you see a fig or an olive, or simply look into the mirror and see the design of your own hands, remember that you are part of a grand, divine story. Stay true to the good you know, be kind in your actions, and trust that your efforts are never, ever lost. Whether you are facing a difficult test or enjoying a moment of ease, keep your heart aligned with the truth, for the reward for your righteousness is a promise from the One who never breaks His word."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small way can you honor the 'best design' Allah gave you today, perhaps through an act of kindness or by standing up for the truth?",
+          "encouragement": "Small, consistent steps of goodness are the seeds of a beautiful, eternal garden."
+        }
+      ]
+    }
+  ]
+}

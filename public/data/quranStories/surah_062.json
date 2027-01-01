@@ -1,0 +1,88 @@
+{
+  "surahNumber": 62,
+  "name": "سُورَةُ الجُمُعَةِ",
+  "englishName": "Al-Jumu'a",
+  "meaning": "Friday",
+  "revelation": "Medinan",
+  "totalVerses": 11,
+  "headline": "The Call of Surah Al-Jumu'a",
+  "summary": "Full zero-truncation storybook covering all 11 verses of Surah Al-Jumu'a (Friday) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "open_book",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Call of Surah Al-Jumu'a",
+      "verseRange": "62:1 – 62:11",
+      "readMinutes": 5,
+      "scene": "open_book",
+      "vocab": {
+        "Al-Jumu'a": {
+          "term": "Al-Jumu'a",
+          "arabic": "الجمعة",
+          "meaning": "The Friday gathering, named after the sacred weekly congregational prayer."
+        },
+        "Tazkiyah": {
+          "term": "Tazkiyah",
+          "arabic": "تزكية",
+          "meaning": "The spiritual purification and cleansing of the human heart."
+        },
+        "Adhan": {
+          "term": "Adhan",
+          "arabic": "أذان",
+          "meaning": "The public call announced to summon believers to the daily and Friday prayers."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to the serene pages of Surah {{term:Al-Jumu'a}}. Imagine stepping away from the loud, hurried commotion of the world into a quiet room illuminated by a gentle lantern. This beautiful chapter opens by establishing the absolute majesty of our Creator. Everything in the vast heavens and everything stretched across the earth continually praises Allah. He is the Sovereign who owns all control, the Pure free from any flaw, the Exalted in Might who cannot be overcome, and the Wise whose every decree carries profound perfection. Nothing exists outside His divine care, and all creation naturally submits to His supreme glory."
+        },
+        {
+          "type": "quote",
+          "verseRef": "62:1",
+          "text": "Whatever is in the heavens and whatever is on the earth is exalting Allah, the Sovereign, the Pure, the Exalted in Might, the Wise.",
+          "note": "A reminder that every atom in the universe recognizes and praises its Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Flowing directly from this cosmic praise, the Surah brings our focus down to a profound human gift. It is He who sent among the unlettered people a Messenger chosen right from their own midst. This noble Prophet recites Allah's clear revelations, performs {{term:Tazkiyah}} by purifying their hearts from ignorance and vice, and teaches them the divine Scripture and profound wisdom. Before this light arrived, humanity was drifting in obvious error, lost in spiritual darkness. Yet, Allah's mercy did not stop with the immediate companions of the Prophet. His grace extends to others who have not yet joined them, bridging generations across time and geography. Such boundless grace is granted solely by the will of Allah, the Possessor of limitless bounty."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Classical Tafsir scholars, including Ibn Kathir, explain that verses 62:5 through 62:8 address the Jewish scholars of Medina who possessed the Torah but failed to live by its spiritual depths. Later in the Surah, verses 62:9 to 62:11 address an incident in Madinah where a trade caravan arrived with loud drums and fanfare during Friday sermon, testing the patience and priorities of the newly formed Muslim community."
+        },
+        {
+          "type": "narrative",
+          "text": "To warn those who ignore sacred responsibilities, Allah paints a striking parable in verse five. He compares those who were entrusted with the Torah—the divine scripture—but failed to uphold or practice its teachings, to a donkey carrying heavy volumes of books on its back. The animal carries precious knowledge, but it feels only the crushing weight without understanding a single word of wisdom. Miserable indeed is the example of those who reject the clear signs of Allah. Furthermore, the Surah challenges those who claim an exclusive, privileged relationship with God above all other people. It tells them to wish for death if their claim of being God's special allies is truly sincere."
+        },
+        {
+          "type": "narrative",
+          "text": "Of course, because they know the reality of their deeds and missteps, they will never wish for death. The text reminds us that the very death they try so hard to flee from will eventually catch up with them. When that inevitable moment arrives, everyone will be returned to the Knower of the unseen and the visible, and He will inform them precisely of everything they used to do. This shifts our attention from temporary worldly anxieties to the ultimate accountability of the Hereafter, urging us to keep our intentions pure and our actions upright before our time runs out."
+        },
+        {
+          "type": "quote",
+          "verseRef": "62:11",
+          "text": "Say, 'What is with Allah is better than diversion and than a transaction, and Allah is the best of providers.'",
+          "note": "A timeless anchor reminding our hearts that divine reward always surpasses worldly distraction."
+        },
+        {
+          "type": "narrative",
+          "text": "Then, the Surah turns to the heart of the Friday gathering. Believers are commanded that when the {{term:Adhan}} is called for prayer on the day of Jumu'a, they must hasten eagerly to the remembrance of Allah and drop all business and trade. Leaving behind profitable deals in favor of communal prayer is far better for us, if only we truly understood the spiritual weight of that choice. Once the prayer concludes, we are not told to sit idly; rather, we are instructed to disperse across the earth, seek out Allah's lawful bounty, and remember Allah frequently so that true success is attained."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verse of this Surah captures a human moment during the early days in Madinah. A trading caravan arrived with beating drums and entertainment while the Prophet was standing delivering the Friday sermon. Many people rushed out toward the merchandise and the excitement, leaving the Prophet standing with only a few steadfast companions. Allah gently corrects this impulse, reminding them that the eternal reward, spiritual peace, and blessings found with Allah are infinitely better than any temporary diversion or business transaction. Truly, Allah is the best of providers, sustaining those who prioritize Him above all else."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When the call to prayer or an act of worship interrupts your daily work or phone scrolling, what does your heart rush toward first?",
+          "encouragement": "May Allah grant us the wisdom to always choose His lasting bounty over fleeting distractions."
+        }
+      ]
+    }
+  ]
+}

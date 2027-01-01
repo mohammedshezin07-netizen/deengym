@@ -1,0 +1,685 @@
+{
+  "surahNumber": 10,
+  "name": "سُورَةُ يُونُسَ",
+  "englishName": "Yunus",
+  "meaning": "Jonas",
+  "revelation": "Meccan",
+  "totalVerses": 109,
+  "headline": "Signs in the Turning Sky",
+  "summary": "Full zero-truncation storybook covering all 109 verses of Surah Yunus (Jonas) across 9 rich episodes.",
+  "tags": [
+    "prophets"
+  ],
+  "scene": "moon_stars",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Signs in the Turning Sky",
+      "verseRange": "10:1 – 10:12",
+      "readMinutes": 8,
+      "scene": "moon_stars",
+      "vocab": {
+        "QadamSidq": {
+          "term": "Qadam Sidq",
+          "arabic": "قَدَمَ صِدْقٍ",
+          "meaning": "An honorable standing, true precedence, and noble reward firmly established with Allah."
+        },
+        "Tadbir": {
+          "term": "Tadbir",
+          "arabic": "تَدْبِير",
+          "meaning": "The supreme, detailed governance and flawless management of all affairs in creation by Allah."
+        },
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَىٰ",
+          "meaning": "A state of mindful reverence, awe, and protective devotion toward Allah."
+        },
+        "Dua": {
+          "term": "Du'a",
+          "arabic": "دُعَاء",
+          "meaning": "Heartfelt supplication, humble calling upon Allah in times of need or gratitude."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine sitting quietly beneath the vast desert sky just outside Makkah, where the silence of the night is broken only by the gentle whisper of the wind over the sand. It was into such an atmosphere of spiritual slumber that Surah Yunus dawned, beginning with three mysterious, luminous letters: Alif, Lam, Ra. These disjointed letters immediately awaken the listener, signaling that what follows is no ordinary human speech. Allah announces that these are the verses of the Wise Book—a revelation overflowing with profound purpose, divine order, and eternal justice. Unlike the drifting legends and superstitious tales whispered around campfires, every sentence of this Quran carries absolute wisdom, carefully tailored to steady the human heart and anchor wandering souls."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the early days of revelation in Makkah, the chieftains of Quraysh were deeply unsettled by the Prophet Muhammad, peace and blessings be upon him. They asked among themselves with genuine bewilderment: ‘Could Allah not find an angel to send, or a mighty king from the great empires? Why would He choose an unlettered man who walked our very streets?’ In their refusal to bow to the truth, they labeled him an obvious sorcerer whose words possessed an uncanny, enchanting power. Verses 10:1 and 10:2 were revealed to dismantle this skepticism, gently exposing the irony that people welcome ordinary mortal rulers yet find it unbelievable that their Creator would send a compassionate brother of their own kind to warn them."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran meets their startled doubts with a compassionate question: Is it truly a wonder that the Almighty inspired a man from their own midst? He did not come with impossible demands or frightening magic; his mission was simple and merciful—to sound a loving alarm for mankind and to deliver joyous tidings to those who believe. For those sincere hearts, Allah promises a {{term:QadamSidq}}—a firm footing of high honor and unshakeable precedence in the divine presence. The early commentators explained that this term signifies the good deeds that precede a believer into the afterlife, welcoming them into eternal safety. Yet, rather than embracing this lifeline, the critics turned away, dismissing the miraculous message as nothing more than dazzling enchantment."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:3",
+          "text": "Indeed, your Lord is Allah, who created the heavens and the earth in six days and then established Himself above the Throne, arranging all matters. There is no intercessor except after His permission. That is Allah, your Lord, so worship Him. Will you not then reflect?",
+          "note": "Look at the stars above: the One who sustains their orbits is the very One holding your daily worries."
+        },
+        {
+          "type": "narrative",
+          "text": "To lift their gaze beyond small tribal arguments, the revelation directs human attention toward the majesty of the cosmos. Your Lord is Allah, who fashioned the sprawling heavens and the firm earth across six heavenly eras, and then rose above the Throne in a manner befitting His transcendent majesty. He did not step away from His handiwork; rather, He actively engages in {{term:Tadbir}}—orchestrating every grain of sand, every falling leaf, and every heartbeat across creation. In His court, no self-appointed mediator can step forward to plead on your behalf without His express leave. Knowing that the Master of the universe manages all things with such intimate care, the heart naturally surrenders in sincere worship."
+        },
+        {
+          "type": "narrative",
+          "text": "The fourth verse reminds us that every single creature will inevitably return to Him all together—a promise carved in absolute truth. Just as He effortlessly initiated the miracle of life from nothingness, He will repeat it on the Day of Resurrection, raising mankind to distribute rewards with perfect equity to those who believed and performed righteous deeds. For those who obstinately denied the truth, however, their choice bears bitter fruit: a scalding drink and painful retribution. This solemn reminder is not meant to inspire despair, but to restore our moral compass, assuring the oppressed that no virtue goes unnoticed and no cruelty escapes accountability."
+        },
+        {
+          "type": "narrative",
+          "text": "Look closely at the celestial canvas above: it is He who made the sun a radiant, self-generating fire and the moon a cool, gentle reflected light. He measured out precise lunar phases across the night sky so that travelers, farmers, and worshipers could calculate the seasons and keep count of the years. None of this intricate cosmic machinery was spun into being in vain; it was constructed upon pure truth. In the rhythmic alternation of night and day, and in the sheer variety of life thriving between heaven and earth, there are clear signposts for those adorned with {{term:Taqwa}}—those whose hearts are tuned to recognize their Maker’s signature in every sunrise."
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, despite these dazzling displays of cosmic wonder, some human beings remain tragically numb. Verses seven and eight describe those who have no longing for the divine meeting. They become so thoroughly satisfied with the transient comforts of worldly life that they feel completely secure within it, shutting their eyes to the sacred signs surrounding them. When a person trades the infinite beauty of eternity for a brief handful of earthly pleasures, their soul gradually hardens. Their ultimate dwelling becomes the Fire, an outcome wrought entirely by what their own hands earned and pursued."
+        },
+        {
+          "type": "narrative",
+          "text": "How beautifully this contrasts with the portrait of the believers in the verses that follow! For those who anchored their hearts in faith and translated that trust into gentle, righteous action, their Lord guides them forward by the light of that very faith. They are welcomed into the Gardens of Bliss, where crystal-clear rivers murmur beneath shaded pavilions. In that serene paradise, their speech is free from empty chatter or vanity. Their spontaneous song is, ‘Glory be to You, our God,’ their warm greeting to one another and from the angels is ‘Peace,’ and the final chord of every breath they draw is, ‘All praise belongs to Allah, the Lord of all the worlds.’"
+        },
+        {
+          "type": "narrative",
+          "text": "The passage then unveils a profound dimension of divine mercy. If Allah were to hasten the consequences of our bad deeds or answer our reckless prayers uttered in moments of anger as quickly as He pours down goodness, human life would have been brought to an abrupt and sorrowful end long ago. Out of immense patience, He grants people time to awaken and turn back. Yet those who stubbornly deny the coming encounter with their Lord mistake this divine patience for indifference, continuing to blunder blindly in their overstepping transgression until their time runs out."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:12",
+          "text": "And when adversity touches man, he calls upon Us, whether lying on his side or sitting or standing; but when We remove his adversity, he walks away as though he had never called upon Us for trouble that afflicted him.",
+          "note": "True devotion is proved not in the panic of the storm, but in the steady gratitude of the calm."
+        },
+        {
+          "type": "narrative",
+          "text": "Here, the Quran captures a hauntingly accurate portrait of human vulnerability and forgetfulness. When pain, illness, or financial loss strikes a person, they instinctively turn to their Maker in desperate {{term:Dua}}. They cry out in every posture imaginable—curled up in bed on their side, sitting in numb shock, or standing with outstretched hands. But the moment the dark cloud passes and healing warms their veins, how quickly they slip back into heedlessness! They march on through life as though they had never once begged for mercy, allowing their careless deeds to be dressed up as achievements. The surah gently calls us to break this fragile cycle, urging us to remain humble, consistent servants who remember Allah just as warmly in the sunshine of ease as in the dark nights of distress."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Reflect on a recent moment of quiet relief in your life. Did your heart return to Allah with the same urgency and tenderness you felt when you were pleading for help?",
+          "encouragement": "Let your next prayer be a pure offering of thanks, whispered from a heart that remembers the relief He gave you."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Storms, Ships, and Sudden Awakening",
+      "verseRange": "10:13 – 10:24",
+      "readMinutes": 6,
+      "scene": "ark_waves",
+      "vocab": {
+        "Khilafah": {
+          "term": "Khilafah",
+          "arabic": "خِلَافَة",
+          "meaning": "Being successors on earth entrusted with stewardship and responsibility."
+        },
+        "Ikhlas": {
+          "term": "Ikhlas",
+          "arabic": "إِخْلَاص",
+          "meaning": "Purifying one's devotion and calling upon God alone without any partners."
+        },
+        "Dunya": {
+          "term": "Dunya",
+          "arabic": "دُنْيَا",
+          "meaning": "The temporary, fleeting physical world we live in before our return."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, traveler, to the quiet corners of 'Deen & Discipline'. As we sit beside our warm lantern, the air grows still and the story of Surah Yunus unfolds deeper chapters. Allah turns our attention to the ancient dust of past civilizations who received clear proofs from their messengers yet chose arrogance over belief, meeting their inevitable ruin. They thought their power would shield them from consequence, but justice caught up with them. Then, in His immense wisdom, Allah placed you and those around you as {{term:Khilafah}} on earth, giving you a chance to build, to love, and above all, to see how you will behave when the blessings of life unfold before your eyes."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to the great commentators of Tafsir like Ibn Kathir, these verses address the stubborn resistance of the Makkahan leaders who balked at the uncompromising truths of the Quran. When the Prophet Muhammad, peace be upon him, recited verses warning them of accountability, they arrogantly demanded a different book or demanded that he edit out parts that challenged their ancestral idols. They wanted a personalized revelation that suited their desires, ignoring the reality that divine truth is fixed by the Creator, not shaped by human convenience or passing cultural whims."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:15",
+          "text": "And when Our clear revelations are recited to them, those who do not hope to meet Us say, ‘Bring a Quran other than this, or change it.’ Say, ‘It is not for me to change it of my own accord. I only follow what is revealed to me.’",
+          "note": "Truth cannot be negotiated to satisfy human ego or social pressure."
+        },
+        {
+          "type": "narrative",
+          "text": "The Prophet was instructed to remind them of a simple, undeniable human reality: He had lived among them for an entire lifetime before this revelation came, known to all as honest and trustworthy. Did they not possess the reasoning power to see that such a profound message could not simply be invented by a man? Yet human stubbornness often blinds the heart. They worshiped stone and idols that could neither harm nor benefit them, foolishly claiming these objects were their intercessors with Allah. They presumed to inform God about things He does not know in the heavens or on earth, an absurdity so vast it highlights how far human intellect drifts when detached from divine guidance."
+        },
+        {
+          "type": "narrative",
+          "text": "Humanity began as a single community united in recognizing truth, but division crept in through pride and worldly desires. If not for a prior decree from your Lord granting humanity time until an appointed hour, every dispute would have been settled instantly. Yet the disbelievers continued to mock, asking why a physical miracle or lightning bolt sign was not sent down to force their belief. The response given to them is an exercise in profound patience: the realm of the unseen belongs entirely to Allah, so wait, and the Prophet joins them in waiting for the ultimate unveiling of truth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:22",
+          "text": "It is He who transports you across land and sea. Until, when you are on ships, sailing in a favorable wind, and rejoicing in it, a raging wind arrives. The waves surge over them from every side...",
+          "note": "Crisis strips away human pretense and leaves the soul calling out directly to its Maker."
+        },
+        {
+          "type": "narrative",
+          "text": "Then the Surah paints one of the most breathtaking visual parables in the entire Quran. Allah describes how He enables you to travel across the land and sea. When you are sailing smoothly on a vessel, enjoying a gentle, favorable breeze and rejoicing in the safety of the journey, a sudden storm strikes. Raging winds tear through the sails, towering waves surge from every direction, and the passengers realize they are completely surrounded by danger. In that exact moment of absolute helplessness, all false idols and worldly crutches vanish from their minds. They turn completely to Allah, practicing absolute {{term:Ikhlas}}, and whisper sincere promises: ‘If You save us from this terror, we will surely be among the thankful!’"
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, human forgetfulness is a heavy cloak. No sooner does Allah rescue them from the roaring waves and return them safely to dry land than some of them immediately return to their old ways, committing violations and acting unjustly upon the earth. The Quran reminds us gently yet firmly: O people, your injustice harms no one but your own souls. It is merely the fleeting enjoyment of this temporary {{term:Dunya}}. Soon enough, your return is to Us, and We will inform you of every single deed you used to do, leaving nothing hidden."
+        },
+        {
+          "type": "narrative",
+          "text": "To cement this lesson in our hearts, Allah gives us the ultimate parable of worldly life. It is like rain sent down from the sky, soaking into the earth to sprout rich plants and crops that feed both humans and livestock. The fields grow lush, taking on a gorgeous appearance until the landscape is fully adorned and beautified. The inhabitants look at their fields, feeling proud and convinced that they have total mastery over nature and capability over their harvest. But right then, in the dead of night or the middle of the day, Allah’s command descends. A sudden frost, blight, or storm strikes, turning the vibrant fields into dry stubble, as if they had never flourished just a day before. Thus does Allah explain the signs in vivid detail for people who pause, reflect, and look past the temporary sparkle of life."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life is calm and the winds are in your favor, do you remember the sincerity you felt during your hardest personal storms?",
+          "encouragement": "May your heart remain anchored in gratitude long after the storm clouds have cleared."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Invitation to Eternal Peace",
+      "verseRange": "10:25 – 10:36",
+      "readMinutes": 6,
+      "scene": "ark_waves",
+      "vocab": {
+        "Dar-us-Salam": {
+          "term": "Dar-us-Salam",
+          "arabic": "دَارِ السَّلَامِ",
+          "meaning": "The Home of Peace, which is a beautiful title for Paradise where no harm exists."
+        },
+        "Ziyadah": {
+          "term": "Ziyadah",
+          "arabic": "زِيَادَة",
+          "meaning": "An extra reward, understood by scholars as the immense honor of seeing Allah."
+        },
+        "Zann": {
+          "term": "Zann",
+          "arabic": "ظَنّ",
+          "meaning": "Speculative conjecture or assumption that lacks the firm foundation of truth."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of the world. Imagine the world as a restless, churning sea, and here, in the heart of Surah Yunus, we find an invitation to a place of absolute stillness. Allah, in His boundless mercy, calls us toward {{term:Dar-us-Salam}}, the Home of Peace. He does not force us; He guides those who seek the straight path with sincerity. It is a beautiful contrast to the chaos of this temporary life. Every step you take toward good, every quiet prayer you whisper, is an act of walking toward that home. This path is not hidden; it is lit by the light of guidance, meant for those whose hearts are open to the truth of their Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period, a time when the Prophet Muhammad (peace be upon him) and his followers faced intense pressure. The pagans of Makkah relied on their idols, calling them partners of God. Allah revealed these verses to clarify that those false idols have no power over creation, life, or death. Ibn Kathir explains that these verses serve as a logical confrontation with the polytheists, dismantling the foundation of their superstition by highlighting that even they admitted Allah is the ultimate Provider and Controller, yet they continued to live in contradiction."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:25",
+          "text": "God invites to the Home of Peace, and guides whomever He wills to a straight path.",
+          "note": "A gentle invitation is waiting for your heart if you only choose to walk toward it."
+        },
+        {
+          "type": "narrative",
+          "text": "For those who spent their days doing good, Allah promises something beyond expectation. It is not just a fair wage for their deeds; it is goodness and more—a {{term:Ziyadah}}, a beautiful extra reward. Imagine a face that never knows darkness, shame, or gloom, but instead glows with the eternal light of satisfaction. Contrast this, however, with the state of those who chose to pursue evil. Their deeds return to them in kind, and their faces are covered by the darkness of the night, reflecting the shadows of their own choices. They have no one to protect them from the reality they built with their own hands, and they are left to face the consequences of their disbelief forever."
+        },
+        {
+          "type": "narrative",
+          "text": "On the Day of Gathering, the mask of falsehood finally falls away. Allah will ask those who ascribed partners to Him to stay with their idols, but those idols will turn away and declare that they never asked to be worshipped. They will testify that they were unaware of such devotion, leaving the polytheists stranded in their own misplaced trust. Every soul will finally see the truth of their past actions laid bare. They return to their True Master, and all those clever excuses and invented partners they once relied upon will vanish like mist under the morning sun, leaving nothing behind but the undeniable, singular Truth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:36",
+          "text": "Most of them follow nothing but assumptions; and assumptions avail nothing against the truth. God is fully aware of what they do.",
+          "note": "When we build our lives on guesses rather than divine guidance, we are building on sand."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah then invites us to reflect on the logic of existence through a series of piercing questions. He asks, 'Who provides for you from the heavens and the earth? Who controls your hearing and your sight? Who brings life out of death and death out of life?' Even those who denied Him were forced by their own conscience to answer, 'Allah.' If they already know in their hearts that He is the Master, why then do they turn away? Why do they seek guidance in things that cannot even guide themselves? This is the absurdity of arrogance—to acknowledge the Creator in private, but live in contradiction in public."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the partners they set up—can any of those idols begin creation, or bring it back after it has ended? Only Allah initiates and repeats creation. Those who follow anything else are trapped in a cycle of delusion. The Quran asks us a poignant question: 'Is He who guides to the truth more worthy of being followed, or he who does not guide unless he himself is guided?' It is a matter of clear intellect. When we settle for anything less than the guidance of Allah, we are settling for blindness, and our judgments become clouded by our own desires and empty {{term:Zann}}."
+        },
+        {
+          "type": "narrative",
+          "text": "Ultimately, the message is simple but heavy with consequence. The word of your Lord holds firm against those who insist on their defiance. They choose not to believe, even though the signs are etched into the very fabric of their own existence. We must be careful not to fall into that same trap of following assumptions. Our lives are too precious to be lived on a whim. Take heart, dear friend, for knowing that Allah is aware of everything you do is not a threat, but a comfort. It means that your hidden struggles, your secret prayers, and your quiet efforts to do good are all being witnessed by the One who loves you most."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Look at the choices you made today—did you seek the truth of Allah's guidance, or did you rely on 'assumptions' about what would make you happy?",
+          "encouragement": "Trust the path He has laid out, for it leads to a peace the world cannot give."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "The Truth That Cannot Be Forged",
+      "verseRange": "10:37 – 10:48",
+      "readMinutes": 6,
+      "scene": "ark_waves",
+      "vocab": {
+        "I'jaz": {
+          "term": "I'jaz",
+          "arabic": "إعجاز",
+          "meaning": "The miraculous, inimitable nature of the Quran that renders human beings unable to replicate it."
+        },
+        "Ghaflah": {
+          "term": "Ghaflah",
+          "arabic": "غفلة",
+          "meaning": "A state of heedlessness or being spiritually unmindful of the truth and the afterlife."
+        },
+        "Haqq": {
+          "term": "Haqq",
+          "arabic": "حَقّ",
+          "meaning": "The ultimate truth, reality, or justice that stems from Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler. Imagine standing by the shore, watching the rhythmic pulse of the waves. Just as the tide follows a design far greater than any human architect could command, so too is the message of the Quran. It stands as a testament to the divine, beyond the reach of any mortal hand to construct. This is the {{term:I'jaz}}, the miracle of the word, providing a detailed map for the human soul. It confirms the ancient promises of the past while guiding us through the complexities of the present. There is a profound stillness in realizing that this Book is not a human invention but a direct address from the Lord of the worlds, designed to anchor us amidst the turbulent storms of doubt and uncertainty."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period when the resistance of the Quraysh had reached a fever pitch. The polytheists were not merely rejecting the message; they were actively accusing the Prophet (peace be upon him) of inventing the Quran himself, claiming it was poetry or ancient tales. Allah responded by issuing a divine challenge to these critics, inviting them to produce even a single surah that matches the eloquence and wisdom of the Quran. This challenge serves as a timeless proof of the divine origin of the message, silencing those who judge based on their own biases rather than the objective reality of the text."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:37",
+          "text": "And it was not possible for this Quran to be produced by other than Allah, but it is a confirmation of what was before it and a detailed explanation of the Scripture, about which there is no doubt, from the Lord of the worlds.",
+          "note": "When you open the pages, remember that you are holding a conversation with your Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Some choose to turn away, driven by their own limited perspectives and a lack of desire to understand the deeper {{term:Haqq}}. They deny what they do not seek to know, trapped by the habits of their ancestors. But Allah, in His perfect wisdom, knows the hearts of both the believer and the mischief-maker. The Prophet (peace be upon him) was instructed to maintain his integrity even when faced with sharp accusations of falsehood. He was told to declare a boundary: his path of faith is his own, and their path of denial is theirs. This is not a message of hatred, but one of dignified clarity—that the truth does not depend on the validation of those who refuse to see, and that every soul will eventually carry the weight of its own choices."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the people who sat before the Prophet, listening to the rhythm of his words. Their physical ears heard, but their hearts were deafened by arrogance. They looked at him, yet their eyes were clouded by the veil of {{term:Ghaflah}}. This blindness is not a lack of sight, but a lack of will—an unwillingness to look beyond their own desires. It is a gentle reminder to us that truth is often waiting right in front of us, but we must first soften our own hearts to perceive it. When we act with kindness and speak with honesty, we do not wrong ourselves, but those who persist in rejection only harm their own potential for peace. Allah never treats a soul with injustice; rather, it is our own actions that carve the path beneath our feet."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:48",
+          "text": "And they say, 'When will this promise be fulfilled, if you are truthful?'",
+          "note": "Humanity often mistakes the mercy of delay for the absence of justice."
+        },
+        {
+          "type": "narrative",
+          "text": "The passage reminds us of a day that will surely come, a day so momentous that our entire life on this earth will feel like a mere hour of a passing day. On that day, the people will recognize one another, but the realization of their loss will be total for those who turned away from their Lord. We may witness the consequences of our deeds in this life, or perhaps the judgment will be reserved for the ultimate return; regardless, Allah is the witness over everything we do. His gaze never falters, and His justice is never compromised by the passage of time or the excuses of the human heart."
+        },
+        {
+          "type": "narrative",
+          "text": "Every nation has had a messenger, and every community has had its moment of truth. When that messenger arrives, the judgment is rendered with absolute fairness. There is no partiality in the divine court, only the clarity of truth. Those who scoffed, asking when the promise would be fulfilled, were asking the wrong question entirely. Instead of focusing on the timing of the end, the focus should have been on the quality of their current journey. As we navigate our own days, let us avoid the trap of questioning the timing of divine decree and instead focus on becoming the people who are ready to meet it with a peaceful, surrendered heart."
+        },
+        {
+          "type": "narrative",
+          "text": "In our quiet moments, let these verses ground us. When you feel the pressure of the world or hear the voices of those who mock your faith, remember that your integrity is your own. You do not need to fight to prove the sun is bright; you simply walk in its light. The challenge issued to the skeptics—to produce something equal to the Quran—remains unanswered to this day because the word of Allah is unmatched in its beauty and truth. You are on a journey of discovery, and every verse you read is a step closer to the One who knows your heart better than you know it yourself. Carry this peace with you, for it is the strongest shield against the confusion of the world."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If today was like a single, short hour of a long day, what is one meaningful action you could focus on right now that would matter when you stand before Allah?",
+          "encouragement": "Your intentions, no matter how small, are seen and cherished by the One who loves you."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "The Certainty of His Promise",
+      "verseRange": "10:49 – 10:60",
+      "readMinutes": 7,
+      "scene": "ark_waves",
+      "vocab": {
+        "Ajl": {
+          "term": "Ajl",
+          "arabic": "أجل",
+          "meaning": "An appointed term or fixed deadline decreed by Allah for every living thing."
+        },
+        "Shifa": {
+          "term": "Shifa",
+          "arabic": "شفاء",
+          "meaning": "A spiritual healing that restores the heart from doubt and sickness."
+        },
+        "Fadl": {
+          "term": "Fadl",
+          "arabic": "فضل",
+          "meaning": "The immense bounty, grace, and favor that Allah bestows upon His servants."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine standing on the shore, watching the waves roll in. Each one arrives exactly when it is meant to, never a moment too soon or a second too late. In our lives, we often feel like we are racing against time, desperate to control our future or change our circumstances. Yet, Allah reminds us through the Prophet Muhammad (peace be upon him) that we do not even possess the power to bring ourselves benefit or harm unless He allows it. Every soul, every nation, and every heart has a fixed {{term:Ajl}}, an appointed time that is written in the heavens. When that moment approaches, it cannot be held back, nor can it be pushed forward. This realization is meant to soothe our worried hearts, shifting our focus from the stress of the unknown to the peace of divine decree."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The people of Makkah were often impatient and mocking. They would ask the Prophet, 'If you are a messenger, why does this punishment not arrive already?' They wanted the torment they were warned about to happen immediately just to prove him wrong. These verses were revealed to clarify that the timing of Allah is not subject to the whims of human impatience. Scholars like Ibn Kathir explain that the disbelievers were not actually seeking guidance but were challenging the sovereignty of Allah, believing that if they survived the day, they were safe. This revelation serves as a firm reminder that Allah’s delay is not an absence of power, but a manifestation of His wisdom, and that once the decree arrives, there is no place to hide."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:49",
+          "text": "Say, ‘I have no power to harm or benefit myself, except as God wills. To every nation is an appointed time. Then, when their time arrives, they can neither postpone it by one hour, nor advance it.’",
+          "note": "Surrender your need for control to the One who writes the timing of the entire universe."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses continue to paint a vivid picture of the day when those who rejected the truth finally face the reality they once doubted. On that day, even if a person possessed all the wealth of the earth, they would gladly offer it all as a ransom to escape the consequences of their choices. It is a moment of profound, quiet regret—a realization that the things they used to chase were merely temporary shadows. The Quran warns us that when the punishment becomes visible, the excuses vanish. But here is the beauty of faith: Allah does not treat anyone unjustly. Every judgment is perfectly balanced, based entirely on the actions that were sown in this life. We must remember that we are harvesting exactly what we planted, and today is the day to plant seeds of light, gratitude, and sincerity."
+        },
+        {
+          "type": "narrative",
+          "text": "O people, a light has come to you! The Quran is not just a book of stories; it is an instruction from your Lord, a {{term:Shifa}} that reaches deep into the breast to heal the invisible wounds of confusion, anxiety, and ego. For those who believe, it acts as a compass, offering guidance through the darkest storms of life and mercy when we falter. Allah invites us to find true joy, not in the gold or status we accumulate, but in His {{term:Fadl}}. This divine grace is the only thing truly worth holding onto, for when the world fades away, it is His mercy that will provide the coolness and the shelter we so desperately crave in the hereafter."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:60",
+          "text": "What will they think—those who fabricate lies and attribute them to God—on the Day of Resurrection? God is bountiful towards the people, but most of them do not give thanks.",
+          "note": "True success lies in gratitude for His mercy, rather than inventing false standards for our own lives."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the sustenance we enjoy daily—the air, the relationships, the ability to learn and grow. Many people fall into the trap of deciding for themselves what is allowed and what is forbidden, arrogantly assuming they can set rules for the creation of Allah. The Quran challenges this behavior: ‘Did God give you permission, or do you fabricate lies and attribute them to God?’ This is a gentle but sharp nudge to keep our integrity intact. We must be careful never to speak on behalf of our Creator without knowledge. Allah is overflowing with bounty, showering His creation with provision, yet the tragedy is that most people remain ungrateful, failing to recognize the hand of the Giver behind the gifts they hold in their hands."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this segment, let your heart feel the weight of these verses. Allah gives life and He causes death, and to Him, we are all returning. This cycle is not frightening if you walk with the awareness that you are heading toward a loving and Just Master. The promises of Allah are true; the stars in the sky and the ground beneath your feet are witnesses to His power and His truth. Do not let the haste of the world trick you into thinking that the promise is far away. Every breath is a step toward that encounter. By seeking His guidance and turning to Him with a thankful heart, we align ourselves with the truth that sustains the heavens and the earth, finding stability that nothing in this world can ever shake."
+        },
+        {
+          "type": "narrative",
+          "text": "It is a peaceful thought, is it not? To know that your life is under the care of the Most Merciful. Even when the world feels chaotic, you have a guidebook that heals the heart and a Lord who is waiting to embrace those who turn back to Him with sincerity. As you close this chapter, carry the weight of these words into your evening. Let the anxiety of the future dissolve, replaced by the calm trust that your time is set by One who loves you more than a mother loves her child. Your task is simple: be grateful for the bounty you see today, hold fast to the guidance you have received, and walk forward with a spirit that is ready to meet its Maker with humility and a heart full of light."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one 'hoarded' worry or desire that you are holding onto, and how can you replace it today with gratitude for the bounty Allah has already provided?",
+          "encouragement": "Let go of the heavy load today, and watch how much lighter your heart becomes in His grace."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 6,
+      "title": "Living Under the Constant Watch",
+      "verseRange": "10:61 – 10:72",
+      "readMinutes": 7,
+      "scene": "ark_waves",
+      "vocab": {
+        "Raqib": {
+          "term": "Raqib",
+          "arabic": "رقيب",
+          "meaning": "An all-watchful observer who is never unaware of the state of His creation."
+        },
+        "Awliya": {
+          "term": "Awliya",
+          "arabic": "أولياء",
+          "meaning": "The loyal friends or close allies of Allah who are protected by His special grace."
+        },
+        "Tawakkul": {
+          "term": "Tawakkul",
+          "arabic": "توكل",
+          "meaning": "The act of placing one’s total reliance and trust upon Allah alone."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine for a moment that you are standing under the vast, deep velvet of the night sky, watching the stars pulse like lanterns held by the angels. It is easy to feel small, or even overlooked, in such a grand universe. But today, we explore a beautiful reality: you are never truly alone. Allah, the Creator of these heavens, is constantly keeping watch over every movement of your heart and every decision you make. Whether you are reciting the Quran in the silence of your room or going about your daily deeds, He is a {{term:Raqib}}, a Witness who sees the weight of an atom and beyond. Nothing is hidden from His sight, and every intent you hold is written in His clear record. It is a source of immense comfort to know that your sincerity is always seen by the One who matters most."
+        },
+        {
+          "type": "historical",
+          "title": "The Comfort of Divine Proximity",
+          "text": "These verses were revealed during a time when the Prophet Muhammad (peace be upon him) and his followers faced intense opposition in Makkah. The disbelievers often mocked the believers, questioning their faith and spreading lies about the nature of God. Allah revealed these passages to soothe the heart of His Messenger. He reminded them that while the disbelievers rely on empty assumptions and false claims—such as the baseless assertion that Allah took a son—the believers have a direct, unshakable connection to the Divine. By recounting the story of Prophet Noah, Allah showed that even when a messenger is rejected and threatened by his own people, his strength lies not in numbers or worldly power, but in his absolute reliance on the Lord of the Worlds."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:61",
+          "text": "Not even the weight of an atom, on earth or in the sky, escapes your Lord, nor is there anything smaller or larger, but is in a clear record.",
+          "note": "Let this truth anchor your heart when you feel unseen or forgotten by the world."
+        },
+        {
+          "type": "narrative",
+          "text": "For those who walk the path of faith with awareness, there is a special status promised: the {{term:Awliya}} of Allah. These are the people whose hearts are filled with the light of belief and the warmth of God-consciousness. Because they have placed their safety in the hands of the Almighty, they have nothing to fear from the uncertainty of the future, nor do they carry the heavy burden of regret from the past. Their joy is not just a promise for the next life; they experience the good news of His love even while walking upon this earth. Their success is a supreme triumph because it is rooted in the eternal, unchangeable words of Allah. Even when the world shouts noise and criticism, their inner peace remains undisturbed, guarded by the One who hears all and knows all."
+        },
+        {
+          "type": "narrative",
+          "text": "It is fascinating to observe how people often grasp at shadows, inventing partners for Allah or making claims about Him without a shred of evidence. They follow mere guesses, disconnected from the reality of His majesty. Yet, look at the world around you—the night was crafted for your rest, and the day was given for your vision. These are not coincidences; they are signs for those who listen with their hearts. When people falsely claim that God has a son, they ignore His absolute self-sufficiency. He is far above such human limitations. Their lies about Him are temporary, a brief moment of indulgence that will ultimately lead to a severe reckoning when they return to Him. True success belongs only to those who speak of Him with truth and hold fast to His signs."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:72",
+          "text": "But if you turn away, I have not asked you for any wage. My wage falls only on God, and I was commanded to be of those who submit.",
+          "note": "When you do good for the sake of Allah, your reward is already secured by Him."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the steady courage of Prophet Noah as he stood before his people. He told them clearly: if his presence and his reminders of Allah had become too much for them to bear, he would not waver. He possessed a profound sense of {{term:Tawakkul}}. He told his adversaries to gather their partners, make their plans, and carry them out against him without delay. He showed no fear, for he knew that his mission was protected by the Creator. He did not seek their praise or their payment; his focus was entirely on fulfilling his command to be among those who submit to the divine will. His story teaches us that when we align our purpose with Allah, the disapproval of people loses its power to distract or discourage us."
+        },
+        {
+          "type": "narrative",
+          "text": "As we move through our own stories, we can draw from the resilience of the prophets. When someone turns away from the truth you share, or when the pressure of society feels like a tide rising against your boat, remember that your worth is not measured by their acceptance. Like Noah, you can declare that your reward is with Allah alone. This realization is a shield for the soul. It allows you to speak the truth with kindness and remain patient even when the road gets difficult. You are not responsible for the outcome of others’ choices; you are only responsible for remaining steadfast in your own devotion. Walk with the confidence that the One who watches the atom also watches you, providing for your needs and guiding your steps through the storm."
+        },
+        {
+          "type": "narrative",
+          "text": "As you close this chapter of your day, carry these verses with you like a lantern in the darkness. You are part of a creation that is meticulously observed and deeply loved. The labels the world tries to pin on you, the anxieties that pull at your thoughts, and the doubts that seek to creep in—all of them are light compared to the greatness of Allah. You are invited to be among His friends, the ones who live without fear and who embrace the peace of submission. May your night be restful under His protection and your day be bright with the vision of His truth. Keep your eyes on the register of your deeds, keep your heart tethered to His grace, and remember that you are never truly alone."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew for certain that Allah is watching your next decision, how would that change the way you act or speak today?",
+          "encouragement": "Let His loving presence be the quiet motivation behind your smallest, most hidden acts of goodness."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 7,
+      "title": "Truth Against The Mighty Pharaoh",
+      "verseRange": "10:73 – 10:84",
+      "readMinutes": 7,
+      "scene": "ark_waves",
+      "vocab": {
+        "Istiqamah": {
+          "term": "Istiqamah",
+          "arabic": "استقامة",
+          "meaning": "Remaining steadfast and upright upon the path of Allah regardless of the pressure around you."
+        },
+        "Tawakkul": {
+          "term": "Tawakkul",
+          "arabic": "توكل",
+          "meaning": "Placing your complete trust in Allah while knowing He is the only One who manages your affairs."
+        },
+        "Haqq": {
+          "term": "Haqq",
+          "arabic": "حق",
+          "meaning": "The ultimate truth that is established by Allah and cannot be undone by human trickery."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of reflection. Tonight, we look at the echoes of history that remind us of the great weight of truth. In the story of Nuh, we saw the ark upon the waves, a symbol of safety for those who stood by their faith. After he and his followers were saved, those who denied the clear signs were left to face the consequence of their own choices. This is the way of the world—Allah clears the path for the believers while those who insist on arrogance find themselves lost in the shadows they created. It is a sobering reminder that the final outcome belongs to the One who watches over every soul with perfect justice. Cultivating {{term:Istiqamah}} in our own lives helps us stay anchored, just like those early believers who sought refuge in the message delivered by the messengers sent to their people."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses serve as a profound historical parallel. The mention of Nuh leads directly into the mission of Musa (Moses), peace be upon him. Ibn Kathir notes that these passages were revealed to comfort the Prophet Muhammad (peace be upon him) and his companions in Makkah. During that time, the Quraysh were acting just like the people of Pharaoh, mocking the truth and demanding impossible signs. By recounting the struggle of Musa against the arrogance of the Egyptian establishment, Allah provided solace to the early Muslims, showing them that the mockery and persecution they faced were trials that previous believers had endured before achieving ultimate victory."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:73",
+          "text": "But they denounced him, so We saved him and those with him in the Ark, and We made them successors, and We drowned those who rejected Our signs. So consider the fate of those who were warned.",
+          "note": "History is a mirror that shows us that the truth eventually rises above the rising tides of falsehood."
+        },
+        {
+          "type": "narrative",
+          "text": "Following the time of Nuh, many messengers were sent, but the pattern of resistance remained the same. When Musa and his brother Harun arrived at the palace, they carried the light of guidance, yet the hearts of the elite were already sealed by their own pride. They labeled the miracles as mere sorcery, a common shield used by those who fear the truth might disrupt their worldly power. Musa challenged their shallow perspective, knowing that the {{term:Haqq}} cannot be erased by the tricks of magicians. He stood firmly, unbothered by their labels, because he knew his message was not an attempt to gain status or land, but an invitation to wake the soul. It is easy to be distracted by the glitter of those in power, but Musa reminds us that true success is not found in the approval of men, but in the truth of the Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Pharaoh, blinded by his own grandeur, called for the most skilled magicians to challenge Musa. The stage was set, and the tension in the air must have been thick with expectation. Musa did not back down; he calmly told them to proceed with their display. Yet, when they finished, he spoke with the confidence of someone who understands the power of Allah. He told them that their efforts were temporary illusions that Allah would surely dismantle. There is a deep lesson here: no matter how impressive or sophisticated a falsehood may appear, it lacks the substance to endure. Allah does not bless the work of those who spread corruption, and the temporary brilliance of the sorcerers was destined to fade, exposing their emptiness in the face of Divine reality."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:84",
+          "text": "Moses said, “O my people, if you have believed in God, then put your trust in Him, if you have submitted.”",
+          "note": "True faith is not just a belief in your heart, but an active decision to hand your affairs over to Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "Despite the clear display of divine strength, the social pressure remained immense. Only a small group of youths dared to believe, doing so in secret for fear of the persecution that Pharaoh would surely unleash. This highlights how isolating the path of faith can sometimes feel. It is natural to feel afraid when you stand against a tide of opposition, especially when those in power are as ruthless as Pharaoh. Yet, Musa urged his followers to find strength in {{term:Tawakkul}}. He taught them that if they truly accepted the message, their reliance had to be shifted away from their own fears and onto the One who controls the hearts of all people. This is the heart of what it means to be a believer: realizing that while the world may threaten you, your ultimate security lies in the unseen hand of your Protector."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the state of these young people. They were navigating a hostile environment, much like many of us feel when we try to honor our values in a world that often asks us to compromise. Their quiet belief was a form of bravery. Pharaoh saw himself as the owner of the land, the source of all authority, yet he was nothing more than a transient figure destined to pass. By remaining true, these youths were participating in something much larger than the political squabbles of Egypt. They were aligning themselves with the truth that had been passed down through generations. Their quiet fear was transformed by the invitation to rely on Allah, a reminder that we are never truly alone when we stand for what is right, even if we are standing in the shadows."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, look at the contrast between the arrogance of the powerful and the steady reliance of the faithful. Pharaoh’s story serves as a warning for every generation—that power without morality is a house built on sand. We are all called to hold onto the truth, even when it feels like a heavy burden or when we feel small in the face of great opposition. When you step out into your day tomorrow, remember that you do not need to fight battles with the tools of the world; you only need to carry the truth in your heart and place your total trust in Allah. He is the ultimate guarantor, and He sees every secret struggle you endure to remain faithful to His path."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When have you felt like 'a youth among the people'—standing for what is right despite fear of what others might think or do to you?",
+          "encouragement": "Your silent acts of courage are known to Allah, and that is more than enough."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 8,
+      "title": "Trust Amidst The Rising Tide",
+      "verseRange": "10:85 – 10:96",
+      "readMinutes": 6,
+      "scene": "ark_waves",
+      "vocab": {
+        "Tawakkul": {
+          "term": "Tawakkul",
+          "arabic": "التوكل",
+          "meaning": "Placing one's complete trust and reliance in Allah while taking the necessary physical actions."
+        },
+        "Qiblah": {
+          "term": "Qiblah",
+          "arabic": "قبلة",
+          "meaning": "The specific direction towards which Muslims turn during their formal prayers."
+        },
+        "Ayah": {
+          "term": "Ayah",
+          "arabic": "آية",
+          "meaning": "A sign or miracle from Allah that serves as a proof of His power and presence."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine the air thick with tension in ancient Egypt, where the followers of Musa were trapped between the cruelty of Pharaoh and the vast, unknown sea. In this moment of intense pressure, they did not crumble or panic. Instead, they turned their hearts toward the only One who could truly provide shelter. They practiced true {{term:Tawakkul}}, declaring that their reliance was entirely upon their Creator. They begged Allah not to let them be a trial for the oppressors, fearing that the suffering inflicted by the tyrant might cause their own faith to stumble or allow the wicked to believe they were victorious because of their falsehoods. It is a powerful reminder for us today that when we face people who wish us harm, our primary focus must be on protecting our connection to Allah through prayer and unwavering dependence on Him alone."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses reflect the final moments of the struggle between Musa (AS) and Pharaoh. Tafsir scholars like Ibn Kathir explain that as the oppression against the Israelites grew unbearable, Musa (AS) and his brother Harun (AS) were guided by divine revelation. The instruction to turn their homes into places of prayer served to maintain their spiritual identity while they lived under the shadow of a tyrant. The subsequent destruction of Pharaoh in the Red Sea is a historical pivot point, proving that worldly power is fleeting, while the truth of the message remains, evidenced by the miraculous preservation of his physical body as a lesson for future generations."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:85",
+          "text": "They said, “In God we have put our trust. Our Lord, do not make us victims of the oppressive people.”",
+          "note": "When the world feels heavy, our greatest safety is found in the shelter of Allah’s decree."
+        },
+        {
+          "type": "narrative",
+          "text": "As Musa and Harun sought guidance, Allah commanded them to settle their people in Egypt and transform their homes into places of worship. This was not just a practical request for housing, but a command to maintain the {{term:Qiblah}} and keep the spirit of Salah alive in every room. By establishing prayer, they kept their community anchored to the Divine during their darkest hour. Musa then made a profound supplication, asking Allah to strip away the false splendor of Pharaoh and his followers, for he knew that their wealth was being used to lead the people astray. He asked for their hearts to remain hardened until the final punishment became unavoidable. Allah responded instantly, affirming that their prayers were heard, and reminding them to remain firm on the straight path, away from the ignorance of those who reject the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "We then witness the dramatic conclusion of the tyrant. As the sea rushed in, Pharaoh, realizing the end was near, finally uttered a confession of faith. He claimed to believe in the God of the Children of Israel. However, it was too late. His conversion was born of desperation, not conviction, and the gates of repentance had already closed. Allah preserved his body, leaving it as a solemn {{term:Ayah}} for the generations that would follow, yet the irony remains that most people walk past such lessons without a second thought. The Children of Israel were eventually given an honorable place to live, yet even with all the good things provided to them, they later fell into disagreement after the truth had been made clear. This is a sobering lesson on the nature of knowledge; it is a gift that must be guarded with sincerity and unity."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:96",
+          "text": "Those against whom your Lord’s Word is justified will not believe.",
+          "note": "True belief is a precious guidance that settles in a heart that has chosen to be sincere."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah speaks directly to our beloved Prophet Muhammad, offering him comfort and clarity. If there is any doubt in the human heart regarding the revelations sent down, one should look at the history and the scriptures of those who came before. The truth is not a hidden secret; it is a radiant light that has been consistent through every era. We are cautioned never to be among those who deny the signs of our Creator, for such denial only leads to loss. The path is set, and the message is clear, yet the responsibility to choose belief remains with us every single day."
+        },
+        {
+          "type": "narrative",
+          "text": "It is essential to understand that when the word of the Lord is justified against those who consistently, arrogantly, and intentionally reject the truth despite seeing every clear sign, their hearts become sealed. This is not because of a lack of evidence, but because of a persistent choice to turn away from the light. By studying these verses, we learn that consistency is the key to our faith. We must strive to ensure that our homes are filled with the remembrance of Allah, our hearts are focused on the truth, and our lives are spent in seeking His pleasure, regardless of the storms that might be raging around us."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this episode, let us carry the image of Musa’s calm trust into our own busy lives. When things are uncertain, when people seem to be against us, or when we feel surrounded by forces we cannot control, remember the command to pray and the promise that Allah hears every whisper. Let us be people who study the signs around us, who learn from the stories of the past, and who refuse to let the fleeting wealth or splendor of this world distract us from our purpose. May our homes be places of peace, our prayers be our true dwelling place, and our hearts be always inclined toward the truth of the One who holds the heavens and the earth in His hands."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Is there a space in your life—perhaps your home or your routine—that you need to dedicate more fully to prayer to find the peace that Musa found?",
+          "encouragement": "Even a small, intentional corner for prayer can change the atmosphere of your entire home."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 9,
+      "title": "The Path of Steady Faith",
+      "verseRange": "10:97 – 10:109",
+      "readMinutes": 7,
+      "scene": "ark_waves",
+      "vocab": {
+        "Hidayah": {
+          "term": "Hidayah",
+          "arabic": "هداية",
+          "meaning": "The divine gift of guidance that illuminates the path to truth and spiritual well-being."
+        },
+        "Tawheed": {
+          "term": "Tawheed",
+          "arabic": "توحيد",
+          "meaning": "The foundational Islamic belief in the absolute, unique oneness of Allah."
+        },
+        "Fitrah": {
+          "term": "Fitrah",
+          "arabic": "فطرة",
+          "meaning": "The natural, pure state of the human soul that instinctively recognizes the Creator."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler. As we reach the final shores of Surah Yunus, we find ourselves reflecting on the nature of belief and the human heart. Have you ever wondered why, despite seeing the beauty of the world, some souls remain closed? Allah tells us that even if every miracle were brought before those who have hardened their hearts against truth, they would remain in denial until the painful reality of punishment arrives. It is a sobering reminder that faith is not a matter of mere sight, but of the soul’s openness to {{term:Hidayah}}. We must cultivate our hearts to recognize the truth before the moment of reckoning arrives, for the signs are scattered across the heavens and the earth for those who truly possess the willingness to reflect."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during a time when the Prophet Muhammad (peace be upon him) felt a deep, overwhelming desire for his people in Makkah to embrace Islam. Seeing their persistent refusal caused him immense grief. In response, Allah reminded His Messenger that it is not within human power to force belief into another’s heart. The mention of the people of Jonah (Yunus) serves as a unique historical exception; they were the only community in history to turn to Allah in sincere repentance before their destruction was finalized, allowing them to be spared and to live out their days in comfort—a message of hope that repentance is never too late until the very last moment."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:97",
+          "text": "Even if every sign comes to them—until they see the painful punishment.",
+          "note": "A reminder that we should choose to believe because of love and wisdom, rather than waiting for circumstances to force our hand."
+        },
+        {
+          "type": "narrative",
+          "text": "When we consider the people of Jonah, we see a mercy that defies human logic. While other nations were destroyed for their stubbornness, these people believed at the eleventh hour, and Allah in His infinite grace removed their disgrace. This teaches us that the door to mercy is always open. Yet, we must remember that forcing belief is not the way of the Prophet. Had Allah willed, He could have made every human on earth a believer, but He chose to grant us free will. No soul believes except by the permission of Allah, and those who refuse to use their intellect to ponder the majesty of the universe will inevitably find themselves in darkness. This is the beauty of {{term:Tawheed}}, the recognition that our guidance and our very existence depend entirely on the Will of the Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Look around at the world today, the balance in the heavens and the earth. Signs are everywhere, yet they remain hidden to those who do not look with a sincere heart. Those who wait for some extraordinary event to force them into submission are only repeating the mistakes of those who came before them. As the Prophet was instructed to say, he would wait with them—not in malice, but in the certainty that Allah will always save His messengers and those who choose to follow the light. It is a binding promise from our Lord that the believers are protected. In a world full of noise, this promise serves as a steadying anchor for our souls, grounding us in the knowledge that we are never truly alone when we stand for what is right."
+        },
+        {
+          "type": "narrative",
+          "text": "The message turns then to a personal, soul-stirring invitation. The Prophet is told to declare his separation from the idols of the polytheists and to anchor himself firmly in the worship of the One who controls life and death. This is the essence of our {{term:Fitrah}}. We are commanded to turn our faces toward the true religion, holding fast to monotheism, and to never lean toward those who associate partners with the Divine. When we call upon anything other than Allah, we invoke things that have no power to harm or help us. Real power, real relief, and real joy reside only with the One who, if He intends good for you, nothing in the universe can hold it back. If He touches you with a trial, none but He can lift it away."
+        },
+        {
+          "type": "quote",
+          "verseRef": "10:109",
+          "text": "And follow what is revealed to you, and be patient until God issues His judgment, for He is the Best of judges.",
+          "note": "Patience is our greatest tool while we walk the path toward the ultimate truth."
+        },
+        {
+          "type": "narrative",
+          "text": "In these final verses, we are reminded that the truth has arrived, clear and radiant. Whoever accepts this guidance does so for the healing of their own soul, and whoever turns away does so only to their own detriment. The Prophet is told plainly: 'I am not a manager over you.' This is a profound relief for us as well. We are responsible for sharing the beauty of the message with kindness, but we are not responsible for the results in the hearts of others. Our duty is to walk our path with dignity and remain patient. Our journey is not a race against the world, but a slow, steady walk toward the presence of Allah, trusting in His perfect judgment when the time is right."
+        },
+        {
+          "type": "narrative",
+          "text": "So, as you close this chapter of Surah Yunus, carry this stillness with you. You have been given the guidance; you have been shown the signs. Your life is a precious space where you choose, every single day, to turn toward the Light. Do not be troubled by the confusion of the world or the doubts of others. Instead, focus on the revelation you have received and keep your heart patient. Allah is the best of judges, and His plan for you is rooted in mercy, forgiveness, and immense grace. Let this be your quiet comfort: no matter what you face, the One who holds the heavens and the earth is the same One who knows your name, hears your whispers, and is guiding your steps home."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this series, I invite you to take a long, deep breath. You are part of a grand design, a story written with divine wisdom. Each verse we have read was a step closer to understanding our place in this vast creation. Hold onto the lessons of Jonah and his people: keep your heart soft, keep your repentance ready, and keep your trust in Allah unwavering. The road may be long, and the nights may sometimes feel dark, but the Truth has come to you from your Lord. Walk in that light, remain steady in your commitment to the Oneness of God, and know that you are being carefully watched over and loved. Peace be upon you, dear traveler, as you continue your own story."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If Allah is the only One who can remove my difficulties and the only source of true benefit, how does this change the way I handle my worries today?",
+          "encouragement": "Trust that your concerns are already in the hands of the One who knows exactly how to resolve them."
+        }
+      ]
+    }
+  ]
+}

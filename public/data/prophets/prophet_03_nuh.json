@@ -1,0 +1,721 @@
+{
+  "number": 3,
+  "id": "nuh",
+  "slug": "nuh",
+  "filename": "prophet_03_nuh.json",
+  "name": "Nuh (AS)",
+  "arabicName": "نُوحٌ",
+  "title": "The Patient Caller",
+  "era": "Ancient Mesopotamia",
+  "isUluAlAzm": true,
+  "summary": "Nine hundred and fifty years of tireless invitation, building the Ark on dry land, and trusting Allah through rising waves.",
+  "coverScene": "ark_waves",
+  "episodeCount": 5,
+  "totalWords": 7115,
+  "totalMinutes": 41,
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "950 Years of Tireless Da'wah",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "29:14",
+        "71:1-14",
+        "11:25-31"
+      ],
+      "illustrationId": "desert_sunset",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Beautiful, active endurance and perseverance in the path of Allah."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one's absolute trust in Allah while doing one's best."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "A sincere turning back to Allah with repentance and a clean heart."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "Long before the great flood reshaped the earth, humanity lived as one community in faith. Among them were righteous individuals who served Allah with pure hearts. When these souls passed away, the people felt a hollow void, missing their companionship. Shaytan whispered to them, suggesting they place images of these good ancestors in their gathering places to remember their virtue. The people, blinded by grief, erected statues of Wadd, Suwa, Yaghuth, Ya’uq, and Nasr. Over generations, the true purpose of these monuments faded. Shaytan whispered again, ‘They are not just memories; they are the source of your rain and success.’ Thus, the people began to bow before stone. Darkness settled over the hearts of the people, and the light of true Tawheed vanished from their lands."
+        },
+        {
+          "type": "narrative",
+          "text": "In this age of deepening shadow, Allah chose Nuh (AS) to be a lantern of guidance for his people. He was a man of immense gravity and gentle character, gifted with a heart that broke for the misguided. He began his mission with the clarity of a mountain stream. He stood before his kin, inviting them to recognize the Creator who fashioned the heavens and the earth. He walked through the dusty markets, sat by the cooling springs, and stood on the hills at sunset, calling out, ‘O my people, worship Allah! You have no god but Him.’ He reminded them that while statues are cold and lifeless, their Lord is the All-Hearing, the All-Seeing, who breathes life into every living soul."
+        },
+        {
+          "type": "narrative",
+          "text": "Nuh (AS) did not choose a single method to reach their hearts; he used every path imaginable. He would seek out individuals in the stillness of the night, speaking softly to them in private to preserve their dignity. Then, he would stand in the bustling centers of commerce during the day, raising his voice to warn them of a coming day of reckoning. He used the logic of creation, pointing to the growth of crops, the flow of rivers, and the delicate balance of the seasons as signs of a Singular Designer. He appealed to their intellect, asking, ‘How can you bow to that which cannot provide for itself, let alone provide for you?’ Yet, for every word of light, his people turned away."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Nuh 71:5-6",
+          "text": "He said, 'My Lord, indeed I have invited my people night and day. But my invitation has not increased them except in flight.'",
+          "note": "A testament to the immense patience required to sustain a mission when success seems distant."
+        },
+        {
+          "type": "narrative",
+          "text": "The refusal of his people was not merely passive; it was fierce. They would mock him, pulling their cloaks over their ears so his voice would not reach them. They grew arrogant in their status and wealth, viewing Nuh (AS) as a mere human who lacked any special distinction. They would retort, ‘You are just a person like us, and those who follow you are only the lowest of our society.’ Despite this cruel rejection, Nuh (AS) remained anchored by his Sabr. He knew that his job was not to force belief, but to convey the message with beauty. He did not grow weary, nor did he allow the mockery of the elite to silence the call that burned within his soul."
+        },
+        {
+          "type": "narrative",
+          "text": "He invited them to look at their own existence. ‘See how Allah created you in stages,’ he would tell them, ‘from a drop of water, to a clot, to a human form. Do you not see how He balanced the moon and made the sun a radiant lamp?’ He showed them that the universe was built on truth and mercy, and that human idols were nothing more than lies invented by their own desires. He pleaded with them, ‘If you ask for forgiveness, Allah will send rain from the skies in abundance, and increase you in wealth and children.’ He painted a picture of a prosperous, harmonious society built on faith, yet their hearts remained locked, as if sealed by the very stones they worshipped."
+        },
+        {
+          "type": "narrative",
+          "text": "For nine hundred and fifty years, the voice of Nuh (AS) echoed across the plains and valleys. He watched children grow old and pass away, only to invite their children in turn. He never retreated to a life of ease or silence. There were moments of profound loneliness, where it seemed the whole world had conspired to reject the truth. Yet, he found his strength in the constant remembrance of Allah. He knew that the struggle for righteousness was not measured by the number of followers, but by the integrity of the witness. His life became a monumental lesson in endurance, teaching future generations that the duty of a believer is to carry the message, regardless of the results."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Hud 11:28",
+          "text": "He said, 'O my people, have you considered: if I am upon clear evidence from my Lord and He has given me mercy from Himself, but it has been made obscure to you—should we force it upon you while you are averse to it?'",
+          "note": "A powerful reminder that faith is a gift of guidance, not something that can be coerced."
+        },
+        {
+          "type": "narrative",
+          "text": "When the people claimed that the poorest and weakest were his only companions, Nuh (AS) refused to cast them aside. He valued a soul's sincerity over the social standing of the wealthy. He maintained his firm Tawakkul, knowing that Allah was the protector of the righteous. He told his detractors, ‘I do not ask you for wealth as a reward; my reward is only from Allah.’ His resilience was not stubbornness; it was the quiet confidence of one who knows the final outcome belongs to the Lord of the worlds. In the vastness of the desert, beneath the spinning stars, he continued his work, always trusting that Allah’s plan was unfolding even when the outcome remained hidden from human sight."
+        },
+        {
+          "type": "narrative",
+          "text": "He saw the generations cycle through life like the fading colors of a sunset. His call was a constant, steady beat against the silence of a stubborn society. He never used harsh words in return for their taunts, nor did he ever despair of their potential to change. He recognized that as long as there is breath in the lungs, there is a possibility for the soul to turn back to the truth. His Da’wah was not just an act of speaking, but an act of love—a deep, persistent desire to see his people saved from the destruction they were inviting upon themselves through their pride, arrogance, and disbelief in the signs of the Almighty Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "The challenge of the call became his identity. Each morning, he would rise with the light, his heart renewed by his connection to the Divine. He was not waiting for an easy path; he was walking the only path that mattered. His long life was a testament to the fact that the message of truth is independent of time and circumstance. Even as his beard turned white and his pace slowed with the centuries, the fervor of his message remained vibrant and urgent. He was a shepherd looking for lost sheep, a guide looking for travelers in the dark, and a brother looking for the lost family members who had strayed so far from the light of original faith."
+        },
+        {
+          "type": "narrative",
+          "text": "As we look at his life, we see the power of sincere Tawbah. Nuh (AS) always held the door open, telling them that it was never too late to return to the path of peace. He promised them that their past sins would be washed away by the grace of the Merciful, if only they would shed their arrogance. He taught that repentance is not a sign of weakness, but the ultimate act of courage. Today, his life continues to echo, a beacon for those who feel discouraged in their own efforts to do good. His story reminds us that even when the entire world turns away, the one who stays true to Allah is never alone, for the Creator of the Heavens is the ultimate Companion."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you embody the patience of Nuh (AS) when you feel your good efforts at home, school, or work are being ignored or mocked?",
+          "lesson": "True success lies in the consistency of your effort and your sincerity to Allah, not in the immediate reaction of others. Trust that your quiet, steady goodness is seen by the One who matters most."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+        "transliteration": "Rabbi-ghfir li wa li-walidayya wa liman dakhala baytiya mu'minan wa lil-mu'minina wal-mu'minat.",
+        "meaning": "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women.",
+        "context": "Recited by Nuh (AS) when he realized that his people would no longer believe, asking for protection for his family and the believers.",
+        "source": "Surah Nuh 71:28"
+      },
+      "quiz": [
+        {
+          "question": "What was the initial cause that led the people of Nuh (AS) into idol worship?",
+          "options": [
+            "They forgot their ancestors and made statues to honor their memory",
+            "They were ordered by a neighboring king to change their faith",
+            "They wanted to create beauty in their homes",
+            "They were bored with monotheism"
+          ],
+          "correctIndex": 0,
+          "explanation": "The people began by honoring righteous figures, but Shaytan manipulated their grief to turn those honors into idols."
+        },
+        {
+          "question": "How did Nuh (AS) approach his people to convey the message of Allah?",
+          "options": [
+            "Only through public speeches",
+            "Through both private conversation and open, public invitation",
+            "By writing letters to the leaders",
+            "He only spoke to those who asked him questions"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nuh (AS) used multiple methods, reaching out to people in both private, intimate settings and open public spaces."
+        },
+        {
+          "question": "What was the main reason the elites rejected the message of Nuh (AS)?",
+          "options": [
+            "They didn't understand the language he spoke",
+            "They were worried about the cost of the mission",
+            "They viewed him as an ordinary human and looked down on his followers",
+            "They already had a complete set of religious laws"
+          ],
+          "correctIndex": 2,
+          "explanation": "The elites suffered from arrogance, refusing to listen to a man they considered equal to them and dismissing his humble followers."
+        },
+        {
+          "question": "For how long did Nuh (AS) invite his people to the truth?",
+          "options": [
+            "40 years",
+            "100 years",
+            "500 years",
+            "950 years"
+          ],
+          "correctIndex": 3,
+          "explanation": "Nuh (AS) displayed immense patience, remaining steadfast in his mission for 950 years."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Mockery & Building the Ark",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "11:36-40",
+        "23:26-29",
+        "54:9-15"
+      ],
+      "illustrationId": "olive_tree",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Beautiful, active patience in the face of hardship while maintaining hope."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing full reliance on Allah after doing all that is within one's power."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Turning back to Allah with a sincere heart to seek forgiveness for shortcomings."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The years of inviting his people to the oneness of Allah had passed, yet the hearts of the people remained as hard as stone. Prophet Nuh (AS) felt the weight of their persistent denial, but his faith in the Message remained unshaken. One day, a divine revelation descended upon him, bringing news that would change everything. Allah informed him that no more people would embrace faith except those who had already accepted his guidance. He was told not to grieve for the disbelievers and their persistent rejection of the truth. It was a moment of profound transition, signaling that the time of open invitation was drawing to a close and a season of divine judgment was slowly beginning to take shape upon the earth."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah commanded Nuh (AS) to undertake an immense task: to build a vessel of salvation. The instructions were specific and absolute—he was to construct an ark under the watchful eyes of the Almighty. Imagine the scene: Nuh (AS) living far from any sea or major river, setting out to gather wood and tools to build a ship on dry, dusty land. To the casual observer, this seemed like the ultimate act of foolishness. The people of his town, especially the arrogant elites who held power, began to whisper and point fingers. They gathered around the construction site, watching him toil, and instead of asking about his mission, they chose to mock him, convinced that the man they had known as a leader had lost his sanity."
+        },
+        {
+          "type": "narrative",
+          "text": "Each day, Nuh (AS) worked with focus and dedication, following the divine blueprint. The leaders of his community would pass by, their faces twisted with irony and laughter. They would jeer, 'Oh Nuh, have you now become a carpenter? Where do you plan to sail this ship? There is not a drop of water for miles!' Their ridicule was sharp, designed to belittle the Prophet in front of others. Yet, Nuh (AS) did not lose his composure. He stood tall, his gaze fixed on the work ahead. He knew that the One Who commanded him to build this ark was the Creator of the heavens and the earth, and that was more than enough justification for any task he was asked to perform."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Hud 11:38",
+          "text": "And he constructed the ship, and whenever the prominent among his people passed by him, they ridiculed him. He said, 'If you ridicule us, then we will ridicule you just as you ridicule [us].'",
+          "note": "This reflects the divine justice that will be apparent when the truth is finally revealed to all."
+        },
+        {
+          "type": "narrative",
+          "text": "Even when the insults hit their peak, Nuh (AS) remained anchored in Sabr. He understood that their mockery was a reflection of their own spiritual blindness, not his lack of wisdom. He replied to them with a calm, prophetic firmness, explaining that while they mocked him today, a day would come when the roles would be reversed. He warned them that a humiliating punishment was approaching and that those who were currently laughing would soon witness the truth of his words. He continued his labor, ignoring the noise of the crowd, for he was working for an audience of One. The ark grew larger, a wooden testament to the obedience of a Prophet who never doubted the promise of his Lord."
+        },
+        {
+          "type": "narrative",
+          "text": "The construction was not merely physical labor; it was a test of character and consistency. As the frame of the massive ship took shape, Nuh (AS) reminded his followers to stay firm, even as the walls of the community closed in on them. There was no room for hesitation. He gathered his small group of believers—those who had left the comfort of their status and wealth to stand with him. Together, they gathered the provisions and searched for the creatures of the earth. In accordance with the divine decree, they were instructed to take a pair of every living creature—male and female—to ensure the survival of the species, as the world as they knew it was about to be cleansed by the coming storm."
+        },
+        {
+          "type": "narrative",
+          "text": "Watching the animals approach the ark, one might wonder how it felt to see the natural world responding to the command of their Creator. The scale of the work was beyond human capability, yet Nuh (AS) worked tirelessly. He ensured that the structure was built precisely as requested, layer by layer, beam by beam. Every nail hammered into the wood served as a reminder of the impending transition. The skeptics continued to watch, their laughter turning into a deep, dark arrogance. They believed they were masters of their fate, entirely unaware that the clouds they saw on the horizon would soon become the instruments of their own undoing. Nuh (AS) was simply waiting, eyes bright with hope and trust."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Mu’minun 23:27",
+          "text": "So We inspired him, 'Construct the ship under Our observation, and Our inspiration. And when Our command comes and the oven overflows, put into the ship from each [creature] two mates and your family...'",
+          "note": "Divine guidance is the only source of true safety during the trials of this life."
+        },
+        {
+          "type": "narrative",
+          "text": "Throughout this period, Nuh (AS) embodied pure Tawakkul. He did not worry about where the water would come from or how his small group would survive the mockery of the entire nation. His focus was entirely on fulfilling the commandment. He knew that the outcome was in the hands of the One who knows what is hidden and what is manifest. When he looked at the horizon, he did not see just a dry, arid landscape; he saw the fulfillment of a prophecy. He worked not because he was a master of ship-building, but because he was a servant of Allah. This reliance transformed the heavy logs into a vessel of light, destined to carry the seeds of a new beginning."
+        },
+        {
+          "type": "narrative",
+          "text": "As the days turned into weeks, the atmosphere in the town grew increasingly tense. The mockery had become a routine, a way for the disbelievers to affirm their status and social standing. Yet, the persistent sound of the hammer striking wood continued, rhythmically marking the time until the divine decree. Nuh (AS) looked upon his people with a deep, aching pity. He had spent centuries pleading with them, trying to save them from their own destruction. Now, he spent his nights in prayer, asking that his own heart remain steadfast. He knew that the path of the prophets was rarely paved with ease, but he also knew that the company of the righteous was the ultimate comfort."
+        },
+        {
+          "type": "narrative",
+          "text": "He constantly turned to his Creator, reflecting on the necessity of Tawbah for all mankind, hoping that perhaps even at this late hour, some would turn away from their arrogance. He witnessed the arrogance of the wealthy who felt they were too important to follow a man who carried wood, and he witnessed the pride of the leaders who feared losing their influence. But in his heart, he saw only the reality of the human condition—the frailty of those who believe they can defy the heavens. He continued his work, ignoring the heat of the sun and the cold sting of their words, keeping his eyes on the promise that his Lord would soon wash the earth clean."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the structure was complete. It stood there, grand and silent, a monument to faith in the middle of a parched desert. The animals were safely inside, and the small band of believers waited with bated breath. Nuh (AS) took one last look at the lands he had walked for so long. He did not feel victory over his people; he felt the gravity of what was to come. He raised his hands, preparing to board, knowing that the dry ground beneath his feet would soon be replaced by the wild, churning waves of the ocean. The era of the call was ending, and the era of the trial by water was beginning. He entered the ark, and the door was closed, signaling a brand new dawn."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When people misunderstand or mock your values, do you hold onto your principles or let their words change your path?",
+          "lesson": "True success is measured by Allah's approval, not the applause of the crowd. Like Nuh (AS), stay focused on your purpose and trust that your efforts are seen by the One who matters most."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+        "transliteration": "Rabbi-ghfir li wa li-walidayya wa liman dakhala baytiya mu’minan wa lil-mu’minina wal-mu’minat.",
+        "meaning": "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women.",
+        "context": "This is the heartfelt prayer Nuh (AS) recited as the final events unfolded, seeking mercy for his family and the believers.",
+        "source": "Surah Nuh 71:28"
+      },
+      "quiz": [
+        {
+          "question": "Why did the people of Nuh (AS) mock him while he was building the ark?",
+          "options": [
+            "Because he was building it on dry land far from water.",
+            "Because the ark was too small for the people.",
+            "Because they believed he was a master builder.",
+            "Because he invited them to help him build it."
+          ],
+          "correctIndex": 0,
+          "explanation": "The people mocked him because it seemed illogical to build a giant ship in a place where there was no water."
+        },
+        {
+          "question": "What does the building of the ark demonstrate about Nuh's (AS) character?",
+          "options": [
+            "His desire to show off his skills.",
+            "His unwavering obedience and reliance on Allah.",
+            "His desire to escape the country.",
+            "His lack of patience with his community."
+          ],
+          "correctIndex": 1,
+          "explanation": "Nuh (AS) showed immense faith by following Allah's instructions despite the intense social pressure and ridicule."
+        },
+        {
+          "question": "Who was supposed to board the ark with Nuh (AS)?",
+          "options": [
+            "Only the richest people of the city.",
+            "Only his immediate family members.",
+            "The believers and a pair of every animal species.",
+            "Everyone who wanted to be rescued from the sun."
+          ],
+          "correctIndex": 2,
+          "explanation": "Allah commanded him to take the believers and a pair of every living creature to preserve them for the future."
+        },
+        {
+          "question": "How did Nuh (AS) respond to the mockery of the prominent leaders?",
+          "options": [
+            "He stopped building the ark immediately.",
+            "He argued with them for many years.",
+            "He responded with calm warnings of the coming punishment.",
+            "He attacked them physically in anger."
+          ],
+          "correctIndex": 2,
+          "explanation": "He remained firm in his message, warning them that their current ridicule would lead to their own future shame."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Great Flood & The Painful Call to His Son",
+      "estimatedReadMinutes": 9,
+      "keyQuranRefs": [
+        "11:41-43",
+        "54:11-14"
+      ],
+      "illustrationId": "ark_waves",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "The steadfast patience and beautiful endurance of a believer during times of trial."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust and reliance in Allah while taking the necessary steps."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Returning to Allah with sincere regret and a commitment to turn away from sin."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The atmosphere in the valley had grown thick with an eerie, heavy silence. For years, Prophet Nuh (AS) had been mocked, yet he stood firm, his heart tethered to the command of his Creator. Suddenly, the signs he had awaited manifested with terrifying precision. The earth itself began to shudder, and the heavens did not just rain; they poured down in sheets of relentless water. At the same moment, the ground fractured, and springs of water erupted from beneath, turning the dry, dusty plains into a churning cauldron of transformation. The long-awaited promise of Allah was being fulfilled. Nuh (AS) stood near the massive wooden structure, his eyes scanning the horizon for the believers who had remained steadfast through his long, weary years of Sabr."
+        },
+        {
+          "type": "narrative",
+          "text": "He moved with urgency, calling to the small group of followers to board the ark. They climbed the ramp, each step echoing against the hollow wood, their hearts racing with a mixture of fear and absolute awe. Nuh (AS) did not hurry them, but his eyes were filled with a profound sorrow as he looked toward the hills. He knew the decree was final, yet his fatherly heart struggled. He looked at the skies, where the clouds were swirling like charcoal ink, and then at the rising waters that had already begun to swallow the foundations of their homes. He felt the weight of his duty, whispering, 'In the name of Allah it shall sail and anchor,' trusting entirely in the One who controls the winds and waves."
+        },
+        {
+          "type": "narrative",
+          "text": "As the ark began to lift off the earth, the world outside descended into chaos. The sound was deafening—the roar of water rushing through valleys and the crashing of waves that rose like towering mountains. The ship, built with humble tools, groaned under the pressure but held steady by the grace of Allah. Nuh (AS) remained on the deck, his gaze piercing through the spray and the driving rain. It was then that he saw a figure standing apart from the others, a familiar silhouette struggling against the rising torrents. It was his own son, a child of his own blood, standing defiantly on a distant rock, still refusing to accept the message his father had carried for nearly a thousand years."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Hud 11:41",
+          "text": "And he said, 'Board the ship! In the name of Allah is its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.'",
+          "note": "Nuh (AS) begins the journey by anchoring his heart entirely in the Name of Allah, the source of all safety."
+        },
+        {
+          "type": "narrative",
+          "text": "Nuh (AS) stretched out his hand as if he could bridge the impossible distance. His voice rose above the howling storm, trembling with a raw, agonizing love. 'O my son!' he cried out, his voice cracking. 'Come aboard with us! Do not remain with the disbelievers!' He begged his son to let go of his pride, to leave the shifting sands of arrogance and step into the safety of faith. But the son, blinded by a misplaced confidence in his own physical strength and the height of the mountains, turned away. He believed he could survive by his own might, a tragic manifestation of a heart lacking Tawakkul. He chose the mountain over the Prophet, sealing his fate in the cold, rising dark waters."
+        },
+        {
+          "type": "narrative",
+          "text": "The scene was heart-wrenching. The father watched as the waves, like moving walls, threatened to engulf the very path he was pleading his son to take. Every moment was a test of faith for Nuh (AS). He was the Prophet of Allah, bound by the truth, yet he was also a parent witnessing the destruction of his own child. The water rose higher and higher, claiming the land where they once walked together. The son had insisted he would seek refuge on a mountain to save himself from the deluge. He did not realize that there is no refuge from the decree of Allah except with Allah Himself. The connection of blood was severed by the barrier of disbelief, creating an eternal, painful chasm."
+        },
+        {
+          "type": "narrative",
+          "text": "As the waves pulled the boy away, Nuh (AS) called out again, not to the heavens this time, but to his Lord. 'My Lord, my son is of my family, and Your promise is true, and You are the most just of judges.' It was a cry of humanity, a father's plea in the face of insurmountable grief. He sought clarity and comfort in the storm. He understood that the divine promise was not just about safety, but about the purity of those who belong to the household of faith. Even in this moment of intense emotional upheaval, Nuh (AS) turned back to the Source of all solace, anchoring his soul in the wisdom of the Al-Hakim, who knows the secrets of the hearts."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Hud 11:43",
+          "text": "He said, 'I will take refuge on a mountain to protect me from the water.' He said, 'There is no protector today from the decree of Allah, except whom He gives mercy.'",
+          "note": "A powerful reminder that worldly status, strength, or high ground cannot save us when the command of Allah arrives."
+        },
+        {
+          "type": "narrative",
+          "text": "The ark continued its journey across the vast, churning ocean. The interior of the ship was silent, the believers reflecting on the severity of the trial and the mercy that had kept them safe. Nuh (AS) sat in contemplation, his heart heavy but his spirit grounded in his deep Tawakkul. He realized that the covenant of Allah is not inherited through names or lineages, but through the submission of the heart. The flood was not merely an event of water and wood; it was a purification of the earth, washing away the pride and the rebellion that had stifled humanity for centuries. He looked at his followers, their eyes reflecting a newfound clarity, understanding that safety was found only in obeying the Divine command."
+        },
+        {
+          "type": "narrative",
+          "text": "He began to reflect on the nature of guidance. He had given his son every opportunity, every word of kindness, and every warning, yet guidance remains with Allah alone. This realization brought him a strange, quiet peace amidst the roaring waves. He remembered the many people who had rejected the message, not out of lack of proof, but out of hardened hearts. He prayed that the hearts of those on the ark would remain soft, receptive to the truth, and humble before the majesty of their Lord. It is a vital lesson for every human being: we are responsible for the message we carry, but the result belongs to the One who guides whom He wills toward the path of Tawbah and salvation."
+        },
+        {
+          "type": "narrative",
+          "text": "As the days turned into weeks, the ark drifted safely across the currents. Nuh (AS) remained the steady hand, the patient guide, never complaining about the length of the journey or the loneliness of the open sea. He spent his time in constant remembrance, his heart beating in rhythm with his prayers. He knew that the end of this journey would mark a new beginning for humanity. The storm had served to cleanse the world of injustice, clearing a path for a generation that might acknowledge the oneness of their Creator. The ark became a sanctuary of faith, a small island of light in a dark, watery world, destined to land on the heights of Mount Judi in due time."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the skies began to clear. The torrential rain subsided, and the waters started to recede, revealing a world reborn. The air felt cleaner, lighter, and filled with a profound stillness. Nuh (AS) stood at the bow, looking toward the horizon where the sun began to pierce through the retreating clouds. He had walked the path of obedience through the fire of rejection and the flood of sorrow, never losing sight of his purpose. His story was now etched into the foundation of history, a beacon for all who struggle to uphold the truth in a world that often turns its back. He stood as the patient caller, the man who trusted when the world sank, the servant of Allah forevermore."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When life feels like a storm, do you look for 'mountains' of worldly security, or do you seek the 'ark' of Allah's guidance?",
+          "lesson": "True security is never found in our own strength or circumstances, but in the obedience and trust we place in Allah. Let your faith be the anchor that holds you steady when the world around you is in chaos."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِي أَكُن مِّنَ الْخَاسِرِينَ",
+        "transliteration": "Rabbi inni a'udhu bika an as'alaka ma laysa li bihi 'ilmun, wa illa taghfir li wa tarhamni akum minal-khasirin.",
+        "meaning": "My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.",
+        "context": "Recited by Nuh (AS) after realizing he had asked Allah about his son based on fatherly love rather than divine knowledge.",
+        "source": "Surah Hud 11:47"
+      },
+      "quiz": [
+        {
+          "question": "What did the son of Nuh (AS) believe would save him from the flood?",
+          "options": [
+            "A fast boat",
+            "A high mountain",
+            "His own swimming ability",
+            "His father's intervention"
+          ],
+          "correctIndex": 1,
+          "explanation": "The son mistakenly believed that he could find refuge on a mountain, failing to realize there is no escape from Allah's decree."
+        },
+        {
+          "question": "What does the 'ark' symbolize in the life of a believer?",
+          "options": [
+            "A place of physical shelter only",
+            "A vessel of wealth and status",
+            "The path of faith and obedience to Allah",
+            "A secret hiding place from trials"
+          ],
+          "correctIndex": 2,
+          "explanation": "The ark represents the safe vessel of faith and obedience that carries believers through the storms of life."
+        },
+        {
+          "question": "When Nuh (AS) called out to his son, what was his primary motive?",
+          "options": [
+            "To show his authority as a prophet",
+            "To shame his son in front of others",
+            "A father's desperate love and desire for his son's safety",
+            "To fulfill a ritual requirement"
+          ],
+          "correctIndex": 2,
+          "explanation": "Despite his mission, Nuh (AS) felt the deep, agonizing love of a father hoping to save his child from destruction."
+        },
+        {
+          "question": "What is the key lesson regarding guidance highlighted in this episode?",
+          "options": [
+            "Guidance is inherited from parents",
+            "Guidance is achieved through physical strength",
+            "Guidance comes from Allah alone",
+            "Guidance is found by following the crowd"
+          ],
+          "correctIndex": 2,
+          "explanation": "The story teaches that while we can invite others to the truth, true guidance rests in the hands of Allah."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "Resting on Mount Judi",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "11:44-48",
+        "23:29"
+      ],
+      "illustrationId": "ark_waves",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "The steadfast patience and beautiful endurance shown during times of trial."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust and reliance upon Allah after doing one's best."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Returning to Allah in sincere repentance and seeking His forgiveness."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "For months, the massive ark had been a solitary vessel against a world transformed into an endless, churning ocean. The sky had been heavy with dark, weeping clouds, and the earth had been a source of gushing springs, swallowing everything in its path. Prophet Nuh (AS) and the small group of believers stood in silent, prayerful vigilance on the wooden deck. They had practiced Sabr throughout the long, dark voyage, trusting in the promise of their Creator. The air was thick with the scent of salt and the dampness of the storm, but in their hearts, there was a steady light of iman. They knew that their survival was not by their own strength, but by the command of the One who controls the winds and the waves."
+        },
+        {
+          "type": "narrative",
+          "text": "Suddenly, the atmosphere shifted. The oppressive weight of the storm began to lift as the decree of Allah reached its conclusion. A divine command echoed through the heavens and across the vast expanse of the flooded world: 'O earth, swallow your water, and O sky, withhold.' The transformation was instantaneous. The rain stopped as if a faucet had been turned, and the ground began to recede, drawing the floodwaters back into its deep, hidden depths. The turbulent waves, which had been crashing with violent fury, calmed into rhythmic, gentle ripples. The sun, which had been hidden for so long, began to pierce through the retreating clouds, casting a golden glow upon the horizon. It was a breathtaking moment of transition from divine trial to divine relief."
+        },
+        {
+          "type": "narrative",
+          "text": "The ark, guided by the unseen hand of mercy, moved gracefully across the settling waters. It was no longer being tossed about but was being directed toward its final destination. Ahead, the peaks of Mount Judi began to emerge from the receding mist, standing firm like ancient sentinels. The vessel drew closer until its sturdy wooden base finally kissed the surface of the mountain. With a soft, final shudder, the ark came to a complete stop. The silence that followed was profound—a stillness that signaled the end of the deluge. Nuh (AS) looked out over the landscape; the world was cleansed, a blank canvas upon which a new generation would build their lives according to the guidance of the Almighty."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Hud 11:44",
+          "text": "And it was said, 'O earth, swallow your water, and O sky, withhold [your rain].' And the water subsided, and the matter was accomplished, and the ship came to rest on the [mountain of] Judi.",
+          "note": "A powerful reminder that the universe obeys Allah's command instantly."
+        },
+        {
+          "type": "narrative",
+          "text": "As Nuh (AS) surveyed the emerging land, his gaze fell upon the scene of his deepest personal tragedy. His son, who had stubbornly chosen to seek refuge on a mountain instead of boarding the ark, was now gone, lost to the rising tide. The father’s heart ached with a parent’s natural love. He turned to Allah, his voice trembling with the raw pain of human longing, asking why his son—a part of his family—had been taken. This was the ultimate test of his Sabr, as he struggled to reconcile his love for his child with the absolute justice of his Lord. He needed clarity, for he was a prophet who carried the heavy burden of both his mission and his humanity."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah, the Most Compassionate, provided a gentle but firm correction to His prophet. He explained that spiritual connection is the true bond that defines a family. Nuh (AS) was told that his son, despite his lineage, had committed deeds that severed him from the path of righteousness. It was a difficult lesson: that faith is the foundation of every relationship, and those who reject the truth, even if they share our blood, have chosen a path that leads away from the mercy of Allah. Nuh (AS) listened with profound humility. He realized that his request was based on love, yet he had inadvertently questioned a decree that was based on perfect wisdom and the reality of his son’s own choices."
+        },
+        {
+          "type": "narrative",
+          "text": "The realization washed over Nuh (AS) like a cooling breeze. He did not argue or justify his feelings; instead, he immediately recognized his need to return to the correct spiritual footing. He understood that to be a messenger of Allah, one must surrender their personal desires to the Divine Will completely. In that quiet moment upon the slopes of Mount Judi, he sought Allah's protection against asking for that which he had no knowledge of. He was not a man of pride, but a man of constant reflection. He felt the weight of his words and the necessity of acknowledging Allah’s supreme authority, even when his own heart was breaking with the sadness of a grieving father."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Hud 11:46",
+          "text": "Allah said, 'O Nuh, indeed he is not of your family; indeed, he was [one of] other than righteous deeds, so do not ask Me for that about which you have no knowledge.'",
+          "note": "A clear lesson on the priority of faith over blood ties."
+        },
+        {
+          "type": "narrative",
+          "text": "Nuh (AS) knew that his survival and the survival of those with him were entirely dependent on his Tawakkul. He stood at the edge of the ark, breathing in the fresh, post-flood air, and committed himself to the path ahead. There was much work to be done. The earth was now quiet, but it required a new beginning. He looked at the few followers around him, their faces weary but filled with hope. They had been chosen to carry the legacy of monotheism forward. The prophet felt a renewed sense of purpose. He realized that the test of the flood was over, but the test of gratitude and righteousness had just begun on this dry, silent land."
+        },
+        {
+          "type": "narrative",
+          "text": "As the sunlight warmed the deck, Nuh (AS) prepared to step onto the earth of Mount Judi. He realized that his life was a journey of continuous refinement. He understood that even a prophet, in his quest to serve Allah, must remain vigilant over his own heart. He knew that the only way to remain on the straight path was to hold tightly to the rope of Allah. Every step he took was a testament to his reliance on the Almighty. The ark, now resting peacefully, had served its purpose as a symbol of salvation. Now, the real work of establishing a community founded on justice, prayer, and gratitude would commence in the valley below."
+        },
+        {
+          "type": "narrative",
+          "text": "Nuh (AS) reflected on the mercy that had saved them. He knew that if he had not sought guidance, he would have been among the losers. This introspection was the beginning of his Tawbah, a sincere turn back toward Allah’s pleasure. He realized that his questioning was a veil, and he was grateful that Allah had lifted it so gently. He looked toward the horizon, where the land stretched out, ready for cultivation and settlement. He was no longer just a messenger to a stubborn people; he was the father of a new humanity, entrusted with the task of guiding them toward the light of truth and the grace of their Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "The chapter of the great flood closed with a profound sense of peace. Nuh (AS) stepped off the ark, his feet touching the soil of a cleansed earth. He made a heartfelt invocation for peace and blessings upon himself and all those who were with him. The story of Nuh (AS) is not just a tale of water and wood; it is a story of a heart that stayed true to the promise of Allah despite centuries of hardship. As the sun set behind the mountains, casting long, peaceful shadows, the prophet stood in prayer, embodying the beauty of submission. The world was new, and his soul was at rest, perfectly aligned with the decree of the One who brings life after death."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When life brings us trials that feel overwhelming, how do we keep our focus on Allah's wisdom?",
+          "lesson": "True peace comes from accepting that Allah's decisions are based on perfect knowledge, even when our human hearts find them difficult to understand. By practicing constant gratitude, we align our will with His, ensuring our stability through any storm."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِي أَكُن مِّنَ الْخَاسِرِينَ",
+        "transliteration": "Rabbi inni a'udhu bika an as'alaka ma laysa li bihi 'ilmun, wa illa taghfir li wa tarhamni akum minal-khasirin.",
+        "meaning": "My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.",
+        "context": "Recited by Nuh (AS) immediately after realizing his error in asking Allah to save his disbelieving son.",
+        "source": "Surah Hud 11:47"
+      },
+      "quiz": [
+        {
+          "question": "What did the earth do when Allah commanded it to end the flood?",
+          "options": [
+            "It continued to rain for days",
+            "It swallowed the water",
+            "It dried out immediately",
+            "It opened new springs"
+          ],
+          "correctIndex": 1,
+          "explanation": "The earth obeyed Allah's command to swallow the water, signaling the end of the flood."
+        },
+        {
+          "question": "Where did the ark finally come to rest?",
+          "options": [
+            "On the plains of Mesopotamia",
+            "On the coast of a new sea",
+            "On Mount Judi",
+            "On the highest peak of the desert"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Quran explicitly states that the ark settled safely on Mount Judi."
+        },
+        {
+          "question": "Why did Allah correct Nuh (AS) regarding his son?",
+          "options": [
+            "Because the son was not a true believer",
+            "Because Nuh forgot to pray for him",
+            "Because the son had joined the people on the ark",
+            "Because the son was hiding in a cave"
+          ],
+          "correctIndex": 0,
+          "explanation": "Allah clarified that family bonds are defined by faith, and the son had chosen a path of disobedience."
+        },
+        {
+          "question": "How did Nuh (AS) react to Allah's correction?",
+          "options": [
+            "He became angry and left",
+            "He argued about his son's character",
+            "He immediately sought forgiveness and protection",
+            "He ignored the command"
+          ],
+          "correctIndex": 2,
+          "explanation": "Nuh (AS) showed his status as a prophet by instantly turning to Allah in humble repentance."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "A New Beginning & Gratitude",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "11:48",
+        "17:3",
+        "37:75-82"
+      ],
+      "illustrationId": "olive_tree",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "The act of persevering with a beautiful, patient heart through life's trials."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one's total reliance and trust in Allah's decree and wisdom."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Returning back to Allah with sincere regret and a commitment to change."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The roar of the tumultuous waters finally faded into a rhythmic, gentle lapping against the timber of the great vessel. For months, the Ark had been a sanctuary amidst a world washed clean of arrogance and denial. When the command of Allah finally came, the mountains receded and the earth stood still, resting beneath the gaze of the heavens. Nuh (AS) felt the subtle shift as the Ark settled upon the slopes of Mount Judi. A profound silence filled the air, heavy with the weight of a new history waiting to be written. The passengers felt a mixture of awe and trembling reverence, stepping out into a world that was reborn, fresh, and quiet, as if the very soil had been scrubbed clean of the past."
+        },
+        {
+          "type": "narrative",
+          "text": "As the wooden gates of the Ark opened, the first breath of air felt like a gift from the Divine. It was crisp, carrying the scent of damp earth and the promise of life. Nuh (AS), the prophet who had called for centuries with Sabr, stood at the threshold and looked out at the vast, greening horizon. He was not just a survivor; he was the bridge between a forgotten era and a new beginning. He stood tall, his heart overflowing with the knowledge that despite the overwhelming odds and the mockery he endured, Allah’s promise had remained absolute. Here, in this stillness, the noise of the disbelievers had vanished, leaving behind only the reality of the Creator and the legacy of the faithful."
+        },
+        {
+          "type": "narrative",
+          "text": "The people stepped onto the land with cautious footsteps, their eyes scanning the landscape that Allah had fashioned anew for them. It was a blank canvas, void of the idols and the corruption that had plagued the previous generation. Nuh (AS) reminded them that this land was a sacred trust, a space where the seed of righteousness must now take root. He walked ahead, his staff tracing lines in the fertile mud, sensing the immense responsibility resting upon his shoulders. He did not seek to be remembered for the height of his fame or the size of his following, but rather as the humble servant of the Lord of the Worlds, keeping the flame of monotheism alive in the hearts of his descendants."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Hud 11:48",
+          "text": "It was said, 'O Nuh, disembark in peace from Us and blessings upon you and upon nations [descending] from those with you.'",
+          "note": "A divine mandate of peace and prosperity for the survivors of the flood."
+        },
+        {
+          "type": "narrative",
+          "text": "Nuh (AS) was known by the title 'a grateful servant' by the Almighty Himself. This gratitude was not merely a reaction to being saved from the waves, but a core state of his soul. He understood that every moment, from the struggle in the marketplace of his home city to the solitude of the Ark, was designed to cultivate a deep, unshakable trust in Allah. He lived with constant Tawakkul, knowing that while he was commanded to preach and build, the results belonged entirely to his Lord. When people look back at his life, they don't see a man who measured his success by applause, but a man who found fulfillment in the simple, profound act of serving his Maker with pure intention."
+        },
+        {
+          "type": "narrative",
+          "text": "Generations would later pass, and the name of Nuh (AS) would echo through time as the second father of humanity. He taught his followers that true leadership is found in the moments when you are standing alone, holding onto the truth when everyone else has turned their backs. He showed them that a prophet does not define himself by the number of people who follow him, but by the steadiness of his heart in the storm. As they settled into their new lives, building homes and planting seeds, Nuh (AS) walked among them as a gentle guide, teaching them that their sustenance and their peace were only possible through the continued remembrance of Allah, the Most Merciful and the Compassionate."
+        },
+        {
+          "type": "narrative",
+          "text": "The land around Mount Judi began to flourish, reflecting the inner peace of those who had witnessed the power of the Creator firsthand. Nuh (AS) watched the children play under the open sky, a sight that moved him to tears of joy. He remembered his people who had refused to listen, and his heart softened in a final prayer of concern, even as he looked forward to the future of these new generations. He was the patient father of the believers, a man whose life was a testament to the fact that light eventually conquers darkness. He reminded his people that they were tasked with a heavy mantle: to never allow the arrogance of the past to sprout again in their hearts."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah As-Saffat 37:78-79",
+          "text": "And We left for him [favorable mention] among later generations: 'Peace upon Nuh among the worlds.'",
+          "note": "Allah guarantees the lasting, honored legacy of Nuh across all time."
+        },
+        {
+          "type": "narrative",
+          "text": "Life on land brought new tests, but these were tests of prosperity rather than catastrophe. The people had to learn how to govern themselves without the crutch of idols, relying solely on the guidance provided by the revelation through Nuh (AS). With deep Tawakkul, they navigated the complexities of community and agriculture. Nuh (AS) often told them that their success lay not in the harvest of the fields, but in the harvest of their deeds. He emphasized that the world is a temporary dwelling, and their eyes must always be set on the final destination. His presence was a lighthouse, keeping them focused on the shore of eternity even while they worked the soil of the earth."
+        },
+        {
+          "type": "narrative",
+          "text": "In the evenings, when the sun dipped below the horizon, Nuh (AS) would gather his family around a small fire, telling them stories of the Creator’s majesty and the lessons of the flood. These gatherings were the heart of their new culture, where faith was passed down not through forced lessons, but through the warmth of shared belief. He urged them to be people of reflection, to look at the stars and the mountains and recognize the Hand that formed them. By sharing his own journey, he stripped away the illusion that the world was created for anything other than worship, reinforcing that their duty was to be the stewards of the goodness Allah had preserved."
+        },
+        {
+          "type": "narrative",
+          "text": "The core of their spiritual practice was the constant return to Allah through Tawbah. Nuh (AS) knew that as humans, they would make mistakes, and he taught them that the beauty of a believer is in how quickly they turn back to their Lord when they stumble. There was no shame in acknowledging their limits; instead, there was great honor in seeking forgiveness. He lived this himself, always humble, always prostrate, always ready to acknowledge that he was merely a servant who was given the honor of guidance. His life was a full circle, starting from the lonely call in the city and ending in the peaceful assembly of a community rooted in the remembrance of the Almighty."
+        },
+        {
+          "type": "narrative",
+          "text": "As Nuh (AS) entered his final days, the world he had helped start was thriving. He felt the weight of his long, incredible journey lifting. He looked upon the faces of the young ones, seeing the potential for goodness, and he felt a quiet satisfaction. He had finished his work. He had called, he had built, he had warned, and he had persevered. He left behind a legacy that would echo until the end of days—a reminder that a servant’s value is measured in his sincerity, and that a life of patience is the most beautiful investment one can make. He passed into the mercy of Allah, leaving behind a world that had finally learned how to breathe in the shadow of His grace."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When you face situations where you feel your efforts are not recognized or rewarded, how can you shift your focus to 'grateful service' rather than 'human applause'?",
+          "lesson": "True success is the consistency of your devotion to Allah, regardless of whether the world notices or applauds your efforts. When you work for the pleasure of the Creator, your heart remains at peace, knowing that your ultimate reward is secured by the One who sees everything."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+        "transliteration": "Rabbi-ghfir li wa li-walidayya wa liman dakhala baitiya mu’minan wa lil-mu’minina wal-mu’minat.",
+        "meaning": "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women.",
+        "context": "A prayer of gratitude and inclusion recited by Nuh (AS) for his loved ones and the believers after the flood.",
+        "source": "Surah Nuh 71:28"
+      },
+      "quiz": [
+        {
+          "question": "What primary title did Allah give Nuh (AS) to characterize his life's work?",
+          "options": [
+            "The Builder of the Ark",
+            "A Grateful Servant",
+            "The Patient Seafarer",
+            "The Prophet of the Mountain"
+          ],
+          "correctIndex": 1,
+          "explanation": "Allah specifically refers to Nuh (AS) as a 'grateful servant' in the Quran."
+        },
+        {
+          "question": "Where did the Ark finally come to rest according to the Quran?",
+          "options": [
+            "Mount Safa",
+            "Mount Sinai",
+            "Mount Judi",
+            "Mount Ararat"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Quran explicitly states the Ark rested upon Mount Judi."
+        },
+        {
+          "question": "What is the key lesson taught by Nuh (AS) regarding success?",
+          "options": [
+            "Success is measured by the number of followers.",
+            "Success is measured by how quickly you finish the task.",
+            "Success is independent of worldly applause.",
+            "Success requires building large monuments."
+          ],
+          "correctIndex": 2,
+          "explanation": "Nuh (AS) teaches that success is defined by sincerity and patience for Allah's sake, not human approval."
+        },
+        {
+          "question": "What does the term 'Sabr' specifically mean in the context of the story?",
+          "options": [
+            "Waiting for things to fix themselves.",
+            "Persevering with a beautiful, patient heart through trials.",
+            "Giving up when the work becomes too difficult.",
+            "Shouting the truth until everyone agrees."
+          ],
+          "correctIndex": 1,
+          "explanation": "Sabr is not just waiting, but actively maintaining a patient, faithful heart while enduring hardship."
+        }
+      ]
+    }
+  ]
+}

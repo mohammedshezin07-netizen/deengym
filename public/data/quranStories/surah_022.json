@@ -1,0 +1,520 @@
+{
+  "surahNumber": 22,
+  "name": "سُورَةُ الحَجِّ",
+  "englishName": "Al-Hajj",
+  "meaning": "The Pilgrimage",
+  "revelation": "Medinan",
+  "totalVerses": 78,
+  "headline": "The Trembling Earth and Truth",
+  "summary": "Full zero-truncation storybook covering all 78 verses of Surah Al-Hajj (The Pilgrimage) across 7 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "ark_waves",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Trembling Earth and Truth",
+      "verseRange": "22:1 – 22:12",
+      "readMinutes": 6,
+      "scene": "ark_waves",
+      "vocab": {
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تقوى",
+          "meaning": "A state of heartful consciousness and awe of God that keeps one grounded in goodness."
+        },
+        "Zalzalah": {
+          "term": "Zalzalah",
+          "arabic": "زلزلة",
+          "meaning": "The intense convulsion or shaking of the earth, specifically referring to the chaos of the Hour."
+        },
+        "Fitnah": {
+          "term": "Fitnah",
+          "arabic": "فتنة",
+          "meaning": "A trial or testing period that puts a person's faith and character to the test."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker, to a quiet space where we reflect on the grandeur of the Creator. Imagine standing on a shoreline, the waves rhythmically crashing, reminding you that time itself is moving toward a final moment. Surah Al-Hajj begins with a wake-up call that pierces through the noise of our daily lives. Allah calls out to all of mankind, urging us to develop {{term:Taqwa}}, that beautiful, protective awareness of our Lord. He tells us that the {{term:Zalzalah}} of the Final Hour is a matter of immense significance. It is not a distant, abstract concept but a reality that defines the purpose of our existence. By reflecting on this shift in the universe, we learn that life is not just a cycle of breathing and working; it is a journey toward meeting the One who fashioned the stars."
+        },
+        {
+          "type": "historical",
+          "title": "When and Why These Verses Came Down",
+          "text": "These verses were revealed during a time when the message of Islam was being met with stubborn denial and arrogance in Makkah. Scholars like Ibn Kathir and Al-Sa'di explain that this Surah contains a mix of Makki and Madani themes, but the opening verses specifically address the human tendency to be skeptical of the afterlife. The revelation came to shake the foundations of those who argued against the Resurrection without a shred of evidence, pointing out that if Allah can create a human from a tiny drop of fluid, He is certainly capable of bringing that life back after death. It served to dismantle the false confidence of the disbelievers who prioritized their worldly status over the eternal truth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:1",
+          "text": "O people, be conscious of your Lord. The quaking of the Hour is a tremendous thing.",
+          "note": "Let this reality soften your heart and guide your steps today."
+        },
+        {
+          "type": "narrative",
+          "text": "The imagery Allah provides for the Day of Judgment is vivid and sobering. He describes a scene where the deepest of human bonds are forgotten. A nursing mother, in her panic, will discard her infant, and the very ground will seem to host people who move as if intoxicated, though they are not. This is not to cause despair, but to highlight the severity of the {{term:Fitnah}} that mankind faces. It is a reminder that those who choose to argue against the truth, following rebellious shadows instead of the light, are setting themselves up for a difficult path. These individuals stubbornly turn away, choosing to mock the divine message rather than seek clarity or wisdom, effectively closing their own hearts to the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "We often take our own existence for granted, yet Allah invites us to consider our biological journey as a miracle. We begin as dust, then a small drop, a clinging clot, and a lump of flesh. This progression is not accidental; it is a meticulously designed path that proves the capability of the Creator. When the earth is dry and barren, we see it as dead, yet when the life-giving rain descends, it swells and blossoms with color and beauty. This same power that brings the soil to life is the power that will resurrect the dead. To deny this is to ignore the evidence written right into our own skin and the earth beneath our feet, choosing instead to follow voices that lead only to regret."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:12",
+          "text": "He invokes, instead of God, what can neither harm him nor benefit him. That is the far straying.",
+          "note": "We find peace only when we anchor our hopes in the One who holds the keys to all existence."
+        },
+        {
+          "type": "narrative",
+          "text": "In these verses, we see a portrait of the arrogant person who twists their neck in disdain, hoping to lead others astray from the path of Allah. Such a person finds nothing but humiliation in this world, and the taste of their own choices awaits them as a harsh reality in the hereafter. It is not that Allah is unjust to His servants; rather, these consequences are exactly what their own hands have put forth. We must be mindful of our influence on others, ensuring that we are not among those who pull people away from goodness out of pride or empty-headed argument. Humility is the shield that protects us from such a disastrous end."
+        },
+        {
+          "type": "narrative",
+          "text": "Then, there is a specific type of person mentioned—one who worships Allah on an edge. This person is like a traveler on a narrow, unstable path. If life goes well, they are happy and content, finding it easy to believe. But as soon as a trial hits, they turn their back on their faith entirely. This is described as a manifest loss, for they lose out on the true stability found in both this world and the next. They wander, invoking things that have no power to harm or help them, trapped in a cycle of confusion. True faith is not a fair-weather companion; it is the anchor we cling to when the storms are at their strongest."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first portion, let us remember that the Resurrection is not a doubt, but a promise. Allah is the Truth, and He is capable of every single thing. He gives life to the dead, and the Hour is approaching with absolute certainty. We are invited to step off that shaky edge and stand firmly on the ground of conviction. Life is fleeting, and the beauty we see in the blooming earth is a reflection of the beauty we can achieve in our own souls if we turn to our Creator with sincerity. Let your heart be the garden that, when the rain of guidance falls upon it, produces fruits of gratitude, patience, and unwavering belief."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life feels like it is shaking or moving too fast, do I run toward Allah or do I try to handle it all by myself?",
+          "encouragement": "You are never alone; every sincere prayer is heard and held by the One who created you."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Weight of True Submission",
+      "verseRange": "22:13 – 22:24",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Sujud": {
+          "term": "Sujud",
+          "arabic": "سجود",
+          "meaning": "The act of prostration where one places their forehead on the ground in humble worship to Allah."
+        },
+        "Tawhid": {
+          "term": "Tawhid",
+          "arabic": "توحيد",
+          "meaning": "The absolute belief in the oneness of Allah, which is the core of Islamic faith."
+        },
+        "Jannah": {
+          "term": "Jannah",
+          "arabic": "جنة",
+          "meaning": "The ultimate home of peace and eternal rewards for those who lived righteously."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler. As the desert sun dips low and paints the horizon in shades of violet and amber, we find ourselves standing at the edge of a profound truth. In these verses of Surah Al-Hajj, Allah speaks to the human heart about the danger of false reliance. When we look to idols or temporary worldly powers for our security, we are like a person seeking shade under a roof that is ready to collapse. The Quran reminds us that those who lean on anything other than Allah are choosing a master that offers only harm instead of benefit, a companion that will abandon them when the shadows grow long. It is a sobering lesson, but it is meant to anchor our {{term:Tawhid}} firmly in the only One who can truly protect us through the storms of life."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, such as Ibn Kathir, explain that these verses were revealed during a time of intense tension in Makkah. Some individuals would harbor deep envy toward the success of the Prophet Muhammad (peace be upon him) and the growth of his community. They felt such rage that they believed they could stop the light of Allah. Verse 22:15, in particular, speaks to this psychological frustration; it uses a vivid, metaphorical image of someone trying to hang themselves in their own home out of desperation, thinking their extreme measures could erase the progress of the message of truth. Allah informs them that their schemes are futile, for He is the one who sends down the clear, illuminating guidance that ultimately conquers hearts."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:13",
+          "text": "He invokes one whose harm is closer than his benefit. What a miserable master. What a miserable companion.",
+          "note": "We find peace only when we stop clinging to things that have no power to sustain us."
+        },
+        {
+          "type": "narrative",
+          "text": "The majesty of the universe is a constant witness to the glory of its Creator. Have you ever stood under the vast expanse of the night sky and felt small? That is the feeling of absolute {{term:Sujud}}. It is not just our bodies that bow, but the sun, the moon, the stars, the mountains, and even the smallest creatures that constantly offer their silent praise to Allah. While many humans choose to align their wills with this cosmic order, others choose to turn away, and in doing so, they lose their path to honor. Allah tells us that when He leaves someone in their own state of arrogance, there is no one left to give them true dignity or respect. This is not because Allah is cruel, but because dignity is a gift found only in the nearness to Him."
+        },
+        {
+          "type": "narrative",
+          "text": "The imagery shifts then, showing us the two sides of the human story—those who lived for the world and those who lived for the Hereafter. It is like two parties feuding over a dispute that defines their eternal destination. For those who insisted on turning their backs on the truth, the Quran describes a scene of intense reality meant to wake our sleeping hearts. It depicts the consequence of arrogance—garments of fire and a thirst that cannot be quenched by anything but scalding water. It is a vivid warning, a gentle yet firm pull on our sleeves to remind us that every choice we make in this life has a weight and a consequence that we will meet face-to-face one day."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:24",
+          "text": "They were guided to purity of speech. They were guided to the path of the Most Praised.",
+          "note": "A pure tongue and a guided heart are the ultimate signs of a life lived well."
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, look at the beautiful transition, my friend. After the heavy warning, the mercy of Allah shines through like the first light of dawn. He describes the reward for those who believed and did righteous deeds: they are welcomed into gardens through which rivers flow. They are not merely guests; they are honored inhabitants. They wear bracelets of gold and pearls, and their garments are woven from the finest silk. Why do they receive this? Because while they walked the earth, they were guided to speak the truth, to act with kindness, and to hold onto the 'Good Speech'—the Kalimah of truth that directs them straight to the path of Allah, the Most Praised. This is their entry into {{term:Jannah}}, the home they worked so hard to reach."
+        },
+        {
+          "type": "narrative",
+          "text": "It is fascinating to note how the Quran links the physical beauty of paradise with the spiritual qualities we cultivate now. The bracelets and the silk are beautiful, but the true adornment mentioned in verse twenty-four is the guidance they received toward 'good speech' and the 'path of the Most Praised'. It suggests that our language, our words, and our character are the very things that pave our road to heaven. If we learn to soften our speech, to speak only what is honest and kind, we are effectively preparing our souls to walk that blessed path. Each kind word you say today is a step closer to that garden of peace."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this episode, let us carry the light of these verses into our evening. Think about the 'master' you trust in your daily struggles. Is it your own cunning, your possessions, or is it Allah? When life feels heavy or when someone causes you frustration, remember the patience of the Prophet and the clarity of the Quran. We are all moving toward the day when everything will be judged, and our greatest defense will be the sincerity of our faith and the purity of our speech. Breathe deeply, place your trust in the One who causes the stars to prostrate, and know that you are being guided toward something magnificent."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you could remove one habit of speech today that prevents you from feeling closer to Allah, what would it be?",
+          "encouragement": "Every small change in your words is a seed planted for a beautiful harvest in the Hereafter."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Call to the Sacred House",
+      "verseRange": "22:25 – 22:36",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Tawaf": {
+          "term": "Tawaf",
+          "arabic": "طواف",
+          "meaning": "The act of circling the Kaaba seven times as an act of worship."
+        },
+        "Takwa": {
+          "term": "Takwa",
+          "arabic": "تقوى",
+          "meaning": "God-consciousness that guards the heart against sin and draws one closer to Allah."
+        },
+        "Mukhbitin": {
+          "term": "Mukhbitin",
+          "arabic": "مخبتين",
+          "meaning": "Those who are humble, tranquil, and surrendered to the will of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine the atmosphere of our gathering, huddled by this warm lantern as we step deeper into the heart of Surah Al-Hajj. Today, we journey through verses 25 to 36, where the sanctity of Makkah takes center stage. Allah reminds us that the Sacred House is not a private possession for the privileged, but a sanctuary for all, where the resident and the traveler stand equal in their devotion. Those who turn people away from this path or seek to spread corruption in such a blessed place are warned of a painful consequence. The {{term:Tawaf}} that we witness today is a practice that stretches back to the time of Prophet Ibrahim, a legacy of purity and submission that invites us to leave behind the noise of the world and focus solely on the Oneness of our Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the transition of the Muslim community in Madinah. At this time, the Prophet Muhammad (peace be upon him) and his followers were still longing to visit the Kaaba, which was being blocked by the Quraysh. These revelations served to remind the believers of the ancient status of the Kaaba, which Ibrahim (peace be upon him) established purely for the worship of Allah alone. The verses establish the rights of pilgrims and define the ethical conduct required in the Sacred House, distinguishing the true believers from those who compromise the sanctity of Allah’s symbols."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:25",
+          "text": "Indeed, those who have disbelieved and avert people from the way of Allah and from al-Masjid al-Haram, which We made for the people - equal are the resident therein and one from outside; and also whoever intends therein of deviation in religion or wrongdoing - We will make him taste of a painful punishment.",
+          "note": "The sanctity of this holy place is protected by Allah, demanding pure intentions from every visitor."
+        },
+        {
+          "type": "narrative",
+          "text": "The command given to Ibrahim to announce the Hajj is truly breathtaking. It is said that when he was told to call the people, he stood on the mount and cried out, and his voice reached the souls of all those yet to be born who would eventually perform the pilgrimage. People come from every distant mountain pass, traveling on foot or riding weary mounts, all to witness the immense benefits of this journey. It is a time to mention the name of Allah, to acknowledge the provision He has given, and to share that bounty with the needy. As we reflect on this, we realize that the Hajj is not just about the physical ritual; it is about purifying the heart and fulfilling the vows we have made to our Sustainer through the {{term:Takwa}} we carry within us."
+        },
+        {
+          "type": "narrative",
+          "text": "As we move into verses 30 and 31, the message becomes one of absolute monotheism. We are urged to avoid the filth of idolatry and the corruption of false speech. To associate partners with Allah is described in a powerful, haunting image: it is as if a person has fallen from the heavens, only to be snatched by birds or swept away by a violent wind into a desolate, distant abyss. This vivid imagery helps us understand how fragile our status becomes when we lose our anchor in faith. We must remain upright, inclining only toward Allah, for when we honor the symbols and the rites He has appointed, we are nurturing the very seeds of righteousness within our own chests."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:36",
+          "text": "And the camels and cattle We have made for you as among the symbols of Allah; for you therein is good. So mention the name of Allah upon them when lined up for sacrifice; and when they are lifeless on their sides, then eat from them and feed the contented and the beggar. Thus We have subjected them to you, that you may be thankful.",
+          "note": "Gratitude is the heartbeat of our worship, transforming even our provisions into acts of devotion."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah further explains the beauty of the sacrifices, noting that for every nation, He has ordained a rite to commemorate His name over the livestock provided. This confirms that the essence of religion has always been the same: the worship of one, unique God. The good news is reserved for the {{term:Mukhbitin}}, those humble souls whose hearts tremble with reverence at the mention of Allah. These are the people who stand firm through life’s trials, who maintain their daily prayers, and who generously spend from what has been given to them. Their character is a testament to the fact that they have truly submitted their wills to the Almighty."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the kindness shown in the instruction to feed the poor, the beggar, and the contented. The act of sacrifice is not merely a ritual; it is a bridge of mercy between those who have and those who are in need. By acknowledging that these animals are symbols of Allah’s grace, we are reminded that everything we possess is a trust. When we pronounce the name of Allah over these offerings, we are acknowledging that all power and life belong to Him. This is the path of gratitude, and this is how we ensure that our pilgrimage—or our daily walk through life—remains rooted in the spirit of surrender."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this segment of our study, let us carry the image of the Kaaba in our minds—that center of gravity for the believing heart. Whether we are physically standing at the Ancient House or performing our prayers in our own quiet corners, the call to humility and sincerity remains constant. The verses teach us that when our hearts are aligned with Allah, every action, every sacrifice, and every prayer becomes a weight of beauty on our scale. May we be counted among those who truly venerate the sacred, those who walk the earth with heads bowed in humble recognition of His majesty and hearts soaring with hope for His mercy."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you hear the name of Allah mentioned, does your heart soften and feel a sense of humble awe? How can you increase your 'Mukhbitin' state in your daily life?",
+          "encouragement": "Small acts of humility, done with a sincere heart, are the keys to a life filled with Allah's grace."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "Heart’s Sight and Divine Justice",
+      "verseRange": "22:37 – 22:48",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تقوى",
+          "meaning": "A state of God-consciousness where the heart is careful to please Allah in every action."
+        },
+        "Zakah": {
+          "term": "Zakah",
+          "arabic": "زكاة",
+          "meaning": "The mandatory act of charity given to the needy to purify one's wealth."
+        },
+        "Basirah": {
+          "term": "Basirah",
+          "arabic": "بصيرة",
+          "meaning": "The deep insight or spiritual vision that allows one to perceive the truth beyond physical appearances."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine standing under the shade of an olive tree, looking out over the landscape of life. We often think that our rituals are merely about the physical actions we perform, but Allah reminds us that the essence lies deep within. When we offer sacrifices or acts of worship, Allah does not need the flesh or the blood. What ascends to Him is our {{term:Taqwa}}, that quiet, sincere beauty of the heart that says, 'I am doing this because I love You.' This realization turns every routine act into a profound conversation with the Creator, reminding us that He guides us toward goodness. We must celebrate this guidance, acknowledging that our ability to offer kindness is itself a gift from the One who fashioned the stars and the soil."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during a time of intense trial for the early Muslims in Makkah. Facing persecution, boycotts, and the threat of war, the companions were often restricted from practicing their faith. Verse 22:39 marks a pivotal moment—the first permission for the believers to defend themselves physically. Tafsir scholars note that this was not a call to aggression, but a defensive stand against those who sought to extinguish the light of Islam. These verses assured the Prophet and his followers that their defense of the truth was supported by the ultimate Power, and that the protection of places of worship—whether mosques, churches, or synagogues—was a noble cause sanctioned by Divine justice."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:37",
+          "text": "Neither their flesh, nor their blood, ever reaches God. What reaches Him is the righteousness from you.",
+          "note": "God values the intention behind our actions far more than the external form of our sacrifice."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah stands as the ultimate Protector for those who hold fast to their faith. Even when the world feels heavy and treacherous, the believer can rest easy knowing that Allah detests the path of the deceiver. When we are pushed to the edge, treated unfairly simply for declaring that our Lord is Allah, we are not left without a defense. Allah permits the oppressed to stand tall. He shows us that when He grants people authority on earth, He expects them to be stewards of peace: to establish prayer, to give {{term:Zakah}}, to uphold what is right, and to shield the world from corruption. This is the mark of those whom Allah truly supports."
+        },
+        {
+          "type": "narrative",
+          "text": "History is a vast classroom, and Allah invites us to study the classrooms of the past. Think of the nations of Noah, Aad, Thamud, and the people of Lot. Each of these civilizations stood tall in their own time, thinking their power was absolute. But when they rejected the truth and clung to injustice, their lofty palaces became ruins. Allah explains that He often grants the unjust a period of respite—a chance to turn back—but His grasp, when it eventually comes, is sure and final. These ruins serve as silent reminders that pride and arrogance cannot withstand the weight of Divine justice, no matter how grand the architecture of the arrogant may be."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:48",
+          "text": "How many a town have I reprieved, although it was unjust? Then I seized it. To Me is the destination.",
+          "note": "Patience is a mercy, but every story has a conclusion that returns to the One who writes it."
+        },
+        {
+          "type": "narrative",
+          "text": "So, we must ask ourselves: are we watching the world with our physical eyes alone, or are we utilizing our {{term:Basirah}}? The Quran teaches us that true blindness is not the lack of light for our pupils, but the hardening of the heart that refuses to reason or hear the truth. Many people demand to see the consequences of their choices immediately, urging the punishment to arrive faster. They forget that Allah never breaks a promise, and His timeline operates on a scale far beyond our limited counting. A single day with your Lord can feel like a thousand years, a perspective that should humble our impatience and replace it with profound, steady trust."
+        },
+        {
+          "type": "narrative",
+          "text": "Traveling through the earth, we see the remnants of cities that once defied the heavens. Yet, the message remains unchanged. We are here to witness the signs, to listen to the whispers of history, and to sharpen our reasoning. When we witness ruin, we should not see merely broken stones, but the lessons of hearts that turned away from light. By engaging our hearts in reflection, we protect ourselves from the same fate. Let your heart be the lens through which you view your existence, ensuring that you hear the truth before the opportunity to respond passes. The beauty of Islam is that it provides this clarity while we still have the breath to use it."
+        },
+        {
+          "type": "narrative",
+          "text": "As you move through your day, remember that your small, hidden acts of sincerity carry more weight than the loud, public displays that lack substance. Whether you are praying in a quiet corner or helping a stranger, you are building the foundation of your own 'house' in the eyes of Allah. When we establish the good and forbid the wrong, we are aligning our small, earthly efforts with the vast, unshakable sovereignty of the Creator. It is a comforting thought, isn't it? That no matter how turbulent the world seems, the outcome of every matter rests in the hands of the One who is both Strong and Mighty, and yet intimately aware of the state of your heart."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you were to look at your heart as a landscape, are there any ruins of pride that need to be cleared away to make room for more sincerity?",
+          "encouragement": "Take a deep breath and ask Allah to soften your heart so it may hold only the truth."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "Steadfast Faith in Difficult Times",
+      "verseRange": "22:49 – 22:60",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Warner": {
+          "term": "Nadhir",
+          "arabic": "نَذِير",
+          "meaning": "A messenger who clearly warns people of the consequences of their choices to guide them toward safety."
+        },
+        "Trial": {
+          "term": "Fitnah",
+          "arabic": "فِتْنَة",
+          "meaning": "A test or a difficult situation that distinguishes between true faith and superficial belief."
+        },
+        "Sovereignty": {
+          "term": "Mulk",
+          "arabic": "مُلْك",
+          "meaning": "The absolute ownership and supreme authority that belongs to Allah alone over all creation."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler, to our quiet corner of reflection. As the sun dips behind the hills of Makkah, we find ourselves at a turning point in Surah Al-Hajj. Imagine the Prophet Muhammad (peace be upon him) standing tall among his people, his heart heavy with the weight of his mission. He reminds them of his role: he is simply a {{term:Warner}}, a clear voice in a world filled with confusion. He does not force faith; he offers the truth. Those who choose to walk this path of belief and righteous action are promised not just forgiveness, but a noble provision that sustains the soul. It is a promise that turns our gaze toward the horizon, reminding us that every good deed, no matter how small, is being carefully gathered by the One who loves us most."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the transition from the Makkan period to the Madinan period, a time when the early Muslims faced immense pressure and ridicule. The mention of Satan throwing misunderstandings into the message of a prophet (verse 52) addresses the false accusations and confusion that the disbelievers spread to discourage people from listening to the Quran. The scholars explain that despite these attempts to corrupt the truth, Allah always preserves the integrity of His Word. This passage serves to comfort the believers, reminding them that the path of the prophets has always been one of testing and patience, and that eventually, the light of truth will always pierce through the darkness of doubt."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:49",
+          "text": "Say, ‘O people, I am only a plain warner to you.’",
+          "note": "A clear, compassionate invitation to listen and reflect on the purpose of our lives."
+        },
+        {
+          "type": "narrative",
+          "text": "It is comforting to realize that even the greatest messengers of Allah faced opposition. When Satan attempts to cast doubt or create a {{term:Trial}} in our hearts, we must remember that Allah nullifies those shadows. He clarifies His signs for those who seek to understand. People with diseased or hardened hearts might stumble over these tests, but those who are given knowledge recognize the truth immediately. Their hearts soften, finding a sense of peace that only surrender to the Creator can provide. It is a beautiful transformation; where there was once resistance, there becomes a calm submission. Allah guides those who truly believe to a straight path, one that remains steady even when the ground beneath us feels like it is shifting under the pressure of worldly discord."
+        },
+        {
+          "type": "narrative",
+          "text": "The message continues to warn us that those who persist in denial will remain in a state of hesitation and doubt. This uncertainty often leads them to ignore the reality of the future until it is too late. The Hour will arrive suddenly, catching many unaware, like a flash of lightning on a dark night. On that day, when all masks are removed, the true nature of {{term:Sovereignty}} will be plain for all to see. It belongs to Allah alone, the Judge who sees the depths of every heart. Those who lived with faith and spent their days doing good will find themselves in the Gardens of Bliss, a reward beyond our imagination, while those who rejected the signs will face the heavy consequence of their pride."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:60",
+          "text": "That is so! Whoever retaliates similarly to the affliction he was made to suffer, and then he is wronged again, God will definitely assist him. God is Pardoning and Forgiving.",
+          "note": "A powerful reassurance that justice is in the hands of the One who sees every injustice."
+        },
+        {
+          "type": "narrative",
+          "text": "For those who left their homes and sacrificed everything for the sake of Allah, the promise is deeply touching. Whether they passed away during their migration or gave their lives for the cause of truth, Allah promises them a generous, beautiful provision. He does not forget their struggle; He honors their arrival in the next life with an entrance that will bring them complete peace and joy. He is the Best of Providers, Knowing everything we have endured in silence. He understands our sacrifices, our tears, and our private efforts. Knowing that Allah is Forbearing and that He recognizes our journey allows us to walk through life with our heads held high, knowing we are never truly alone."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, we learn about the balance of justice. In a world where we are often harmed or mistreated, Allah gives us the right to respond in a way that matches the harm we have received, provided we do not cross the limits of cruelty. Yet, there is a higher path—the path of those who are wronged and choose to entrust their ultimate justice to Allah. He promises to aid them. This is not a message of weakness, but one of profound reliance. It is the peace of knowing that even if we are wronged repeatedly, the Creator is watching, and He is the ultimate Pardoner. He holds the scales, and His promise to assist the oppressed is a promise we can lean on when the world feels unfair."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter of our journey, hold onto the thought that your faith is a shield against the confusion of this world. Whenever you feel your heart hardening due to life’s trials, remember that Allah is the one who softens the hearts of those who seek knowledge. You are on a journey toward the gardens of grace, and every act of patience you perform, every time you choose forgiveness over retaliation, is a step closer to that final, beautiful entrance. Let these verses be a reminder that your struggle is seen and your righteousness is being recorded. Walk forward with the confidence that the One who controls all sovereignty is your protector, your guide, and the most generous provider you could ever hope to have."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you face a moment of difficulty or unfairness, do you find it easy to entrust the outcome to Allah, or does your heart rush to seek immediate personal justice?",
+          "encouragement": "Take a deep breath and remember that Allah is watching your struggle; He will be your helper when you feel you cannot go on."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 6,
+      "title": "The Majesty of His Sovereignty",
+      "verseRange": "22:61 – 22:72",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Al-Latif": {
+          "term": "Al-Latif",
+          "arabic": "اللطيف",
+          "meaning": "The Subtle One Who is kind and gentle in His dealings with creation."
+        },
+        "Al-Haqq": {
+          "term": "Al-Haqq",
+          "arabic": "الحق",
+          "meaning": "The Truth, the Reality Whose existence is beyond doubt."
+        },
+        "Dunya": {
+          "term": "Dunya",
+          "arabic": "دنيا",
+          "meaning": "This worldly life, often characterized as a temporary testing ground."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler. As we sit here in the quiet glow of our study, let us turn our hearts toward the magnificent verses of Surah Al-Hajj. These opening words remind us of a cycle we witness every single day: the gentle passing of the night into the day and the day into the night. It is not a random accident, but a profound demonstration of divine order. Allah, the Hearer and the Seer, orchestrates this transition to sustain life. In this {{term:Al-Latif}} nature, we find peace, knowing that the same God who balances the horizon is the One watching over our quiet prayers and our deepest, unspoken struggles. He is truly the foundation of everything we perceive."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during a time when the early Muslims in Makkah faced immense social pressure and mockery. The polytheists challenged the Prophet Muhammad (peace be upon him) regarding the legitimacy of the Islamic rites compared to their ancestral customs. These verses serve to clarify that sovereignty belongs to Allah alone, invalidating the false idols they worshiped. They were sent to comfort the believers, reassuring them that the Truth remains steady despite the noise of the disbelievers' arguments. It is a reminder that the invitation to worship only Allah has been the core of every divine mission throughout history."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:61",
+          "text": "That is because Allah causes the night to enter the day and causes the day to enter the night and because Allah is Hearing and Seeing.",
+          "note": "He knows every shadow in your day and every light in your night, so you are never truly alone."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the world around us. When the rain descends from the sky and touches the dry earth, a hidden life bursts forth, turning the landscape into a vibrant carpet of green. This is a sign of our Lord, {{term:Al-Haqq}}, the only Reality. Everything else we chase in this {{term:Dunya}} is merely temporary. While people might place their trust in influence, wealth, or idols of their own making, all of those things are inherently weak and vanish like mist. Only the Most High, the Grand, holds true power. By recognizing His majesty, we free our hearts from the burden of seeking validation from anyone other than our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah has made the entire earth a servant to humanity. Reflect on the ships that glide across the vast, restless oceans, or how the sky stays above us without pillars, held only by His permission. It is His mercy that prevents the heavens from collapsing upon us. He grants us life, allows us to complete our time here, and promises to resurrect us for an ultimate reckoning. Yet, despite these clear signs of His kindness and protection, many people remain ungrateful. It is a gentle but firm invitation to look upward and outward, recognizing that every breath we take is a gift from the One who sustains the universe."
+        },
+        {
+          "type": "narrative",
+          "text": "Every nation has had its rituals of devotion appointed by Allah. The Prophet Muhammad (peace be upon him) is encouraged not to let the disputes of the disbelievers weigh him down. When they argue or reject the message, the instruction is clear: invite them back to the Lord, for you are on a straight, illuminated path. If they persist in their disagreement, do not be anxious. Their deeds are not hidden; Allah is fully aware of every intention, every movement, and every word. He will be the final judge between all of us on the Day of Resurrection, resolving every point of contention with perfect justice."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:72",
+          "text": "And when Our verses are recited to them as clear evidences, you recognize in the faces of those who disbelieve disapproval. They are almost on the verge of assaulting those who recite to them Our verses. Say, 'Then shall I inform you of what is worse than that? It is the Fire which Allah has promised those who disbelieve, and wretched is the destination.'",
+          "note": "Though people may turn away in anger when the truth is spoken, stay firm, for their disapproval cannot change the reality of the hereafter."
+        },
+        {
+          "type": "narrative",
+          "text": "It is fascinating to realize that everything in the heavens and the earth is recorded. For Allah, keeping track of such vast existence is simple. Yet, human beings often worship things they know nothing about, lacking any authority or evidence for their claims. When those who have turned away from the truth hear the clear verses of Allah, their hearts harden, and their faces betray their inner resentment. They become so agitated that they might even try to silence the voices of those who recite the Word. But we are reminded here: there is no helper for those who transgress against the Truth. They are choosing a path that leads to a very heavy outcome."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this segment of our journey through Surah Al-Hajj, let us hold onto the knowledge that nothing escapes His sight. Every secret in the heavens, every secret on earth, is written in a clear, divine record. This should bring a profound sense of relief to the believer. Because He knows all, we do not need to fight for our own justice or defend ourselves with anger when we are misunderstood. We simply stand upon the straight path, knowing that the Judge of all judges sees the sincerity in our hearts and will settle all affairs in a way that is perfect, merciful, and completely beyond our ability to fully imagine."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you face resistance or disagreement in your life, do you react with frustration, or do you remember that Allah is the ultimate Judge who already knows the truth of the situation?",
+          "encouragement": "Take a deep breath and entrust your outcome to the One who writes the records of the heavens and the earth."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 7,
+      "title": "The Light of Divine Purpose",
+      "verseRange": "22:73 – 22:78",
+      "readMinutes": 7,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Tawhid": {
+          "term": "Tawhid",
+          "arabic": "توحيد",
+          "meaning": "The fundamental belief in the absolute oneness and uniqueness of Allah."
+        },
+        "Zakah": {
+          "term": "Zakah",
+          "arabic": "زكاة",
+          "meaning": "The mandatory act of purifying one’s wealth by giving a portion to those in need."
+        },
+        "Ibadah": {
+          "term": "Ibadah",
+          "arabic": "عبادة",
+          "meaning": "Every act of worship or good deed performed with the intention of pleasing Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our final reflection on Surah Al-Hajj. As we sit under the soft glow of our lantern, we turn our hearts to the closing verses of this majestic chapter. Allah begins by challenging the logic of those who look for power in anything other than the Creator. He presents a parable—a simple yet profound image of a tiny fly—to show the utter helplessness of idols. No matter how many people gather to support an idol, it could never create even the smallest insect. And if that insect were to take something from them, they would be too weak to retrieve it. This {{term:Tawhid}} is not just a concept; it is the realization that true strength belongs only to the One who sustains everything, while the seeker and the sought-after are both profoundly weak."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the time of the Prophet Muhammad, may peace and blessings be upon him, the polytheists of Makkah would often coat their idols with fragrances and offerings, believing these statues held influence. Verse 73 directly challenges this superstition. Tafsir scholars note that this passage was revealed to dismantle the pride of those who rejected the message of Islam, exposing the absurdity of worshipping entities that cannot even defend themselves against a fly. By the time we reach the final verses, the Quran addresses the early believers, grounding them in the noble legacy of Prophet Abraham, peace be upon him, and reminding them that the path of faith is one of ease, not unnecessary burden."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:73",
+          "text": "O people, an example is presented, so listen to it. Indeed, those you invoke besides Allah will never create [as much as] a fly, even if they gathered together for that purpose. And if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.",
+          "note": "When we place our trust in anything other than Allah, we chase shadows that offer no refuge."
+        },
+        {
+          "type": "narrative",
+          "text": "People often fail to give Allah the honor and recognition He deserves, underestimating His infinite power and majesty. He is the One who selects messengers from the ranks of angels and from human beings, choosing them for their purity and wisdom. He hears every whisper and sees every hidden movement in the hearts of His creation. This constant surveillance is a mercy, not a burden, because it means we are never truly alone. Our lives are managed by a Lord who knows exactly what lies before us in our future and what is hidden behind us in our past. To Him, every single matter will eventually return, and every soul will be held accountable for the choices they made in this brief life."
+        },
+        {
+          "type": "narrative",
+          "text": "The command for the believer is clear and beautiful: bow, prostrate, and perform constant {{term:Ibadah}}. When we lower our faces to the ground in prayer, we are rising in status before our Lord. This act of humility is the key to true success. It is not about how much we have in the bank or how much status we hold among people, but about how often our foreheads touch the prayer mat in sincerity. This life is a journey toward the eternal, and the deeds we perform today are the seeds we sow for the garden of tomorrow. By doing good and staying firm in our commitment to righteousness, we align ourselves with the rhythm of the universe, which is constantly glorifying the Creator."
+        },
+        {
+          "type": "quote",
+          "verseRef": "22:78",
+          "text": "And strive for Allah with the striving due to Him. He has chosen you and has not placed upon you in the religion any difficulty. [It is] the religion of your father, Abraham. Allah named you 'Muslims' before [in former scriptures] and in this [revelation] that the Messenger may be a witness over you and you may be witnesses over the people.",
+          "note": "We carry the legacy of Abraham, a path of peace that anchors us in the love of our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verse of this Surah is like a warm embrace for the soul. Allah calls us to strive for His sake with the sincerity that is truly due to Him. He reminds us that He has selected us, just as He selected those before us, and He has not made this religion difficult. The faith of our father, Abraham, is one of natural inclination and ease. Whether you are praying your five daily prayers or giving your {{term:Zakah}} to the poor, remember that these are not just rituals; they are the threads that bind you to the Almighty. By holding fast to Allah, you have found the ultimate anchor. No matter how the waves of life crash around you, you are safe because your Protector is the Best of Protectors."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the honor of being named a Muslim, a title given not just in this revelation, but in the ancient scriptures. This is our identity. We are here to be witnesses over all people, reflecting the beauty and justice of Islam through our character. When we carry this weight with grace, our daily interactions—a smile to a stranger, patience with our children, or honesty in our work—become acts of worship. These are the ways we testify to the truth of this path. Being a witness is not about preaching loudly; it is about living so authentically that people see the light of Allah through your existence and feel a sense of peace in your company."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, hold onto the comfort of these final words: Allah is your Protector and your Helper. There is no greater ally in this existence. Whenever you feel overwhelmed by the struggles of the world, remember that you are part of a lineage of faith that reaches back to the prophets. You have been chosen to carry this light. Walk through your day with the quiet confidence that the One who created the heavens and the earth is watching over you with infinite love. Your prayers are heard, your efforts are recorded, and your path is being guided by the Most Wise. Keep your heart attached to Him, and you will never walk alone."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what specific area of your life can you stop 'striving' for human approval and instead begin 'striving' solely for the pleasure of Allah?",
+          "encouragement": "Trust that your smallest efforts for Him are building a life of eternal peace."
+        }
+      ]
+    }
+  ]
+}

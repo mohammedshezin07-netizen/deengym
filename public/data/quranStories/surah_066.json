@@ -1,0 +1,88 @@
+{
+  "surahNumber": 66,
+  "name": "سُورَةُ التَّحۡرِيمِ",
+  "englishName": "At-Tahrim",
+  "meaning": "The Prohibition",
+  "revelation": "Medinan",
+  "totalVerses": 12,
+  "headline": "Guardians of the Heart Within",
+  "summary": "Full zero-truncation storybook covering all 12 verses of Surah At-Tahrim (The Prohibition) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Guardians of the Heart Within",
+      "verseRange": "66:1 – 66:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Tawbah": {
+          "term": "Tawbah Nasuha",
+          "arabic": "تَوْبَةً نَصُوحًا",
+          "meaning": "A sincere, pure repentance that cleanses the heart and turns it completely back to Allah."
+        },
+        "Istiqamah": {
+          "term": "Istiqamah",
+          "arabic": "اسْتِقَامَة",
+          "meaning": "Steadfastness and consistency in following the straight path of faith."
+        },
+        "Waqayah": {
+          "term": "Waqayah",
+          "arabic": "وِقَايَة",
+          "meaning": "Setting up a protective shield or barrier to guard oneself and family from harm."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to the quiet corners of 'Deen & Discipline.' Tonight, we unfold the gentle yet deeply awakening pages of Surah At-Tahrim, a profound chapter that invites us right inside the human moments of the Prophet's household. Here, Allah establishes divine guidance regarding personal choices, familial trust, and the immense weight of individual responsibility. The opening verses begin with a tender divine inquiry, reminding us that even the most noble of mankind navigated delicate human situations while leaning entirely upon the mercy of the All-Forgiving Lord. Let us settle in beneath the glow of our quiet lantern and explore how every single verse of this surah speaks directly to our hearts, our homes, and our private devotions."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah At-Tahrim addresses delicate domestic events in the Prophet's household, recorded in authentic traditions such as Sahih Al-Bukhari and Muslim. In one instance, the Prophet stayed longer with one of his wives, Zainab bint Jahsh, enjoying honey she offered, which prompted Hafsa and Aisha to playfully agree to remark that he smelled of maghafir (a resin with a strong odor). When the Prophet vowed never to consume that honey again to keep peace, wishing to please his wives, Allah revealed Surah 66:1 to gently guide him back, showing that lawful things made permissible by Allah should not be forbidden out of human accommodation. Furthermore, a secret shared in confidence was gently corrected, teaching absolute integrity, accountability, and the beauty of mutual forgiveness."
+        },
+        {
+          "type": "quote",
+          "verseRef": "66:1",
+          "text": "O Prophet, why do you prohibit [yourself from] what Allah has made lawful for you, seeking the approval of your wives? And Allah is Forgiving and Merciful.",
+          "note": "Allah gently guides His beloved Messenger, reminding him that human pleasing must never override divine boundaries."
+        },
+        {
+          "type": "narrative",
+          "text": "As the opening verses unfold, Allah reassures the Prophet that He has provided a way to dissolve unnecessary personal oaths, reminding the believers that Allah is their ultimate Protector, the All-Knowing and Most Wise. The narrative then shifts to a private moment of confidence between the Prophet and one of his wives, where a secret was inadvertently disclosed. When Allah revealed this to His messenger, he kindly mentioned only a part of it and gracefully passed over the rest. When she asked in surprise, 'Who told you this?', he replied with dignity, 'The All-Knowing, the All-Informed, informed me.' This delicate exchange teaches us the beauty of overlooking minor faults, handling delicate matters with wisdom, and recognizing that nothing in our hearts or private conversations remains hidden from our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses immediately following extend a direct call to the hearts of those involved, urging them toward spiritual alignment. Allah reminds us that if hearts wander or lean away from unity, turning back in sincere {{term:Tawbah}} brings immediate divine solace. If pressure or opposition arises, believers are reminded that Allah Himself, alongside angel Gabriel and the righteous believers, stands as an unwavering ally. To further emphasize moral seriousness, verse five offers a striking reminder that true nobility lies in character, obedience, and devotion, rather than mere titles or status. Allah is fully capable of replacing worldly attachments with souls who are deeply submissive, believing, devoutly obedient, and constantly turning back to Him in worship and remembrance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "66:8",
+          "text": "O you who have believed, repent to Allah with sincere repentance. Perhaps your Lord will remove from you your misdeeds and admit you into gardens beneath which rivers flow...",
+          "note": "A breathtaking divine invitation to wash away our burdens and walk forward in radiant light."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving deeper into the surah, we encounter one of the most powerful parental warnings in the entire Quran. In verse six, Allah calls out to the believers with immense care, commanding us to establish {{term:Waqayah}}—a protective shield—around ourselves and our families against a fire fueled by people and stones, guarded by stern angels who never disobey their Lord. This verse reminds us that true love for our families extends far beyond providing food and shelter; it means nurturing their souls, guiding their character, and cultivating a home filled with the remembrance of Allah. Following this, verse seven reminds those who turn away from truth that no excuses will avail them on the Day of Judgment, urging everyone to wake up before time slips away."
+        },
+        {
+          "type": "narrative",
+          "text": "The surah then reaches its emotional peak in verses ten through twelve by presenting three distinct parables of women whose lives illustrate the ultimate reality of faith and choice. First, Allah presents the contrasting examples of the wife of Noah and the wife of Lot. Despite being married to two of Allah's most noble and righteous prophets, their inner betrayal and rejection of truth meant their prophetic husbands could not protect them from divine decree, and they entered the Fire. Conversely, the wife of Pharaoh stood firm against the greatest tyrant of her time, whispering a timeless prayer recorded in verse eleven: 'My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds.' She chose closeness to Allah over earthly luxury."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the surah closes with the sublime example of Mary, the daughter of Imran. She guarded her chastity with fierce devotion, and into her pure garment Allah breathed His spirit, honoring her beyond measure. She believed deeply in the words of her Lord and His scriptures, standing firmly among the devoutly obedient. These final parables teach us a profound, beautiful lesson: faith is deeply personal. No earthly relationship—not even marriage to a prophet or a tyrant—can save a soul that turns away from truth, and no worldly oppression can break a soul that builds its home in the remembrance of Allah. As we close this episode, let us carry this {{term:Istiqamah}} in our hearts, guarding our homes and walking toward His light with sincere devotion."
+        },
+        {
+          "type": "reflection",
+          "prompt": "How can you better protect and nurture the spiritual atmosphere of your own home and family starting today?",
+          "encouragement": "Every small, sincere step toward spiritual warmth transforms your entire household into a sanctuary of peace."
+        }
+      ]
+    }
+  ]
+}

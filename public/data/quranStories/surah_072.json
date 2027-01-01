@@ -1,0 +1,164 @@
+{
+  "surahNumber": 72,
+  "name": "سُورَةُ الجِنِّ",
+  "englishName": "Al-Jinn",
+  "meaning": "The Jinn",
+  "revelation": "Meccan",
+  "totalVerses": 28,
+  "headline": "The Hidden Ones Listen Closely",
+  "summary": "Full zero-truncation storybook covering all 28 verses of Surah Al-Jinn (The Jinn) across 2 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "desert_sunset",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Hidden Ones Listen Closely",
+      "verseRange": "72:1 – 72:12",
+      "readMinutes": 8,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Jinn": {
+          "term": "Jinn",
+          "arabic": "جِنّ",
+          "meaning": "Beings created by Allah from smokeless fire who possess free will alongside humans."
+        },
+        "Tafsir": {
+          "term": "Tafsir",
+          "arabic": "تَفْسِير",
+          "meaning": "The scholarly explanation and detailed interpretation of the verses of the Quran."
+        },
+        "Wahy": {
+          "term": "Wahy",
+          "arabic": "وَحْي",
+          "meaning": "The divine revelation or message communicated by Allah to His Prophets."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine, dear friend, a quiet night under the vast, velvet canopy of the Arabian sky. The Prophet Muhammad, peace be upon him, is standing in the valley of Nakhlah, reciting the Word of Allah during the Fajr prayer. He is unaware that in the shadows, an invisible audience—a group of {{term:Jinn}}—has paused their wandering to listen to the vibration of the divine speech. They are not merely hearing sounds; they are witnessing the profound reality of {{term:Wahy}} as it descends upon the heart of the Messenger. They stand transfixed, sensing that this is not human poetry or the whisperings of their own kind, but a crystalline truth that pierces through the fabric of their existence. This moment marks the beginning of their spiritual transformation, as they realize that the path they were walking on is forever changed by the beauty of what they hear."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of history explain that the Prophet Muhammad (peace be upon him) had traveled to the town of Ta'if seeking support, but was met with rejection and stones. On his way back, distressed and seeking refuge in Allah, he stopped at Nakhlah. It was during this period of trial that Allah commanded him to recite the Quran. Unbeknownst to the Prophet, a group of Jinn from the city of Nisibis passed by and stopped to listen. This was a critical turning point; just as humans were turning away from the message, these hidden beings recognized its weight and wisdom. This surah was revealed to reassure the Prophet that even if people close their ears, the message of Allah travels across dimensions and finds receptive hearts in the unseen worlds."
+        },
+        {
+          "type": "quote",
+          "verseRef": "72:1",
+          "text": "Say, O Muhammad, It has been revealed to me that a group of the jinn listened and said, Indeed, we have heard an amazing Quran.",
+          "note": "The message of truth is so powerful that it calls out to all who are willing to listen with an open heart."
+        },
+        {
+          "type": "narrative",
+          "text": "Once they heard this revelation, their perspective on the universe shifted instantly. They recognized that the Quran serves as a guide to rectitude, illuminating the path that leads back to the Creator. In their excitement, they pledged their faith, declaring that they would never associate anyone with their Lord. They spoke of the grandeur of Allah, affirming that He does not have a mate or a child, rejecting the falsehoods that had clouded their understanding for so long. They spoke with the humility of those who have finally found the light, realizing that for generations, the foolish among them had been uttering dangerous lies. They lived in a world where confusion was common, and they admitted, with startling honesty, that they had once assumed neither human nor jinn would dare to lie about the Almighty."
+        },
+        {
+          "type": "narrative",
+          "text": "The Jinn reflected on how humanity and their own kind had often misled each other. They spoke of how desperate humans would sometimes seek protection from the Jinn, believing these creatures had power, but in truth, this only increased the burden of fear and confusion upon both sides. These humans thought that Allah would never raise a messenger from among them to account for their deeds. The Jinn, however, now knew better. They described how they used to ascend to the heavens to overhear the decrees of the unseen, only to find the pathways guarded by intense, burning flames. They realized that the old ways—of spying on the heavens or seeking forbidden knowledge—were now shut off, replaced by a new, direct connection to the divine through the Prophet."
+        },
+        {
+          "type": "narrative",
+          "text": "It is a heavy realization when one finds their old, comfortable habits blocked by a wall of fire. The Jinn explained that whereas they used to find cozy spots in the high places to listen to bits of gossip from the angels, any attempt to do so now was met with a protective, searing projectile. This was the change brought by the final messenger. They expressed a deep uncertainty: they did not know if this shift meant that evil was intended for those on Earth, or if their Lord was finally guiding them toward a better, more righteous path. This serves as a vital lesson in our own lives, reminding us that sometimes, when our old ways are taken away or blocked, it is not a sign of punishment, but a divine intervention to redirect us toward something better."
+        },
+        {
+          "type": "quote",
+          "verseRef": "72:12",
+          "text": "And we have become certain that we will never cause failure to Allah upon earth, nor can we escape Him by flight.",
+          "note": "True peace comes from realizing that we are always in the hands of the One who loves us most."
+        },
+        {
+          "type": "narrative",
+          "text": "The Jinn continued their confession, showing a maturity that is deeply humbling. They admitted that among their own ranks, there were those who were righteous and those who were not. They lived in a state of division, wandering through many paths of ignorance and confusion. Yet, through listening to the Quran, a new clarity dawned on them. They came to the firm, unshakable certainty that they could never defeat the will of Allah while living on His earth, and there was absolutely no place in the vastness of creation where they could hide from His presence. This realization is the cornerstone of wisdom for both humans and Jinn alike: knowing that there is no power higher than His and no refuge from Him, except in running directly toward His mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this part of our journey, consider the beauty of this scene. The Jinn, once lost in their own arrogance or fear, have now humbled themselves before the words of the Quran. They have understood that the universe is not chaotic, but ordered and guarded, and that the ultimate goal is not power or hidden knowledge, but alignment with the truth. They transitioned from being listeners to being believers, and their honest, vulnerable words in these twelve verses serve as a mirror for us. We too often seek refuge in the wrong places, and we too often wonder if the events of our lives are for our good or our harm. The lesson from these unseen guests is simple: trust the message, seek the path, and find your comfort in the presence of your Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "So, my friend, tonight as you rest, remember that the Quran is a guest that visits our ears and our hearts, just as it visited those Jinn in the valley of Nakhlah. It is an invitation to leave behind the lies we tell ourselves and the confusion we seek in the world. Even when life feels like a series of blocked paths and flaming obstacles, remember that these are often the very signs that Allah is guiding us away from distractions and toward the straight path. We are never truly lost, and we are never beyond His reach. Let us carry this awareness into our sleep, knowing that the One who guides the Jinn to faith is the same One who invites us to believe, every single day, in every single whisper of His guidance."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what area of your life are you currently feeling 'blocked' or uncertain, and how might that actually be an act of protection from Allah?",
+          "encouragement": "Breathe deeply, for you are being guided by the Most Merciful even when the way ahead seems hidden."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Light of True Guidance",
+      "verseRange": "72:13 – 72:28",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تقوى",
+          "meaning": "A state of heart-centered consciousness of Allah that keeps a person aligned with His will."
+        },
+        "Iman": {
+          "term": "Iman",
+          "arabic": "إيمان",
+          "meaning": "A deep, unshakable faith and inner conviction in the truth of Allah."
+        },
+        "Tawhid": {
+          "term": "Tawhid",
+          "arabic": "توحيد",
+          "meaning": "The fundamental concept of the absolute oneness and uniqueness of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner, my dear friend. As we continue our journey through Surah Al-Jinn, we find a shift in perspective. The Jinn who heard the recitation of the Prophet, peace be upon him, were transformed. When they heard the guidance, they recognized it as the ultimate truth. They understood that those who possess true {{term:Iman}} do not walk in fear of being deprived of good or burdened beyond their capacity. It is a beautiful relief, is it not? To know that by submitting to the Lord of the Worlds, we are placing our lives in the hands of the One who provides for us with infinite mercy. The Jinn realized that their existence was no longer about wandering in uncertainty; it was about choosing the path of clarity and light."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during a critical time in the life of the Prophet Muhammad, peace be upon him. After a period of immense rejection and loneliness in Makkah, and the tragedy in Taif, Allah brought these Jinn to hear the Quran. This served as a divine reminder to the Prophet that even when human society turns its back, Allah has armies and followers in the unseen realms. The passage addresses both the internal state of the Jinn—who, like humans, have free will—and the external reality of the Prophet's mission to invite all beings to the worship of the One God."
+        },
+        {
+          "type": "quote",
+          "verseRef": "72:13",
+          "text": "And when we heard the guidance, we believed in it. Whoever believes in his Lord fears neither loss, nor burden.",
+          "note": "Belief is the anchor that keeps our heart steady during the storms of life."
+        },
+        {
+          "type": "narrative",
+          "text": "The Jinn explain that their community is just like ours; they have those who submit to Allah and those who choose the path of the unjust. This honesty is deeply refreshing. They acknowledge that for those who choose the path of righteousness, there is a clear, bright course. But for those who compromise their integrity and turn away from the truth, the consequences are severe, described as being like fuel for the Fire. This segment serves as a stern, yet loving, warning to all beings—jinn and human alike. It reminds us that our choices carry weight, and the path of {{term:Taqwa}} is not just a suggestion, but a vital necessity for our own spiritual safety and long-term peace."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah then addresses the reality of blessings. If we remain steadfast on the straight path, Allah opens the doors of provision. It is a test, my friend. When things are going well, when life is filled with abundance, do we remember the Giver? Those who turn away from the remembrance of their Creator find themselves drifting into a state of mounting distress, for nothing in this world can truly fill the emptiness of a heart that has forgotten its Lord. The masjids, our houses of worship, are exclusively for Allah. This is the heart of {{term:Tawhid}}. We must never call upon anyone else, for no other being has the power to answer, to save, or to guide us."
+        },
+        {
+          "type": "narrative",
+          "text": "When the servant of Allah stood up to call upon his Lord, the crowds were so intense it felt as if they might crush him. Yet, he stood firm. He reminded everyone that he was not a source of power. He could not bring harm or guidance to anyone on his own. He was simply a messenger delivering a proclamation. The verses emphasize that the Prophet Muhammad, peace be upon him, had no refuge except in Allah. His strength came entirely from the message he carried. This teaches us that true authority is found in complete surrender, not in personal ego or strength. We are all just messengers of the truth, tasked with living it out daily."
+        },
+        {
+          "type": "quote",
+          "verseRef": "72:28",
+          "text": "That He may know that they have conveyed the messages of their Lord. He encompasses what they have, and has tallied everything by number.",
+          "note": "Nothing is hidden from Allah; He accounts for every detail of our journey."
+        },
+        {
+          "type": "narrative",
+          "text": "As we reach the final verses, we are reminded that the future is known only to the Knower of the Unseen. We often stress about when things will happen or why they are delayed, but Allah reminds us that He is the one who decides the timing of His promises. He does not reveal the unseen to just anyone; He chooses His messengers and protects them with divine guards, ensuring the message reaches us safely. Whether that promise of victory or relief is near or far, it is in the hands of the One who encompasses all things. Every number, every breath, and every trial is counted, not for the sake of strict judgment, but to show that He is perfectly aware of all that we endure."
+        },
+        {
+          "type": "narrative",
+          "text": "What a comforting thought to end our session, my dear friend. We are not forgotten. Our struggles, our prayers, and our quiet moments of submission are all held within the infinite knowledge of Allah. He is the one who guards the truth and watches over those who speak it. You do not need to possess the strength to change the world alone; you only need to be consistent in conveying the light you have received. As the lantern flickers low in our little room, carry this peace with you. The unseen world is vast, but our connection to the Creator is direct, personal, and constant. You are safe in His remembrance, and you are never truly alone."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If Allah is the only source of protection and refuge, which 'invisible' fears are currently keeping you from trusting Him fully?",
+          "encouragement": "Breathe deeply and place those fears in His capable hands today."
+        }
+      ]
+    }
+  ]
+}

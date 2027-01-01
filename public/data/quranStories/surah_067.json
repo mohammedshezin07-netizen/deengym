@@ -1,0 +1,232 @@
+{
+  "surahNumber": 67,
+  "name": "سُورَةُ المُلۡكِ",
+  "englishName": "Al-Mulk",
+  "meaning": "The Sovereignty",
+  "revelation": "Meccan",
+  "totalVerses": 30,
+  "headline": "The King of the Heavens",
+  "summary": "Full zero-truncation storybook covering all 30 verses of Surah Al-Mulk (The Sovereignty) across 3 rich episodes.",
+  "tags": [
+    "comfort"
+  ],
+  "scene": "olive_tree",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The King of the Heavens",
+      "verseRange": "67:1 – 67:12",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "mulk": {
+          "term": "Al-Mulk",
+          "arabic": "المُلْك",
+          "meaning": "Absolute sovereignty and supreme ownership over everything in existence."
+        },
+        "fitnah": {
+          "term": "Fitnah",
+          "arabic": "فِتْنَة",
+          "meaning": "A rigorous test or trial designed to reveal what is truly inside the human heart."
+        },
+        "khasia": {
+          "term": "Khasyah",
+          "arabic": "خَشْيَة",
+          "meaning": "A deep, reverent fear of Allah felt in private when no one else is watching."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to the quiet shade of our cozy space here in 'Deen & Discipline'. Settle in comfortably as we open our hearts to Surah Al-Mulk, a magnificent chapter that the Prophet Muhammad, peace be upon him, loved to recite every single night before closing his eyes. Let us begin our journey with the opening declaration, where Allah reminds us of His absolute {{term:mulk}}. Blessed is He in whose hand is the sovereignty, and Who has supreme power over everything. Nothing in the vast cosmos moves, breathes, or exists outside of His direct care, wisdom, and authority. He is the Master of all realms, holding every single atom in His hands with gentle perfection."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Mulk was revealed in Makkah during a time when the early Muslims faced immense pressure, ridicule, and hardship from the Quraysh leaders. The disbelievers mocked the idea of resurrection and divine accountability, thinking life was merely random biological chance. In response, these verses descended to reorient human vision away from earthly temporary power, pointing instead toward the flawless cosmic order designed by the Creator. The Prophet, peace be upon him, described this Surah as a loyal protector that pleads for its reader in the grave until they are granted safety and forgiveness by the Most Merciful."
+        },
+        {
+          "type": "quote",
+          "verseRef": "67:1-2",
+          "text": "Blessed is He in whose hand is the sovereignty, and He is over all things competent - He who created death and life to test you as to which of you is best in deed.",
+          "note": "Life and death are not purposeless accidents; they are a profound, intentional testing ground for our character."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving into the second verse, we discover the ultimate purpose behind our existence. Allah tells us that He created both death and life as a {{term:fitnah}}, a trial to see whose conduct is best. Notice that our Creator did not ask who could produce the greatest quantity of actions, but rather who would perform deeds with the purest quality, sincerity, and excellence. Every single day, our choices, our patience during trials, our kindness to others, and our private honesty become part of this ongoing test. Alongside this heavy responsibility, Allah reassures us with His two beautiful attributes: He is the Almighty in His power, yet constantly forgiving to those who stumble and return to Him."
+        },
+        {
+          "type": "narrative",
+          "text": "Next, the Surah lifts our gaze away from the ground and commands us to look up at the magnificent sky. He is the One who created seven heavens in precise layers. Look closely at the vast canopy above you—do you see any flaws, inconsistencies, or cracks in the creation of the Compassionate? The verse challenges us to look once, and then look again, until our sight returns to us dazzled, humbled, and completely exhausted from searching in vain for a single imperfection. Modern telescopes continue to uncover breathtaking order across galaxies, echoing the timeless truth that human engineering breaks down over time, while divine creation remains overwhelmingly harmonious and grand."
+        },
+        {
+          "type": "narrative",
+          "text": "Continuing our journey upward, verse five reveals how Allah has adorned the lowest heaven with glowing lanterns, which serve a dual purpose: they beautify the night sky for stargazers and act as brilliant guard missiles against rebellious devils who try to eavesdrop on the heavenly assembly. For those arrogant devils and those who follow their path of disbelief, a terrible punishment in the Blaze has been prepared. This brings us to a sobering transition in the text, where the Surah describes the terrifying reality awaiting those who chose to reject their Lord, making Hell their ultimate, wretched destination."
+        },
+        {
+          "type": "quote",
+          "verseRef": "67:6-7",
+          "text": "And for those who disbelieved in their Lord is the punishment of Hell, and wretched is the destination. When they are thrown into it, they hear from it a dreadful inhaling while it boils up.",
+          "note": "A chilling reminder of the final outcome of denying truth and turning away from divine guidance."
+        },
+        {
+          "type": "narrative",
+          "text": "As the narrative unfolds into verses eight through ten, we witness a harrowing dialogue inside the depths of the Fire. The immense furnace almost bursts with fury every time a fresh group of rejecters is cast inside. Its angelic keepers immediately ask them a piercing, regretful question: 'Did there not come to you a warner?' The inmates will confess with heavy hearts, saying, 'Yes, a warner certainly came to us, but we disbelieved, mocked them, and said that Allah never sent down anything, accusing the messengers of being deeply mistaken.' They will realize too late the folly of their arrogance, admitting that if only they had truly listened with open hearts or used their reasoning minds, they would never have ended up among the companions of the blazing fire."
+        },
+        {
+          "type": "narrative",
+          "text": "In verses eleven and twelve, the emotional arc of this first episode reaches its powerful conclusion. The inmates of Hell will fully acknowledge their sins, but by then, repentance is closed, and alienation is decreed for them. Yet immediately following this dark warning, the divine speech shifts with breathtaking warmth toward hope. Allah turns our attention away from the rebellious crowd and shines a spotlight on those who cultivate {{term:khasia}}—those who choose to honor, fear, and love their Lord even when no human eyes are watching them in secret. For those sincere souls, an incredible promise waits: complete forgiveness of their shortcomings and a magnificent, boundless reward."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When no one else is watching you, how do you handle your private moments? Can you perform one small act of sincere goodness today solely for the love of the King of the Heavens?",
+          "encouragement": "May your private devotion bloom like a hidden flower, earning you the special mercy of the Most Merciful."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Secrets of the Heart",
+      "verseRange": "67:13 – 67:24",
+      "readMinutes": 5,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Latif": {
+          "term": "Al-Latif",
+          "arabic": "اللَّطِيفُ",
+          "meaning": "The Subtle and Refined, who knows the most hidden details of all creation."
+        },
+        "Rizq": {
+          "term": "Rizq",
+          "arabic": "رِزْق",
+          "meaning": "The provisions and sustenance granted by Allah to every living being."
+        },
+        "Shukr": {
+          "term": "Shukr",
+          "arabic": "شُكْر",
+          "meaning": "Deep gratitude and thankfulness expressed through heart, tongue, and action."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear seeker, to the quiet lantern glow of our storybook. As the night deepens over the ancient hills of Makkah, Surah Al-Mulk continues to gently awaken our awareness. Have you ever wondered what happens when no one is watching? When you sit alone in a dark room, or when a quiet thought flashes across your mind before you even speak it aloud? Allah reminds us in these luminous verses that our inner world is fully known to Him. Whether you keep your words a secret or declare them openly, He is the Knower of that which rests inside the human chest. Nothing is hidden from His infinite {{term:Latif}} awareness, for the Creator who brought us into being naturally knows every fiber of His creation."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to classic commentators like Ibn Kathir, early opposition leaders in Makkah would gather in secret corners to whisper plots against the Prophet Muhammad, peace be upon him. They would caution one another, 'Speak quietly so that the God of Muhammad does not hear you.' It was in response to this spiritual blindness—the foolish notion that the Creator of the cosmos could be shut out by lowered voices—that Allah revealed these verses, proving that He is closer to us than our own jugular vein."
+        },
+        {
+          "type": "quote",
+          "verseRef": "67:13",
+          "text": "And conceal your speech or publicize it; indeed, He is Knowing of that within the breasts.",
+          "note": "A gentle reminder that our private thoughts and public declarations are entirely equal before His knowledge."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving forward on this journey, the Surah shifts our gaze from our inner thoughts to the very ground beneath our feet. It is He who has made the earth tame and manageable for you, smoothing its slopes and holding its gravity steady so that you can walk safely, travel its vast regions, and partake in the lawful {{term:Rizq}} He has spread out. Yet, this world is only a temporary resting place; to Him is the ultimate resurrection. Imagine walking across a landscape that could shift at any moment. Allah asks a sobering question: Are you truly secure that the One who holds supreme authority in the heavens would not cause the earth to swallow you up as it suddenly begins to sway and collapse?"
+        },
+        {
+          "type": "narrative",
+          "text": "The verses continue with a vivid warning that shakes the complacent soul. Do you feel completely secure that the One in the heavens will not unleash against you a violent storm of stones? When such a trial arrives, you would instantly realize how severe His warning truly was. History bears witness to this divine reality, for those nations before them also denied the truth, and how terrible was the consequence of My disapproval! Then, the focus shifts upward to the endless blue sky, drawing our eyes toward a familiar yet miraculous sight: Have they not seen the birds above them, spreading their wings wide and folding them inward during flight? None holds them aloft except the Most Merciful. He is the Perceiver of everything, maintaining the delicate balance of the atmosphere just as effortlessly as He holds the stars."
+        },
+        {
+          "type": "quote",
+          "verseRef": "67:24",
+          "text": "Say, 'It is He who has scattered you on earth, and to Him you will be gathered.'",
+          "note": "Our temporary scattering across the globe will ultimately culminate in a unified return to our Master."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about it deeply: Who is there that could possibly act as an army to protect or aid you against the Most Merciful if He decrees a matter? Those who reject faith are trapped in nothing but an illusion of self-sufficiency. Similarly, who is this that will provide for you if He decides to withhold His sustenance? If the rain stops, if the crops fail, no human power can produce a single grain. Yet, despite these open proofs, many people persist in stubborn defiance and emotional aversion. The Quran paints a striking portrait of two contrasting journeys: Is the person who walks bent over on his own confused design better guided, or the one who walks upright and steady on a straight path?"
+        },
+        {
+          "type": "narrative",
+          "text": "With profound tenderness, the Surah commands the Prophet to remind humanity of their origins and sensory gifts. Say, 'It is He who produced you from nothing, and endowed you with hearing, vision, and inner hearts for understanding. Yet, rarely do you give true {{term:Shukr}} for these priceless blessings.' We wake up each day listening to the sounds of the world, seeing the vibrant colors of dawn, and feeling emotions rise in our chests, often taking these miracles entirely for granted. Finally, the passage closes by reminding us of our ultimate destination: It is He who scattered humanity across the corners of the earth, and to Him alone you will eventually be rounded up for accountability."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this second episode of Al-Mulk, let the gentle warmth of these verses settle into your evening. You are not wandering through a chaotic universe by accident; you are walking on a managed earth, sustained by a Provider who hears your whispered thoughts, watches your steps, and awaits your return."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Which of your daily blessings—your hearing, your sight, or your steady ground—have you forgotten to thank Allah for today?",
+          "encouragement": "Pause right now, whisper a quiet Alhamdulillah, and let your heart feel anchored in His mercy."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Fountain of Mercy and Life",
+      "verseRange": "67:25 – 67:30",
+      "readMinutes": 5,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Ghaflah": {
+          "term": "Ghaflah",
+          "arabic": "غَفْلَة",
+          "meaning": "A state of spiritual heedlessness or forgetfulness of the Creator."
+        },
+        "Tawakkul": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Complete, heartfelt reliance upon Allah after doing one's best."
+        },
+        "Rahmah": {
+          "term": "Rahmah",
+          "arabic": "رَحْمَة",
+          "meaning": "Divine mercy and tenderness that envelops and sustains all existence."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler, to the final stretch of our journey through Surah Al-Mulk. As we sit together beside the gentle glow of our lantern, we arrive at the closing verses of this majestic chapter. Throughout this surah, Allah has repeatedly opened our eyes to the breathtaking design of the heavens, the precision of the earth, and the delicate balance of life. Yet, human nature often falls into the trap of {{term:Ghaflah}}, delaying repentance and demanding immediate proof of the unseen. In these final verses, Allah addresses the impatient skepticism of those who mocked the reality of the Day of Judgment, turning their own rhetorical challenges into profound spiritual mirrors for our hearts."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the early days of Makkah, the leaders of the Quraysh frequently mocked the Prophet Muhammad, peace be upon him, and his companions. They would look around at their own worldly wealth, point to the struggling believers, and taunt them by asking when this promised resurrection and punishment would actually happen. They assumed that because delay existed, denial was justified. Surah Al-Mulk responds to these persistent queries with divine patience, shifting the focus from speculative timelines to the immediate, undeniable blessings of daily existence that humanity takes entirely for granted."
+        },
+        {
+          "type": "quote",
+          "verseRef": "67:25",
+          "text": "And they say, 'When will this promise be fulfilled, if you are truthful?'",
+          "note": "Impatient demands for proof often stem from closed hearts rather than a sincere search for truth."
+        },
+        {
+          "type": "narrative",
+          "text": "The response given to the Prophet to deliver in verse 26 is both humble and definitive: 'Say, Knowledge is with God, and I am only a clear warner.' The exact hour of the unseen future belongs exclusively to the Creator who spun the galaxies into motion. The role of the messenger is simply to deliver the warning clearly, leaving timing in the hands of the All-Wise. Then, in verse 27, the Quran paints a vivid scene of what happens when that long-mocked reality finally approaches. The faces of those who denied the truth will suddenly turn gloomy and distressed, and it will be said to them, 'This is what you used to call for.' What they once dismissed as an empty fable will stand before them in undeniable reality."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving forward to verse 28, Allah instructs the Prophet to direct a sharp, penetrating question back to the skeptics. He tells them to consider their own malicious wishes: whether Allah causes the believers to perish or bestows His mercy upon them, who on earth could possibly protect the disbelievers from an agonizing torment? The disbelievers often wished harm upon the Muslim community, hoping for their ruin. But the Quran reminds them that human hostility does not alter divine justice. Believers rest securely in the embrace of {{term:Rahmah}}, knowing that their ultimate fate rests with the Most Merciful, who nurtures every beating heart."
+        },
+        {
+          "type": "quote",
+          "verseRef": "67:30",
+          "text": "Say, 'Have you considered? If your water drains away, who will bring you pure running water?'",
+          "note": "The most vital elements of our survival are held in place by the delicate, unseen mercy of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "In verse 29, the believers are given a timeless declaration of faith and trust: 'Say, He is the Compassionate. We have faith in Him, and in Him we trust. Soon you will know who is in evident error.' This is the beautiful essence of {{term:Tawakkul}}. The believers do not need to argue aggressively or match insults with insults; they anchor their hearts firmly in the Compassionate One and let time reveal the ultimate truth. Those who mocked will soon discover who was truly wandering in darkness and who was walking in the clear light of guidance."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, Surah Al-Mulk closes with one of the most striking and humbling parables in the entire Quran in verse 30. Allah asks us to imagine a scenario so foundational to our daily survival that we rarely pause to consider it: what if all our precious water suddenly sank deep into the cracked earth, completely out of reach? Who could possibly bring us fresh, flowing water? No amount of human technology, wealth, or power could coax a single drop back to the surface. It is entirely by the continuous, unearned grace of Allah that sweet water flows from mountain springs and deep aquifers straight to our homes every single day."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close our reflection on Surah Al-Mulk, let us carry its lessons out into the bustling world. Every time you turn on a faucet, gaze up at the starry night sky, or feel the solid earth beneath your feet, remember the sovereign care of the One who holds the universe together. This surah is not just words on a page; it is a spiritual shield, a nightly companion, and a daily awakening for the soul. May Allah make Al-Mulk an intercessor for us in our graves and keep our hearts eternally grateful for His boundless mercy."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you turn on your tap for a glass of water today, how will you consciously thank the One who keeps it flowing?",
+          "encouragement": "Let every simple sip remind you of the constant, gentle grace sustaining your life."
+        }
+      ]
+    }
+  ]
+}

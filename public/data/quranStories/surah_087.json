@@ -1,0 +1,164 @@
+{
+  "surahNumber": 87,
+  "name": "سُورَةُ الأَعۡلَىٰ",
+  "englishName": "Al-A'laa",
+  "meaning": "The Most High",
+  "revelation": "Meccan",
+  "totalVerses": 19,
+  "headline": "The Most High Guides Our Steps",
+  "summary": "Full zero-truncation storybook covering all 19 verses of Surah Al-A'laa (The Most High) across 2 rich episodes.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Most High Guides Our Steps",
+      "verseRange": "87:1 – 87:12",
+      "readMinutes": 7,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Tashbeeh": {
+          "term": "Tasbih",
+          "arabic": "تسبيح",
+          "meaning": "To declare the flawlessness and perfection of Allah in your heart and speech."
+        },
+        "Qadar": {
+          "term": "Qadar",
+          "arabic": "قدر",
+          "meaning": "The divine measure and pre-destined plan that Allah has set for every created thing."
+        },
+        "Tadhkir": {
+          "term": "Tadhkir",
+          "arabic": "تذكير",
+          "meaning": "A reminder that awakens the soul to the truth it already knows deep down."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker, to this quiet corner of our journey. Imagine us sitting together in the soft glow of a lantern, far from the rushing noise of the world. Today, we open the pages of Surah Al-A'laa, a beautiful chapter that invites us to turn our hearts upward. We begin by acknowledging the One who stands above all. When we say ‘Exalt the name of your Lord, the Most High’, we are engaging in {{term:Tashbeeh}}, clearing our minds of every worldly distraction to focus on the majesty of our Creator. He is the One who created and perfected everything you see, from the vast galaxies to the tiny seeds in the soil. It is a reminder that you are not here by accident, but by a deliberate, loving design meant to bring you closer to Him."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the early days in Makkah, at a time when the Prophet Muhammad (peace be upon him) faced intense opposition. As the Angel Jibreel would bring down the revelation, the Prophet would often move his tongue quickly to memorize the words out of fear of losing them. Allah comforted him, promising that the preservation of the Quran was His responsibility, not the Prophet’s burden. This assurance brought deep peace to the heart of the Messenger, knowing that the message of truth was guarded by the Almighty Himself, ensuring it would reach all of humanity exactly as it was intended."
+        },
+        {
+          "type": "quote",
+          "verseRef": "87:1",
+          "text": "Exalt the name of your Lord, the Most High.",
+          "note": "When we glorify Him, we find our own worries shrinking in the shadow of His greatness."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the natural world around us, a canvas painted by the One who measures and guides. Just as He manages the growth of the green grass that feeds the earth, He also manages the cycle of our lives. He brings out the pasture, vibrant and alive, and then, in His infinite wisdom, turns it into light, faded stubble. This is the {{term:Qadar}} of Allah, where everything has its season of growth and its time of transition. This reflection helps us understand that our own lives have cycles too—times of abundance and times of harvest. By trusting His guidance in both the blooming and the drying phases, we learn to walk with a steady heart, knowing that the One who sustains the plants will surely sustain our souls through every season."
+        },
+        {
+          "type": "narrative",
+          "text": "As the Prophet Muhammad worried about memorizing the divine message, Allah gave him a beautiful promise: ‘We will make you recite, so do not forget.’ This is not just a promise to the Prophet, but a comfort to every believer who struggles to keep their faith strong in a chaotic world. Even if we feel we are losing our focus, Allah knows what is declared and what is hidden within our hearts. He knows the struggles you carry that you cannot put into words. He promises to ease you toward the easy way—the path of faith, submission, and peace. It is a gentle reminder that spiritual growth is not meant to break you; it is meant to lighten your load as you grow closer to the Truth."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, we reach the call to action: ‘So remind, if the reminder should benefit.’ This is the essence of our faith—the constant need for {{term:Tadhkir}}. We all need reminders to keep our compasses pointing toward the Divine. The one who has a heart filled with reverence, the one who fears the accountability of their Lord, will always find benefit in a reminder. They are the ones whose hearts are soft, ready to absorb the truth like dry ground soaking up rain. This reminder acts as a beacon, lighting up the path whenever we stumble. It is a gift for those who are willing to listen, a way to refresh our intentions and find clarity when the world tries to cloud our vision."
+        },
+        {
+          "type": "quote",
+          "verseRef": "87:12",
+          "text": "He who will enter the Gigantic Fire.",
+          "note": "This sobering truth invites us to value the reminder before it is too late."
+        },
+        {
+          "type": "narrative",
+          "text": "However, we must also acknowledge the path of the wretched. The Quran speaks honestly about those who deliberately turn away, closing their hearts to the light of the reminder. They avoid the truth because it requires a change of heart, a humility they are not yet ready to embrace. By avoiding the reminder, they walk into a path that leads away from the mercy of Allah. It is a heavy reality to consider, but it serves as a wake-up call for us to ensure our hearts remain open, seeking the light rather than hiding from it. We pray that Allah keeps our hearts among those who remember and accept the truth with grace and gratitude."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this first episode, let your heart rest in the knowledge that you are being guided by the Most High. You are not walking this path alone. The same Creator who brings life from the dry earth is the One who brings guidance into your heart today. Each verse we read acts as a guidepost, helping you navigate the complexities of life with a sense of purpose. As you go about your day, try to hold onto the thought that every moment of ease and every challenge is part of His beautiful, intricate plan. Let the message of Surah Al-A'laa be a soft whisper in your mind, reminding you that Allah is with you, guiding your steps toward the light of His pleasure."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the cycles in your own life. Have you ever experienced a time that felt like the green pasture of growth, followed by a time that felt dry or stagnant? How did it change your perspective to know that Allah manages those cycles specifically for your soul? It is a beautiful thing to realize that He is the architect of your history and the author of your future. Take a moment to breathe deeply, release your worries, and simply acknowledge His greatness. In this small act of remembrance, you are aligning your heart with the rhythm of the universe, preparing yourself for the next stage of our study together."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what area of your life do you currently need to trust the ‘measure and guidance’ of Allah the most?",
+          "encouragement": "Be patient with yourself, for your growth is a masterpiece in progress."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Choosing The Eternal Over Temporary",
+      "verseRange": "87:13 – 87:19",
+      "readMinutes": 7,
+      "scene": "olive_tree",
+      "vocab": {
+        "Tazkiyah": {
+          "term": "Tazkiyah",
+          "arabic": "تزكية",
+          "meaning": "The act of purifying one's heart, soul, and intentions from spiritual impurities."
+        },
+        "Dunya": {
+          "term": "Dunya",
+          "arabic": "دنيا",
+          "meaning": "The temporary worldly life that we currently experience before the afterlife."
+        },
+        "Akhirah": {
+          "term": "Akhirah",
+          "arabic": "آخرة",
+          "meaning": "The everlasting life of the Hereafter which holds true success."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine sitting here with me, beneath the shade of this ancient olive tree, feeling the gentle breeze brush against our faces as we conclude our reflection on Surah Al-A'laa. We left off contemplating the path of those who disregard the truth. The Quran describes a state of existence in the next life that is beyond our earthly comprehension—a state where the soul is trapped in a place of deep regret. Allah tells us that those who reject the light of guidance will find themselves in a state where they will neither die, nor live. It is a haunting image of a soul that has lost its purpose, lingering in a reality that offers no release and no true life, reminding us that life itself is a sacred gift to be honored through our faith and our choices."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses serve as a universal moral compass, guiding the believers back to the core of their existence. While the Surah was revealed early in the Meccan period to steady the Prophet Muhammad (peace be upon him) and his followers, these specific closing verses summarize the message delivered by all previous prophets. Scholars of Tafsir, such as Imam Al-Sa'di, explain that these ayahs were meant to contrast the fleeting allure of the world with the permanent reward of Jannah. By referencing the ancient scriptures of Ibrahim and Musa, the Quran reminds the early Muslims that they were not walking a new, strange path, but rather the same noble tradition of monotheism, ethics, and submission to the One Creator that had been revealed since the beginning of human history."
+        },
+        {
+          "type": "quote",
+          "verseRef": "87:13",
+          "text": "Where he will neither die, nor live.",
+          "note": "This describes a state of profound spiritual and existential loss."
+        },
+        {
+          "type": "narrative",
+          "text": "The narrative then shifts with a beautiful promise, light piercing through the darkness. Success, true and everlasting, belongs to the one who undergoes {{term:Tazkiyah}}. Think of this as the spiritual polishing of a mirror; when we clear away the dust of arrogance, greed, and neglect, our hearts become capable of reflecting the light of our Creator. This inner purification is not just an abstract idea; it is a lived reality. It happens when we consciously remember the name of our Lord and dedicate our lives to the prayer. By turning toward the Divine, we anchor ourselves in a world that often feels like it is spinning out of control. Each prostration becomes a quiet step toward becoming the best version of ourselves, shedding the weight of our past mistakes to walk forward with a cleansed and hopeful spirit."
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, human nature is often drawn to the immediate, the tangible, and the loud. Allah addresses this soft, internal battle we all face daily. We are frequently tempted to prioritize the {{term:Dunya}} over the things that truly matter. We chase the excitement of the moment, the approval of people, and the fleeting comforts of status. This preference for the present is natural, but it is also a dangerous trap if we allow it to blind us to the bigger picture. When we choose the temporary, we sacrifice the infinite. It is a gentle warning from our Creator, who knows our hearts better than we know them ourselves, urging us to pause, take a deep breath, and re-evaluate whether our daily hustle is leading us toward a treasure that will fade or a reward that will endure forever."
+        },
+        {
+          "type": "quote",
+          "verseRef": "87:19",
+          "text": "The Scriptures of Abraham and Moses.",
+          "note": "A reminder that the truth has been constant through all of human history."
+        },
+        {
+          "type": "narrative",
+          "text": "The truth is that the {{term:Akhirah}} is better and more lasting. Imagine the difference between a house built on sand and a foundation made of solid stone. Everything in this life, from our youth to our wealth, is like the shifting sand of the desert, beautiful but unstable. But the good deeds we plant today, the prayers we offer in the stillness of the night, and the kindness we show to others—these are the stones that build our eternal home. Allah reminds us that this wisdom is not a new invention; it is the same eternal truth that was inscribed in the scrolls of Ibrahim and the revelations granted to Musa. This lineage of guidance connects us to the great prophets of the past, proving that the struggle for purity and focus has always been the hallmark of those who truly seek the Most High."
+        },
+        {
+          "type": "narrative",
+          "text": "As we sit together under this tree, let us feel the weight of these words settling into our hearts. The reminder is simple but profound: do not let the noise of the world drown out the whisper of your soul. Your success is defined not by what you accumulate, but by how much you purify your heart and how consistently you turn to your Lord. The path of Ibrahim and Musa is still open to you. It is a path of humility, prayer, and deep awareness of the Divine. Whether you are walking through the busy streets of a city or sitting in the quiet of your home, remember that you are part of a long, beautiful chain of seekers. Keep your gaze fixed on the eternal horizon, and let that perspective transform how you live your life here and now."
+        },
+        {
+          "type": "narrative",
+          "text": "As our time closes, carry the peace of this realization with you. The world will continue to call out for your attention, promising happiness in every corner, but you now have the clarity to look beyond the surface. When you feel overwhelmed or distracted by the fleeting nature of your daily struggles, remember the promise of the hereafter. Your prayers are your connection to the Most High, and your efforts toward self-purification are your way of honoring that connection. Go forward today with a heart that is anchored in the lasting, not the temporary. You are never walking alone, for the truth that sustained the prophets of old is the very same light guiding your footsteps today. May your path be purified, and may your efforts be rewarded with the best of both worlds."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one thing in your life today that you are prioritizing over your connection with the Creator, and how can you shift your focus back to the eternal?",
+          "encouragement": "Be patient with your heart, for every small step toward Him is a step toward true success."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "surahNumber": 107,
+  "name": "سُورَةُ المَاعُونِ",
+  "englishName": "Al-Maa'un",
+  "meaning": "Almsgiving",
+  "revelation": "Meccan",
+  "totalVerses": 7,
+  "headline": "The True Meaning of Faith",
+  "summary": "Full zero-truncation storybook covering all 7 verses of Surah Al-Maa'un (Almsgiving) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "desert_sunset",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The True Meaning of Faith",
+      "verseRange": "107:1 – 107:7",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Deen": {
+          "term": "Deen",
+          "arabic": "الدين",
+          "meaning": "A comprehensive way of life that includes submission to Allah and the Day of Judgment."
+        },
+        "Maaun": {
+          "term": "Al-Maaun",
+          "arabic": "الماعون",
+          "meaning": "Simple household items or acts of neighborly kindness that one shares with others."
+        },
+        "Riya": {
+          "term": "Riya",
+          "arabic": "رياء",
+          "meaning": "Performing acts of worship to be seen by people rather than for the pleasure of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Peace be upon you, dear traveler. As the desert sun dips low, casting long, golden shadows across the shifting sands, let us sit together by the quiet light of our lantern. Today, we open the book to a passage that shakes the heart and wakes the soul—Surah Al-Maaun. It begins with a challenging question: 'Have you seen the one who denies the Recompense?' Allah is asking us to look closely at our lives. To deny the Recompense is not merely to speak words of disbelief; it is to live as if we will never stand before our Creator to account for our choices. When we forget that every intention and action is recorded, our {{term:Deen}} becomes a hollow shell, empty of the warmth that should drive us to care for those around us."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These powerful verses were revealed in Makkah during a time when the early Muslims were tested by those who held power but lacked mercy. Tafsir scholars like Ibn Kathir explain that the surah was directed at individuals—specifically hypocrites—who claimed to be followers of the truth but acted with cruelty toward the vulnerable. They were people who practiced their rituals with their bodies but kept their hearts hardened against the needs of orphans and the destitute. This revelation served as a mirror for them, exposing the gap between their public claims of piety and the cold reality of their private conduct. It was a stern warning that faith is not a private set of rituals; it is a public commitment to compassion and justice."
+        },
+        {
+          "type": "quote",
+          "verseRef": "107:1",
+          "text": "Have you seen the one who denies the Recompense?",
+          "note": "Allah invites us to examine if our daily actions truly reflect our belief in the hereafter."
+        },
+        {
+          "type": "narrative",
+          "text": "The surah continues with a piercing description of such a person: 'It is he who mistreats the orphan, and does not encourage the feeding of the poor.' This tells us that the measure of our faith is not found in how high we raise our hands in prayer, but in how we treat the most vulnerable member of society. An orphan has no one to champion them, and the poor have no resources to fall back on. To drive them away or to look the other way when someone is hungry is a sign of a heart that has lost its way. We must be the ones to encourage goodness, to ensure that the hungry are fed, and to provide the {{term:Maaun}}—those little daily acts of help—that keep a community strong and cared for."
+        },
+        {
+          "type": "narrative",
+          "text": "Then comes a warning that should make us all pause and reflect on our own spiritual state: 'So woe to those who pray, those who are heedless of their prayers.' This is a heavy caution for those of us who perform our Salah but do so with distracted minds, delaying our prayer until the last moment, or rushing through the movements without any connection to the One we are standing before. If we are heedless in our worship, we fail to let the light of our prayer transform our character. True prayer should soften the heart, making us more attentive to the needs of the world. When prayer becomes a mindless habit, it ceases to be the anchor it was meant to be, leaving us adrift in our own egos and indifference."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses go deeper, describing those 'who make show of their deeds.' This is the trap of {{term:Riya}}, where we perform good acts—like charity or prayer—not for the pleasure of Allah, but to gain the praise or admiration of other people. When we act for the eyes of the public rather than the eyes of the One who sees what is hidden in our hearts, our deeds lose their sincerity. They become like colorful flowers with no scent, beautiful on the outside but lacking the life that makes them count. Allah is not impressed by the appearance of goodness if the intention behind it is simply to bolster our own reputation or status among our peers."
+        },
+        {
+          "type": "quote",
+          "verseRef": "107:7",
+          "text": "And withhold the assistance.",
+          "note": "Small acts of kindness are the true markers of a soul that is connected to its Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the surah concludes by highlighting the tragedy of those who 'withhold the assistance.' The word used here, Al-Maaun, refers to those small, everyday items that people borrow or share, like a cooking pot, a bucket, or a tool. It represents the spirit of community cooperation. When a person is so stingy that they refuse to share even the simplest, most inconsequential things, it indicates a profound sickness of the heart. It reveals a person who lives entirely for themselves, unable to spare a moment or a grain of energy to make someone else’s life easier. By withholding these small kindnesses, they isolate themselves from the mercy of Allah and the bond of brotherhood that should exist between believers."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let us hold these verses in our hearts. This surah is not meant to frighten us, but to guide us toward a more authentic way of living. It teaches us that our faith must manifest as mercy. We should be people who prioritize the orphan, who advocate for the hungry, who pray with presence and sincerity, and who are always ready to lend a helping hand. Let us look at our neighbors, our colleagues, and the strangers we pass on the street with eyes of empathy. Let us ask ourselves, 'How can I be of use today?' In the smallest of our actions, in our genuine prayers, and in our refusal to turn away from those in need, we find the path of true belief."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Think of one small act of assistance you can offer someone today—perhaps lending a tool, sharing a meal, or simply offering a kind word—and commit to doing it purely for the sake of Allah. How does focusing on this small act change your perspective on your own prayer and connection to Him?",
+          "encouragement": "Every small step toward kindness is a big step toward Allah's mercy."
+        }
+      ]
+    }
+  ]
+}

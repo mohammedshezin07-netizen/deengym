@@ -1,0 +1,304 @@
+{
+  "surahNumber": 77,
+  "name": "سُورَةُ المُرۡسَلَاتِ",
+  "englishName": "Al-Mursalaat",
+  "meaning": "The Emissaries",
+  "revelation": "Meccan",
+  "totalVerses": 50,
+  "headline": "The Emissaries of Truth and Light",
+  "summary": "Full zero-truncation storybook covering all 50 verses of Surah Al-Mursalaat (The Emissaries) across 4 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "moon_stars",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Emissaries of Truth and Light",
+      "verseRange": "77:1 – 77:12",
+      "readMinutes": 6,
+      "scene": "moon_stars",
+      "vocab": {
+        "Mursalaat": {
+          "term": "Al-Mursalaat",
+          "arabic": "المرسلات",
+          "meaning": "These are the blessed emissaries, referring to the winds or the angels sent by Allah to carry out His divine commands."
+        },
+        "Tafriq": {
+          "term": "Tafriq",
+          "arabic": "تفرقة",
+          "meaning": "This refers to the act of distinguishing or separating between truth and falsehood."
+        },
+        "Yawm": {
+          "term": "Yawm",
+          "arabic": "يوم",
+          "meaning": "A specific day or era, often referring to the Day of Judgment in this context."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of knowledge, to our quiet corner of reflection. Imagine standing beneath a vast, velvet night sky where the air begins to stir with purpose. Allah opens this noble Surah with a series of powerful oaths, reminding us of the {{term:Mursalaat}}, those sent forth like gusting winds that rush in succession. Just as the wind arrives in violent, swirling storms to reshape the earth, these forces move at the command of their Creator. They scatter clouds far and wide, breathing life into parched land. These verses are not merely descriptions of weather; they are a rhythmic wake-up call to our souls, urging us to recognize the invisible hands of power that govern our universe with absolute precision and grace, all leading to a grand, unavoidable destiny."
+        },
+        {
+          "type": "historical",
+          "title": "When and Why These Verses Came Down",
+          "text": "Surah Al-Mursalaat was revealed in the early Meccan period, a time when the early Muslims faced intense opposition and ridicule. The disbelievers would often mock the message of the afterlife, asking where the promised Day of Judgment was. This Surah served as a powerful, grounding response from Allah. It emphasizes that the truth is fixed, and the signs of the end are already written into the very fabric of nature. By using the imagery of winds, angels, and celestial events, the Quran provides a profound comfort to the believers, reassuring them that everything in creation—from the tiny breeze to the turning of the stars—is under the watchful eye of the One who keeps His promises."
+        },
+        {
+          "type": "quote",
+          "verseRef": "77:1",
+          "text": "By those [winds] sent forth in gusts.",
+          "note": "Allah uses the movement of the wind to remind us that His messengers and commands are always in motion around us."
+        },
+        {
+          "type": "narrative",
+          "text": "Continuing our journey through these verses, we encounter the angels who descend with the {{term:Tafriq}}, the decisive criterion. These noble beings are the ones who separate truth from falsehood with perfect clarity. They bring the divine messages from the Heavens to the hearts of the Prophets, delivering guidance that acts as either an excuse for those who accept the light or a stern warning for those who turn away. It is a moment of profound gravity when the message arrives, yet how many of us pause to listen? The imagery shifts from the physical winds to the spiritual messengers, showing us that just as the air we breathe is essential for life, the guidance we receive is essential for our eternal success in the hereafter."
+        },
+        {
+          "type": "narrative",
+          "text": "Then, the tone shifts into a deeper, more sobering realization. The Quran declares that what you are promised—that grand meeting with your Lord—will surely occur. Think of this as a truth waiting behind a thin veil. The text then paints a breathtaking, if terrifying, picture of the cosmos preparing for that final {{term:Yawm}}. When the stars are blotted out and lose their light, when the vast expanse of the sky is fractured like glass, and when the mighty, unshakable mountains are scattered like dust in the wind, we will witness the total transformation of existence. It is a reminder that the world we see today is temporary, meant only to serve as a stage for our deeds, and that stage is being carefully dismantled to make way for the ultimate reality."
+        },
+        {
+          "type": "quote",
+          "verseRef": "77:12",
+          "text": "Until which day is it deferred?",
+          "note": "This question humbles the heart, reminding us that we do not own our time, but are rather moving toward a date set by Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "As we reach the eleventh and twelfth verses, the tension rises. We are told that the messengers are alerted; their time of gathering and witnessing has arrived. This is the moment when the history of humanity reaches its culmination. The question posed—For what day was it postponed?—is not meant to leave us in confusion, but to stir our hearts into action. It is a divine rhetorical question that invites us to stop delaying our own repentance or our commitment to goodness. If the entire creation is being gathered and the messengers are standing ready, then our own preparation must begin today. Every heartbeat, every prayer, and every act of kindness is a step toward that day which has been waiting for us since the dawn of time."
+        },
+        {
+          "type": "narrative",
+          "text": "There is a beautiful symmetry here. The winds mentioned in the beginning move by divine decree, just as the events of the final day unfold by divine decree. Nothing is left to chance. Whether it is the soft breeze cooling your face or the monumental shift of mountains on that final day, everything serves to remind us of the authority of Allah. We are invited to be those who take heed before the signs become the reality. By reflecting on these twelve verses, we move from the physical world into the metaphysical, realizing that we are part of a much larger, divine tapestry. Each verse acts as a thread, pulling us closer to the awareness that our lives are meaningful, our choices have weight, and our return to our Creator is an absolute certainty."
+        },
+        {
+          "type": "narrative",
+          "text": "Let us settle into this realization with a calm heart. The world around us might feel permanent, but the Quran tells us it is shifting, waiting, and preparing. When you look at the sky tonight, remember that it is not just space and light; it is a creation that will one day fulfill its purpose by fracturing to reveal the Unseen. You, too, have a purpose. You are not wandering through this life by accident. You have been given the message, just as the messengers brought it to those before you. Use this guidance as your compass. Let the awe of these verses settle deep within you, turning your attention away from the trivial worries of this world and toward the beautiful, eternal promise that awaits every soul that remembers its Lord."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew that the signs for the 'Day' were already unfolding in the world around you, how would you change your priorities for this week?",
+          "encouragement": "Take a deep breath and trust that your smallest good deed is being recorded for that very day."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Weight of the Decision",
+      "verseRange": "77:13 – 77:24",
+      "readMinutes": 6,
+      "scene": "ark_waves",
+      "vocab": {
+        "Yawm al-Fasl": {
+          "term": "Yawm al-Fasl",
+          "arabic": "يَوْمُ الْفَصْلِ",
+          "meaning": "This is the Day of Decision when Allah will settle all disputes and separate the righteous from the wrongdoers."
+        },
+        "Nutfah": {
+          "term": "Nutfah",
+          "arabic": "نُطْفَة",
+          "meaning": "This refers to the humble origin of human life, often described in the Quran as an insignificant or liquid drop."
+        },
+        "Qadar": {
+          "term": "Qadar",
+          "arabic": "قَدَر",
+          "meaning": "This is the divine measurement and perfect decree through which Allah brings all things into existence with precise timing."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet space beneath the lantern light. In our last gathering, we looked at the winds and the clouds, seeing how Allah manages the vast systems of this universe with such elegance. Now, the tone shifts, drawing our hearts toward a reality that feels distant yet is closer than our own heartbeat. We are moving toward the {{term:Yawm al-Fasl}}, the Day of Decision. Imagine a grand courtroom where every secret, every silent intention, and every hidden struggle finds its final conclusion. The verses ahead serve as a gentle, yet firm, wake-up call to those who live as if this world will never end. Allah is inviting us to pause and reflect on the absolute certainty of the final reckoning, asking us to recognize that our lives are building toward this monumental moment of truth."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed to the Prophet Muhammad, peace be upon him, during the early Makkan period. At this time, the polytheists of Makkah were fiercely mocking the idea of resurrection. They found it impossible to believe that after their bones turned to dust, they could be gathered again to account for their deeds. The tone of these verses is direct and sobering, specifically addressing their arrogance. By reminding them of the destruction of past nations like the people of Noah, Hud, and Salih, the Quran was challenging the idolaters to see that divine justice has always been the consistent law of the universe, and that their denial does not change the objective reality of the afterlife."
+        },
+        {
+          "type": "quote",
+          "verseRef": "77:13",
+          "text": "Until the Day of Decision.",
+          "note": "Think of this day as the final sorting of everything that has ever mattered in your life."
+        },
+        {
+          "type": "narrative",
+          "text": "As we look at history, we see the remnants of empires that once thought they were invincible. The Quran asks us, ‘Did We not destroy the ancients?’ and then answers with a somber truth: ‘Then succeeded them with the others.’ This cycle of life and death is meant to teach us humility. We are not the first to walk this earth, and we will not be the last. When people act as criminals—defying the guidance of their Creator and causing harm—they fall into the same trap as those who came before them. The tragedy of the deniers is their refusal to see the pattern of the past. They believe they are exceptions to the rules of eternity, but the reality is that the {{term:Nutfah}} from which they were formed carries the same frailty as everyone else."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the sheer wonder of our creation. Allah speaks to us about our beginnings, reminding us that we began as an insignificant fluid, yet He placed us in a secure lodging—the womb of a mother. This transition from a humble drop to a complex, breathing human being is a miracle that occurs under the watchful eye of the Almighty. It is not an accident of nature; it is a designed masterpiece. The Quran notes that this process lasts for a ‘known term,’ a time measured with such precision that it leaves no room for randomness. Our very biology is a testimony to the existence of a Creator who measures every breath we take and every moment we exist in this world with perfect wisdom."
+        },
+        {
+          "type": "quote",
+          "verseRef": "77:24",
+          "text": "Woe on that Day to the falsifiers.",
+          "note": "May we be those who embrace the truth in our hearts, rather than those who turn away from it."
+        },
+        {
+          "type": "narrative",
+          "text": "The phrase ‘We measured precisely’ helps us understand the depth of {{term:Qadar}}. Whether it is the development of a child in the womb or the unfolding of the events of the universe, nothing is outside of Allah’s calculation. When the Quran asks, ‘Are We not the best to measure?’ it is a rhetorical question that invites us to find comfort in His authority. If the One who fashioned you from a tiny drop is the same One who will judge your actions on the Day of Decision, does that not give you a sense of relief? He is not a distant, uncaring judge; He is the intimate Creator who knows your origins better than you know yourself. His measurements are rooted in mercy and justice, ensuring that everything is perfectly weighed."
+        },
+        {
+          "type": "narrative",
+          "text": "Sometimes, when the noise of the world gets too loud, we forget our origins. We start to rely on our own strength, forgetting that we were once so small, so fragile, and so entirely dependent on the grace of Allah. These verses bring us back to our baseline. They strip away the ego and the pride that often blinds us from seeing the truth. By reflecting on our fragile start, we become more aware of our purpose. We are not here to drift aimlessly; we are here to walk a path of honesty and gratitude, acknowledging that the same power that brought us into existence is the same power that will gather us again. This realization is not meant to frighten us, but to ground us in reality."
+        },
+        {
+          "type": "narrative",
+          "text": "As you go about your day, try to hold onto this perspective. When you see someone struggling, or when you feel the weight of your own responsibilities, remember the precision of the Creator. You are part of a grand design, a story that has a beautiful, if heavy, conclusion. The deniers choose to live in a haze, ignoring the truth because it requires a change of heart. But for you, the seeker, this is a chance to renew your conviction. You are not a random occurrence in the vastness of space. You were created with purpose, held in security, and measured with intent. That is a truth worth carrying in your heart as you navigate the challenges of your daily life."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you look at your own journey from birth until today, where do you see the most evidence of Allah’s careful, precise timing in your life?",
+          "encouragement": "Take a moment to breathe deeply and thank Him for the way He has brought you this far."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "Signs of Mercy and Warning",
+      "verseRange": "77:25 – 77:36",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Kifatan": {
+          "term": "Kifatan",
+          "arabic": "كِفَاتًا",
+          "meaning": "A container or a gathering place that holds things within itself."
+        },
+        "Wail": {
+          "term": "Wail",
+          "arabic": "وَيْلٌ",
+          "meaning": "A word of severe warning indicating destruction or a terrible outcome for those who reject truth."
+        },
+        "I'dhar": {
+          "term": "I'dhar",
+          "arabic": "إِعْذَار",
+          "meaning": "The act of presenting an excuse or a justification for one's actions."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine standing on a vast, quiet plain as the sun dips below the horizon, painting the sky in deep ambers. The Quran here invites us to look at the ground beneath our feet. Allah asks, ‘Have We not made the earth a {{term:Kifatan}}—a container?’ It holds us while we walk in the daylight, and it embraces us when our time here is finished. It is a home for the living and a final resting place for those who have returned to Him. In this beautiful symmetry, we see the power of our Creator who sustains life and honors death. He placed the heavy, towering mountains to steady the earth so it would not tremble under our weight, and He blessed us with cool, sweet water to drink. Every sip you take is a silent testimony to His unending care for our delicate needs."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed in Makkah during the early years of the Prophet’s mission. The disbelievers of Quraysh often mocked the concept of the afterlife, finding it impossible to believe that life would continue after the body turned to dust. Through these verses, Allah reminds them that the very earth they walk upon—which contains the bodies of all their ancestors—is evidence of His ability to gather and sustain. By referencing the mountains and the water, Allah highlights that if He could create such complex, life-sustaining systems from nothing, He certainly possesses the authority to bring life back for accountability. It is a direct refutation of their skepticism, turning their own environment into a proof of the Day of Judgment."
+        },
+        {
+          "type": "quote",
+          "verseRef": "77:25",
+          "text": "Have We not made the earth a container? For the living and the dead?",
+          "note": "The earth is a trust that holds all of humanity, both those who breathe today and those who wait in the barzakh."
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, even with these clear signs of mercy, the rejection of the truth leads to a heavy consequence. The Quran reminds us, ‘Woe, that Day, to the deniers.’ This {{term:Wail}} is not merely a threat; it is a stern warning from a merciful God who wants His servants to wake up before the opportunity passes. On the Day of Judgment, those who spent their lives mocking the message will be told to move toward the very thing they spent their earthly days denying. They will be directed toward a smoke-filled shadow that offers no relief. Imagine a scorching heat so intense that the shade itself provides no cooling effect. It is a scene of immense regret, where the comforts of this world are stripped away, leaving only the reality they once chose to ignore."
+        },
+        {
+          "type": "narrative",
+          "text": "This dark shadow is described as having three columns, rising like massive towers of fire. It is a terrifying sight, meant to shake the heart into wakefulness. The fire throws sparks that appear as grand as fortresses, reflecting the intensity of that judgment. These sparks are compared to yellow camels in their size and color, a vivid image that would have resonated deeply with the people of that time. There is no escape here, no cool place to hide, and no shade to shelter from the flames. The deniers realize too late that the stories they dismissed were not just words, but absolute truths. The intensity of that fire serves as a physical manifestation of the gravity of their choice to reject the guidance offered throughout their lives."
+        },
+        {
+          "type": "quote",
+          "verseRef": "77:36",
+          "text": "Nor will it be permitted for them to make an excuse.",
+          "note": "When the truth is finally revealed, the window for negotiation or apology will have closed forever."
+        },
+        {
+          "type": "narrative",
+          "text": "As the gravity of the situation settles, the Quran highlights the silence of that Day. It is a time when the tongue, which often spoke carelessly in the world, will be unable to find words. The opportunity for {{term:I'dhar}}—to offer an excuse or a plea—is completely removed. In our daily lives, we are often quick to justify our mistakes, blaming circumstances or others for our choices. But on that Day, the truth will be so blindingly obvious that no excuse will be valid or even possible to utter. The realization that one has failed to prepare for the return to their Lord will be a heavy burden. It serves as a profound call for us to practice sincerity and accountability now, while our voices still have the power to seek forgiveness."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of how often we feel the need to argue our case when we are caught in a mistake. We build elaborate stories to protect our ego or to avoid taking responsibility. Yet, these verses strip away that human instinct entirely. The silence of the Day of Judgment teaches us that there is no courtroom on that day where we can negotiate our status. The trial is based on what we truly did and what we held in our hearts. By reflecting on this now, we can learn to speak with honesty and live with integrity. When we know that our ultimate accountability is not to people but to the Creator, it changes the way we treat our neighbors, the way we handle our wealth, and the way we view the blessings of the earth."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter of our reflection, let the beauty of the setting sun remind you of the transient nature of this life. The mountains remain, the water flows, and the earth continues its task as a container for all that Allah has willed. Everything in creation is obedient to His command, fulfilling its purpose with perfect precision. We, too, have a purpose: to recognize our Creator in the world around us and to live in a way that prepares us for our eventual meeting with Him. Do not let the distractions of the world make you a denier of the truth. Instead, use these signs—the mountains, the water, and the very ground beneath you—to strengthen your faith and keep your heart soft and ready to repent."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If today was the day you stood before your Creator, what is one thing you would wish you had been more sincere about?",
+          "encouragement": "It is never too late to turn back to Him with a truthful heart."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "The Final Call to Return",
+      "verseRange": "77:37 – 77:50",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Yawm al-Fasl": {
+          "term": "Yawm al-Fasl",
+          "arabic": "يَوْمُ الْفَصْلِ",
+          "meaning": "The Day of Separation where truth is distinguished from falsehood and people are sorted by their deeds."
+        },
+        "Ibadat": {
+          "term": "Ibadat",
+          "arabic": "عِبَادَة",
+          "meaning": "Acts of worship or service performed with the intention of pleasing Allah."
+        },
+        "Mukadhdhibin": {
+          "term": "Mukadhdhibin",
+          "arabic": "مُكَذِّبِينَ",
+          "meaning": "Those who consistently reject or deny the truth when it is presented to them with clear evidence."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Sit close, dear friend, as we dim the lights and prepare to conclude our journey through Surah Al-Mursalaat. In these final verses, the Quran shifts from the majesty of the heavens to the reality of the human heart. We are reminded once more that there is a day coming that cannot be delayed. This is {{term:Yawm al-Fasl}}, the Day of Separation. On this day, every soul that ever walked the earth, from the earliest generations to the very last human, will be brought together in a singular, awe-inspiring assembly. The arguments, the excuses, and the pride that people held in their worldly lives will suddenly vanish like mist before the morning sun, leaving nothing behind but the record of our choices and the light of our faith."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, such as Ibn Kathir, note that these verses were revealed to address the stubborn arrogance of the disbelievers in Makkah. They mocked the idea of resurrection and challenged the Prophet to produce this Day of Judgment immediately if it were true. Allah responds to their arrogance by turning the mirror back upon them, asking how they could possibly devise a strategy to escape the Creator of all dimensions. The verses serve as a warning that this skepticism is not a form of wisdom, but a dangerous form of denial that blinds the heart to the clear, pulsing evidence of Allah in every aspect of creation."
+        },
+        {
+          "type": "quote",
+          "verseRef": "77:37",
+          "text": "Woe on that Day to the rejecters.",
+          "note": "A solemn reminder that the most significant loss is rejecting the truth when it arrives."
+        },
+        {
+          "type": "narrative",
+          "text": "Imagine the scene unfolding. Allah speaks to the {{term:Mukadhdhibin}}, those who spent their days mocking the message, daring them to try their best to plot against Him. It is a terrifying realization, is it not? That the One who fashioned the stars and the depths of the oceans is the same One holding our destiny. While the deniers struggle with their pride, the righteous are described with such beautiful, soothing imagery. They will be amidst refreshing shades and cool fountains, surrounded by fruits of every kind. They are not merely guests; they are honored companions of the garden. They are told to eat and drink in perfect contentment, not as a random stroke of luck, but as a specific and deserved reward for their {{term:Ibadat}} and their good deeds in the fleeting life of this world."
+        },
+        {
+          "type": "narrative",
+          "text": "There is a profound contrast here, one that requires us to be very honest with ourselves. The Quran tells the criminals of the truth to go ahead—enjoy the small, temporary pleasures of this world while they can. It is a warning wrapped in a chilling permission, emphasizing how short-lived their satisfaction truly is. While they eat and play, their hearts remain locked in denial. The verse then highlights a specific point of failure for these individuals: when they are called to bow, they refuse. This bowing is more than just a physical motion; it is the ultimate expression of humility. To refuse to bow is to refuse to acknowledge that we are not the masters of our own destiny. It is a pride that blinds the soul from bowing before its Creator."
+        },
+        {
+          "type": "quote",
+          "verseRef": "77:50",
+          "text": "In what message, beyond this, will they believe?",
+          "note": "A final, powerful question designed to stir the conscience of the listener."
+        },
+        {
+          "type": "narrative",
+          "text": "As we reach the final verse of this Surah, we are left with a question that echoes in the silence of the night: If, after all these clear signs, all these reminders of the heavens, the earth, the past, and the future, they still choose to turn away—then what else could possibly convince them? The Quran is not just a book; it is the absolute, luminous truth. To reject it is to shut the door on the only map that leads to safety. The repeating refrain throughout this chapter has been a warning, a rhythmic heartbeat reminding us that the opportunity to turn back, to repent, and to align our lives with the will of Allah is a gift that we must not squander while we still have breath in our chests."
+        },
+        {
+          "type": "narrative",
+          "text": "So, how do we live after hearing this? We live by turning our backs on arrogance and turning our faces toward the prayer mat. We bow not because we are forced, but because we recognize our place as servants of the Most Merciful. We understand that every act of kindness, every moment of patience, and every prayer is a brick being laid for our home in the shade of the hereafter. Do not be among those who wait for the Day of Separation to realize the weight of their choices. Today, while the sun still rises and the stars still shine, we have the chance to be among the righteous who will enjoy the cool springs and the fruits of Allah’s pleasure."
+        },
+        {
+          "type": "narrative",
+          "text": "Carry this thought with you as you close your app today. When the call to prayer rings out, let it be the reminder you need to pause your busy life and bow. Let that physical act of touching your forehead to the earth be your way of saying, ‘I hear, and I obey.’ You are not the person who rejects the truth; you are the seeker, the one who finds peace in the guidance of the Quran. Let the imagery of this Surah—the winds, the stars, the mountains, and the eternal reward—be the lens through which you see your daily trials. You are on a path, and every step taken with sincerity is leading you closer to that ultimate, promised shade."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If today was my last chance to bow before Allah, would I offer that prayer with a heart full of gratitude or a heart full of excuses?",
+          "encouragement": "You have the gift of this moment, so use it to connect with your Creator with all your heart."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "surahNumber": 82,
+  "name": "سُورَةُ الانفِطَارِ",
+  "englishName": "Al-Infitaar",
+  "meaning": "The Cleaving",
+  "revelation": "Meccan",
+  "totalVerses": 19,
+  "headline": "The Sky Breaks and Truth Emerges",
+  "summary": "Full zero-truncation storybook covering all 19 verses of Surah Al-Infitaar (The Cleaving) across 2 rich episodes.",
+  "tags": [
+    "short"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Sky Breaks and Truth Emerges",
+      "verseRange": "82:1 – 82:12",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Al-Infitaar": {
+          "term": "Al-Infitaar",
+          "arabic": "الانفطار",
+          "meaning": "A title derived from the first verse meaning the splitting or cleaving of the heavens."
+        },
+        "Al-Kiram": {
+          "term": "Al-Kiram",
+          "arabic": "الكرام",
+          "meaning": "A descriptor for the angels indicating they are noble, honorable, and dignified in their duties."
+        },
+        "Al-Hafizun": {
+          "term": "Al-Hafizun",
+          "arabic": "الحافظون",
+          "meaning": "The watchers or guardians who record every deed performed by a human being."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear student of the Quran, to a moment of quiet reflection. Imagine standing beneath the vast Makkah night sky, feeling the cool breeze against your skin as the stars shimmer like jewels. Today, we begin our journey through Surah {{term:Al-Infitaar}}, a chapter that gently shakes the heart awake. It starts by describing the day when the firmament will surrender to the majesty of Allah. The sky, which we perceive as a solid, permanent canopy, will split apart and dissolve. This is not meant to frighten us into despair, but to ground us in the reality of the Creator’s power. When the stars are scattered like loose beads from a broken necklace and the deep, silent oceans burst into motion, we realize that everything we see is merely a prelude to a much greater encounter with our Lord."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed in Makkah during a time when the early Muslims faced intense opposition. The Surah addresses the human tendency to become arrogant and forgetful of the afterlife. Scholars like Ibn Kathir explain that the surah serves as a stern yet compassionate wake-up call to the disbelievers who denied the final judgment. It highlights the transition from our worldly existence to the state of absolute truth, urging mankind to reconsider their relationship with their Creator before the day of account arrives."
+        },
+        {
+          "type": "quote",
+          "verseRef": "82:1",
+          "text": "When the sky breaks apart.",
+          "note": "A reminder that even the most stable things we know are fragile in the sight of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "As the earth undergoes its transformation, the graves will be overturned, and the secrets of the buried past will be revealed to the world. At that moment, every human being will experience a clarity they never possessed in life. The verse explains that each soul will know precisely what it has advanced—the righteous deeds sent ahead—and what it has deferred—the duties neglected or the good left undone. It is a moment of total awareness where excuses vanish. This serves as a {{term:Al-Hafizun}} awareness, reminding us that we are currently building our future. We are not just living; we are actively constructing our eternal legacy with every breath, every kind word, and every silent prayer we offer to our Creator during our time on this earth."
+        },
+        {
+          "type": "narrative",
+          "text": "Suddenly, the tone shifts from cosmic imagery to a deeply personal, intimate question from the Almighty. Allah asks, ‘O man! What deluded you concerning your Lord, the Most Generous?’ This is a question of profound mercy. It addresses the human heart that has been blinded by worldly success or temporary comfort. We often forget our own origin; we were created from a humble drop, yet Allah gave us form, balanced our limbs, and assembled us in the most perfect, fitting shape. He provided us with the senses, the intellect, and the ability to distinguish right from wrong. Despite all this generosity, many choose to deny the Day of Recompense, acting as if they will never be called to answer for their choices. We must pause and ask ourselves if we have let our blessings distract us from the Blesser."
+        },
+        {
+          "type": "narrative",
+          "text": "The message continues with a gentle, sobering reminder that we are never truly alone. Over each of us are watchers—noble, honorable beings who observe our every movement. These are the {{term:Al-Kiram}} scribes who record our actions with complete honesty and precision. They do not judge us, nor do they add to our burdens; they simply document our journey through this life. Whether we are in the privacy of our homes or out in the world, these guardians are witness to our sincerity and our slips alike. There is a profound sense of comfort in knowing that Allah has assigned such noble entities to observe us, as it proves that our lives have immense significance. Nothing we do, no matter how small or hidden, goes unnoticed by the record of our deeds."
+        },
+        {
+          "type": "quote",
+          "verseRef": "82:12",
+          "text": "They know everything you do.",
+          "note": "Take heart, for your smallest act of hidden kindness is documented and cherished."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the weight of these words: They know everything you do. This should not produce fear that freezes us, but rather an awareness that elevates our character. If we know that our lives are being recorded by these noble watchers, would we not strive to make our record a beautiful one? Every time we offer a smile to a stranger, choose patience during a disagreement, or seek forgiveness after a mistake, these actions are inscribed in our ledger. The purpose of this episode is to bring us closer to Allah, not to distance us through anxiety. By acknowledging that we are being watched, we cultivate a sense of consciousness that turns our everyday struggles into meaningful acts of devotion, ensuring that we are preparing ourselves for that day when the sky itself will fall."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this first half of our journey through Surah Al-Infitaar, let us take a moment to breathe in the peace of this awareness. We have seen the majesty of the heavens, the scattering of the stars, and the intimate care Allah took in creating us. We have learned that we are held in the presence of noble recording angels who witness the story of our lives as it unfolds. It is a story of human potential, of choices, and of the ultimate mercy of a Lord who created us in such perfect balance. Keep these thoughts in your heart as you move through your day. Remember that your actions are never forgotten, and that the One who proportioned you in this world is the same One who awaits your return with boundless generosity."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew that your record for this week was being presented to the Most Generous right now, which deed would you be most proud to have them see?",
+          "encouragement": "Your smallest, most private acts of faith are the ones that shine brightest in the eyes of your Creator."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Weight of Our Choices",
+      "verseRange": "82:13 – 82:19",
+      "readMinutes": 7,
+      "scene": "open_book",
+      "vocab": {
+        "Abrar": {
+          "term": "Al-Abrar",
+          "arabic": "الأبرار",
+          "meaning": "Those who are righteous, truthful in their faith, and consistent in their acts of obedience."
+        },
+        "Fujjār": {
+          "term": "Al-Fujjar",
+          "arabic": "الفُجَّار",
+          "meaning": "Those who persist in wickedness and deviate from the path of divine guidance."
+        },
+        "Yawm al-Din": {
+          "term": "Yawm al-Din",
+          "arabic": "يَوْمُ الدِّين",
+          "meaning": "The Day of Recompense or Justice, when every person is held accountable for their deeds."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear friend, as we settle into the quiet corners of our hearts to finish reflecting on Surah Al-Infitaar. Imagine us sitting together under the gentle glow of a lamp, with the weight of eternity resting on our minds. After describing the grand, trembling signs of the universe collapsing, Allah shifts our focus to the destination of the human soul. He defines two paths—one of light and one of darkness—for the {{term:Abrar}} and the {{term:Fujjār}}. This isn't just a distant story; it is a roadmap for the choices you and I make every single morning when we wake up. Let us walk through these final verses with humility, realizing that our lives are being etched by the very angels who watch over us, leading us toward that inevitable meeting with our Creator on the {{term:Yawm al-Din}}."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed as a sobering reminder to the people of Makkah who doubted the reality of the afterlife. The Meccans often mocked the idea of a resurrection, believing that when their bodies turned to dust, their existence simply ended. Through these verses, Allah clarifies that death is not a final destination but a passage. The mention of the righteous and the wicked serves as a direct answer to those who lived without accountability. It teaches us that while the world may seem chaotic or unfair, every single action, intention, and secret thought is recorded with perfect precision by the angels. This historical context reminds us that the message of the Quran is timeless; it was meant to shake the hearts of those who were heedless then, and it remains a steady anchor for our souls today as we navigate a world full of distractions."
+        },
+        {
+          "type": "quote",
+          "verseRef": "82:13",
+          "text": "Indeed, the righteous will be in pleasure.",
+          "note": "The ultimate goal of our faith is to earn the eternal contentment and proximity of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "When we hear that the righteous will be in pleasure, we must understand that this reward is not random. It is the result of a life spent in balance—a life where faith was translated into action. The righteous are those who chose kindness over arrogance and patience over resentment. Their reward is a state of total peace, far removed from the anxieties and trials that weigh us down in this worldly life. Conversely, we must reflect on the warning given to those who turn away from the light. The wicked, those who intentionally chose to break the boundaries of Allah, will find themselves in a place of regret. The contrast is sharp and clear, designed not to scare us into despair, but to wake us up to the gravity of our choices while we still have breath in our lungs."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses remind us that the wicked will burn in the Hellfire on the Day of Justice. This is not a concept meant to be brushed aside; it is a reality that demands our full attention. The text is very specific: they will enter it, and they will never be absent from it. It is a sobering thought, but one that highlights the immense value of our time here. If we knew that every breath were being counted, would we spend our hours in anger or in prayer? Would we hold onto grudges, or would we offer forgiveness? The Day of Recompense is the moment when the hidden things are revealed, and the true value of every human deed is weighed against the standard of the Quranic guidance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "82:19",
+          "text": "It is the Day when a soul will not possess for another soul power to do a thing; and the command, that Day, is entirely with Allah.",
+          "note": "On that day, our independence from all but Allah becomes absolute, as all worldly status fades away."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the intensity of the questions posed in verses 17 and 18: ‘And what can make you know what is the Day of Recompense?’ and ‘Then, what can make you know what is the Day of Recompense?’ The repetition emphasizes that this day is beyond our human imagination. It is a day of absolute truth. On that day, the social structures we rely on—our status, our wealth, our connections, and our families—will hold no weight. A soul will not be able to do a single thing to help another soul. We will stand before our Creator entirely on our own, carrying only the weight of what we ourselves have sent forward. This brings us back to the reality that the only relationship that truly matters is the one we cultivate with Allah right now."
+        },
+        {
+          "type": "narrative",
+          "text": "Perhaps the most powerful lesson in these final verses is the reminder that the command, on that day, belongs entirely to Allah. In this world, we often feel like we are in control of our schedules, our careers, and our relationships. We make plans and struggle to exert our will over our circumstances. But the Day of Recompense peels away that illusion. It reveals the ultimate reality that we have always known deep down: our sovereignty is borrowed, and our authority is fleeting. On that day, every heart will recognize that Allah alone is the King, the Judge, and the Protector. When we embrace this truth today, it brings an incredible sense of relief. We stop trying to play god in our own lives and begin to live as humble servants, finding contentment in His decree."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let the message settle into your heart like a soothing balm. You are currently in the ‘doing’ phase of your existence, where your deeds are being recorded and your character is being shaped. You are not alone in this; your intentions are heard, and your struggles are witnessed by the One who loves you more than a mother loves her child. Use this awareness to soften your speech, to lengthen your sujood, and to choose paths that lead to peace. Do not fear the Day of Justice, but prepare for it with hope. Live in a way that makes your future self grateful for the choices you are making at this very moment, for you are the architect of your own eternal home."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew that all your private actions today were being displayed for the sake of your own growth on the Day of Justice, what one small change would you make in your behavior right now?",
+          "encouragement": "You are capable of beautiful change, and every small step toward Allah is a victory for your soul."
+        }
+      ]
+    }
+  ]
+}

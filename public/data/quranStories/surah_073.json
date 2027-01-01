@@ -1,0 +1,160 @@
+{
+  "surahNumber": 73,
+  "name": "سُورَةُ المُزَّمِّلِ",
+  "englishName": "Al-Muzzammil",
+  "meaning": "The Enshrouded One",
+  "revelation": "Meccan",
+  "totalVerses": 20,
+  "headline": "The Light in the Night",
+  "summary": "Full zero-truncation storybook covering all 20 verses of Surah Al-Muzzammil (The Enshrouded One) across 2 rich episodes.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Light in the Night",
+      "verseRange": "73:1 – 73:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Muzzammil": {
+          "term": "Al-Muzzammil",
+          "arabic": "الْمُزَّمِّلُ",
+          "meaning": "A title referring to the one who is wrapped in a cloak or garment."
+        },
+        "Tarteel": {
+          "term": "Tarteel",
+          "arabic": "تَرْتِيلًا",
+          "meaning": "Reciting the Quran in a measured, rhythmic, and thoughtful pace."
+        },
+        "Wakeel": {
+          "term": "Wakeel",
+          "arabic": "وَكِيلًا",
+          "meaning": "The One who is entrusted with all our affairs and who manages them perfectly."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine the quietest hour of the night, long before the sun kisses the horizon. The world is sleeping, the streets are still, and everything feels suspended in a gentle hush. It is in this profound stillness that the Prophet Muhammad (peace be upon him) felt the weight of a divine call. He had wrapped himself in his cloak, seeking comfort from the overwhelming nature of the revelation that was beginning to change the course of human history. Allah, in His infinite mercy, addresses him with a name that is both intimate and tender—the {{term:Muzzammil}}—the enshrouded one. This moment teaches us that even the greatest burden can be held when we approach our Creator in the quietest hours, away from the noise and the rush of our daily lives."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed in the early Meccan period. The Prophet Muhammad (peace be upon him) had just begun receiving the Quran, and the mission of inviting people to Islam was becoming increasingly difficult. The leaders of Quraysh had begun their campaign of ridicule and opposition. These verses were a spiritual preparation, equipping the Prophet with the inner strength necessary to face the hardships that lay ahead. By commanding him to pray during the night, Allah was essentially saying that his strength to face the public would be built in his private, midnight conversations with his Lord."
+        },
+        {
+          "type": "quote",
+          "verseRef": "73:1-4",
+          "text": "O you Enwrapped one. Stay up during the night, except a little. For half of it, or reduce it a little. Or add to it; and chant the Quran rhythmically.",
+          "note": "A gentle invitation to carve out a sacred space in the silence of the night."
+        },
+        {
+          "type": "narrative",
+          "text": "When we look at the divine instruction to recite the Quran with {{term:Tarteel}}, we realize this is not merely about how we move our lips, but how we allow the heart to absorb the truth. Allah explains that the night is the most effective time for this connection. During the day, we are pulled in many directions, our minds filled with endless tasks and the noise of our social responsibilities. But at night, our hearts are more focused, and our tongues find it easier to taste the sweetness of the words. It is like trying to hear a soft whisper in a crowded room versus hearing it in an empty chamber; the clarity is entirely different. Allah is preparing His messenger for a heavy message, the Quran, which requires a soul that is rooted in constant, quiet reflection."
+        },
+        {
+          "type": "narrative",
+          "text": "As we move through these verses, we are reminded that our busy lives are not an excuse to drift away from our purpose. Allah acknowledges the struggle by stating that the daytime is indeed filled with prolonged occupation. Yet, the remedy remains: remember the name of your Lord. This is not just a passing thought, but a deep, soulful devotion where we turn to Him with all our heart. By doing so, we recognize that He is the Lord of the East and the West, the master of every direction and every horizon. Because He is the only true deity, we are invited to take Him as our {{term:Wakeel}}—our ultimate guardian and the disposer of all our affairs. This reliance brings a peace that the world cannot take away."
+        },
+        {
+          "type": "narrative",
+          "text": "Life, however, often brings people who misunderstand or mock our path. Allah offers the most beautiful advice on how to respond to such negativity: endure patiently and withdraw from them with grace. This is not an act of cowardice; it is a shield for your own peace. There is a dignity in choosing not to engage in useless arguments or painful debates. By walking away politely, you protect your inner light. Allah reminds us that He is the one who handles the deniers. Those who live in luxury and arrogance may seem powerful now, but their time is finite. They are being given a brief respite, a small window of time to return to the truth before the ultimate reality becomes clear to everyone."
+        },
+        {
+          "type": "quote",
+          "verseRef": "73:12",
+          "text": "With Us are shackles, and a Fierce Fire.",
+          "note": "A solemn reminder that accountability to the Creator is certain for those who reject the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "These verses serve as a bridge between the heavens and our humble homes. When Allah mentions the shackles and the fierce fire, it is a wake-up call to the seriousness of rejecting His message. But remember, the opening of this Surah is not one of fire—it is one of comfort. It is about a garment, a vigil, and a rhythmic recitation. It teaches us that before we can face the challenges of the world, we must first face the beauty of our own spiritual development. We cannot pour from an empty cup, and we cannot remain standing in the daylight if we do not first find our strength in the quiet prayers of the night."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the balance Allah asks for in these first twelve verses. There is a rhythm to it: wakefulness and rest, speech and silence, the heavy duty and the light of divine presence. We are living in a fast-paced world, perhaps faster than ever before, but the solution to the anxiety of our age remains the same: a measured, rhythmical connection to the Divine word. As you close this episode of our storybook, let the image of the Prophet in his cloak remain with you. He was not alone; he was in the company of the Lord of all existence. You are never alone either, regardless of how heavy your tasks feel, for He is your trustee and your guide."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one 'busy' distraction you could set aside tonight to spend just five minutes in quiet, heartfelt remembrance of your Lord?",
+          "encouragement": "Even a small step in the dark leads to a great light."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Finding Ease in His Light",
+      "verseRange": "73:13 – 73:20",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Tazkiyah": {
+          "term": "Tazkiyah",
+          "arabic": "تزكية",
+          "meaning": "The process of purifying the human heart and soul through worship and good deeds."
+        },
+        "Qiyam": {
+          "term": "Qiyam",
+          "arabic": "قيام",
+          "meaning": "Standing in prayer during the night to connect deeply with the Creator."
+        },
+        "Barakah": {
+          "term": "Barakah",
+          "arabic": "بركة",
+          "meaning": "The divine blessing that increases the value and reach of our time, efforts, and resources."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear friend, to the shade of our peaceful tree. As we sit here together, let us turn our hearts toward the solemn warnings that conclude this beautiful Surah. Allah reminds us of the reality of the Hereafter, describing a scene of profound gravity. He speaks of food that chokes and a painful punishment, a sobering reminder for those who neglect their purpose. These verses invite us to reflect on the ultimate consequences of our choices. It is a moment to pause and realize that our actions here are the seeds for what we will harvest later. By engaging in {{term:Tazkiyah}}, we cleanse our hearts so they remain soft, humble, and receptive to the truth, preventing the hardening that leads to such sorrowful ends. Let us walk this path of reflection with a sincere desire to be guided toward the light."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the early Makkan period, a time of immense challenge for the Prophet and his small group of followers. The Meccan elite had begun their intense opposition, and the believers were under pressure to remain steadfast. Verse 73:20, in particular, was revealed much later in Madinah, according to many scholars, providing a merciful adjustment to the rigorous night prayers. It marks the transition from the initial intense spiritual training to the practical, long-term demands of building a community, showing how Allah acknowledges our human limitations while keeping our spiritual connection alive."
+        },
+        {
+          "type": "quote",
+          "verseRef": "73:13",
+          "text": "And food that chokes, and a painful punishment.",
+          "note": "A reminder that even in the face of temporary worldly ease, we must keep our gaze fixed on eternal outcomes."
+        },
+        {
+          "type": "narrative",
+          "text": "Imagine a day when the earth and the mountains, symbols of stability and strength, convulse and crumble into mere heaps of sand. This image is not meant to frighten us into despair, but to awaken us to the truth that all things, no matter how solid they seem, belong to Allah. We have been sent a messenger, a witness over us, just as a messenger was once sent to Pharaoh. We are reminded of the story of Pharaoh, who chose to defy the truth and ultimately faced the consequence of his arrogance. This serves as a mirror for our own lives—will we listen and accept, or will we turn away in pride? By maintaining our {{term:Qiyam}} and consistency in faith, we ensure that we stay anchored to the truth, even when the world around us seems to be shifting like sand."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the profound weight of the next verses: a day so intense that it would cause even children to grow gray-haired from the sheer terror of what is witnessed. The heavens themselves will shatter under the majesty of His decree. Yet, amid this overwhelming picture, there is a clear, compassionate call: this is a reminder, and whoever wills, let him take a path to his Lord. Allah does not force us; He calls us gently toward the way that leads to His pleasure. Our journey through this life is like walking a path in the dark, but the Quran acts as a guiding lantern, ensuring that every step we take is directed toward the One who loves us more than we love ourselves."
+        },
+        {
+          "type": "quote",
+          "verseRef": "73:20",
+          "text": "So read of it what is possible for you, and observe the prayers, and give regular charity, and lend God a generous loan.",
+          "note": "Allah asks only for our best effort, recognizing our struggles and granting us immense flexibility in our worship."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verse of this Surah is truly a mercy for the soul. Allah knows that we are human. He knows that sometimes we are ill, sometimes we are traveling to seek His bounty, and sometimes we are busy striving in His cause. Because He understands our fatigue and our limitations, He has pardoned the requirement for the long, all-night vigil that was initially prescribed. He invites us to simply recite what is easy for us, to establish our regular prayers, to give our charity, and to offer Him a goodly loan. This loan—the good deeds and kindness we put forward—is not for Him, but for us. We will find it with Him, amplified and rewarded in ways we cannot even imagine, for He is always looking for ways to shower us with His {{term:Barakah}}."
+        },
+        {
+          "type": "narrative",
+          "text": "It is beautiful to realize that our Lord is not a taskmaster waiting for us to fail, but a Compassionate Creator who knows our hearts' intentions. When we are exhausted from the day's toil or traveling through the complexities of our responsibilities, He does not demand what we cannot give. He asks for consistency over intensity. Whether we are able to pray much or little, the key is to keep our hearts attached to Him. By giving our charity and seeking His forgiveness, we are weaving a tapestry of light that will comfort us when we return to Him. Everything we advance for ourselves is preserved in His infinite care, and nothing is ever lost when it is done for His sake alone."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let us hold onto the promise that Allah is indeed Forgiving and Merciful. If you have felt burdened by the feeling that you are not doing enough, let these words lift that weight from your shoulders. Your struggles, your travel, your daily work for your family, and your quiet prayers are all known to Him. The path to the Lord is not meant to be a path of perfection, but a path of persistence. Keep walking, keep reciting what is easy for you, and keep reaching out to Him in the quiet moments of the night. You are never truly alone when you are turning toward the One who created the night and the day, and who sustains every living soul with His mercy."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In the busyness of your life, what is one simple 'goodly loan'—a small, consistent act of goodness—that you can offer Allah today?",
+          "encouragement": "Trust that even your smallest, most sincere efforts are deeply cherished by the One who created you."
+        }
+      ]
+    }
+  ]
+}

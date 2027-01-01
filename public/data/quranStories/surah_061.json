@@ -1,0 +1,88 @@
+{
+  "surahNumber": 61,
+  "name": "سُورَةُ الصَّفِّ",
+  "englishName": "As-Saff",
+  "meaning": "The Ranks",
+  "revelation": "Medinan",
+  "totalVerses": 14,
+  "headline": "The Strength of Standing in Ranks",
+  "summary": "Full zero-truncation storybook covering all 14 verses of Surah As-Saff (The Ranks) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Strength of Standing in Ranks",
+      "verseRange": "61:1 – 61:14",
+      "readMinutes": 5,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Saff": {
+          "term": "As-Saff",
+          "arabic": "الصَّفّ",
+          "meaning": "A straight, orderly row or line of people standing firmly together."
+        },
+        "Bunyan": {
+          "term": "Bunyan Marsus",
+          "arabic": "بُنْيَانٌ مَرْصُوصٌ",
+          "meaning": "A solid, compact structure or building blocks sealed firmly against each other."
+        },
+        "Tijarah": {
+          "term": "Tijarah",
+          "arabic": "تِجَارَةٍ",
+          "meaning": "A profitable business transaction or trade."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to the cozy pages of 'Deen & Discipline'. Sit comfortably beside our virtual lantern as we open Surah As-Saff, a magnificent chapter that teaches us how inner conviction transforms into outer unity and steadfast action. Everything in the vast heavens and the magnificent earth pauses to praise Allah, declaring His perfection with every breath. He is the Exalted in Might, holding total power over all existence, yet He is also the Wise, managing every detail of your life and mine with absolute precision."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to authentic narrations in Tirmidhi and other works of Tafsir, believers once wondered aloud which deeds were most beloved to Allah so they could perform them. Allah revealed these verses to guide their hearts, praising those who stand shoulder-to-shoulder in His cause like a sealed wall, and gently warning the faithful against saying things with their tongues that their actions do not support."
+        },
+        {
+          "type": "quote",
+          "verseRef": "61:2-3",
+          "text": "O you who have believed, why do you say what you do not do? Great is hatred in the sight of Allah that you say what you do not do.",
+          "note": "A powerful reminder that our daily actions must match our spoken words of faith."
+        },
+        {
+          "type": "narrative",
+          "text": "When we proclaim our faith, Allah invites us to live up to that noble identity with absolute sincerity. It deeply displeases our Creator when our promises and declarations remain empty words detached from our daily choices. Moving from empty talk to genuine commitment requires discipline. This brings us to the beauty of the {{term:Saff}}, where believers line up in harmonious unity. Allah loves those who stand and struggle in His path in disciplined rows, operating as though they are a single {{term:Bunyan}} structure, interlocked so strongly that no wind can shake them and no enemy can break through their collective strength."
+        },
+        {
+          "type": "narrative",
+          "text": "To understand this noble heritage of standing firm, Surah As-Saff takes us through history to earlier messengers. Think of when Moses stood before his people and asked why they hurt him when they clearly knew he was sent to guide them. Because they chose to swerve away from truth, Allah let their hearts drift further into stubbornness. Then, remember Jesus, the son of Mary, who stood before the Children of Israel. He confirmed the holy Torah that came before him and gave them the joyous news of a final messenger arriving after him, whose name is Ahmad, meaning the praised one. Yet, when Jesus brought them clear miracles and proofs, their stubborn pride blinded them, and they dismissed his profound signs as plain magic."
+        },
+        {
+          "type": "quote",
+          "verseRef": "61:8",
+          "text": "They want to extinguish the light of Allah with their mouths, but Allah will perfect His light, although the disbelievers dislike it.",
+          "note": "Divine truth cannot be put out by human opposition; it shines brighter with time."
+        },
+        {
+          "type": "narrative",
+          "text": "No matter how much opponents try to blow out the blazing sun of divine guidance with their breath, Allah will complete His brilliant light. He is the One who sent His beloved Messenger Muhammad with complete guidance and the true religion of Islam to make it rise above all false systems, even if those who associate partners with God despise it. The truth always stands tall because it originates from the Lord of the worlds, who protects His message through every era of human history."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, the surah shifts to a breathtaking personal invitation, framing our faith as the ultimate {{term:Tijarah}} or profitable trade. Allah calls out, 'O you who have believed, shall I guide you to a transaction that will save you from a painful punishment?' That magnificent trade is that you truly believe in Allah and His Messenger, striving hard in His path with your wealth and your very lives. That choice is infinitely better for you, if you only realized its immense worth. The reward is breathtaking: He will forgive all your past shortcomings, admit you into lush gardens with rivers flowing beneath your feet, and bless you with beautiful, peaceful mansions in the eternal Gardens of Eden. That is truly the supreme success."
+        },
+        {
+          "type": "narrative",
+          "text": "As if paradise was not enough, Allah promises something else your heart deeply loves: immediate support from your Lord and a victory that is close at hand. So give this uplifting news to all believers! The surah closes with a clarion call: 'O you who have believed, be supporters of Allah!' Just as Jesus, the son of Mary, turned to his devoted disciples and asked who would stand by him in supporting God, the disciples eagerly answered, 'We are the supporters of Allah!' A faction of the Children of Israel believed while another faction rejected the call. Ultimately, Allah supported the believers against their opponents, making them dominant and victorious through their unwavering loyalty."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what specific area of your daily life can you close the gap between what you say you believe and how you actually act?",
+          "encouragement": "May Allah make your words and deeds a single, beautiful reflection of sincere devotion."
+        }
+      ]
+    }
+  ]
+}

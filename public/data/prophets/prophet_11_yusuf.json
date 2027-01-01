@@ -1,0 +1,977 @@
+{
+  "number": 11,
+  "id": "yusuf",
+  "slug": "yusuf",
+  "filename": "prophet_11_yusuf.json",
+  "name": "Yusuf (AS)",
+  "arabicName": "يُوسُفُ",
+  "title": "The Best of Stories",
+  "era": "Canaan & Ancient Egypt",
+  "isUluAlAzm": false,
+  "summary": "From the bottom of a dark well to a prison cell and finally the treasury of Egypt — a timeless epic of purity and forgiveness.",
+  "coverScene": "moon_stars",
+  "episodeCount": 7,
+  "totalWords": 9949,
+  "totalMinutes": 59,
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Dream & The Betrayal at the Well",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "12:1-18"
+      ],
+      "illustrationId": "moon_stars",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Patience that remains steadfast and beautiful even in the face of immense trials."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust and reliance solely in Allah’s plan."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "The act of returning to Allah with sincere repentance after realizing a mistake."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The story of Yusuf (AS) begins in the soft light of a Canaanite dawn, where the air smells of blooming olives and dry earth. Yusuf was a boy of remarkable light, possessing a spirit that mirrored the kindness and grace of his father, the Prophet Yaqub (AS). Even at a young age, his heart was a vessel for purity. One morning, Yusuf woke with his eyes wide, his young chest rising and falling with excitement. He rushed to his father, his voice barely a whisper, 'Father, I have seen a vision in my sleep. I saw eleven stars, the sun, and the moon, all prostrating before me in honor.' It was a dream of royal status, of future leadership, and of a destiny written in the heavens."
+        },
+        {
+          "type": "narrative",
+          "text": "Yaqub (AS), a man of deep spiritual insight, immediately understood the weight of his son’s dream. He saw in it the promise of prophethood and the elevation of their family line, but he also sensed the fragility of human hearts. He gently placed his hand on Yusuf’s shoulder, his expression grave yet loving. He knew the nature of the human soul, which often falls prey to envy. 'O my son,' he warned, 'do not narrate your dream to your brothers, lest they plot a scheme against you. Indeed, Satan is to man a clear enemy.' He understood that even among family, the darkness of jealousy could cloud the most precious bonds, turning siblings into adversaries under the heavy weight of pride."
+        },
+        {
+          "type": "narrative",
+          "text": "As Yaqub had feared, the atmosphere within the household began to shift. The older brothers, who were strong and capable, found themselves unable to reconcile their own insecurities with the obvious love their father held for young Yusuf and his brother Benjamin. They watched Yusuf grow with a keen, bitter eye. They saw in him a favorite, a child whose very presence seemed to draw their father’s affection away from them. In their blinded state, they forgot that the heart of a Prophet is expansive, capable of loving many without diminishing the share of any. They began to murmur in the shadows, their hearts hardening like desert stones, crafting a narrative where Yusuf was the obstacle to their happiness."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:5",
+          "text": "He said, 'O my son, do not relate your vision to your brothers or they will contrive against you a plan. Indeed, Satan, to mankind, is a manifest enemy.'",
+          "note": "A father's warning highlights that even blessings can spark envy in the hearts of others."
+        },
+        {
+          "type": "narrative",
+          "text": "The brothers gathered in secret, their faces grim under the moonlight. 'Yusuf and his brother are more beloved to our father than we are,' they argued, 'while we are a strong company.' They decided that to reclaim their father’s full attention, they had to remove Yusuf from the picture entirely. This was a grave error in their morality, a moment where they chose the whisperings of arrogance over the sanctity of blood ties. They lacked the Sabr required to accept that favor is distributed by Allah alone. They plotted to either cast him into a distant land or kill him, thinking that by extinguishing his light, they could somehow force their father to look only at them."
+        },
+        {
+          "type": "narrative",
+          "text": "Their plan was cold and calculated. They approached Yaqub (AS), feigning concern for Yusuf’s well-being. 'Father,' they said with false sincerity, 'why do you not trust us with Yusuf? We only wish for him to play and enjoy the open fields. Let him go with us tomorrow, and we will surely watch over him.' They played on the father’s desire to see his son thrive, though Yaqub felt a heavy unease in his spirit. He knew the risk, yet he feared being the father who held his son back from life. Reluctantly, and with a heart heavy with unspoken dread, he allowed Yusuf to join them, entrusting his protection to the brothers who were already planning his demise."
+        },
+        {
+          "type": "narrative",
+          "text": "As they traveled further into the wilderness, the brothers' mask of brotherly love slipped away. The joy of the outing turned into a hunt. They surrounded Yusuf, their voices losing their warmth, replaced by a chilling authority. They stripped him of his outer garment and, ignoring his confusion and distress, dragged him toward a deep, dark well that lay abandoned in the wasteland. The silence of the desert was broken only by his pleas. Yusuf, young and innocent, could not fathom the hatred that had taken root in their hearts. He was cast into the cold, damp darkness of the well, the wind howling above him as his brothers left him behind, believing they had secured their own future."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:15",
+          "text": "So when they took him and agreed to put him into the bottom of the well, and We inspired to him, 'You will surely inform them [someday] about this affair of theirs while they do not perceive [your identity].'",
+          "note": "Allah provides immediate solace to the oppressed, promising that the truth will ultimately be revealed."
+        },
+        {
+          "type": "narrative",
+          "text": "Left in the absolute darkness of the pit, Yusuf felt the world vanish. The walls were jagged and cold, and the sound of his brothers’ retreating footsteps signaled a betrayal that would break a lesser heart. Yet, in that depth, Yusuf experienced the profound embrace of Divine proximity. He practiced perfect Tawakkul, leaning on the promise that he was not truly alone. Allah inspired his heart, whispering comfort into his soul: 'You will one day stand before them and recount all that they have done, and they will not even recognize you.' This promise was the lantern that pierced the darkness, assuring him that this pit was not his grave, but a waypoint in a larger, Divinely ordained journey."
+        },
+        {
+          "type": "narrative",
+          "text": "Up above, the brothers returned to their father as the sun began to set, staining the sky with shades of blood and sorrow. They brought with them a shirt stained with fake blood—the blood of a goat they had slaughtered to sell their lie. They wept with artificial tears, hoping to convince Yaqub that a wolf had devoured their brother. But their deception was clumsy compared to the deep, prophetic intuition of their father. Yaqub did not buy their story. He realized their envy had led them to a wicked deed. His grief was sharp, but his faith remained anchored. He knew that the truth, no matter how deeply buried, would one day be exhumed by the Will of the One who knows all things."
+        },
+        {
+          "type": "narrative",
+          "text": "Yaqub (AS) retreated into himself, his sorrow becoming his constant companion. He did not lash out at his sons with violence, but rather turned to Allah, expressing his anguish in prayer. He knew that those who truly believe understand that difficulty is merely a test of their endurance. He waited, his eyes eventually clouding from the intensity of his weeping. The brothers, meanwhile, lived in the shadow of their choice. They had silenced their conscience, but they had not silenced the truth. They needed to seek Tawbah, for the weight of their sin would soon become a burden that no amount of worldly success could alleviate, as the narrative of Yusuf’s life had only just begun."
+        },
+        {
+          "type": "narrative",
+          "text": "As the night deepened, the well became a sanctuary of reflection for the young prophet. He looked up, seeing only a small circle of sky and the distant, twinkling stars. He was cold, yes, and he was alone, but he was being prepared. Every trial he faced was a chisel sculpting his character for the leadership that lay ahead. He did not fear the darkness, for he knew that Allah is the Light of the heavens and the earth. In the quiet of the night, Yusuf (AS) remained composed, waiting for the arrival of the caravan that would change his life forever. He was a small boy in a deep hole, yet in the eyes of his Creator, he was a king in the making."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When life feels like a dark well, how can you find the same strength that Yusuf (AS) found in the middle of his trial?",
+          "lesson": "True strength comes from knowing that Allah is watching over you even in your deepest moments of isolation. When you trust His plan, you realize that your current struggle is actually the beginning of your greatest elevation."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "What was the initial dream that Yusuf (AS) shared with his father?",
+          "options": [
+            "A golden crown and a throne",
+            "Eleven stars, the sun, and the moon bowing to him",
+            "A vast field of wheat being harvested",
+            "A river of honey and milk flowing through the desert"
+          ],
+          "correctIndex": 1,
+          "explanation": "Yusuf (AS) saw eleven stars, the sun, and the moon prostrating before him, signifying his future status."
+        },
+        {
+          "question": "Why did the brothers decide to plot against Yusuf (AS)?",
+          "options": [
+            "Because he broke their tools",
+            "Because he stole their belongings",
+            "Because of their intense envy for the love their father showed him",
+            "Because he refused to join them on their trip"
+          ],
+          "correctIndex": 2,
+          "explanation": "Driven by jealousy, they believed their father loved Yusuf more and wanted him removed."
+        },
+        {
+          "question": "How did Yaqub (AS) react to the brothers' claim that a wolf killed Yusuf?",
+          "options": [
+            "He believed them immediately",
+            "He became angry and banished them",
+            "He doubted their story and knew they had plotted against him",
+            "He asked for proof of the wolf"
+          ],
+          "correctIndex": 2,
+          "explanation": "As a Prophet, Yaqub (AS) possessed deep wisdom and immediately sensed the deception of his sons."
+        },
+        {
+          "question": "What did Allah reveal to Yusuf (AS) while he was in the well?",
+          "options": [
+            "That he would be rescued in exactly three days",
+            "That his brothers would eventually ask for his forgiveness",
+            "That he would one day tell his brothers of their actions without them knowing who he was",
+            "That he would be reunited with his father by the end of the year"
+          ],
+          "correctIndex": 2,
+          "explanation": "Allah comforted Yusuf (AS) in the well with the promise that the truth would eventually be revealed."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Sold in Egypt & Growing in Integrity",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "12:19-22"
+      ],
+      "illustrationId": "desert_sunset",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Patient perseverance while trusting in Allah’s ultimate plan."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete reliance upon Allah's wisdom and decree."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Returning to Allah with a sincere heart after seeking His forgiveness."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "Deep within the silence of the dark well, the young Yusuf remained calm, his heart anchored in the remembrance of his Creator. Suddenly, the stillness was broken by the sound of approaching footsteps—a caravan of travelers searching for water in this desolate place. The traveler who lowered his bucket into the well was shocked to find not water, but a young boy holding onto the rope. In his excitement, he called out to his companions, 'Good news! Here is a boy!' They did not see the profound Sabr emanating from Yusuf’s soul, nor did they understand that this child was destined for greatness. They hid him as merchandise, viewing him merely as an unexpected profit found in the middle of the unforgiving desert sands."
+        },
+        {
+          "type": "narrative",
+          "text": "The caravan hurried away from the well, fearing they might be discovered or that the boy might be claimed by others. Yusuf sat among them, a stranger in a land of shifting horizons, yet he was never truly alone. The travelers treated him with a cold, transactional distance, unaware that they were carrying a Prophet of Allah. When they arrived in the bustling, ancient market of Egypt, they did not want to keep him for long. They feared his presence might lead to questions they could not answer. So, they sold him for a few silver coins—a meager, trivial price—glad to be rid of the mystery. He was bought by a man of high status, the Aziz, who saw something extraordinary in the boy's noble face."
+        },
+        {
+          "type": "narrative",
+          "text": "The Aziz brought Yusuf into his home, a sanctuary of wealth and influence far removed from the simple life of Canaan. Turning to his wife, he gave a command that would define Yusuf’s childhood in this strange land: 'Make his stay comfortable. It may be that he will be of benefit to us, or we may adopt him as a son.' This was the divine hand of Allah, shielding Yusuf and placing him in a position of security. Within these walls, Yusuf grew not just in physical beauty, but in the refinement of his character. Every day was a lesson in humility, as he observed the workings of a household that would eventually become the training ground for his future leadership."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:21",
+          "text": "And the man from Egypt who bought him said to his wife, 'Make his stay comfortable. It may be that he will benefit us, or we shall adopt him as a son.' And thus We established Yusuf in the land that We might teach him the interpretation of events.",
+          "note": "Allah sets the stage for greatness even when a believer finds themselves in an unexpected place."
+        },
+        {
+          "type": "narrative",
+          "text": "As the years passed, the boy who had been cast into a pit blossomed into a young man of striking presence and profound intellectual depth. Yusuf learned the complex inner workings of the Egyptian administration, absorbing wisdom through his daily interactions. He remained steadfast in his devotion, practicing Sabr even when the challenges of his new life tested his resolve. He understood that his strength did not come from his stature, but from the spiritual connection he maintained with his Lord. While others in the household were distracted by vanity and temporary power, Yusuf’s mind remained focused on higher truths. His integrity was like a beacon, shining brightly amidst the shadows of a pagan society, eventually commanding respect from all who knew him."
+        },
+        {
+          "type": "narrative",
+          "text": "Life in the palace was not without its internal pressures, as Yusuf was surrounded by wealth and competing agendas. Yet, he navigated this environment with a serene grace, never compromising his principles for a momentary advantage. He saw his time in Egypt not as a prison, but as a classroom, observing the way humanity functioned—their joys, their sorrows, and their intricate deceits. The Quran tells us that Allah granted him judgment and knowledge during this period. It was a preparation for the heavy burden of prophethood he would one day carry. While the people of the house looked upon him with admiration, they could not fathom the divine light that illuminated his heart, guiding his every word and action with gentle precision."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf’s presence in the palace served as a constant reminder to the inhabitants that there was a higher reality beyond the gilded walls of their home. Even as he grew into manhood, his heart remained untainted by the arrogance that usually accompanied such status and beauty. He worked diligently, fulfilling his responsibilities with an excellence that reflected his devotion to Allah. He understood that whether one is a servant or a prince, the true measure of a man is the sincerity of his actions. In the silent moments of the night, he would reflect on the path his life had taken, recognizing that every step—from the well to the marketplace to the palace—was part of a divine decree unfolding with perfect wisdom."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:22",
+          "text": "And when he attained his full maturity, We gave him judgment and knowledge. And thus do We reward the doers of good.",
+          "note": "Excellence in character is the key to gaining wisdom and divine support in every stage of life."
+        },
+        {
+          "type": "narrative",
+          "text": "Often, he would look out at the desert dunes stretching beyond the Egyptian borders, his heart yearning for the father he had been torn from. Yet, he never allowed himself to descend into despair or bitterness. He practiced Tawakkul, fully entrusting his future to the One who had protected him in the darkness of the well. He knew that the same Allah who heard his prayers in the depths of the earth was watching over him in the grandeur of the palace. His quiet strength unsettled those with wicked intentions, for he possessed a clarity of vision they could not comprehend. Yusuf lived in the world, but his soul resided in the constant remembrance of the heavens, grounded in absolute trust."
+        },
+        {
+          "type": "narrative",
+          "text": "The people of the palace began to notice that the young Yusuf was different; his speech was measured, his honesty was absolute, and his demeanor was peaceful. When he spoke, there was a weight of truth in his words that compelled others to listen. He was not just a servant; he was a leader in the making. Even in his youth, he handled the affairs entrusted to him with such profound care that the Aziz began to rely on him for matters of great importance. This trust was not earned through flattery, but through the consistent application of ethics. He understood that true honor comes from righteousness, and he carried his noble character as a shield against the temptations that surrounded him."
+        },
+        {
+          "type": "narrative",
+          "text": "Even during the times when he felt the weight of his exile, Yusuf sought closeness to Allah through constant Tawbah, purifying his heart from any trace of attachment to the world. He remained humble, knowing that his gifts were not his own, but were given by the Sustainer of all worlds. He continued to grow, refining his character and expanding his intellect, preparing for a future that only Allah could foresee. He was a man of the future living in the present, a testament to the fact that when a believer places their life in the hands of the Creator, every trial is transformed into a pathway toward elevation and honor. His light only grew brighter as he matured into a noble man."
+        },
+        {
+          "type": "narrative",
+          "text": "As his youth transitioned into the strength of adulthood, the divine favor upon him became even more apparent. He was not just physically beautiful, but spiritually radiant, possessing a wisdom that surpassed the elders of the land. The story of his journey from the well to the palace remains a beacon for every soul that feels lost in the trials of this world. It is a reminder that no matter how deep the pit, or how confusing the marketplace, if we maintain our integrity and our connection to the Truth, Allah will prepare us for our destiny. Yusuf’s life serves as a beautiful map, showing us how to navigate the challenges of existence with the compass of faith and the anchor of unshakeable character."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you turn a difficult situation in your life into a classroom for your own character development?",
+          "lesson": "View your challenges as training grounds provided by Allah to build your patience and wisdom. When you act with integrity in private, Allah will honor you in public."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "How did the caravan treat Yusuf (AS) when they first found him in the well?",
+          "options": [
+            "They treated him as royalty",
+            "They sold him as merchandise",
+            "They left him behind",
+            "They adopted him immediately"
+          ],
+          "correctIndex": 1,
+          "explanation": "The caravan treated the young Prophet as a commodity to be sold for profit in the marketplace."
+        },
+        {
+          "question": "What did the Aziz command his wife to do regarding Yusuf?",
+          "options": [
+            "Make him a servant in the fields",
+            "Send him back to his brothers",
+            "Treat him with honor and kindness",
+            "Lock him in the dungeon"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Aziz saw potential in Yusuf and requested that he be treated with care and potentially adopted."
+        },
+        {
+          "question": "What two qualities did Allah grant Yusuf (AS) as he reached maturity?",
+          "options": [
+            "Wealth and political power",
+            "Strength and vast lands",
+            "Judgment and knowledge",
+            "Beauty and high status"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Quran explicitly mentions that Allah blessed him with 'hukman' (judgment/wisdom) and 'ilman' (knowledge)."
+        },
+        {
+          "question": "What lesson does Yusuf’s time in the palace offer to the believer?",
+          "options": [
+            "To seek wealth above all else",
+            "To maintain integrity and trust in Allah regardless of the situation",
+            "To avoid all human interactions",
+            "To prioritize physical beauty"
+          ],
+          "correctIndex": 1,
+          "explanation": "Yusuf (AS) remained morally upright and faithful to Allah throughout every stage of his life, whether as a servant or a leader."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Severe Test & Choosing Prison Over Sin",
+      "estimatedReadMinutes": 9,
+      "keyQuranRefs": [
+        "12:23-35"
+      ],
+      "illustrationId": "lantern_cave",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Patiently persevering and holding onto one's principles despite immense pressure or suffering."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one's complete trust in Allah while doing everything possible to remain on the right path."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "The act of turning back to Allah with sincere repentance and a firm intention to avoid sin."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "As the years passed, Prophet Yusuf (AS) grew into a man of striking beauty and noble character. He lived in the house of the Aziz, the high official of Egypt. The wife of the Aziz, having observed his growth, found her heart overtaken by forbidden desires. The palace was grand, filled with luxury, but for Yusuf, the air felt thick with a hidden danger. She spent her days watching him, waiting for a moment when the grandeur of the surroundings might dull his moral compass. She failed to realize that his heart was tied to a Higher Authority. One day, the atmosphere became heavy with intent. She arranged for the house to be empty and the doors to be secured, creating a trap from which no human escape seemed possible."
+        },
+        {
+          "type": "narrative",
+          "text": "She approached him, her intentions clear and her invitation sinful. She sought to draw him into a trap of moral ruin. In that cramped, tension-filled space, the world narrowed down to a single choice between a moment of fleeting worldly satisfaction and the eternal pleasure of his Creator. Yusuf (AS) did not hesitate. His heart was filled with the remembrance of Allah, and he immediately sought refuge by uttering the words, “Ma’adhAllah!”—I seek refuge with Allah. He recognized that his master, the Aziz, had treated him with kindness and provided for him, and he would never betray that trust. More importantly, he knew that those who commit injustice and cross the boundaries set by the Divine never truly find prosperity or inner peace."
+        },
+        {
+          "type": "narrative",
+          "text": "The woman persisted, her desire blinding her to the nobility standing before her. Yusuf (AS), pure of heart and firm in his resolve, turned toward the exit. He did not linger to debate or explain; he acted. His entire being was focused on escaping the snare of sin. As he ran toward the door, she chased after him, grabbing hold of his shirt from behind in a desperate attempt to stop him. The fabric caught and tore under the pressure of her grasp. In that frantic moment, the door swung open, and they found themselves face-to-face with the Aziz. The situation had shifted instantly, and the woman, sensing her own danger, immediately turned the narrative against the innocent to protect her social standing and reputation."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:23",
+          "text": "She said, 'Come to me.' He said, 'I seek refuge in Allah! Indeed, he is my master, who has made good my residence. Indeed, wrongdoers will not succeed.'",
+          "note": "This verse highlights how immediate the remembrance of Allah serves as a shield against temptation."
+        },
+        {
+          "type": "narrative",
+          "text": "The Aziz stood stunned as his wife cried out, accusing Yusuf (AS) of initiating the encounter. It was a moment of profound testing where truth was eclipsed by the power of the accuser. Yet, Yusuf (AS) remained calm, his Sabr guiding his response. He stood before the man who was both his master and his judge, speaking the truth with dignity. He declared that it was she who had sought to seduce him. A member of her own household offered a logical solution: examine the shirt. If it was torn from the front, she was telling the truth; if it was torn from the back, she had been pursuing him while he was fleeing. The physical evidence revealed the undeniable reality of his innocence and her deception."
+        },
+        {
+          "type": "narrative",
+          "text": "The room fell silent as the evidence was displayed. The Aziz saw the torn fabric and realized his wife had been the one to cross the line. He turned to her, his expression hardening as he commanded her to seek forgiveness for her sin. This was a moment of public humiliation for the woman, but rather than repenting, her heart only grew colder and more calculating. She began to host social gatherings for the women of the city, intentionally letting them see Yusuf (AS) to justify her own obsession. She wanted them to witness the beauty that had captured her heart. These women, in their astonishment, accidentally cut their own hands with the fruit knives they held, murmuring that this man was surely a noble angel."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf (AS) saw the women’s reactions and felt the pressure of their collective gaze. Their presence was yet another layer of this trial, a social storm designed to break his resolve. He knew that if he continued to live in an environment where these women could manipulate him into disobedience, he would eventually falter. He turned to the only one who could truly help him. He realized that the life of the palace, with its ease and luxury, was becoming a cage for his soul. He preferred the narrow, cold walls of a prison cell if it meant remaining obedient to his Lord. His heart leaned toward the confinement of the dungeon rather than the enticements of a life built upon a foundation of open disobedience."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:33",
+          "text": "He said, 'My Lord, prison is more to my liking than that to which they invite me. And if You do not avert from me their plan, I might incline toward them and [thus] be of the ignorant.'",
+          "note": "A powerful reminder that the believer values the health of their soul over the comforts of the world."
+        },
+        {
+          "type": "narrative",
+          "text": "With full Tawakkul, Yusuf (AS) surrendered his fate to Allah. He understood that his freedom was not defined by the walls surrounding him, but by the state of his relationship with his Creator. He chose the path of hardship, inviting the possibility of incarceration to ensure his own integrity. This was not a defeat; it was a profound act of spiritual triumph. He knew that the One who created him and guided him during his years in the well would not abandon him now. By choosing the prison, he walked away from the potential for a deeper sin. His trust was absolute, knowing that Allah is the Hearer and the Knower of all that occurs within the deepest, hidden corners of human hearts."
+        },
+        {
+          "type": "narrative",
+          "text": "Eventually, the Aziz and his associates decided that despite the truth being known, it was better for their reputation to lock Yusuf (AS) away for a time. It was an act of injustice, a temporary solution to hide the scandal of their household. Yet, for Yusuf (AS), this was exactly what he had asked for—a sanctuary from the persistent temptation that threatened his soul. He entered the prison not as a criminal, but as a man who had successfully guarded his faith against overwhelming odds. He entered with his head held high, his dignity intact, and his heart peaceful. He had proven that no earthly power could force a servant of Allah to compromise what is sacred to his faith."
+        },
+        {
+          "type": "narrative",
+          "text": "Inside the prison, the environment was starkly different from the opulence of the palace. The stone walls were cold, the light was dim, and the comforts of the Aziz’s household were replaced by the reality of life behind bars. Yet, Yusuf (AS) did not despair. He did not look at his surroundings as a place of punishment, but as a place for growth. He settled into his new life with a sense of purpose. He began to invite his fellow prisoners to the Oneness of Allah, using the trial he had endured as a bridge to share his message. He understood that every believer must engage in Tawbah and keep their heart clear, regardless of where they find themselves in this world."
+        },
+        {
+          "type": "narrative",
+          "text": "The story of Yusuf (AS) at this juncture is a testament to the fact that true freedom is found in obedience. While he was physically restrained, his spirit was soaring. He had successfully navigated the most difficult of trials—the temptation of the worldly life—and emerged unscathed. He remained a man of integrity, a beacon of light in the darkness of the prison. The guards and the other inmates began to respect his presence, sensing the divine light that emanated from his character. The story was far from over, but the most difficult battle had been won. He had chosen the difficult road of righteousness over the easy path of sin, proving that faith is not just a belief, but a daily, courageous commitment."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When life presents you with an easy path that compromises your values, do you have the courage to choose the harder path that honors Allah?",
+          "lesson": "Yusuf (AS) teaches us that temporary discomfort is a small price to pay for maintaining a clean heart and a clear conscience. Sometimes, our greatest 'prison' is actually the place where Allah is preparing us for our true, elevated purpose."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ السِّجْنُ أَحَبُّ إِلَيَّ مِمَّا يَدْعُونَنِي إِلَيْهِ",
+        "transliteration": "Rabbi-ssijnu ahabbu ilayya mimma yad'unani ilayhi",
+        "meaning": "My Lord, prison is more to my liking than that to which they invite me.",
+        "context": "Recited by Prophet Yusuf (AS) when he faced extreme temptation and chose the hardship of prison over committing a grave sin.",
+        "source": "Surah Yusuf 12:33"
+      },
+      "quiz": [
+        {
+          "question": "Why did Yusuf (AS) prefer the prison over staying in the palace?",
+          "options": [
+            "He wanted to be near his brothers.",
+            "He wanted to escape the persistent temptation to sin.",
+            "He was tired of the work assigned to him.",
+            "He wanted to hide from the King of Egypt."
+          ],
+          "correctIndex": 1,
+          "explanation": "Yusuf (AS) chose the prison to protect his faith and avoid the temptation he was facing, showing that protecting one's morality is more important than comfort."
+        },
+        {
+          "question": "How was Yusuf's (AS) innocence proven in the house of the Aziz?",
+          "options": [
+            "The woman confessed immediately.",
+            "The Aziz saw the dream of the shirt.",
+            "The shirt was torn from the back.",
+            "Witnesses came forward to testify."
+          ],
+          "correctIndex": 2,
+          "explanation": "The shirt being torn from the back proved that Yusuf (AS) was running away while the woman was chasing him, supporting his claim of innocence."
+        },
+        {
+          "question": "What does 'Ma’adhAllah' signify in the context of Yusuf's (AS) trial?",
+          "options": [
+            "A phrase used to ask for money.",
+            "A cry for help to the guards.",
+            "Seeking refuge and protection with Allah.",
+            "An expression of anger toward the Aziz."
+          ],
+          "correctIndex": 2,
+          "explanation": "Yusuf (AS) immediately used this phrase to acknowledge his dependence on Allah's protection when faced with a situation that threatened his moral integrity."
+        },
+        {
+          "question": "What did the women do when they saw Yusuf's (AS) beauty?",
+          "options": [
+            "They apologized to the Aziz's wife.",
+            "They cut their own hands by accident.",
+            "They tried to help Yusuf escape.",
+            "They laughed at the Aziz's wife."
+          ],
+          "correctIndex": 1,
+          "explanation": "The women were so astonished by Yusuf's beauty that they became distracted and accidentally cut their hands while holding fruit knives."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "Prison Da'wah & Interpreting the Two Dreams",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "12:36-42"
+      ],
+      "illustrationId": "lantern_cave",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Patient perseverance for the sake of Allah, remaining steadfast in trials."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust and reliance upon Allah in every situation."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "The act of turning back to Allah in sincere repentance for one's sins."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The iron gates of the Egyptian prison clanged shut, locking away the light of the sun, yet for Yusuf (AS), the prison became a sanctuary for the soul. Surrounded by stone walls and the heavy scent of damp earth, he did not sink into despair. Instead, he lived with a radiant character that stood out even in the darkness. The inmates, broken and hardened by their own transgressions, soon noticed that this young man was different. He was the only one who offered kindness without asking for anything in return. He walked with a gentle composure, embodying Sabr even when unjustly confined. His reputation for being among the ‘Muhsinin’—those who do good—spread through the cells like a quiet whisper of hope."
+        },
+        {
+          "type": "narrative",
+          "text": "Among the prisoners were two young men who shared the same cell as Yusuf (AS). One served as the king’s cupbearer, the other as his baker. One morning, they approached Yusuf with heavy hearts, their faces etched with the confusion of vivid, haunting dreams. They had heard of his wisdom and sought clarity. Yusuf (AS), ever attentive, listened with an open heart. He did not immediately focus on the interpretation; instead, he saw a divine opportunity to open their minds to the truth. Before explaining their visions, he called them toward the worship of One God, explaining that guidance comes only from the Creator, not from the idols or the superstitions that filled the lands of Egypt at that time."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf (AS) spoke with profound grace, reminding them that the power to see the future or understand hidden meanings belongs solely to Allah. He contrasted the fleeting nature of their polytheistic gods—names they and their fathers had invented—with the absolute sovereignty of the King of the Heavens and the Earth. He urged them to look at the harmony of the universe and recognize the hand of the Almighty in all affairs. By inviting them to this beautiful path, he shifted their focus from their personal anxieties to the purpose of their existence. It was a masterclass in compassion; he cared for their souls before he cared for their dreams, planting the seeds of pure faith."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:39",
+          "text": "O my two companions of the prison! Are many different lords better or Allah, the One, the Irresistible? You do not worship besides Him but only names which you have named—you and your fathers—for which Allah has sent down no authority.",
+          "note": "Yusuf (AS) highlights that relying on anything other than the Creator is empty and powerless."
+        },
+        {
+          "type": "narrative",
+          "text": "Once he had laid this spiritual foundation, Yusuf (AS) addressed the men’s concerns. He turned to the cupbearer and interpreted his dream of pressing grapes into wine as a sign that he would soon be released and restored to his position serving the king. He turned to the baker, whose dream of birds eating bread from a basket upon his head was more somber; he gently explained that it signified the baker would face death. The reality of these interpretations was not meant to boast, but to demonstrate that he spoke from knowledge granted by his Lord. Through this trial, Yusuf (AS) demonstrated that true Tawakkul means accepting the truth even when it is difficult to hear."
+        },
+        {
+          "type": "narrative",
+          "text": "The cupbearer was overjoyed to hear he would return to the palace. Yusuf (AS), harboring no bitterness for his own imprisonment, made a small, human request of the man. He asked him to mention his name to the king, hoping that justice might finally prevail and prove his innocence. He had done nothing wrong, and the truth of his virtue remained clear to his own heart. The request was a natural step, yet Yusuf (AS) never allowed his reliance on people to overshadow his reliance on Allah. The cupbearer agreed, promising to share the story of the righteous man who had comforted him in the depths of the prison, giving Yusuf a glimmer of potential freedom."
+        },
+        {
+          "type": "narrative",
+          "text": "But the days turned into weeks, and the weeks stretched into months. The world outside the prison walls moved forward, yet Yusuf (AS) remained in the shadows. The cupbearer, caught up in the luxury and busy affairs of the royal court, completely forgot to mention Yusuf to the king. It was a test of patience, a long season of silence where the only company was the One who hears the thoughts of the heart. During these years, Yusuf did not grumble or despair. He understood that his life was being scripted by a higher decree, and even in this forced solitude, he continued to be a beacon of guidance for his fellow inmates."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:42",
+          "text": "And he said to the one whom he knew would be saved, 'Mention me to your master.' But Satan made him forget the mention of his master, and so he remained in the prison for several years.",
+          "note": "Even when forgotten by people, Yusuf (AS) remained under the constant care and protection of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "In the quiet of the night, when the rest of the prison was silent, Yusuf (AS) practiced consistent Tawakkul. He realized that even the forgetfulness of the cupbearer was part of a divine plan. Had he been released earlier, he might have been a humble servant in the palace, but Allah had a much greater destiny written for him. His heart remained steady, grounded in the knowledge that no matter how long the wait, Allah’s timing is always perfect. He did not view his time in prison as wasted; he viewed it as a university of character, where his discipline, patience, and unwavering faith were polished and prepared for the massive responsibility that lay in his future."
+        },
+        {
+          "type": "narrative",
+          "text": "While others might have felt abandoned, Yusuf (AS) used this period to deepen his connection with his Creator. He understood that the door to spiritual growth is often found through the path of Tawbah, constantly seeking Allah’s pleasure and staying away from the whispers of the ego. He prayed for the hearts of those around him, witnessing the transformation of men who entered as criminals and left as believers. The prison walls could not contain the light of his character, which shone brighter than the sun. He was a beacon for the lost, a teacher to the ignorant, and a servant who loved his Lord more than his own freedom."
+        },
+        {
+          "type": "narrative",
+          "text": "The years passed, and Yusuf (AS) grew in wisdom and stature. He became a man of immense gravity and peace. Those who visited the prison or were locked within it saw not a prisoner, but a prince of spirit. He had mastered the art of waiting, not with restlessness, but with the quiet confidence of one who knows they are exactly where they need to be. The irony was profound: while he remained behind iron bars, he was the only man in the entire kingdom who was truly free from the shackles of worldly desire, fear, and vanity. He was waiting for the decree of Allah, and he was content."
+        },
+        {
+          "type": "narrative",
+          "text": "The story of Yusuf (AS) in the prison is not just a tale of confinement, but a lesson on the resilience of the human spirit. It teaches us that when life closes a door on us, it is often because we are being prepared for a greater arrival. As the long years of his incarceration neared their end, the stage was being set for a turn of events that would shake the foundations of Egypt. Yusuf, the forgotten captive, was about to become the savior of the land. His journey reminds every heart that suffers in silence: do not worry, for your Lord has not forgotten you, and the brightest dawn often follows the longest, darkest night of the soul."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When you face a situation that feels like an 'endless' waiting room, how can you shift your focus from your own frustration to the potential for growth?",
+          "lesson": "Trust that your current struggle is actually a training ground for a future responsibility you cannot yet see. Keep your heart attached to Allah, and the walls around you will never be able to limit your spirit."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "Why did Yusuf (AS) invite the two prisoners to worship one God before interpreting their dreams?",
+          "options": [
+            "To show them he was a prophet",
+            "To distract them from their fear",
+            "To prioritize their spiritual guidance over their worldly concerns",
+            "Because he wanted to convert the whole prison"
+          ],
+          "correctIndex": 2,
+          "explanation": "Yusuf (AS) acted as a true teacher, placing the eternal welfare of their souls before the transient answers to their dreams."
+        },
+        {
+          "question": "What happened to the cupbearer after he was released from prison?",
+          "options": [
+            "He immediately returned to free Yusuf",
+            "He forgot to mention Yusuf to the king",
+            "He became a disciple of Yusuf",
+            "He was executed by the king"
+          ],
+          "correctIndex": 1,
+          "explanation": "Human frailty and worldly preoccupation caused the cupbearer to forget his promise for several years."
+        },
+        {
+          "question": "How did Yusuf (AS) handle his long, unjust imprisonment?",
+          "options": [
+            "With patience, worship, and teaching others",
+            "By complaining to the guards every day",
+            "By trying to escape multiple times",
+            "By refusing to speak to the other inmates"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yusuf (AS) remained patient and productive, using his time to invite others to the truth and maintain his own spiritual clarity."
+        },
+        {
+          "question": "What is the primary lesson learned from Yusuf’s time in prison?",
+          "options": [
+            "That being famous is the ultimate goal",
+            "That Allah is with the patient and our trials have a divine purpose",
+            "That we should never trust anyone",
+            "That dreams are the only way to know the future"
+          ],
+          "correctIndex": 1,
+          "explanation": "The story highlights that Allah’s timing is perfect and that even in confinement, the righteous are under His protection and care."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "The King's Dream & Rising to Leadership",
+      "estimatedReadMinutes": 9,
+      "keyQuranRefs": [
+        "12:43-57"
+      ],
+      "illustrationId": "open_book",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Steadfast patience while trusting in Allah's plan."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing complete reliance on Allah after taking necessary action."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Turning back to Allah with sincere regret for any wrongdoing."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "Years had passed in the damp, lonely silence of the prison cell. Yusuf (AS), a man of noble character, remained firm in his devotion. One night, the King of Egypt was troubled by a bizarre, haunting vision. He dreamed of seven fat cows being consumed by seven lean ones, and seven green ears of grain accompanied by seven others that were dry and withered. The royal assembly, the wise men, and the magicians were summoned, but they were perplexed. They dismissed the dream as mere confused nightmares, unable to decipher its meaning. In that moment of collective ignorance, the former cupbearer remembered the young man in the prison who possessed the unique gift of interpreting dreams with divine guidance and perfect clarity."
+        },
+        {
+          "type": "narrative",
+          "text": "The cupbearer hurried to the prison, breathless and anxious. He stood before Yusuf (AS), pleading for his expertise, asking him to explain the vision of the seven fat cows being eaten by the seven lean ones. Yusuf (AS) did not hesitate. With the light of wisdom granted by Allah, he explained that the land would enjoy seven years of bountiful harvest. However, these would be followed by seven years of severe famine, during which the stored grain would be exhausted. He advised the King not just to harvest, but to leave the crops in their husks to prevent them from rotting, ensuring a strategic reserve to survive the coming years of hardship for the people of Egypt."
+        },
+        {
+          "type": "narrative",
+          "text": "When the King heard this brilliant interpretation, he was struck by the depth of insight offered by the prisoner. The King realized that this man was no common convict; he was a leader of exceptional intellect and moral integrity. He ordered that Yusuf (AS) be brought before him immediately. The guards rushed to the dungeon to retrieve the man who had remained in shadows for so long. Yet, Yusuf (AS) refused to leave the prison until his honor was fully restored. He demanded that the King investigate the true circumstances of his incarceration, specifically asking about the women who had cut their hands in the past, to clear his name of any falsehoods."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:50",
+          "text": "The King said, 'Bring him to me.' But when the messenger came to him, [Yusuf] said, 'Return to your master and ask him: What is the case of the women who cut their hands? Indeed, my Lord is Knowing of their plan.'",
+          "note": "Yusuf (AS) values his integrity and reputation above immediate physical freedom."
+        },
+        {
+          "type": "narrative",
+          "text": "The King gathered the women, including the wife of the nobleman who had once accused Yusuf (AS). Facing the truth, the woman finally confessed, admitting her own wrongdoing and confirming that she had attempted to seduce Yusuf, who had remained pure and steadfast in his Sabr. The truth shone like the midday sun. Once his innocence was undeniably established, Yusuf (AS) was brought to the palace with honor. The King, recognizing the divine guidance that radiated from this man, declared him a trusted advisor. Yusuf (AS) did not seek power for personal glory, but for the sake of the people. He requested to be placed in charge of the storehouses, knowing he had the vision and integrity to protect the nation."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf (AS) walked through the palace as a free man, his trials having refined him into a man of wisdom and authority. He began the gargantuan task of preparing for the famine. He organized a system of agriculture and storage that had never been seen before. He did not simply hoard; he managed the resources with fairness and foresight, ensuring that no soul would suffer needlessly. Through his administrative genius, Egypt became a beacon of stability in the region. He worked tirelessly, his heart constantly connected to his Creator, managing the grain with as much care as he had previously managed his own soul in the depths of the dark prison walls."
+        },
+        {
+          "type": "narrative",
+          "text": "As the years of abundance flowed by, the fields turned gold and the silos filled to the brim. The people marveled at the wisdom of the new steward. Yusuf (AS) moved through the halls of power, yet he remained the same humble soul who had once dreamt of the sun, moon, and stars. He understood that his elevation was not an accident of history but a divine appointment by Allah, the Al-Alim, the All-Knowing. He treated every peasant with the same respect as a noble, for he knew that the true measure of a man lies not in his station in life, but in his character before the Almighty Lord of the Worlds."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:56",
+          "text": "And thus We established Yusuf in the land to settle therein wherever he willed. We touch with Our mercy whom We will, and We do not allow to be lost the reward of those who do good.",
+          "note": "Allah rewards the virtuous who remain patient through trials."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf (AS) practiced total Tawakkul, knowing that even while he controlled the vast reserves of the nation, the ultimate provider was Allah. He did not boast about his survival or his newfound status. Instead, he channeled his authority into the service of humanity. He was a shepherd to the people, ensuring that even as the first signs of the lean years appeared, the infrastructure was ready to sustain life. He was a living example that when a servant is tested with hardship, they are being prepared for a much greater mission of mercy, and that no effort done with sincerity for the sake of goodness is ever forgotten."
+        },
+        {
+          "type": "narrative",
+          "text": "The transition from a prisoner in rags to the governor of Egypt was not a change of identity, but a fulfillment of his latent potential. Yusuf (AS) had been shaped by the heat of the desert, the isolation of the pit, and the discipline of the prison. Now, he was the calm center of a storm. He oversaw the inventory with precision, his life now a testament to the fact that when one maintains their moral compass, Allah guides them to positions where they can bring benefit to the masses. The palace, once a place of temptation, was now transformed into a sanctuary of justice under his wise and watchful guidance."
+        },
+        {
+          "type": "narrative",
+          "text": "In the quiet moments of his leadership, Yusuf (AS) often reflected on the path that brought him here. He realized that the test was not over, for with power comes greater responsibility. He maintained his humility, knowing that power is merely a loan from the Creator. He did not allow the glitter of the throne to distract him from the ultimate truth he had proclaimed in his cell—the truth that there is no authority worthy of worship except Allah. He lived to serve the Creator, and as a result, he was enabled to serve the creation with unprecedented excellence, compassion, and divine wisdom."
+        },
+        {
+          "type": "narrative",
+          "text": "Though he had reached the heights of worldly success, Yusuf (AS) never forgot the importance of daily Tawbah. Every night, he bowed his head in gratitude, acknowledging that every breath and every decision was dependent on Allah. He remained a man of deep reflection. He knew that the famine was coming, but he also knew that hearts could become hardened by desperation. He used his position to teach, to lead, and to preserve. His life had become an open book of lessons, showing that the path to true success is paved with truthfulness, patience, and a heart that remains entirely devoted to Allah, regardless of whether one is a prisoner or a ruler."
+        },
+        {
+          "type": "narrative",
+          "text": "As the seven years of plenty finally drew to a close, the sky darkened, the rains did not fall, and the earth began to crack under the dry, scorching heat. The famine, as Yusuf (AS) had predicted, began to grip the land. But the people of Egypt did not panic as the neighbors in surrounding lands did. They looked to the granaries, and they looked to the man whose vision had saved them. Yusuf (AS) stood ready, his heart prepared for the next chapter of his life—a reunion he had not yet foreseen, but which Allah, the Master Planner, had already ordained as the crowning moment of this beautiful and most profound story."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When you face a situation that seems like a dead-end, how can you remain focused on your character rather than your circumstances?",
+          "lesson": "Yusuf (AS) teaches us that our current trials are only preparation for a greater purpose. By maintaining our integrity, we show Allah that we are ready for the responsibilities He has planned for us."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ قَدْ آتَيْتَنِي مِنَ الْمُلْكِ وَعَلَّمْتَنِي مِن تَأْوِيلِ الْأَحَادِيثِ ۚ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+        "transliteration": "Rabbi qad ataytani min al-mulki wa 'allamtani min ta'wil al-ahadith, fatir as-samawati wal-ard, anta waliyyi fid-dunya wal-akhirah, tawaffani musliman wa alhiqni bis-salihin.",
+        "meaning": "My Lord, You have given me [something] of sovereignty and taught me of the interpretation of dreams. Creator of the heavens and earth, You are my Protector in this world and in the Hereafter. Cause me to die a Muslim and join me with the righteous.",
+        "context": "Recited by Yusuf (AS) after he was reunited with his parents and attained power in Egypt, acknowledging that his ultimate goal is to remain faithful to Allah until his death.",
+        "source": "Surah Yusuf 12:101"
+      },
+      "quiz": [
+        {
+          "question": "Why did Yusuf (AS) refuse to leave prison immediately when the King summoned him?",
+          "options": [
+            "He wanted more time to pray.",
+            "He wanted his innocence to be publicly proven first.",
+            "He was afraid of the King.",
+            "He wanted to finish his prison duties."
+          ],
+          "correctIndex": 1,
+          "explanation": "Yusuf (AS) insisted on clearing his name to protect his integrity before accepting his new role."
+        },
+        {
+          "question": "What was the core interpretation of the King's dream?",
+          "options": [
+            "Ten years of peace and ten years of war.",
+            "Seven years of drought followed by seven years of flood.",
+            "Seven years of abundance followed by seven years of famine.",
+            "Seven days of wealth followed by seven years of poverty."
+          ],
+          "correctIndex": 2,
+          "explanation": "Yusuf (AS) interpreted the cows and grain as cycles of agricultural output that required careful management."
+        },
+        {
+          "question": "What quality allowed Yusuf (AS) to successfully govern Egypt?",
+          "options": [
+            "His royal bloodline.",
+            "His strategic wisdom and moral integrity.",
+            "His ability to fight in wars.",
+            "His knowledge of magical spells."
+          ],
+          "correctIndex": 1,
+          "explanation": "It was his divinely granted wisdom and his pure character that qualified him for leadership."
+        },
+        {
+          "question": "Who finally confessed to the truth regarding the past accusations against Yusuf (AS)?",
+          "options": [
+            "The King himself.",
+            "The nobleman’s wife.",
+            "The cupbearer.",
+            "The prison guard."
+          ],
+          "correctIndex": 1,
+          "explanation": "The woman who had once accused Yusuf (AS) finally admitted her own wrongdoings and confirmed his innocence."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 6,
+      "title": "The Brothers' Return & The Strategy of the Cup",
+      "estimatedReadMinutes": 9,
+      "keyQuranRefs": [
+        "12:58-82"
+      ],
+      "illustrationId": "desert_sunset",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Patience that is beautiful, steadfast, and free from complaint to anyone other than Allah."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one's complete reliance on Allah while exerting all possible human effort."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "A sincere return and turning back to Allah with genuine regret and a resolve to change."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The drought had stretched across the lands, its dry fingers reaching even the tents of Ya’qub (AS) in Canaan. With their grain supplies dwindling, the brothers of Yusuf set out once more toward Egypt. They arrived at the royal granaries, hoping to secure rations for their aging father and their families. Little did they know that the ruler they stood before—the Aziz—was none other than their own brother, whom they had cast into the deep pit years ago. Yusuf recognized them immediately as they approached, their heads bowed with the humility of the hungry, yet they saw only a powerful Egyptian leader. He received them with unexpected kindness, his heart swelling with a mixture of memory and the Sabr he had perfected through years of exile."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf (AS) arranged for their provisions, but he looked beyond the grain. He longed for his younger brother, Binyamin, the only one born of his own mother. He inquired about their family, skillfully leading the conversation until they revealed they had one brother left at home. With a strategy forming in his mind, Yusuf insisted that they bring this brother on their next visit. He promised them a generous portion of grain, but warned that if they failed to return with their younger sibling, they would receive nothing. He even returned their initial payment in their baggage, hoping this gesture of goodwill would be enough to persuade them to return to Egypt, and more importantly, to bring the missing piece of his heart back to him."
+        },
+        {
+          "type": "narrative",
+          "text": "The brothers returned to Canaan, heavy with the weight of the requirement. They spoke to their father, Ya’qub (AS), explaining that the Egyptian ruler had withheld their measure unless they brought Binyamin along. The memories of the past flooded Ya’qub’s soul—the loss of Yusuf was a wound that had never truly closed. He questioned them, recalling the same promises they made regarding Yusuf years prior. Yet, the necessity of the famine and the need for food forced their hands. With a heart echoing the same prayer of reliance he had held for years, Ya’qub allowed Binyamin to go, binding them to a solemn covenant in the name of Allah that they would guard him and return him safely to his home."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:64",
+          "text": "He said, 'Should I trust you with him just as I once trusted you with his brother? But Allah is the best protector, and He is the Most Merciful of the merciful.'",
+          "note": "Ya’qub (AS) displays the ultimate balance between human caution and absolute reliance on the Divine."
+        },
+        {
+          "type": "narrative",
+          "text": "Upon arriving in Egypt with Binyamin, the brothers were welcomed with royal hospitality. Yusuf (AS) pulled Binyamin aside. In a moment of quiet, life-altering intimacy, Yusuf revealed his identity to his younger brother, whispering, ‘I am indeed your brother, so do not grieve over what they used to do.’ It was a moment of profound relief for Binyamin, whose heart had been lonely for so long. Yusuf instructed him to keep this secret for the time being, as he orchestrated a final test to keep Binyamin by his side. By now, the brothers had learned the importance of Sabr in the face of trial, but Yusuf wanted to ensure their transformation was deep and sincere before he finally embraced them as their brother."
+        },
+        {
+          "type": "narrative",
+          "text": "As the brothers prepared to depart, Yusuf’s attendants began the final stage of the plan. They secretly placed the royal golden measuring cup inside Binyamin’s saddlebag. As the brothers traveled away from the city, a crier called out, ‘O travelers! You are surely thieves!’ Confused and frightened, the brothers stopped their camels. They denied the accusation, claiming they were not people of corruption and had come only to buy food. The officials searched their baggage, starting with the older brothers and leaving Binyamin’s bag for last. As the grain was emptied, the golden cup glimmered in the sun, emerging from the belongings of the one brother they had sworn to protect. The brothers were stunned, their reputations and oaths now in ruins."
+        },
+        {
+          "type": "narrative",
+          "text": "The brothers begged for mercy, offering one of themselves in Binyamin’s place, but the law of the land, which they themselves had previously endorsed, demanded that the one caught with the stolen item remain as a slave. They were paralyzed by the memory of the past. If they returned without Binyamin, how could they face their father, Ya’qub? Their minds raced with fear, but they were trapped by their own words. This incident was not about the theft of a cup, but about testing their loyalty to one another. Yusuf stood in the shadows, his heart observant and steady, watching how these men, who once acted out of jealousy and abandonment, would now handle the pressure of losing yet another brother."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:77",
+          "text": "They said, 'If he has stolen, a brother of his has stolen before him.' But Yusuf kept it secret within himself and did not reveal it to them.",
+          "note": "Even under extreme distress, the brothers’ old tendencies toward blaming Yusuf surfaced, yet he remained composed."
+        },
+        {
+          "type": "narrative",
+          "text": "With the brothers now facing the reality of losing Binyamin, they were forced to confront their own souls. This moment required immense Tawakkul. They could not fight the Egyptian ruler, nor could they manipulate the situation any longer. The eldest among them decided he would not leave Egypt until their father gave him permission to return, or until Allah judged between them. They had reached the end of their own devices. They were no longer the arrogant young men who had conspired against their brother in a moment of darkness; they were broken, humbled, and desperate for the mercy of the One who holds all destinies in His hand. They finally understood that no plan could succeed without the permission of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf (AS) watched their transformation. He saw their grief, their integrity in wanting to protect their younger brother, and their refusal to abandon him. He saw that the seeds of envy that had once poisoned their hearts had been replaced by a genuine concern for their family. They were realizing the consequences of their past actions, and the weight of their father’s suffering had become their own burden to bear. The stage was set for the final revelation. Yusuf knew that before any family could be reunited, there must be a genuine realization of fault. By allowing them to face this trial, he was creating the space for them to truly repent and seek the forgiveness that would eventually heal their entire lineage."
+        },
+        {
+          "type": "narrative",
+          "text": "The brothers’ lives had become a testament to the fact that Allah does not leave the righteous without guidance. Through every turn of the road, every grain of wheat purchased, and every moment of fear, they were being led back to their own Tawbah. Yusuf, hidden behind the mask of authority, was the instrument of their purification. He provided not just food for their bodies, but an opportunity for the mending of their spirits. As the sun set over the desert, casting long shadows across the Egyptian court, the brothers sat in quiet reflection, their hearts heavy but turning, perhaps for the first time, toward the truth of their past mistakes and the infinite mercy of the Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "The saga of Yusuf (AS) continues to remind us that the paths we walk are often paved with trials we do not understand at the time. Yet, the outcome for those who remain steadfast is always filled with wisdom. The brothers were now standing at the precipice of a new life, unaware that the mercy they sought was standing right before their eyes. The cup was not a symbol of theft, but a key—a key to unlocking the truth, revealing the hidden, and ultimately, bringing a long-lost family back into the light of reconciliation. As they waited for their fate, the air was thick with the promise of a reunion that would defy all their expectations and turn their deepest grief into ultimate joy."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When life forces you into a situation that feels like a dead end, do you choose to blame others, or do you look inward to see what needs to change?",
+          "lesson": "True growth happens when we stop looking for excuses and start seeking Allah’s pleasure through accountability and patience. Even our hardest trials are often the very tools used to soften our hearts and bring us closer to forgiveness."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ قَدْ آتَيْتَنِي مِنَ الْمُلْكِ وَعَلَّمْتَنِي مِن تَأْوِيلِ الْأَحَادِيثِ ۚ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+        "transliteration": "Rabbi qad ataytani min al-mulki wa ‘allamtani min ta’wilil-ahadith, fatiras-samawati wal-ard, anta waliyyi fid-dunya wal-akhirah, tawaffani musliman wa alhiqni bis-salihin.",
+        "meaning": "My Lord, You have given me of the kingdom and taught me the interpretation of events. Creator of the heavens and earth, You are my protector in this world and the Hereafter. Cause me to die as a Muslim and join me with the righteous.",
+        "context": "Though this specific dua is often associated with Yusuf's success, he maintained this spirit of absolute dependence on Allah throughout his rise to power in Egypt.",
+        "source": "Surah Yusuf 12:101"
+      },
+      "quiz": [
+        {
+          "question": "Why did Yusuf (AS) frame his brother Binyamin for the theft of the cup?",
+          "options": [
+            "To punish him for being the favorite son",
+            "To test the brothers' loyalty and character",
+            "To steal his inheritance",
+            "To mock his father's grief"
+          ],
+          "correctIndex": 1,
+          "explanation": "Yusuf (AS) used this strategy to observe if his brothers would abandon Binyamin as they had abandoned him."
+        },
+        {
+          "question": "How did the brothers react when Binyamin was found with the cup?",
+          "options": [
+            "They immediately accused him of being a thief",
+            "They abandoned him to save themselves",
+            "They offered to sacrifice themselves in his place",
+            "They blamed the Egyptian officials for framing him"
+          ],
+          "correctIndex": 2,
+          "explanation": "The brothers' offer to take his place demonstrated a significant change in their character and devotion to family."
+        },
+        {
+          "question": "What does the term Sabr (صَبْر) represent in this story?",
+          "options": [
+            "Waiting without taking any action",
+            "Enduring trials with steadfastness and hope in Allah",
+            "Complaining to others until the trial passes",
+            "Ignoring the pain of the past"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sabr is not passivity; it is active, beautiful patience while maintaining faith in Allah’s wisdom."
+        },
+        {
+          "question": "What was the core of Ya’qub (AS) reliance when letting Binyamin go?",
+          "options": [
+            "He trusted the brothers' word completely",
+            "He knew Egypt was a safe place",
+            "He trusted in Allah as the best protector",
+            "He felt he had no choice left due to the famine"
+          ],
+          "correctIndex": 2,
+          "explanation": "Despite his pain, Ya’qub (AS) centered his trust in Allah as the ultimate Guardian and Merciful One."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 7,
+      "title": "Forgiveness, Reunion & Gratitude",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "12:88-101"
+      ],
+      "illustrationId": "olive_tree",
+      "vocab": {
+        "Sabr": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "A beautiful, patient endurance that seeks reward only from Allah."
+        },
+        "Tawakkul": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust and reliance in the decree of Allah."
+        },
+        "Tawbah": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "The act of turning back to Allah in sincere regret and seeking His forgiveness."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The atmosphere in the Egyptian palace was heavy with suppressed emotion. Yusuf, the Grand Vizier, stood before his brothers who were unaware of his true identity. They were humble, begging for aid, their hearts softened by the trials of famine. Yusuf watched them, remembering the cold darkness of the pit, the betrayal of his own flesh and blood, and the long, lonely years of prison. Yet, his heart was not filled with bitterness. Instead, a wave of profound {{term:Sabr}} washed over him. He looked at them—those who had once plotted his demise—and realized that the time for secrets had ended. He knew the test of his own character had reached its pinnacle, and the moment of ultimate mercy was at hand."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf looked at their faces, now weathered by hardship and humility. He could no longer hide the truth from them. With a steady voice, he asked if they remembered what they had done to Yusuf and his brother in their ignorance. The air in the room seemed to freeze. The brothers looked at one another, stunned. They searched their memories and then looked closely at the man standing before them. The realization struck them like a thunderbolt—this was not just a powerful ruler, but the brother they had abandoned. They gasped in disbelief, stammering, ‘Are you really Yusuf?’ He smiled, his eyes gentle and filled with love, and replied, ‘I am Yusuf, and this is my brother Benjamin. Allah has indeed been gracious to us.’"
+        },
+        {
+          "type": "narrative",
+          "text": "The brothers were overcome with shame. They realized the extent of their past cruelty and feared that the powerful man before them would surely seek retribution for their sins. They stood trembling, waiting for the verdict. But Yusuf, the man who had tasted the depths of suffering, chose a different path. He did not lash out; he did not recount their faults to humiliate them. Instead, he chose the path of forgiveness. He told them, ‘No blame upon you today. May Allah forgive you, for He is the most merciful of all the merciful.’ His words were like cool water on a scorched desert, washing away decades of guilt and hatred, proving that true power lies in the ability to forgive others for the sake of Allah."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:92",
+          "text": "He said, 'No blame will there be upon you today. Allah will forgive you; and He is the most merciful of the merciful.'",
+          "note": "This teaches that the highest form of strength is to offer mercy even when you have the power to punish."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf then gave them his shirt—the same shirt he had worn as a symbol of his purity and his trials—and instructed them to cast it over the face of their father, Ya’qub. He knew that his father’s eyes had grown white with grief, sightless from the years of weeping for his lost son. He told them that upon receiving the scent of his garment, their father’s sight would be restored. This was a divine sign, a miracle of connection that transcended distance. As the brothers departed, the weight of their burden lifted. They carried not just food for their family, but the promise of a reunion that would finally heal the broken hearts that had endured so much {{term:Tawakkul}} throughout their long separation."
+        },
+        {
+          "type": "narrative",
+          "text": "Back in Canaan, as the caravan approached, Ya’qub felt a shift in the air. He turned to those around him, his spirit sensing the nearness of his beloved son despite the miles between them. ‘Indeed, I sense the scent of Yusuf,’ he whispered, though those around him thought him delirious. When the messenger finally arrived and cast the shirt upon his face, the miracle unfolded. His sight returned instantly. The years of blindness, caused by the agony of his loss, faded away. Ya’qub recognized that Allah’s promise had been fulfilled. He told his family, ‘Did I not tell you that I know from Allah that which you do not know?’ It was a moment of absolute vindication of his patient faith."
+        },
+        {
+          "type": "narrative",
+          "text": "The family journeyed to Egypt, leaving behind the lands of their struggle. When they reached the palace, Yusuf stepped forward to greet his parents. The sight of his mother and father filled him with overwhelming joy. They embraced, and it was a reunion that could only be described as a masterpiece of divine wisdom. Yusuf elevated his parents to thrones of honor. It was then that the brothers and parents bowed before him—not in worship, but in a sign of respect and honor, fulfilling the very dream Yusuf had seen as a young boy so many years ago. The stars, the sun, and the moon had finally aligned in the presence of the One who ordains all things."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Yusuf 12:100",
+          "text": "And he raised his parents upon the throne, and they bowed to him in prostration. And he said, 'O my father, this is the explanation of my vision of before. My Lord has made it reality.'",
+          "note": "Every trial Yusuf endured was a brick in the foundation of the glorious destiny Allah had written for him."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf reflected on the winding road that led him from the dark, silent well to the golden throne of Egypt. He realized that every moment of pain was not in vain. It was necessary training for his soul. He had maintained his {{term:Tawakkul}} even when he was forgotten in prison, trusting that the Lord of the Worlds was preparing him for something greater. He recognized that the brothers’ actions, while wrong, were part of a larger plan—a plan where Allah gathered them all in Egypt to save them from famine. He saw the threads of destiny weaving together a tapestry of mercy, and he understood that Allah is indeed subtle and kind in all His dealings with those who truly believe."
+        },
+        {
+          "type": "narrative",
+          "text": "The palace was quiet now, the bustle of the reunion settling into a peaceful harmony. Yusuf sought a private moment to connect with his Creator. He realized that the greatest achievement was not his power or wealth, but his status as a servant of Allah. He had navigated the depths of betrayal and the heights of authority without ever losing his way. His heart was now firmly anchored in gratitude. He realized that the beauty of his story was not in the resolution, but in the constant companionship of Allah during the hardest chapters. He bowed his head, ready to offer the final words that would cement his legacy of humility and total surrender to the Almighty’s plan."
+        },
+        {
+          "type": "narrative",
+          "text": "He contemplated the reality of the world and his own mortality. He understood that life in this world is a fleeting journey, a preparation for the ultimate home. He thanked Allah for giving him authority, for teaching him to interpret the truth behind symbols, and for bringing his family together after the shaytan had sown discord between them. He understood that his {{term:Tawbah}} and his brothers' repentance were only possible because Allah had willed it. With a heart overflowing with contentment, Yusuf realized that the only success that matters is to die in a state of Islam, firmly clinging to the rope of Allah, regardless of how high or low one’s worldly position might be."
+        },
+        {
+          "type": "narrative",
+          "text": "Yusuf closed his eyes and whispered a prayer that echoed the feelings of all prophets who came before and after him. He asked Allah to take his soul in peace and to join him with the righteous. His life had been a long, beautiful climb, and he was ready for the next stage of his journey. As the sun set, casting long, golden shadows across the palace floors, Yusuf’s soul found its true rest in the remembrance of his Lord. His story remains a light for every believer, a testament that no matter how deep the pit of life may seem, Allah’s mercy is deeper, and His plan is always, without exception, the best of all stories ever told."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When someone hurts you deeply, can you find the strength to see the bigger picture as Yusuf (AS) did?",
+          "lesson": "True nobility is found in releasing our desire for revenge and trusting that Allah is the ultimate Judge who writes the best outcome for the patient."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ قَدْ آتَيْتَنِي مِنَ الْمُلْكِ وَعَلَّمْتَنِي مِن تَأْوِيلِ الْأَحَادِيثِ ۚ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+        "transliteration": "Rabbi qad ataytani min al-mulki wa 'allamtani min ta'wilil-ahadith, fatiras-samawati wal-ard, anta waliyyi fid-dunya wal-akhirah, tawaffani musliman wa alhiqni bis-salihin.",
+        "meaning": "My Lord, You have given me authority and taught me of the interpretation of dreams. Creator of the heavens and earth, You are my protector in this world and in the Hereafter. Cause me to die as a Muslim and join me with the righteous.",
+        "context": "Recited by Prophet Yusuf (AS) at the conclusion of his reunion with his parents, expressing ultimate gratitude and total reliance on Allah.",
+        "source": "Surah Yusuf 12:101"
+      },
+      "quiz": [
+        {
+          "question": "What was the immediate reaction of Yusuf (AS) when his brothers realized his identity?",
+          "options": [
+            "He demanded they be punished",
+            "He asked them to leave immediately",
+            "He forgave them and prayed for them",
+            "He asked them to explain their actions"
+          ],
+          "correctIndex": 2,
+          "explanation": "Yusuf (AS) displayed immense character by choosing forgiveness over revenge."
+        },
+        {
+          "question": "How did Ya’qub (AS) regain his sight?",
+          "options": [
+            "Through a special medicine from Egypt",
+            "By smelling the scent of Yusuf's shirt",
+            "Through a miracle during prayer",
+            "By eating food sent by Yusuf"
+          ],
+          "correctIndex": 1,
+          "explanation": "The shirt of Yusuf (AS) served as a miraculous sign sent to his father in Canaan."
+        },
+        {
+          "question": "What does the bowing of Yusuf's parents and brothers signify in the story?",
+          "options": [
+            "Worship of Yusuf",
+            "A fulfillment of Yusuf's childhood dream",
+            "A sign of political submission",
+            "Fear of the Vizier"
+          ],
+          "correctIndex": 1,
+          "explanation": "The prostration represented the fulfillment of the vision Yusuf had seen as a young boy."
+        },
+        {
+          "question": "What is the primary lesson of Yusuf's final prayer?",
+          "options": [
+            "The importance of wealth",
+            "The desire for eternal life on earth",
+            "Total surrender to Allah and the desire for righteousness",
+            "The pride of ruling Egypt"
+          ],
+          "correctIndex": 2,
+          "explanation": "Even at the height of his worldly success, Yusuf (AS) prioritized his spiritual state and his return to Allah."
+        }
+      ]
+    }
+  ]
+}

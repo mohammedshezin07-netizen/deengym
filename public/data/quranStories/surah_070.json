@@ -1,0 +1,323 @@
+{
+  "surahNumber": 70,
+  "name": "سُورَةُ المَعَارِجِ",
+  "englishName": "Al-Ma'aarij",
+  "meaning": "The Ascending Stairways",
+  "revelation": "Meccan",
+  "totalVerses": 44,
+  "headline": "When the Sky Melts and Hearts Awaken",
+  "summary": "Full zero-truncation storybook covering all 44 verses of Surah Al-Ma'aarij (The Ascending Stairways) across 4 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "When the Sky Melts and Hearts Awaken",
+      "verseRange": "70:1 – 70:12",
+      "readMinutes": 7,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Maarij": {
+          "term": "Al-Ma'aarij",
+          "arabic": "المَعَارِج",
+          "meaning": "The ascending stairways or heavenly pathways through which angels rise to fulfill the command of Allah."
+        },
+        "Ruh": {
+          "term": "Ar-Ruh",
+          "arabic": "الرُّوح",
+          "meaning": "The Spirit, referring here to the angel Jibril (Gabriel), singled out for his great honor and rank."
+        },
+        "SabrunJameel": {
+          "term": "Sabrun Jameel",
+          "arabic": "صَبْرٌ جَمِيل",
+          "meaning": "Gracious, beautiful patience carried with calm dignity and without bitter complaint against Allah."
+        },
+        "Muhl": {
+          "term": "Al-Muhl",
+          "arabic": "المُهْل",
+          "meaning": "Molten metal or murky heated oil, describing the dramatic change of the sky on the Day of Judgment."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Pull your chair close beside the quiet lantern, and let us open a chapter of the Quran that slows the racing mind and wakes a sleeping heart. Surah Al-Ma'aarij opens without preamble, carrying the weight of a sudden question asked in pride. Someone openly challenged the warning of Allah and asked for a punishment bound to happen. The verse answers calmly and firmly: this punishment belongs to the disbelievers, and when its moment finally arrives, not a single force, excuse, or worldly ally can push it away or hold it back."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Ma'aarij was revealed in Makkah during a difficult stretch when the leaders of Quraysh mocked the Prophet Muhammad, peace and blessings be upon him, and treated the Day of Judgment like a fairy tale. Classical scholars of Tafsir, including Ibn Abbas and Mujahid as cited by Ibn Kathir, explain that this opening verse alludes to Al-Nadr ibn al-Harith, who arrogantly asked Allah to rain stones from the sky or bring a painful punishment if the Quran were truly real, an incident also recorded in Surah Al-Anfal. Some commentators also mention Abu Jahl. Together, they stood as a warning against daring the Creator out of stubborn disbelief."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:1",
+          "text": "A supplicant asked for a punishment bound to happen",
+          "note": "Words spoken in mockery can invite serious consequences, because the promises of Allah never fail to arrive."
+        },
+        {
+          "type": "narrative",
+          "text": "After answering that reckless challenge, the Quran lifts our gaze far above the dusty hills of Makkah toward the vast unseen realm. This promised reckoning comes from Allah, the Lord of {{term:Maarij}}, the Owner of the ways of ascent. Imagine the quiet majesty of that image: angels constantly rising through towering spiritual pathways to carry out divine decrees, and with them rises {{term:Ruh}}, the noble angel Jibril, named separately to show his special honor. They ascend during a Day whose measure equals fifty thousand years in human reckoning. In a single heartbeat, our small worldly pride shrinks beside the grandeur of the One who commands time itself."
+        },
+        {
+          "type": "narrative",
+          "text": "You might wonder why fifty thousand years is mentioned so vividly. In mainstream Tafsir, scholars like Ibn Kathir and Al-Sa'di share that this vast span reflects either the immense measure of the heavenly ascent compared to earthly travel or the crushing length of the Day of Judgment for those who reject faith. Waiting feels endless when a heart carries regret. Yet here lies a gentle mercy for sincere believers: authentic prophetic traditions reassure us that Allah will make that very same Day remarkably light for the faithful, passing as swiftly and peacefully as the time it takes to offer a single obligatory prayer."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:5",
+          "text": "So be patient with gracious patience.",
+          "note": "True patience keeps the heart steady and the tongue free from complaining while waiting for Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "When mockery surrounds you and fairness feels delayed, anger easily creeps into the chest. Yet Allah comforts His Messenger—and every tired believer reading these lines today—with a radiant command: hold on with {{term:SabrunJameel}}. This is not cold silence or hiding bitter frustration behind a forced smile. It is gracious, dignified patience—staying steady, speaking kindly, and refusing to complain about Allah to people. Why does the verse immediately remind us of perspective? Because the mockers see the final Day as impossibly distant, tucked away in some misty future that will never touch them. Allah replies with calm certainty: We see it as near."
+        },
+        {
+          "type": "narrative",
+          "text": "Then the curtain pulls back, and we witness two mighty sights that shake every assumption about what lasts forever. First, the peaceful blue ceiling overhead—the sky we barely glance at during busy errands—will transform into {{term:Muhl}}, murky heated oil or glowing molten brass. Second, the immovable mountains anchored deep into the earth will lose all their weight, drifting and scattering like wisps of soft, tufted wool caught in the wind. Everything our eyes label permanent and unbreakable can melt away in an instant. Only the truth we carried inside our hearts survives when the physical world dissolves."
+        },
+        {
+          "type": "narrative",
+          "text": "As the sky changes and the mountains unravel, the Quran moves straight into the tender landscape of human relationships. On that towering plain, no close friend will even ask after his friend. Think about how often we call a dear companion during ordinary worries, checking if they arrived safely or asking how they feel. Here, every soul stands completely absorbed by its own account before Allah. It is not cruelty that seals their lips; it is pure, overwhelming awe. When the weight of eternity presses down on the chest, even the warmest casual bonds fade into hush."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:11",
+          "text": "They will be shown each other. The criminal will wish that he could be ransomed from the punishment of that Day by his children",
+          "note": "Seeing the faces we love will awaken our deepest accountability for how we lived beside them."
+        },
+        {
+          "type": "narrative",
+          "text": "Notice the piercing detail in verse eleven: they will actually be shown each other. People will recognize familiar faces standing across the vast gathering—eyes meeting eyes without speaking a word. In that crushing panic, the criminal who once boasted about his power will desperately wish he could buy his freedom by offering up his own children, then his devoted wife, and even his brother. How astonishing that image is! In this life, a parent shields a child from every tiny scratch, a spouse stands beside you through sickness, and a brother rushes to defend you. Yet raw guilt unravels even the closest earthly ties."
+        },
+        {
+          "type": "narrative",
+          "text": "As our lantern flickers gently beside these twelve verses, let them soften your spirit rather than frighten it into despair. Surah Al-Ma'aarij does not paint these scenes to push us away from Allah; it wakes us up so we can run toward Him while the door of mercy stands wide open. Practice patience when people misunderstand your faith. Remember that what feels distant to hurried eyes is truly near. And tonight, cherish your friends, your spouse, your siblings, and your children with kindness rooted in faith—so that when everyone meets again under the light of eternity, love becomes a joy rather than a regret."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Where in your life right now are you tempted to complain or rush things instead of practicing gracious patience—and how can you nurture at least one relationship around you for the sake of the Hereafter today?",
+          "encouragement": "Take a quiet breath tonight; every patient, sincere step toward Allah brings His ease closer."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Weight of Human Hearts",
+      "verseRange": "70:13 – 70:24",
+      "readMinutes": 6,
+      "scene": "ark_waves",
+      "vocab": {
+        "Jazū'a": {
+          "term": "Jazū'a",
+          "arabic": "جَزُوعًا",
+          "meaning": "Refers to the intense, restless impatience one feels when facing life’s hardships."
+        },
+        "Manū'a": {
+          "term": "Manū'a",
+          "arabic": "مَنُوعًا",
+          "meaning": "Describes a person who tightly holds onto their blessings, refusing to share with those in need."
+        },
+        "Khushū'": {
+          "term": "Khushū'",
+          "arabic": "خُشُوع",
+          "meaning": "The state of humble, focused, and constant connection with Allah during prayer."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine standing before the Creator on a day that feels longer than a thousand years. On that day, the scales of justice reveal the hidden truths of every heart. Some people, in their arrogance, imagine that they can escape the consequences of their deeds by clinging to the things they loved most in the world. Allah describes them as individuals who believe their closest kindred, those who sheltered them and stood by their side in the dunya, could offer them protection. They imagine that even if the entire earth were theirs to trade as a ransom, they could save themselves from the reality of their choices. But on that day, no family member, no friend, and no worldly treasure can act as a shield. We realize then that our {{term:Jazū'a}} nature—that deep, restless anxiety we carried—was never truly anchored in the only One who could actually provide peace."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period when the resistance of the Quraysh against the Prophet Muhammad was at its peak. The wealthy elite of Makkah, such as Al-Walid ibn al-Mughirah, boasted that they would simply pay a ransom on the Day of Judgment to save themselves, just as they did in the affairs of this world. Allah corrected this delusion, explaining that the fire of Hell is not a physical prison that can be bribed or negotiated with. These verses serve as a sobering reminder that earthly influence and material wealth become entirely meaningless when the truth of the afterlife is unveiled."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:13",
+          "text": "And his nearest kindred who shelter him. And everyone on earth, in order to save him.",
+          "note": "Even the people we love most cannot bear the weight of our deeds on that day."
+        },
+        {
+          "type": "narrative",
+          "text": "The imagery Allah provides next is sharp and terrifying, meant to awaken our sleeping hearts. There is no negotiation with the Raging Fire. It is described as a force that strips away the very skin, a vivid metaphor for how all external pretenses and worldly layers will be burned away. This fire invites those who turned their backs on the truth and walked away from the light of guidance. They are the ones who spent their lives accumulating wealth and hoarding it, believing that their bank accounts and possessions were their true legacy. They were {{term:Manū'a}} by nature, withholding their blessings from the poor and the needy, never realizing that they were merely holding onto ashes that would eventually lead them to this final, inescapable destination."
+        },
+        {
+          "type": "narrative",
+          "text": "When we look at ourselves, we see the pattern described in these verses. Mankind was created restless, prone to panic when life feels heavy and tight. When adversity touches us, we cry out as if we have no faith, forgetting that the test is but a moment in time. Yet, when good comes our way—when the relief comes or the wealth increases—we often become stingy. We hold onto our blessings as if they were earned entirely by our own hands, forgetting the Giver. This cycle of impatience during trials and greed during prosperity is the natural state of the human soul without the refining fire of faith. To break this cycle, we must nurture the {{term:Khushū'}} that brings stillness to our hearts, turning our focus away from what we own and toward who we serve."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:24",
+          "text": "And those in whose wealth is a rightful share.",
+          "note": "True success is realizing that your blessings are a trust meant to be shared with others."
+        },
+        {
+          "type": "narrative",
+          "text": "So, who are the ones who escape this cycle of restlessness? Allah defines them with such beautiful simplicity. They are the ones who observe their prayers, not as a chore, but as a lifeline. They are constant, meaning their connection to Allah is not a seasonal event or a reaction to a crisis. It is a steady, rhythmic heartbeat of their existence. Because they are anchored in this constant worship, their view of their own wealth changes. They understand that their money and their resources are not just for their own comfort. They recognize that there is a known right, a specific portion, that belongs to the seeker and the deprived. By giving this portion away, they purify their hearts from the disease of hoarding and ensure that their wealth does not become a shackle on the Day of Judgment."
+        },
+        {
+          "type": "narrative",
+          "text": "As we sit here in the quiet of this moment, think about your own rhythm. Is your heart constantly fluctuating between panic and greed, or is it settled in the remembrance of Allah? The people described in the later part of these verses are the ones who have mastered the art of being human. They use their prayer to anchor their anxiety, and they use their wealth to heal the wounds of society. They do not wait to be asked; they know the rights of others are already woven into their own blessings. This is the path of the believers—the path that leads away from the Raging Fire and toward the mercy of the One who holds the keys to all the stairways to heaven."
+        },
+        {
+          "type": "narrative",
+          "text": "Let this episode settle into your soul like a cooling rain. You are not meant to be a creature of perpetual anxiety, nor are you meant to be a guardian of a hoard that will eventually vanish. You are meant to be a bridge, connecting the blessings you have been given to the people who need them most. When you stand to pray, remember that you are stepping out of time and into the presence of the Everlasting. When you give from your wealth, remember that you are investing in a currency that never devalues. By living this way, you find the shelter that actually matters—the shade of Allah’s protection, which is the only thing that can truly save us on that final, inevitable day."
+        },
+        {
+          "type": "reflection",
+          "prompt": "How can I transform my anxiety about the future into a steady, constant habit of prayer this week?",
+          "encouragement": "Small, consistent steps are the seeds of a soul that finds perfect rest in Allah."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Noble Traits of Believers",
+      "verseRange": "70:25 – 70:36",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Amanah": {
+          "term": "Amanah",
+          "arabic": "أمانة",
+          "meaning": "Everything entrusted to a person, including rights, responsibilities, and secrets."
+        },
+        "Iffah": {
+          "term": "Iffah",
+          "arabic": "عِفَّة",
+          "meaning": "Chastity, moral purity, and guarding one’s private life from indecency."
+        },
+        "Khushoo": {
+          "term": "Khushoo",
+          "arabic": "خُشُوع",
+          "meaning": "A state of humble focus and presence of heart while performing prayer."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "As the sun dips below the horizon, painting the sky in soft shades of gold and violet, we sit together in the quiet sanctuary of the heart. In these verses of Surah Al-Ma-aarij, Allah reveals the character of those who will be welcomed into the lofty stations of Paradise. It begins with the softening of the heart toward others, where true believers recognize their duty toward the petitioner and the deprived. They do not hoard their blessings; instead, they understand that wealth is a bridge of mercy. By showing generosity to those who reach out and those who suffer in silent poverty, they refine their own souls and mirror the grace of their Creator, practicing {{term:Amanah}} in how they handle the worldly provisions they have been granted."
+        },
+        {
+          "type": "historical",
+          "title": "When and Why These Verses Came Down",
+          "text": "These verses were revealed during the early days in Makkah when the believers were few and often oppressed. The Prophet Muhammad (peace be upon him) was facing intense mockery from the disbelievers who thought the message of the afterlife was a fable. In response, Allah established these moral benchmarks. By contrasting the character of the believers—who are defined by their honesty, prayer, and kindness—with the arrogant, mocking behavior of the disbelievers, Allah comforted the Muslims. He showed them that while the disbelievers were busy laughing and stretching their necks in mockery, the believers were building a legacy of virtue that would secure them a place of eternal honor."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:25",
+          "text": "For the petitioner and the deprived.",
+          "note": "When we give with a pure heart, we are not losing wealth, but rather securing the rights of those Allah has placed in our path."
+        },
+        {
+          "type": "narrative",
+          "text": "The path to the Ascending Stairways is paved with a profound consciousness of the Day of Recompense. These believers do not live as if this life is all there is. They affirm the truth of the final judgment and, because of this, they are deeply fearful of the punishment of their Lord. They understand that His discipline is not something to be ignored or taken for granted. This fear is not paralyzing; it is a wake-up call that keeps them on the straight path. Alongside this reverence, they maintain their {{term:Iffah}}, guarding their chastity with great care. In an age of distraction, they protect their dignity, honoring the sacred bounds Allah has set within the family structure while rejecting all forms of transgression."
+        },
+        {
+          "type": "narrative",
+          "text": "Beyond their internal discipline, these believers are pillars of integrity in their communities. They honor their trusts and their pledges without hesitation, recognizing that a promise is a covenant before Allah. When they testify, they are upright and honest, never letting personal bias or worldly gain sway their speech. This consistency defines their character, making them reliable and trustworthy in every interaction. Furthermore, they are dedicated to their prayers, performing them with constant attention and {{term:Khushoo}}. Their prayer is not a chore to be rushed through; it is the anchor of their day, a moment of profound connection that keeps their hearts aligned with the divine will in a world that often drifts away."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:36",
+          "text": "What is with those who disbelieve, stretching their necks towards you.",
+          "note": "The mockery of others should never shift our focus from the ultimate destination that Allah has promised the patient believers."
+        },
+        {
+          "type": "narrative",
+          "text": "The outcome for these servants is breathtaking. Allah describes that they will be honored in gardens, a stark contrast to the hollow mockery of those who disbelieve. While the world may watch the believers with curiosity or even sarcasm, these righteous souls remain focused on their goal. They do not get caught up in the noise of those who stretch their necks, looking at the Prophet and his followers with cynical pride. They are too busy building their eternal home to be bothered by the temporary opinions of men. Every act of kindness, every guard on their desires, and every moment of sincere prayer is a brick being laid in their beautiful, eternal dwellings that await them in the afterlife."
+        },
+        {
+          "type": "narrative",
+          "text": "It is worth reflecting on how these qualities interact. When we truly believe in the Day of Judgment, we naturally become more generous. When we are generous, we shed selfishness. When we protect our dignity through purity, we gain the clarity needed to stand by our testimonies and hold fast to our trusts. The prayer then becomes the glue that binds these noble traits together. It is a beautiful cycle of growth, where the inner state of the believer constantly translates into outer actions that benefit the world. This is not meant to be an impossible standard, but a gentle, steady transformation that Allah asks of us because He knows we are capable of such beauty."
+        },
+        {
+          "type": "narrative",
+          "text": "As the evening turns to night and the stars appear above, consider the contrast between the person who lives for the fleeting moment and the one who lives for the eternal reward. The disbelievers mentioned in these verses are distracted by the present, unable to see the majesty of what lies ahead. Yet, for you, there is a clear path forward. By holding to your prayers, maintaining your commitments, and showing mercy to those in need, you are rising higher, one step at a time, on the Ascending Stairways. May your life be a testament to these virtues, and may you find yourself among those whom Allah welcomes into His honored gardens, safe from the trials that once seemed so daunting."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Which one of these noble traits—generosity, honesty, or consistency in prayer—do you find the most challenging to maintain, and how can you ask Allah to help you improve it today?",
+          "encouragement": "Your effort to change is seen and loved by Allah, so be patient with your growth today."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "The Promise of the Ascending Stairways",
+      "verseRange": "70:37 – 70:44",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Nusub": {
+          "term": "Nusub",
+          "arabic": "نُصُبٍ",
+          "meaning": "An idol or a target marker that people would rush toward during rituals or competitive games."
+        },
+        "Khashi'atan": {
+          "term": "Khashi'atan",
+          "arabic": "خَاشِعَةً",
+          "meaning": "Eyes that are humbled, downcast, and overwhelmed by a profound sense of awe and shame."
+        },
+        "Ma'aarij": {
+          "term": "Ma'aarij",
+          "arabic": "مَعَارِج",
+          "meaning": "The elevated pathways or stairways through which the angels ascend to the presence of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our final session, my dear friend. As the light of our lantern flickers in this quiet space, we turn our hearts to the concluding verses of Surah Al-Ma'aarij. Imagine the scene in Makkah long ago: the skeptics were gathering in clusters, leaning in from the right and the left, whispering their doubts. They watched the believers with cynical smiles, asking with mock curiosity if every single one of them truly expected to enter the Gardens of Bliss. They treated the afterlife as a joke, a distant fairy tale that did not deserve their serious attention. They were blinded by their own arrogance, failing to see the {{term:Ma'aarij}} that signify the constant connection between the Creator and His creation. They thought themselves secure, but their hearts were hardened by vanity and empty chatter."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period when the resistance against the Prophet Muhammad (peace be upon him) was at its height. The wealthy and powerful leaders of the Quraysh would often mock the message of Jannah, asking sarcastically if the poor and marginalized followers of the Prophet would really be granted such a reward. Allah reveals here that their skepticism is rooted in a fundamental denial of their own creation. By reminding them that He created them from a humble beginning—something they know well—He shatters their pride. The message was a firm warning: just as Allah had the power to create them, He has the power to replace them with those who are more grateful and righteous."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:37",
+          "text": "From the right, and from the left, banding together?",
+          "note": "They gathered in groups not for truth, but to embolden each other in their mockery."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah answers their insolence with an absolute, resounding truth. He reminds us that they were created from a mere drop of fluid, a fact of nature they know all too well, yet they act as if they are self-sufficient. He swears by the Lord of all the Easts and the Wests—signifying His complete sovereignty over every corner of the universe—that He is entirely able to replace them with people better than them. This is not a threat to be taken lightly; it is a declaration of His unfailing power. No one can ever outdo Allah or prevent His decree. While they remain lost in their trivial games and empty talk, the wheels of destiny are turning, moving them steadily toward the Day they were warned about, yet chose to ignore."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the imagery here: the people who mocked the afterlife are left to blunder through their lives as if the world were merely a playground. They amuse themselves, filling their ears with vain arguments to drown out the quiet calling of their own hearts. But the promise of the Day of Judgment is immutable. On that day, the reality will strike them with sudden intensity. They will emerge from their graves in a terrifying, collective rush, moving as if they are sprinting toward a {{term:Nusub}}. Just as a person might race toward a finish line or a target, they will find themselves compelled by a force they can no longer resist, drawn inexorably toward the presence of their Judge."
+        },
+        {
+          "type": "quote",
+          "verseRef": "70:44",
+          "text": "Their eyes cast down; overwhelmed by humiliation. This is the Day which they were promised.",
+          "note": "On that day, the mask of arrogance finally falls away, revealing the truth beneath."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the state of those who spent their worldly lives mocking the believers. When they finally emerge into the vastness of the Resurrection, their posture changes entirely. Their eyes are {{term:Khashi'atan}}, cast down in complete and utter shame. The pride they once wore like a garment is stripped away, replaced by a heavy covering of humiliation. There is no more room for witty retorts or skeptical glances. The reality of the Garden they once mocked is now visible, and the terrifying weight of their choices presses upon them. This is the very day they were promised, the culmination of the patience the believers held while they were being mocked and questioned."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this Surah, let the weight of these words settle in your heart. The path to the Ma'aarij is one of sincerity and constant remembrance. While the world may seem to be filled with those who mock the faith, and while the call to righteousness might feel unpopular or strange, remember that the end belongs to Allah. He is the master of all horizons, and nothing in our lives escapes His notice. We are not to be discouraged by the skeptics, nor should we join them in their idle play. Instead, we keep our eyes fixed on the promise of the Hereafter, walking with the quiet confidence of those who know that every small act of patience is witnessed and recorded."
+        },
+        {
+          "type": "narrative",
+          "text": "Dear friend, carry this lesson with you as you leave our lantern-lit space. We are all on a journey toward that Promised Day. Whether we spend our time building something of lasting value or wasting it in pursuit of worldly amusement is a choice we make with every breath. Do not let the chatter of the world distract you from your purpose. Stay focused on the growth of your soul, nurture your prayers, and hold fast to the truth. Just as the angels ascend through those celestial stairways, let your actions and your intentions rise up to your Lord. May you be among those who meet that Day not with humiliation, but with the peace of a heart that served its Creator well."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If today was my final day of 'playing' in this world, have I invested enough in the reality of the next?",
+          "encouragement": "Trust in Allah’s guidance today; He is with you in every step of your journey."
+        }
+      ]
+    }
+  ]
+}

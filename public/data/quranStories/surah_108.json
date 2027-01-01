@@ -1,0 +1,89 @@
+{
+  "surahNumber": 108,
+  "name": "سُورَةُ الكَوۡثَرِ",
+  "englishName": "Al-Kawthar",
+  "meaning": "Abundance",
+  "revelation": "Meccan",
+  "totalVerses": 3,
+  "headline": "The River of Abundant Mercy",
+  "summary": "Full zero-truncation storybook covering all 3 verses of Surah Al-Kawthar (Abundance) across 1 rich episode.",
+  "tags": [
+    "short",
+    "gratitude"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The River of Abundant Mercy",
+      "verseRange": "108:1 – 108:3",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Kawthar": {
+          "term": "Al-Kawthar",
+          "arabic": "الكوثر",
+          "meaning": "A magnificent river in Paradise granted to the Prophet, symbolizing abundant goodness and divine blessings."
+        },
+        "Nahr": {
+          "term": "Nahr",
+          "arabic": "نحر",
+          "meaning": "The act of offering a ritual sacrifice, usually of an animal, strictly for the sake of Allah."
+        },
+        "Abtar": {
+          "term": "Abtar",
+          "arabic": "أبتر",
+          "meaning": "A person who is cut off from goodness, legacy, and the mercy of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to our quiet corner of reflection. As we sit here together under the soft glow of our lantern, let us open the smallest yet one of the most profound chapters of the Noble Quran. Surah Al-Kawthar is a gentle balm for a weary heart. It was revealed at a time when the Prophet Muhammad was facing immense sadness and cruel mocking from those who opposed his message. Imagine being told that you are forgotten, that your name will fade, and that your efforts mean nothing. In the middle of that pain, Allah sent down this beautiful message, reminding His beloved messenger—and all of us—that true success is not found in the noisy judgment of people, but in the {{term:Kawthar}}, the overflowing abundance of Allah’s grace that never runs dry."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed in Makkah when the disbelievers were mocking the Prophet after the tragic passing of his young son, Ibrahim. They cruelly called him 'Abtar,' meaning a man whose lineage is cut off, believing his influence would vanish since he had no surviving sons. They thought that by insulting him, they could erase his impact. Instead, Allah revealed this surah to comfort His Prophet, proving that the 'Abtar' status actually belonged to those who rejected the truth and harbored hatred, while the Prophet’s legacy would grow and shine forever until the end of time."
+        },
+        {
+          "type": "quote",
+          "verseRef": "108:1",
+          "text": "Indeed, We have granted you, O Muhammad, al-Kawthar.",
+          "note": "Allah affirms that He has given His messenger a bounty so vast it encompasses both this world and the eternal afterlife."
+        },
+        {
+          "type": "narrative",
+          "text": "The first verse is a promise of divine wealth. When Allah says He has granted the Prophet Al-Kawthar, He is speaking of a reality that transcends our limited human understanding. It is a heavenly river of sweetness, but it also represents the immense blessings of guidance, wisdom, and a growing community of believers who would carry his message forward. Every time you feel overwhelmed by the demands of life or the feeling that your hard work goes unnoticed, remember this: the believer is always connected to a source of infinite goodness. By anchoring your heart to the {{term:Kawthar}}, you are never truly empty, regardless of what the world takes away from you. This is the comfort of knowing that Allah is the ultimate Giver of all that is good."
+        },
+        {
+          "type": "narrative",
+          "text": "Once we recognize that our life is filled with such vast blessings, the natural response is gratitude. The second verse tells us exactly how to channel that feeling. We pray to our Lord and offer our {{term:Nahr}}—our sacrifices—solely to Him. This is the balance of a believer’s life. When we give, when we endure, and when we worship, we do it to remain in harmony with the Creator. We do not look to people for validation or applause. Our prayers act as the anchor that keeps us steady in the storm, and our sacrifices, whether of time, effort, or resources, become acts of devotion that purify our intentions. We dedicate our deepest struggles and our brightest joys to the One who granted us everything."
+        },
+        {
+          "type": "quote",
+          "verseRef": "108:3",
+          "text": "Indeed, your enemy is the one cut off.",
+          "note": "The true losers are those who choose to distance themselves from Allah’s light and message, ending up with nothing."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verse is a powerful reminder of perspective. The world might label someone a winner or a loser based on money, popularity, or social status. But in the sight of Allah, the only true 'Abtar'—the one who is truly cut off—is the one who is disconnected from faith and mercy. This isn't about wishing harm on others, but rather understanding that those who hold onto hate and arrogance eventually exhaust their own internal resources. They are severed from the connection to the Divine, which is the only source of lasting legacy. When you see someone trying to diminish you or your faith, remember this verse. Their negativity cannot cut you off from your Lord; it only cuts them off from the grace they so desperately need."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the beauty of this complete message. In just three short verses, we move from the promise of abundance to the act of worship, and finally to the definition of true failure. It teaches us that our dignity is not defined by those who oppose us, but by our devotion to Allah. The people who mocked the Prophet thought they were the victors because they had sons or social standing in Makkah. Yet, history shows us who is remembered and who is honored. The Prophet’s name is spoken with love in every corner of the earth today. This is the living proof that Allah keeps His promises to those who remain steadfast, patient, and sincere in their purpose."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let the message of Al-Kawthar settle into your heart like warmth after a long winter. You have been given so much, even if it does not look like traditional wealth. You have the gift of prayer, the gift of a purpose-driven life, and the gift of belonging to a faith that elevates your soul. Whenever you feel like you are struggling or that your efforts are being overlooked, return to these words. Remind yourself that your connection to Allah is your greatest, most abundant treasure. No person, no criticism, and no worldly challenge can ever take that away from you. Stay close to the Source, offer your prayers with love, and trust that your legacy is in the best of hands."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small area of your life can you stop seeking approval from others and instead dedicate your focus entirely to Allah’s pleasure?",
+          "encouragement": "Your connection with your Creator is a garden that will bloom in ways you cannot yet imagine."
+        }
+      ]
+    }
+  ]
+}

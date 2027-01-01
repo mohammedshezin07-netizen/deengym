@@ -1,0 +1,232 @@
+{
+  "surahNumber": 89,
+  "name": "سُورَةُ الفَجۡرِ",
+  "englishName": "Al-Fajr",
+  "meaning": "The Dawn",
+  "revelation": "Meccan",
+  "totalVerses": 30,
+  "headline": "The Dawn and Ancient Lessons",
+  "summary": "Full zero-truncation storybook covering all 30 verses of Surah Al-Fajr (The Dawn) across 3 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Dawn and Ancient Lessons",
+      "verseRange": "89:1 – 89:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Fajr": {
+          "term": "Fajr",
+          "arabic": "فجر",
+          "meaning": "The break of dawn which signals the start of the day and the time for the morning prayer."
+        },
+        "Iram": {
+          "term": "Iram",
+          "arabic": "إرم",
+          "meaning": "An ancient, legendary city known for its magnificent, towering architecture and immense wealth."
+        },
+        "Corruption": {
+          "term": "Fasad",
+          "arabic": "فساد",
+          "meaning": "The act of spreading moral decay, oppression, and destruction within a society."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of light. Imagine we are sitting in the quiet moments just before the world stirs awake. The air is still, the lantern flame dances softly, and we are opening the pages of the Quran to Surah Al-Fajr. Allah begins this surah with a series of solemn oaths, calling upon the very mechanics of creation to capture our focus. He speaks of the {{term:Fajr}}, the breaking of the morning light, which represents hope and a new beginning. When Allah swears by something in the Quran, He is drawing our attention to its profound significance. He mentions the ten nights, the even, and the odd, and the retreating night, all to remind us that the passage of time is not accidental. It is a masterpiece of design, moving with precision, just as our own lives move through seasons of light and dark."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Fajr is a Meccan surah, revealed during a time when the early Muslims were facing immense pressure and ridicule from the elite of Quraish. The message was sent to provide comfort to the believers and a stern, necessary warning to the arrogant disbelievers. By referencing the catastrophic ends of civilizations like Aad, Thamud, and the kingdom of Pharaoh, the Quran serves as a mirror for humanity. It teaches that no matter how advanced, wealthy, or powerful a civilization becomes, if they choose oppression over justice and arrogance over humility, their achievements will not protect them from the ultimate justice of Allah."
+        },
+        {
+          "type": "quote",
+          "verseRef": "89:1",
+          "text": "By the dawn.",
+          "note": "This represents the moment of relief after the darkness of struggle."
+        },
+        {
+          "type": "narrative",
+          "text": "Following these powerful oaths, Allah asks a piercing question: Is there in this an oath for a rational person? This is an invitation to use our intellect. We are told to look at the ruins of history, specifically the people of Aad. They were builders of {{term:Iram}}, a city of lofty, majestic pillars. Imagine a civilization so advanced that history had never seen its like before. Yet, because they relied solely on their physical strength and worldly dominance, they became blind to the truth. They believed their pillars would make them immortal. This teaches us that human achievement, no matter how grand, is temporary if it is stripped of gratitude and faith. We must always ground our successes in the recognition of our Creator, rather than the pride of our own hands."
+        },
+        {
+          "type": "narrative",
+          "text": "Our journey through these verses continues as we encounter the people of Thamud. These people were master engineers of their time, carving intricate, stable homes directly into the solid rock of the valley. Their architecture was a testament to their skill, yet their hearts became hardened like the very stones they shaped. Following them, we are reminded of Pharaoh, the tyrant described as the owner of the stakes. Whether these stakes referred to instruments of torture or the foundations of his vast, oppressive control, the name remains a symbol of absolute power gone wrong. Each of these nations reached the pinnacle of influence, thinking they were untouchable, yet their stories are preserved today only as lessons for those who choose to listen to the whisper of guidance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "89:12",
+          "text": "And spread much corruption therein.",
+          "note": "The root of true failure is often found when influence is used to cause harm rather than bring peace."
+        },
+        {
+          "type": "narrative",
+          "text": "These twelve verses paint a vivid picture of the consequences of straying from the straight path. We see a pattern emerge: great power, immense talent, and structural brilliance, all followed by severe overstepping. They committed excesses, believing that their material wealth shielded them from accountability. They spread {{term:Corruption}} throughout the lands, causing chaos where there should have been order. But consider this: the same hands that carved the mountains could have built a legacy of mercy. The same strength that raised the pillars of Iram could have supported the weak. When we analyze these verses, we are not just reading ancient history; we are examining the nature of the human heart when it is intoxicated by its own success and isolated from the humble remembrance of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first segment, let us hold these lessons close to our hearts. We might not be building cities with pillars or carving palaces into mountain ranges, but we all have our own forms of influence, our own 'pillars' of strength, and our own zones of power—whether that is in our homes, our workplaces, or our communities. The danger isn't in the success itself, but in the arrogance that can grow from it. When we feel strongest, that is exactly when we should be most humble. The dawn that breaks after the darkest night is a reminder that Allah is always in control, and that even the greatest empires of the past were merely guests upon this earth, just as we are."
+        },
+        {
+          "type": "narrative",
+          "text": "Take a moment to breathe. The world is vast, and the stories of the past are deep, but they all converge here, in the present moment, for your benefit. You have been given the gift of reflection. As you look at the cycle of the sun and the rise and fall of nations, ask yourself where you stand. Are you using your strength to build, or to corrupt? Are you standing tall with pride, or with gratitude? This episode is but the beginning of a profound dialogue between your soul and the Word of Allah. Keep this reflection with you as you go about your day, and remember that every dawn is a fresh opportunity to turn toward the path of humility and lasting goodness."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look at your current life and accomplishments, do you view them as personal victories or as blessings from Allah that carry a responsibility?",
+          "encouragement": "Trust that your humility is the most beautiful structure you can ever build."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Weight of Our Choices",
+      "verseRange": "89:13 – 89:24",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Observation": {
+          "term": "Mirsaad",
+          "arabic": "مِرْصَاد",
+          "meaning": "A place of watching or ambush where nothing escapes the sight of the Creator."
+        },
+        "Provision": {
+          "term": "Rizq",
+          "arabic": "رِزْق",
+          "meaning": "The physical and spiritual sustenance granted to us by Allah."
+        },
+        "Remembrance": {
+          "term": "Dhikra",
+          "arabic": "ذِكْرَى",
+          "meaning": "The act of recalling the truth when it is already too late to change one's path."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler. As we sit here in the quiet glow of our lantern, we turn our hearts to the second movement of Surah Al-Fajr. The previous verses spoke of the mighty civilizations of old—people who built towering structures and held great power. But remember, all that strength did not save them when they crossed the boundaries set by their Creator. Allah tells us that He poured upon them a scourge of punishment, a reminder that human arrogance is no match for divine justice. We must understand that Allah is always in {{term:Observation}}, watching over the affairs of His creation with perfect clarity. Nothing we do, whether hidden in our hearts or displayed to the world, ever escapes His sight. This awareness is the heartbeat of a soul striving for true peace."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed as a profound correction to the human perspective on worldly success. In pre-Islamic society, as often in our modern times, people tended to confuse prosperity with spiritual approval. If a person was wealthy, they assumed Allah loved them; if they were poor, they assumed Allah was punishing or humiliating them. Through these verses, Allah shatters that narrow mindset. Scholars like Ibn Kathir explain that these verses address those who judge their standing with God based solely on their bank accounts. The revelation serves as a wake-up call, shifting the focus from external wealth to the internal state of the heart, specifically regarding how one treats the vulnerable and how one views their responsibility toward others."
+        },
+        {
+          "type": "quote",
+          "verseRef": "89:13",
+          "text": "So your Lord poured down upon them a scourge of punishment.",
+          "note": "Even the mightiest empires cannot withstand the consequences of their own pride and corruption."
+        },
+        {
+          "type": "narrative",
+          "text": "The narrative shifts now to the way we humans often think about our own lives. When Allah tests us with generosity and expands our {{term:Provision}}, we might wrongly exclaim that He has honored us, as if our wealth is proof of our personal righteousness. Yet, when He restricts our livelihood, we might feel insulted or humiliated, believing we have been cast aside. This is a fragile way to live, shifting with the tides of fortune. Allah corrects this logic sharply. He tells us that our response should not be based on our comfort or discomfort, but on our character. If we are truly honored, we will show it by our kindness to those who have less, especially the orphans who have no one to speak for them."
+        },
+        {
+          "type": "narrative",
+          "text": "The test continues in how we interact with the society around us. Do we urge each other to feed the poor, or are we too busy guarding our own interests? The Quran highlights a critical sickness of the heart: the greedy consumption of inheritance, where wealth is snatched away from those who are entitled to it. People love wealth with such an intense and immense love that it blinds them to the rights of the needy and the duties they owe to their Creator. This love for the world, this preoccupation with hoarding, prevents the heart from growing. It creates a barrier between us and the purpose for which we were created, which is to be stewards of goodness, not just collectors of gold and silver."
+        },
+        {
+          "type": "quote",
+          "verseRef": "89:24",
+          "text": "He will say, “If only I had forwarded for my life.”",
+          "note": "The deepest regret is realizing that we were busy gathering things we could never take with us."
+        },
+        {
+          "type": "narrative",
+          "text": "Then, the tone of the Surah shifts, becoming heavy and awe-inspiring. Imagine the moment when the earth is leveled, pounded, and crushed. The familiar landmarks of our world—the mountains, the buildings, the plains—are reduced to dust. In that terrifying yet magnificent scene, the Lord arrives, and the angels appear in row after row. It is a moment of absolute truth. On that day, Hell is brought forward, exposed to the view of all. Man will experience a sudden, piercing {{term:Remembrance}}. He will recall everything he did and everything he neglected. But at that hour, the opportunity for action has passed. The realization of what he should have done brings only a heavy, aching sorrow."
+        },
+        {
+          "type": "narrative",
+          "text": "He will look back at his life and wish, with a desire that cannot be quenched, that he had sent something forward—some good, some charity, some kindness—for the true life that comes after death. This is the heart-wrenching lesson for us today: the things we cling to, the wealth we love with such intensity, will remain behind in this world when we pass. The only things that travel with us into the next life are the good deeds we have 'sent ahead.' Everything else, no matter how much we prized it, will vanish like a dream upon waking. The dawn of the Day of Judgment reveals exactly what is real and what was merely a temporary distraction."
+        },
+        {
+          "type": "narrative",
+          "text": "Take a moment to let these words settle in your heart as the lantern flickers. We are all living in a time of testing. Whether we have much or little, the question remains the same: what are we sending ahead? Are we using our resources to build up those around us, or are we letting our love for the world harden our hearts? It is not too late for us, unlike the regretful soul mentioned in the verse. We are still in the land of opportunity. We can still choose to be the person who feeds the poor, protects the orphan, and views every bit of provision as a responsibility to be shared. Let us make today a day where we send forward something that will make our future self smile with gratitude."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you could see the fruits of your good deeds waiting for you in the hereafter today, what is one act of kindness you would commit right now to add to that store?",
+          "encouragement": "Your smallest act of sincerity is a precious investment in your eternal home."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Homecoming of the Reassured Soul",
+      "verseRange": "89:25 – 89:30",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Nafs Mutma'inna": {
+          "term": "Nafs Mutma'inna",
+          "arabic": "النفس المطمئنة",
+          "meaning": "A soul that has found absolute peace and certainty through the remembrance of Allah."
+        },
+        "Jannah": {
+          "term": "Jannah",
+          "arabic": "الجنة",
+          "meaning": "The eternal paradise promised to those who remain faithful to Allah."
+        },
+        "Hisab": {
+          "term": "Hisab",
+          "arabic": "حساب",
+          "meaning": "The ultimate day of reckoning where every deed is accounted for before the Creator."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear friend, to the final light of Surah Al-Fajr. As we gather here, our lantern casting soft shadows, we reach the conclusion of a journey that started with the break of dawn and the stories of ancient, mighty nations. We have walked through the history of those who were consumed by arrogance and wealth, seeing how their stories ended in silence. Now, we arrive at the threshold of the final meeting. It is a moment of profound gravity. Allah speaks of a day when the masks of this world fall away, and the true reality of every human heart is laid bare. As we approach this {{term:Hisab}}, we must remember that justice is not merely a concept, but a living, breathing promise from the One who knows every hidden secret of our hearts."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These closing verses of Surah Al-Fajr represent the culmination of the Quranic warning to those who neglected the poor and lived only for the accumulation of worldly power. Scholars note that these verses were revealed to shift the focus of the believers from the temporary trials of the dunya to the eternal promise of the Akhirah. They serve as a sharp contrast: while the disbelievers who rejected the truth faced destruction in this life and divine retribution in the next, the believers who nurtured their souls with patience and goodness were promised a homecoming unlike any other. It is a narrative of ultimate closure, signaling that the arrogance of the powerful will be met with the supreme authority of the Almighty."
+        },
+        {
+          "type": "quote",
+          "verseRef": "89:25-26",
+          "text": "So on that Day, none will punish as He punishes. And none will shackle as He shackles.",
+          "note": "These verses remind us that Allah is the ultimate Judge, and His decree is beyond anything humans can replicate."
+        },
+        {
+          "type": "narrative",
+          "text": "Imagine the scene. The world we know—the fleeting lights, the noise, the pride of the wealthy—has vanished like mist under the morning sun. In these moments, the reality of the divine reach is absolute. There is a terrifying majesty in the thought that when justice is served, no other power can intervene. The shackles described here are not just physical; they are the weight of one’s own choices, binding the soul that refused to acknowledge its Creator. It is a sobering reflection on the seriousness of our existence. We are here to choose our path, and these verses urge us to walk the way of humility and light, far from the entrapment of ego that leads to such a heavy end."
+        },
+        {
+          "type": "narrative",
+          "text": "But now, the tone shifts beautifully. Just as the darkest part of the night gives way to the morning, the Quran turns its gaze toward the beautiful, calm, and {{term:Nafs Mutma'inna}}. This is the soul that has endured the struggles of life, stayed true to the path of goodness, and kept its focus on the Creator. It is invited back to its home. Imagine the relief of a traveler who has walked a long, treacherous path finally seeing the lights of home in the distance. The soul is told to return, not as a stranger, but as a beloved guest. There is such profound warmth in this invitation, a promise that all the sacrifices made for the sake of truth will be honored in a way that exceeds all human imagination."
+        },
+        {
+          "type": "quote",
+          "verseRef": "89:30",
+          "text": "Enter My Paradise.",
+          "note": "The ultimate reward, where every longing is met with the divine presence of the Most Merciful."
+        },
+        {
+          "type": "narrative",
+          "text": "The soul is not just told to return; it is told that it is 'well-pleased and pleasing'. Think of the depth of that acceptance. To be pleased with Allah means that you accepted your trials and your blessings with grace, and to be pleasing to Allah means that your life’s work was accepted by Him. It is the highest level of success. You are welcomed to 'enter among His servants', joining the company of the righteous, the prophets, and those who kept their promise to Him. This is the ultimate community, a gathering of hearts that all beat with the love of Allah. Here, there is no more exhaustion, no more fear, and no more questions left unanswered by the weight of time."
+        },
+        {
+          "type": "narrative",
+          "text": "And finally, the invitation to {{term:Jannah}}. The words are simple, yet they hold the weight of forever. It is the destination we all dream of, yet it is earned through the consistency of our daily choices. When we talk about discipline in our faith, we are really talking about preparing our souls for this specific moment of entry. It is about molding our character so that we fit into that space of absolute beauty. The verses are a map for our lives, guiding us away from the shackles of arrogance and toward the open, expansive gates of mercy. It is a call to live today with the hope of that homecoming fueling our every action and thought."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this final episode of our study, let the silence of this moment settle within you. Surah Al-Fajr has taken us from the darkness of the past to the glory of the future. We began with the dawn, and we end with the invitation to paradise. Your life is currently in the middle of these pages. You are building your own chapter, deciding whether your soul will seek the peace of the Lord or be weighed down by the chains of this world. May your daily actions be the steps that carry you closer to that welcoming voice. Keep your heart attached to the Quran, and let its light guide you through the fog of the world until the day you hear that beautiful call to return."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you were to stand before your Lord today, what is the one habit or trait you are nurturing that you hope will define your soul in that moment of return?",
+          "encouragement": "Be gentle with yourself, for every step toward improvement is a step toward that eternal home."
+        }
+      ]
+    }
+  ]
+}

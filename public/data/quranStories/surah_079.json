@@ -1,0 +1,304 @@
+{
+  "surahNumber": 79,
+  "name": "سُورَةُ النَّازِعَاتِ",
+  "englishName": "An-Naazi'aat",
+  "meaning": "Those who drag forth",
+  "revelation": "Meccan",
+  "totalVerses": 46,
+  "headline": "The Angels and the Coming Hour",
+  "summary": "Full zero-truncation storybook covering all 46 verses of Surah An-Naazi'aat (Those who drag forth) across 4 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "desert_sunset",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Angels and the Coming Hour",
+      "verseRange": "79:1 – 79:12",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Mala'ikah": {
+          "term": "Mala'ikah",
+          "arabic": "ملائكة",
+          "meaning": "These are the noble, unseen beings created from light who carry out the commands of Allah."
+        },
+        "Yawm al-Qiyamah": {
+          "term": "Yawm al-Qiyamah",
+          "arabic": "يوم القيامة",
+          "meaning": "This refers to the Day of Resurrection, when all of creation will be gathered to meet their Lord."
+        },
+        "Tafakkur": {
+          "term": "Tafakkur",
+          "arabic": "تفكر",
+          "meaning": "This is the act of deep, purposeful reflection or contemplation on the signs of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to the gentle shade of this storybook. Imagine sitting beneath the vast, cooling canopy of the desert at sunset, where the golden horizon reminds us of the fleeting nature of our world. Today, we begin a profound journey into Surah An-Naazi'aat. Allah begins this chapter by swearing by the {{term:Mala'ikah}}, those unseen servants of the Divine who execute His will with precision. Whether they are extracting the souls of the arrogant with violence or gently taking the spirits of the righteous, they are witnesses to a reality we often forget. They glide through the heavens as if swimming in deep waters, racing to fulfill their sacred duties. This is a reminder that while our eyes see only the material world, the universe is pulsing with the hidden, busy activity of those who obey Allah in every motion, regulating the affairs of this entire cosmos."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir explain that these opening verses were revealed in Makkah when the message of Islam was met with harsh skepticism. The disbelievers of the Quraysh, particularly those who rejected the concept of an afterlife, would mock the Prophet Muhammad (peace be upon him) for claiming that humans would be brought back to life after becoming mere bones and dust. These early verses were sent down to awaken their hearts, contrasting the absolute power of Allah—demonstrated by the complex, orderly work of the angels—with the fragile, temporary nature of human life on earth, preparing the audience for the inevitable reality of the Day of Judgment."
+        },
+        {
+          "type": "quote",
+          "verseRef": "79:1",
+          "text": "By those who snatch violently.",
+          "note": "Even in moments of severity, there is a Divine order at work that we must respect and fear."
+        },
+        {
+          "type": "narrative",
+          "text": "As we look further, the imagery shifts from the silent, swift work of angels to the earth-shattering event of {{term:Yawm al-Qiyamah}}. The Quran paints a scene of absolute transformation. When the first blast of the Horn shakes the foundation of all creation, the status quo of our reality will vanish. It is followed by the second blast, the successor that signals the arrival of the final meeting. On that day, the pride that humans carry—the stubbornness we show when we ignore our purpose—will crumble. Hearts that once felt secure and indifferent will begin to pound with uncontrollable dread. Their sights will be downcast, humbled by the majesty of the One they once chose to ignore, and all the grand ambitions of this life will suddenly seem smaller than a grain of desert sand."
+        },
+        {
+          "type": "narrative",
+          "text": "The people who once lived in the safety of their ignorance, dismissive of the unseen, will be confronted with the very truth they labeled a fairy tale. They looked at the cycle of life and death and convinced themselves that they were simply the masters of their own destiny, never to return. They would mockingly ask if they were really to be restored to their original condition. They looked at the graves of their ancestors, seeing only decay, and convinced their hearts that resurrection was a logical impossibility. Engaging in such {{term:Tafakkur}} as they mocked, they concluded that the idea of returning to account for their deeds was a losing proposition, a total disaster that they refused to believe would ever actually touch their lives."
+        },
+        {
+          "type": "quote",
+          "verseRef": "79:12",
+          "text": "They say, “This is a losing proposition.”",
+          "note": "When we reject the truth to protect our comfort, we are the ones who ultimately lose our own soul."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider how human nature often clings to the comfortable lie rather than the challenging truth. The skeptics of old used the decay of bones as an excuse to avoid accountability. They essentially argued that since they could not imagine how life could return to a skeleton, it must be impossible. Yet, the same Power that brought them into existence from nothing is the One who arranges the affairs of the stars and the angels. This is the struggle of the heart: to move past the immediate, physical experience of the world and to anchor ourselves in the promise of the Creator. These twelve verses ask us to pause, to look at the sky and the ground beneath us, and to ask ourselves if we are truly ready for the moment when everything changes."
+        },
+        {
+          "type": "narrative",
+          "text": "Life is a sequence of moments regulated by Allah, much like the angels who arrange the events of our universe. Every breath we take, every sunrise we witness, and every trial we face is a part of this greater, Divine regulation. When we feel overwhelmed by the noise of our daily lives, we can find comfort in knowing that there is an order and a purpose behind the chaos. The trembling hearts mentioned in the verses are not meant to make us despair, but to wake us from a deep slumber. If we realize today that our return to Allah is not a losing proposition but a homecoming, we change the way we walk, talk, and treat those around us. We trade our arrogance for humility, knowing that our actions today are the seeds of our harvest tomorrow."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first part of our study, let the tranquility of the desert sunset settle into your heart. The angels are active, the earth is temporary, and the truth is constant. You have been given the gift of belief, a light that guides you through the shadows of doubt. When you look at the world around you, remember that the same rhythm that governs the stars is also guiding your life toward its ultimate destination. Do not be like those who think they have found a way to escape the truth, but be like those who embrace it with a soft and open spirit. Take these verses with you into your day, and let them be the quiet whisper that reminds you to prepare for the meeting that defines everything."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If today was the day my heartbeat paused and I returned to my Lord, what is one thing I would wish I had focused on more instead of the temporary worries of this world?",
+          "encouragement": "Allah is closer to you than your own heartbeat; trust Him with your tomorrow."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Call of Sacred Tuwa",
+      "verseRange": "79:13 – 79:24",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Zajrah": {
+          "term": "Zajrah",
+          "arabic": "زَجْرَة",
+          "meaning": "A single, piercing shout that commands total attention and immediate action."
+        },
+        "Tuwa": {
+          "term": "Tuwa",
+          "arabic": "طُوًى",
+          "meaning": "A blessed, sacred valley where Allah spoke directly to Prophet Moses."
+        },
+        "Tughyan": {
+          "term": "Tughyan",
+          "arabic": "طُغْيَان",
+          "meaning": "The act of exceeding all limits in disobedience and arrogance toward the truth."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine sitting here in the quiet glow of our lantern, far from the noise of the world. In our last meeting, we spoke of the angels who bring order to the universe. Now, the Quran shifts our gaze toward the ultimate destination. Allah reminds us that all this complex machinery of life will come to an abrupt stop with a single {{term:Zajrah}}. It is not a long, drawn-out process; it is a sudden, definitive sound. In the blink of an eye, the earth will yield everything it has hidden, and humanity will wake up, alert and standing upon the surface of the earth, staring into the reality they once ignored. The feeling of certainty replaces the fog of doubt, and the soul realizes that the life we are living now was merely a prelude to this great awakening."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period when the Prophet Muhammad (peace be upon him) was facing immense rejection from the Quraysh leaders. The story of Moses (Musa) was narrated to comfort him, highlighting that the struggle against arrogance and the refusal to accept the truth is an ancient conflict. Just as Pharaoh challenged the messengers of his time, the disbelievers in Makkah were mocking the Day of Resurrection. Allah reminds both the Prophet and his community that every tyrant eventually meets their end when faced with the undeniable reality of God’s signs."
+        },
+        {
+          "type": "quote",
+          "verseRef": "79:13",
+          "text": "Indeed, it will be but one shout, And suddenly they will be [alert] upon the earth's surface.",
+          "note": "A single command from Allah is all it takes to bring all of creation into presence."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah then asks a profound question: ‘Has the story of Moses reached you?’ This is not because the Prophet does not know, but because we need to reflect on the heart of the matter. We are transported to the sacred valley of {{term:Tuwa}}. Picture the night, the silence, and the sudden encounter with the Divine. Allah calls out to Moses, appointing him for a monumental task. He is sent to Pharaoh, a man whose {{term:Tughyan}} has reached the heavens. Imagine the weight of this mission: walking into the palace of the most powerful tyrant to invite him to purity. Allah does not tell Moses to fight him with swords, but to offer him a path to cleanse his heart and turn toward the Creator with awe. This teaches us that the core of our message is always mercy and rectification."
+        },
+        {
+          "type": "narrative",
+          "text": "Moses arrives and demonstrates the clearest of miracles, a sign that would make anyone pause. Yet, the tragedy of the human heart is shown in Pharaoh’s reaction. Instead of humility, he chooses denial. He actively defies the truth because he prefers his own ego over the light of guidance. He turns his back, not just in silence, but in a frantic effort to keep his influence alive. He gathers his people, he proclaims his authority, and he desperately tries to drown out the voice of conscience. It is a portrait of someone who is so afraid of losing their status that they would rather wage war against the truth itself than admit they are merely a servant of the Almighty."
+        },
+        {
+          "type": "quote",
+          "verseRef": "79:24",
+          "text": "And said, ‘I am your Lord, the most high.’",
+          "note": "Arrogance eventually blinds a person to the point of claiming divinity over their own soul."
+        },
+        {
+          "type": "narrative",
+          "text": "What follows is the ultimate display of delusion. Pharaoh stands before his people and dares to say, ‘I am your Lord, the most high.’ Can you feel the chilling nature of that statement? He is trying to elevate himself above the very existence that sustains his own life. This is the ultimate peak of rebellion. By claiming this lordship, he is effectively trying to become the object of worship for his people. He believes that if he can control the bodies and minds of those around him, he can escape the reality of the Creator. But Allah is showing us, through this historical mirror, that no matter how loud a tyrant screams his own name, the truth of the one, true Lord remains the only reality that stands at the end of time."
+        },
+        {
+          "type": "narrative",
+          "text": "We must look at our own lives through these verses. How many times do we, like Pharaoh, try to become the lords of our own small worlds? We might not claim to be gods, but when we ignore the commands of Allah because they conflict with our desires, are we not putting our own 'self' in the highest position? When we act as if we are the masters of our own destiny, ignoring the guidance that leads to purification, we are repeating that same pattern of arrogance. The story of Moses and Pharaoh is not just a relic of the past; it is a live map of the human heart. It asks us to choose: will we be like the one who turns his back in denial, or the one who seeks to be cleansed?"
+        },
+        {
+          "type": "narrative",
+          "text": "As we sit here, let the lesson sink in. The loud, arrogant claims of those who deny God are just whispers compared to the coming shout of truth. Pharaoh felt secure in his palace, surrounded by his people and his immense wealth, yet all of that evaporated when the time was right. We are being invited to use our short time on earth to align ourselves with the truth before that sudden moment arrives. The invitation given to Pharaoh is the same one offered to us every single day: to be cleansed, to find guidance, and to develop a heart that fears Allah with love and reverence. Let us step out from the shadows of our own pride and walk toward the light of the One who holds the keys to all existence."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small area of your life have you been clinging to your own 'lordship' instead of surrendering to Allah’s guidance?",
+          "encouragement": "Be gentle with your soul today, for recognizing the struggle is the very first step toward true liberation."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "Signs of Power and Truth",
+      "verseRange": "79:25 – 79:36",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Nakalan": {
+          "term": "Nakalan",
+          "arabic": "نَكَالًا",
+          "meaning": "An exemplary, cautionary punishment meant to serve as a warning to others."
+        },
+        "Taha": {
+          "term": "Taha",
+          "arabic": "طَحَاهَا",
+          "meaning": "To spread out or flatten, referring to the vast expanse of the Earth created by Allah."
+        },
+        "At-Tammah": {
+          "term": "At-Tammah",
+          "arabic": "الطَّامَّةُ",
+          "meaning": "The great overwhelming calamity or the final, all-encompassing Day of Resurrection."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Peace be upon you, dear traveler. As we sit beneath the shade of this olive tree, the breeze carries the weight of history. In our last gathering, we looked at the pride of Pharaoh. He stood tall, declaring himself a god, but Allah is the King of all kings. The Quran tells us that Allah seized him in a final, crushing way. This was not just a punishment for his tyranny, but an {{term:Nakalan}}—a profound, clear warning for every soul that dares to forget its Creator. When we read of Pharaoh’s end, we should feel a shiver of humility. It is a reminder that no matter how much power or status we hold in this world, we are always held accountable by the One who gave us that breath of life in the first place."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed to the Prophet Muhammad (peace be upon him) during the early Meccan period. The idols of Quraish were mocking the idea of the afterlife, claiming it was impossible to be resurrected after the body had turned to dust. Allah responds to these doubts by redirecting their attention to the wonders of the cosmos. By citing the story of Pharaoh, Allah provides a historical example of a man who denied the truth until it was too late, proving that the One who created the heavens and the earth is perfectly capable of gathering the creation together once more."
+        },
+        {
+          "type": "quote",
+          "verseRef": "79:25-26",
+          "text": "So Allah seized him in exemplary punishment for the last and the first. Indeed in that is a warning for whoever would fear Allah.",
+          "note": "True strength lies in acknowledging our total dependence on the Almighty."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, turn your eyes toward the horizon and look upward. Allah asks us a rhetorical question that challenges our limited perspective: Are you a more difficult creation than the heaven? It is a beautiful irony, is it not? We look at the vast expanse of the sky, with its infinite depth, and we find it daunting. Yet, for Allah, creating the human heart and soul is as effortless as raising the roof of the stars. He constructed the firmament, raising its ceiling high and giving it perfect proportions. He dimmed its night with shadow and brought forth its brightness, the golden sun, to awaken the world. This is the {{term:Taha}} of His creation—the spreading and ordering of existence that sustains us every single day."
+        },
+        {
+          "type": "narrative",
+          "text": "After He fashioned the heavens, He turned His attention to the earth, spreading it out as a comfortable resting place for us. Have you ever considered the sheer miracle of the ground beneath your feet? From it, He extracted the flowing water that gives us life and the green pasture that feeds our livestock. He anchored the massive mountains firmly, acting like stakes to keep the earth steady and balanced. All of this—the water, the hills, the plains, and the vegetation—is not here by accident. It is a calculated provision, a generous gift designed for our comfort and the sustenance of the animals we depend upon. It is a world crafted with love, specifically for you."
+        },
+        {
+          "type": "narrative",
+          "text": "However, we must remain mindful that this world is not our final destination. The verses remind us that everything we enjoy today is a temporary state. The day will come when the greatest {{term:At-Tammah}} arrives—that overwhelming calamity that will shake the foundation of everything we have ever known. On that momentous day, all the veils will be lifted. The human heart will suddenly remember everything it strove for. Whether we spent our lives chasing the fleeting shadows of this world or sowing seeds for the eternal garden, every single effort will be made clear and present in our memory."
+        },
+        {
+          "type": "quote",
+          "verseRef": "79:36",
+          "text": "And Hellfire will be exposed for all those who see.",
+          "note": "May our hearts be filled with the light of guidance so we may seek the shade of His mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "On that day, the reality of our choices will be laid bare. The Fire will be visible to everyone, and every soul will see the consequences of its deeds. It is a sobering thought, but one that is meant to wake us up, not to leave us in despair. This imagery is a mercy, for it encourages us to use our remaining time wisely. Before the cataclysm arrives, we have the opportunity to reflect on what we are striving for right now. Are we chasing things that will hold value when we stand before our Lord, or are we chasing the wind? The Quran offers us this vision now so that we might choose a different path today, while the doors of repentance remain wide open."
+        },
+        {
+          "type": "narrative",
+          "text": "Dear friend, consider the consistency of your faith in these moments. The same Allah who anchored the mountains is the One who anchors your heart when the world feels like it is shifting. When life feels overwhelming, look at the sky or touch the earth and remember: the Designer of this entire system is the One who hears your quietest prayers. He provided for you when you were helpless in the womb, and He provides for you now as you walk this earth. Trust that the same grace that brings the sunrise after the darkness of night is capable of turning your current struggles into a beautiful, lasting relief. Stay close to Him, for that is the only true safety."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew today was the day you would remember everything you ever strove for, would you be proud of the goals you are currently chasing?",
+          "encouragement": "Let your heart rest in the knowledge that every small act of goodness you do today is being recorded by the Most Kind."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "Choosing The Path Ahead",
+      "verseRange": "79:37 – 79:46",
+      "readMinutes": 7,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Tughyan": {
+          "term": "Tughyan",
+          "arabic": "طغيان",
+          "meaning": "Going beyond all bounds and crossing the limits set by Allah."
+        },
+        "Hawa": {
+          "term": "Hawa",
+          "arabic": "هوى",
+          "meaning": "The base desires or passions of the self that pull one away from righteousness."
+        },
+        "Maqam": {
+          "term": "Maqam",
+          "arabic": "مقام",
+          "meaning": "The honorable, awe-inspiring standing position before Allah on the Day of Judgment."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Sit with me a while, friend. As the shadows lengthen across the hills of Makkah, we reach the final, heart-stirring conclusion of Surah An-Naazi’aat. The Quran now shifts from the grand cosmic signs of the universe to the very personal choices we make every single day. Allah describes two destinies, painted in sharp contrast. One is for the person who chooses to live without boundaries, following only their own whims. Such a person is characterized by {{term:Tughyan}}, a state of rebellion where the temporary comforts of this world are preferred over the eternal reality of the next. It is a sobering reminder that when we prioritize the 'now' at the expense of our faith, we lose sight of our ultimate destination, leaving our hearts tethered to a world that is destined to pass away, often forgetting that our home is elsewhere."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the early Makkah period when the disbelievers of the Quraysh persistently mocked the Prophet Muhammad (peace be upon him) about the timing of the Hour. They did not ask out of sincere curiosity or a desire to prepare; rather, they asked to mock the very idea of accountability. They believed that if death was the end, they could live however they pleased. Allah responded by turning the focus away from the exact date—which is knowledge known only to Him—and directing their attention instead to the gravity of the meeting itself. By emphasizing that the Prophet (peace be upon him) was merely a warner, the Quran established that the responsibility of the messenger was to warn, while the responsibility of the human was to prepare for the inevitable arrival of the truth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "79:37",
+          "text": "So as for he who transgressed and preferred the life of the world, then indeed, Hellfire will be his refuge.",
+          "note": "A heavy warning for those who let temporary pleasures blind them to their eternal purpose."
+        },
+        {
+          "type": "narrative",
+          "text": "In direct contrast to the defiant, we find the beauty of those who cultivate a different kind of inner strength. The Quran speaks of the one who fears the {{term:Maqam}} of their Lord. This is not a fearful terror that makes one run away, but a profound reverence that keeps one grounded. This believer understands that standing before their Creator is the most important encounter of their existence. Consequently, they actively restrain their self from its base desires, or {{term:Hawa}}, which constantly clamor for immediate satisfaction. By choosing to hold back from what is forbidden, they are not denying themselves happiness; rather, they are investing in a joy that lasts forever. Paradise, in all its vastness and peace, becomes the final home for those who practiced patience in the face of life's many trials."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, the tone shifts as the disbelievers return to their questioning. They keep pestering the Prophet with questions about the Hour, asking, 'When will it finally arrive?' It is an attempt to deflect from the moral weight of his message. The answer provided by Allah is deeply humbling: the Prophet himself has no knowledge of it. It is not a secret to be unveiled by human logic or impatience. The finality of all things rests solely with the Creator. We often spend our lives anxious about things we cannot control—the future, the timing of events, or the mysteries of the unseen. But the Quran invites us to release that anxiety. Instead of focusing on the 'when,' we are guided to focus on the 'how'—how we live, how we love, and how we serve our Lord while the sun is still shining."
+        },
+        {
+          "type": "quote",
+          "verseRef": "79:46",
+          "text": "On the Day when they witness it—as though they only stayed an evening, or its morning.",
+          "note": "Life is but a fleeting moment, a brief twilight before the dawn of eternity."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the perspective given in these final verses: you are only a warner for those who truly dread the day of reckoning. A warner is like a lighthouse in the dark—he does not force the ships to steer, he simply lights up the dangerous rocks so the sailors can choose to turn away. The responsibility of the messenger is fulfilled through truthfulness and clarity, and the responsibility of the listener is to take that message to heart. Those who truly fear the Hour do not spend their days in paralyzed fear; instead, they spend their days in active goodness. They recognize that the warning is not meant to break their spirit, but to awaken it, providing the clarity needed to navigate the challenges of life without losing their path or their integrity."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, we are given a stark perspective on time itself. The verse states that when the people finally witness the Hour, it will seem as if their entire life in this world was merely a fleeting moment—no longer than the duration of a single afternoon or a bright morning. Think of the things you worry about today: the stress, the small losses, the difficult people. In the span of eternity, these troubles are smaller than a blink. We hold onto the world so tightly, yet we are only travelers passing through. This perspective is intended to bring peace to the believer. When we realize how short our time here really is, the importance of our daily spiritual discipline—our prayers, our kindness, our patience—becomes crystal clear. We are preparing for a long journey, and every good deed is a provision."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let us hold onto this warmth. The Surah began by describing the intensity of the angels dragging forth the souls of the wicked, and it ends by telling us exactly how to ensure our own souls are at peace. By choosing to prioritize our connection to Allah over the fleeting allure of the world, we find our shelter. We learn to manage our desires, we find comfort in our limited knowledge, and we embrace the responsibility of living a life that reflects our faith. Let the closing message of this Surah be a gentle reminder in your heart today: keep your eyes on the horizon of the afterlife, keep your feet firmly on the path of righteousness, and never underestimate the value of a single day spent in obedience to your Lord."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If today was my only morning or afternoon in this world, what is the one thing I would want to have left behind as a sign of my love for Allah?",
+          "encouragement": "Take a deep breath and trust that your smallest good deed is being recorded for an eternal reward."
+        }
+      ]
+    }
+  ]
+}

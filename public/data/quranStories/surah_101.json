@@ -1,0 +1,88 @@
+{
+  "surahNumber": 101,
+  "name": "سُورَةُ القَارِعَةِ",
+  "englishName": "Al-Qaari'a",
+  "meaning": "The Calamity",
+  "revelation": "Meccan",
+  "totalVerses": 11,
+  "headline": "The Day of the Shocker",
+  "summary": "Full zero-truncation storybook covering all 11 verses of Surah Al-Qaari'a (The Calamity) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Day of the Shocker",
+      "verseRange": "101:1 – 101:11",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Al-Qariah": {
+          "term": "Al-Qariah",
+          "arabic": "القارعة",
+          "meaning": "A name for the Day of Judgment, meaning the striking or shocking calamity that knocks on the hearts of people."
+        },
+        "Hawiayah": {
+          "term": "Hawiyah",
+          "arabic": "هاوية",
+          "meaning": "A deep, bottomless abyss or pit that serves as a dwelling place for those whose deeds were light."
+        },
+        "Mawazin": {
+          "term": "Mawazin",
+          "arabic": "موازين",
+          "meaning": "The scales of divine justice used to weigh the good and bad deeds of every human being."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of knowledge, to our quiet corner where the light of the Quran glows brightest. Imagine sitting with me as the world outside fades into stillness, leaving only our focus on the eternal words of Allah. Today, we open the pages to Surah Al-Qariah, a chapter that shakes the soul awake like a sudden knock on a door in the dead of night. It speaks of the “Al-Qariah” or the {{term:Al-Qariah}}, a terrifying and glorious event that marks the end of all worldly things. Just as a hammer strikes an anvil, this day will strike the hearts of everyone with its sudden intensity. It is a moment of absolute truth where nothing can be hidden, and every action we have ever taken—no matter how small—will rise to meet us face to face."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Qariah was revealed in Makkah during a time when the early Muslims faced immense pressure and disbelief from the Quraysh. The message served as a powerful reminder to those who denied the resurrection, shifting their focus from the temporary struggles of this life to the absolute certainty of the afterlife. By describing the day of judgment with such vivid, sensory language, Allah provided comfort to the believers—assuring them that justice would be served—while providing a stern warning to the arrogant that their power and wealth would eventually lose all weight on the final day."
+        },
+        {
+          "type": "quote",
+          "verseRef": "101:1",
+          "text": "The Striking Calamity. What is the Striking Calamity?",
+          "note": "Allah uses this powerful imagery to wake us from the sleep of heedlessness."
+        },
+        {
+          "type": "narrative",
+          "text": "As we move into the middle of this chapter, the imagery becomes breathtakingly vast. The Quran describes a scene that feels like a dream turned into reality: people scattered like moths moving aimlessly toward a light, their confusion and fear palpable. Beneath them, the mountains—those symbols of strength and permanence that we trust to hold the earth together—will be made like tufted, fluffed-up wool, easily blown away by the winds of destiny. This contrast is intentional, my friend; it teaches us that anything we think is solid in this world is actually fragile. We rely on our careers, our homes, and our plans, but on that day, even the peaks of the earth will surrender to the majesty of the Creator, reminding us that only our {{term:Mawazin}} will hold any real, lasting significance."
+        },
+        {
+          "type": "narrative",
+          "text": "We now come to the heart of the matter, where the Quran speaks of the weighing of our souls. It is a simple but profound truth: our life is a collection of choices, and every good deed adds a weight of mercy and light to our record. Those who lived with sincerity, whose scales are heavy with goodness, kindness, and devotion, will find themselves in a life of complete contentment. It is a life where no sadness or worry can touch them. On the other hand, the one whose scales are light—the one who spent their life chasing shadows and ignoring the guidance of their Lord—will face a difficult homecoming. Their destination is the deep, dark abyss, a reality far more severe than any trial we have ever known in this life."
+        },
+        {
+          "type": "quote",
+          "verseRef": "101:11",
+          "text": "It is a Fire, intensely hot.",
+          "note": "This final description leaves us with a solemn reminder of the seriousness of our choices."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verses of this Surah are like a mirror held up to our daily intentions. When the Quran asks, “Do you know what it is?” it is not just asking a question; it is inviting us to pause and truly reflect on the gravity of what is to come. The {{term:Hawiayah}} is described as an intensely hot fire, a place that serves as a final, sobering end for those who lived without balance. Yet, notice the rhythm of these words. Allah does not leave us in despair. By defining the outcome so clearly, He is actually extending a hand of mercy to us right now, today, while we still have the breath in our lungs to add more weight to our good deeds."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of this Surah not as a threat, but as a map for the journey. Every time you are tempted to be unkind, every time you feel the weight of a difficult prayer, or every time you struggle to be patient, remember the scales. Every tiny bit of patience you show, every act of charity you offer, and every sincere word you speak is being carefully gathered and placed onto your scales. You are the architect of your own afterlife. Nothing is forgotten by the All-Knowing. Your small, hidden sacrifices are seen by the One who created the mountains and the stars. Let this awareness fill your heart with calm determination rather than anxiety, for you now have the knowledge to prepare for the day that will change everything."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude our time together in this cozy light, carry the lesson of Al-Qariah with you into your tomorrow. Life is full of 'shocks' and 'calamities' that feel huge to us, but the Quran reminds us that these are just ripples in the pond compared to the true Event that awaits. When you face challenges, let them be the reason you do good, not the reason you lose your way. Be among those who live with the 'heavy scales'—the ones who value goodness over fleeting gain. May your heart stay firm, may your deeds be pure, and may you find yourself in that pleasant life when the ultimate truth arrives. You have the power to make your scale tilt toward mercy, and that is the greatest gift of all."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If your deeds were to be weighed on the scales today, what is one good action you could add right now to make your scale heavier tomorrow?",
+          "encouragement": "Every small step toward Allah is a victory for your eternal future."
+        }
+      ]
+    }
+  ]
+}

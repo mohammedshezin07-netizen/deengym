@@ -1,0 +1,29 @@
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Dependencies & Build Output
+node_modules
+dist
+dist-ssr
+*.local
+
+# Android / Gradle build artifacts
+android/.gradle
+android/app/build
+android/build
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+keystore.properties
+android/keystore.properties
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db

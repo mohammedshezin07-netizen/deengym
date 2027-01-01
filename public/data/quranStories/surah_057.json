@@ -1,0 +1,232 @@
+{
+  "surahNumber": 57,
+  "name": "سُورَةُ الحَدِيدِ",
+  "englishName": "Al-Hadid",
+  "meaning": "The Iron",
+  "revelation": "Medinan",
+  "totalVerses": 29,
+  "headline": "The Light of the Iron",
+  "summary": "Full zero-truncation storybook covering all 29 verses of Surah Al-Hadid (The Iron) across 3 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Light of the Iron",
+      "verseRange": "57:1 – 57:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "tasbih": {
+          "term": "Tasbih",
+          "arabic": "تسبيح",
+          "meaning": "Declaring the perfection of Allah above any flaw or limitation."
+        },
+        "qardh": {
+          "term": "Qardh Hasan",
+          "arabic": "قرض حسن",
+          "meaning": "A beautiful loan given purely for the sake of Allah with no expectation of worldly return."
+        },
+        "fath": {
+          "term": "Al-Fath",
+          "arabic": "الفتح",
+          "meaning": "The clear victory, referring specifically to the Treaty of Hudaybiyyah or the Conquest of Makkah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to the quiet sanctuary of the Deen & Discipline app. Pull your chair closer to the warm lantern light as we open our hearts to Surah Al-Hadid, the Surah of Iron. Everything in the vast heavens and the magnificent earth continuously engages in {{term:tasbih}}, declaring the supreme perfection of Allah. He is the Exalted in Might, holding all power, yet He is the Wise, orchestrating every single atom of the universe with breathtaking precision. To Him alone belongs the absolute dominion of the heavens and the earth. He is the Giver of life who breathes souls into existence, and He is the Taker of life who calls them back. There is nothing in existence that is beyond His absolute competence and power."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "As recorded in the classical works of Tafsir, this powerful surah was revealed during a time of great trial for the early Muslim community in Madinah. The believers were facing severe financial hardship and scarcity, yet they were being called upon to spend generously from their meager wealth to support the defense and spread of Islam. Some hearts hesitated, weighing the immediate comfort of worldly possessions against unseen eternal promises. Surah Al-Hadid descended to recalibrate their vision, reminding them of the eternal reality of Allah, His encompassing presence, and the immense spiritual and worldly value of giving up wealth for His sake before the pivotal turning point of the Conquest of Makkah."
+        },
+        {
+          "type": "quote",
+          "verseRef": "57:3",
+          "text": "He is the First and the Last, and the Outer and the Inner, and He has knowledge of all things.",
+          "note": "He precedes everything without a beginning and outlasts everything without an end, closer to us than our jugular vein."
+        },
+        {
+          "type": "narrative",
+          "text": "Think deeply about these profound names of our Creator. He is the First, preceding every beginning, and the Last, remaining after all creation fades away. He is the Outer, evident through the magnificent signs of His creation spread across the horizons, and He is the Inner, intimately close, aware of the deepest, unspoken whispers hidden within our chests. It is He who meticulously shaped the heavens and the earth in six sweeping epochs, and then established Himself in majesty above the Throne. His vast knowledge misses nothing; He knows every single seed that penetrates the dark layers of the earth, every sprout that emerges into the sunlight, every drop that descends from the sky, and every soul or action that ascends back up to Him."
+        },
+        {
+          "type": "narrative",
+          "text": "What brings profound comfort to the believing heart is the reassurance that follows: He is with you wherever you may be. Whether you are walking through bustling crowded streets, sitting alone in a quiet room, or facing a difficult test in the dead of night, His knowledge, sight, and care surround you completely. Allah is Seeing of everything you do. To Him alone belongs the supreme kingship of the heavens and the earth, and ultimately, all matters are returned back to Him for final judgment and perfect justice. He seamlessly merges the endless night into the expanding day, and the bright day into the quiet night, possessing absolute awareness of the deepest secrets held within human hearts."
+        },
+        {
+          "type": "quote",
+          "verseRef": "57:11",
+          "text": "Who is he who will lend God a loan of goodness, that He may double it for him, and will have a generous reward?",
+          "note": "A breathtaking divine metaphor: Allah invites us to lend to Him, promising massive multiplication and a noble reward."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, the divine call turns directly to us, urging faith and generous charity. Believe in Allah and His noble Messenger, and spend freely from the wealth in which He has made you mere trustees and successors after those who came before you. Those among you who truly believe and give from their provisions will receive a magnificent reward. Yet, Allah asks a searching question: What is the matter with you that you hesitate to believe in God, when His Messenger is calling you to your Lord, and a sacred covenant was already taken from your souls in pre-eternity, if you are truly believers? It is He who sends down upon His beloved servant Muhammad crystal-clear revelations to pull humanity out of the suffocating darknesses and into radiant light."
+        },
+        {
+          "type": "narrative",
+          "text": "Indeed, Allah is exceptionally Gentle towards you and Most Compassionate. Why should you hold back your wealth when the ultimate heritage of the heavens and the earth belongs to Allah alone? The Quran reminds us of a vital historical distinction: those companions who contributed their wealth and fought in the cause of Allah before the {{term:fath}}—the conquest of Makkah—are not equal in rank to those who did so afterward. The early pioneers faced greater peril and uncertainty. Yet, to both groups, Allah has made a truthful promise of a beautiful reward, and He is fully Acquainted with every single action you perform."
+        },
+        {
+          "type": "narrative",
+          "text": "The climax of this passage opens a window into the breathtaking scene of the Hereafter. Imagine standing on the Day of Judgment and seeing the believing men and believing women moving forward with their personal light radiating brilliantly ahead of them and to their right side. As they advance, a voice greets them with joyful news: 'Good news for you today! Gardens beneath which crystal rivers flow, wherein you will abide eternally.' Pause and let that phrase settle in your soul. That supreme success, that eternal peace and closeness to the Most Merciful, is the ultimate attainment—the very reason we navigate the trials of this temporary dunya with patience and devotion."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look at your daily spending and your relationship with charity, do you view your wealth as an eternal investment or a permanent possession?",
+          "encouragement": "May Allah soften our hearts to give freely for His sake, trusting completely in His generous multiplication."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Softening the Heart for the Journey",
+      "verseRange": "57:13 – 57:24",
+      "readMinutes": 7,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Nifaq": {
+          "term": "Hypocrisy",
+          "arabic": "نِفَاق",
+          "meaning": "Saying with the tongue what is hidden as doubt or disbelief within the heart."
+        },
+        "Dunya": {
+          "term": "Worldly Life",
+          "arabic": "دُنْيَا",
+          "meaning": "The temporary life of this world that passes away like fading plants."
+        },
+        "Qadr": {
+          "term": "Divine Decree",
+          "arabic": "قَدَر",
+          "meaning": "The pre-ordained destiny and writing of all events by Allah before they happen."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet space inside Deen & Discipline, where the lantern light flickers softly against the cool evening air. In our previous gathering, we watched iron melt under the creative power of Allah, learning how faith must be both strong like a shield and warm like a guiding light. Today, we step deeper into Surah Al-Hadid, moving from the metal of the earth to the shifting shadows of human hearts. We arrive at a scene of immense scale, where the fragile walls of {{term:Nifaq}} finally collapse under the weight of truth. The scene opens on the Day of Judgment, a moment when invisible realities become vividly clear to everyone standing on the assembly grounds of eternity."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Tafsir scholars like Ibn Kathir explain that these verses address the profound spiritual condition of the believers and those who pretended to follow the Prophet in Madinah. While the faithful lived with genuine sincerity, spending their wealth and holding fast to truth, the hypocrites relied on false security and mockery. When the trials of life grew difficult, their internal doubts surfaced. These passages descended to warn the community against spiritual hardening, reminding them that true belief requires a heart that softens at the remembrance of God, rather than a soul trapped by the fleeting glitter of worldly deception."
+        },
+        {
+          "type": "quote",
+          "verseRef": "57:13",
+          "text": "On the Day when the hypocritical men and hypocritical women will say to those who believed, 'Wait for us; let us absorb some of your light.' It will be said, 'Go back behind you, and seek light.' A wall will be raised between them...",
+          "note": "A powerful reminder that borrowed light cannot save a soul when genuine faith is missing."
+        },
+        {
+          "type": "narrative",
+          "text": "Imagine that vast gathering place where light guides the believers safely across the path. The hypocritical men and women, who walked among the community in worldly life pretending to belong, now find themselves stumbling in absolute darkness. They cry out to the believers, begging them to wait so they can share their illumination. But the response is decisive: they are told to turn back behind them into the darkness to seek what they never prepared for. A magnificent barrier is raised between them. Inside that wall is divine mercy, warmth, and peace, while outside lies agony and regret. The hypocrites call across the divide, asking if they were not side by side in the mortal world. The believers answer honestly, reminding them that they cheated their own souls, awaited the downfall of truth, doubted God's promise, and let false hopes deceive them until the final command arrived."
+        },
+        {
+          "type": "narrative",
+          "text": "That fateful day admits no bargains. On that afternoon of accountability, no ransom will be accepted from anyone, neither from the disbelievers nor from those who played double games. Their ultimate refuge is the roaring Fire, a dreadful companion and a wretched final destination. Following this striking warning, the divine voice turns directly to the living believers with a tender, urgent question that echoes down the centuries: Is it not time for those who believe to surrender their hearts to the remembrance of God and to the truth that has come down? Allah urges us not to repeat the mistakes of earlier communities who grew arrogant as long periods passed, letting their hearts grow hard like stone until disobedience became their habit. He reassures us with a living parable, reminding us that just as He revives the dry, lifeless earth with rain, He is fully capable of softening even the coldest, most stubborn heart with His grace."
+        },
+        {
+          "type": "quote",
+          "verseRef": "57:24",
+          "text": "Those who are stingy, and induce people to be stingy. Whoever turns away—God is the Independent, the Praiseworthy.",
+          "note": "True wealth belongs to the One who needs nothing and deserves all praise."
+        },
+        {
+          "type": "narrative",
+          "text": "From softening hearts, the surah moves to the practical test of generosity. Those men and women who give charity sincerely are described as giving Allah a beautiful loan, one that He multiplies generously, granting them a noble reward. Alongside the sincere givers stand the truthful witnesses and the sincere believers, shining with their distinct light in the presence of their Lord. Yet, the human temptation to chase the {{term:Dunya}} remains strong. Allah describes the temporary nature of this world with vivid accuracy: it is mere play, distraction, glitter, mutual boasting, and a fierce rivalry in gathering wealth and children. It resembles sudden rainfall that brings forth lush plants pleasing to the farmer, but soon enough, the stems wither, turn yellow, and scatter as fragile debris. While this worldly life is nothing more than the enjoyment of vanity, the Hereafter holds either severe punishment or immense forgiveness and divine approval."
+        },
+        {
+          "type": "narrative",
+          "text": "Because eternity is vast, the verse urges us to race toward forgiveness from our Lord and a magnificent Paradise as wide as the heavens and the earth, prepared specifically for those who trusted in Him and His messengers. This incredible reward is the pure bounty of God, bestowed upon whomever He wills. To keep our feet steady on this racing track, Allah reminds us of an unshakeable anchor: every single disaster that strikes the earth or touches our own souls is already recorded in a sacred register before it even unfolds. This absolute truth is entirely effortless for the Creator. He decrees {{term:Qadr}} for a profound purpose—so that we never sink into deep despair over what escapes our grasp, nor swell with arrogant pride over what He grants us. Indeed, Allah does not love the proud snob who hoards wealth and encourages others to be stingy. Whoever turns away from His generous path finds that Allah is entirely independent of His creation, free of any need, and worthy of all praise."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close our second episode today, let us hold these lessons close to our chests like a warm ember on a cold night. The world around us flashes with distractions, demanding our attention, our pride, and our anxiety. Yet Surah Al-Hadid gently pulls us back to what is real. It reminds us that our hearts were made to soften, not to harden; to remember the Divine, not to chase empty mirages. Take a slow breath, release the worries of what you missed today, and let gratitude fill the spaces where stress used to live. In the next and final episode of this surah, we will witness the ultimate purpose of revelation and iron coming together to establish justice on earth. Until then, keep your heart open and your steps steady upon the path of light."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When worldly disappointments or lost opportunities weigh heavily on your mind, how does remembering that everything is already written in a divine register help calm your heart today?",
+          "encouragement": "May your heart remain soft, resilient, and anchored in the boundless mercy of your Lord."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Balance of Iron and Mercy",
+      "verseRange": "57:25 – 57:29",
+      "readMinutes": 7,
+      "scene": "lantern_cave",
+      "vocab": {
+        "AlMizan": {
+          "term": "Al-Mizan",
+          "arabic": "الْمِيزَان",
+          "meaning": "The divine scale of justice and moral truth sent down with every messenger."
+        },
+        "Rahmah": {
+          "term": "Rahmah",
+          "arabic": "رَحْمَة",
+          "meaning": "Deep, encompassing divine mercy and tenderness that heals the human heart."
+        },
+        "Fadl": {
+          "term": "Fadl",
+          "arabic": "فَضْل",
+          "meaning": "The unearned, magnificent bounty and grace that God bestows on whom He wills."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear friend, to the final, radiant chapter of our journey through Surah Al-Hadid. As the warm light of our lantern flickers against the quiet walls, we settle in for the closing verses of this profound surah. In our previous gatherings, we explored the fleeting nature of worldly life and the transformative power of sincere charity that melts the heart of stone. Now, in these final five verses, Allah ties the entire message together. He reminds us how humanity has always been guided, the dual nature of strength and peace, and the absolute reality of His boundless grace. Let us open our hearts wide to listen, learning how to walk through this life with balance, justice, and unwavering trust in our Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to the scholars of Tafsir, such as Ibn Kathir and Al-Sa'di, these concluding verses of Surah Al-Hadid encapsulate the historical mission of all prophets. They served as a divine reminder to the early Muslim community in Madinah—who were facing trials, economic pressure, and the looming threat of hostility—that truth has always traveled hand in hand with clear evidence and righteous strength. The mention of iron and the balance was a direct address to both the spiritual and practical needs of a growing community, teaching them that upholding justice requires both moral clarity and the physical capability to defend it."
+        },
+        {
+          "type": "quote",
+          "verseRef": "57:25",
+          "text": "We have already sent Our messengers with clear evidences and sent down with them the Scripture and the balance that the people may maintain [their affairs] in justice. And We sent down iron, wherein is great military might and benefits for the people...",
+          "note": "God pairs the spiritual light of revelation with the tangible strength of iron to protect justice on earth."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about this breathtaking verse, my friend. Allah explains that throughout history, every single messenger was sent with a twofold gift: the light of revelation and the concept of {{term:AlMizan}}, the divine scale. The scriptures and the scales were given so that human beings could establish fairness, equity, and moral order in their societies. But Allah did not stop at books and words. He also sent down iron—a substance mined from the earth that possesses immense physical force and unmatched practical benefits for building civilizations, tools, and protection. Iron provides military might to shield the innocent, yet it also builds the plowshares that harvest food. Furthermore, Allah mentions that this heavy metal serves as a test to distinguish who will stand up to support His cause and His messengers unseen, driven purely by inner conviction rather than social pressure. Truly, Allah is Powerful and Exalted in Might, holding ultimate authority over every atom in the universe."
+        },
+        {
+          "type": "narrative",
+          "text": "The surah then expands our historical vision across the vast tapestry of human history. Allah reminds us that long before the final messenger, He sent Noah and Abraham, placing prophethood and scripture directly within the lineage of their descendants. Among those generations, some embraced the guidance with open hearts, while many others slipped away into defiant disobedience. Yet God did not leave humanity in darkness. He continually sent subsequent messengers in their footsteps, culminating in Jesus, the son of Mary, whom He blessed with the Gospel. In the hearts of those who sincerely followed Jesus, Allah instilled deep compassion, gentleness, and mercy. They sought to draw closer to their Lord through peaceful devotion, even introducing monasticism as a way to escape worldly corruption. Although Allah notes that they did not ordain monasticism upon themselves by divine command—it was an innovation born out of their earnest desire to seek God's approval—many failed to observe it with true, balanced dedication. Even so, Allah rewarded those among them who maintained true belief, while reminding us that human error and disobedience have often clouded the pristine message."
+        },
+        {
+          "type": "quote",
+          "verseRef": "57:29",
+          "text": "That the People of the Book may know that they have no power whatsoever over God’s grace, and that all grace is in God’s hand; He gives it to whomever He wills. And God is Possessor of Great Grace.",
+          "note": "All spiritual and worldly blessings belong solely to God; no one can restrict or command His divine favor."
+        },
+        {
+          "type": "narrative",
+          "text": "As we reach the final verses, a direct and urgent call is issued to all who believe. Allah commands us to fear Him with a mindful, loving reverence and to place our complete, active belief in His final Messenger. When we anchor our hearts in this sincere faith, the reward is extraordinary. Allah promises a double portion of His mercy—rewarding us both for our past faith and for accepting the final guidance—and He grants us a radiant light by which we can navigate the darkness of this world. This light illuminates our path, guiding our decisions, healing our confusion, and leading us safely through life's unpredictable storms. Alongside this divine light comes total forgiveness from a Lord whose very essence is mercy and compassion."
+        },
+        {
+          "type": "narrative",
+          "text": "The very last verse of Surah Al-Hadid brings a profound sense of closure and perspective, addressing the People of the Scripture directly. It clarifies a vital spiritual truth: no one possesses any power to dictate, restrict, or monopolize God's immense {{term:Fadl}}. All grace, all bounty, and all spiritual elevation rest entirely in the hand of Allah. He distributes His favor to whomever He chooses out of His infinite wisdom and profound knowledge of human hearts. No person's lineage, status, or opposition can withhold what Allah has decreed for a sincere seeker. He is the ultimate Possessor of Great Grace, whose generosity knows no bounds and whose treasures are never exhausted."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close our time together in this cozy corner of 'Deen & Discipline', let us reflect on the full arc of Surah Al-Hadid. We began with the majestic praise of everything in the heavens and the earth, travelled through the reality of iron and wealth, and arrived at the doorstep of divine mercy and unearned grace. May Allah make us people of the balance—balancing our worldly responsibilities with spiritual devotion, holding onto both the mercy in our hearts and the strength to uphold justice, and walking always in the brilliant, guiding light of His forgiveness. Until our next journey together, keep your heart soft, your intentions pure, and your trust anchored in the One who holds all grace in His hands."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what specific area of your daily life do you need to invite more divine balance—combining firm moral integrity with gentle, compassionate mercy?",
+          "encouragement": "May Allah illuminate your path with His special light and grant you a double share of His boundless mercy today."
+        }
+      ]
+    }
+  ]
+}

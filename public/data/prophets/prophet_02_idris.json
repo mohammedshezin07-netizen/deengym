@@ -1,0 +1,286 @@
+{
+  "number": 2,
+  "id": "idris",
+  "slug": "idris",
+  "filename": "prophet_02_idris.json",
+  "name": "Idris (AS)",
+  "arabicName": "إِدْرِيسُ",
+  "title": "Man of Truth & Devotion",
+  "era": "Early Generations",
+  "isUluAlAzm": false,
+  "summary": "A truthful Prophet honored with an exalted station for his quiet sincerity, wisdom, and worship.",
+  "coverScene": "open_book",
+  "episodeCount": 2,
+  "totalWords": 2695,
+  "totalMinutes": 16,
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Wisdom, Devotion & Calling His People",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "19:56-57",
+        "21:85-86"
+      ],
+      "illustrationId": "open_book",
+      "vocab": {
+        "Key1": {
+          "term": "Siddiq",
+          "arabic": "صِدِّيق",
+          "meaning": "A person of absolute, unwavering truthfulness and integrity."
+        },
+        "Key2": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Patient perseverance for the sake of Allah during trials."
+        },
+        "Key3": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s full trust and reliance upon Allah’s plan."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The early generations of humanity lived in a time where the memory of Prophet Adam (AS) was still etched into the hearts of his descendants. Yet, as time stretched forward, the clarity of that original light began to dim. People, distracted by the comforts of the earth and the whispers of their own desires, drifted away from the pure monotheism that once defined their lives. It was into this landscape of fading faith that Idris (AS) emerged. He was not merely a teacher; he was a beacon of light amidst the gathering shadows. As a Siddiq, he stood as a man whose heart was perfectly aligned with the truth, anchoring his community to the reality of the Creator in a world beginning to forget its own origins."
+        },
+        {
+          "type": "narrative",
+          "text": "Idris (AS) possessed a mind as sharp as his faith was deep. He was known for his insatiable hunger for knowledge, believing that understanding the signs of Allah in the universe was a form of worship itself. Whether he was observing the patterns of the stars or studying the complexities of language and writing, he saw the Creator’s fingerprints on everything. He taught his people that the earth was a vast classroom, a place where every blade of grass and every movement of the celestial bodies declared the majesty of Allah. His wisdom was not dry or distant; it was a warm, inviting presence that drew people toward the truth, showing them that the pursuit of learning was actually a sacred path toward understanding their purpose."
+        },
+        {
+          "type": "narrative",
+          "text": "His call to his people was marked by a gentle, persistent steadfastness. Idris (AS) did not shout or condemn from a position of superiority; instead, he walked among them, showing them by example what it meant to live in total surrender to the Almighty. He spoke to the weary, the confused, and the proud alike, reminding them of the covenant they held with their Lord. He understood that the human soul often wanders because it is thirsty, not because it is inherently evil. By offering them the cooling water of faith, he helped them see that their restlessness was simply a longing for home—a longing that could only be satisfied by reconnecting with the source of their existence through humble, consistent, and disciplined worship."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Maryam 19:56",
+          "text": "And mention in the Book, Idris. Indeed, he was a man of truth and a prophet.",
+          "note": "Allah honors the character of Idris (AS) by highlighting his radical honesty and his prophetic mission."
+        },
+        {
+          "type": "narrative",
+          "text": "To lead others effectively, Idris (AS) practiced an extraordinary degree of self-discipline. He knew that one cannot truly call others to the path of Allah without first mastering one’s own inner world. He maintained a rigorous schedule of prayer, reflection, and gratitude, finding strength in his Sabr even when his message was met with indifference or mockery by those who preferred the ease of their old ways. His life was a testament to the fact that faith is not a passive state but an active, daily choice. Every moment was an opportunity to turn back toward Allah, and he encouraged his followers to treat their time as a precious commodity that should be invested in deeds that would last beyond this earthly life."
+        },
+        {
+          "type": "narrative",
+          "text": "There was a profound tranquility in the way Idris (AS) navigated the challenges of his time. When people questioned him, he responded with kindness, providing answers that satisfied both the mind and the heart. He never grew frustrated with the slow pace of change, understanding that guidance is in the hands of Allah alone. His mission was to be a clear vessel, to convey the message with absolute sincerity, and to remain an unwavering example of divine love. Through his interactions, he showed that being a prophet was not about gaining worldly influence, but about being a bridge that allowed others to cross over from the darkness of confusion into the expansive, peaceful light of divine guidance and eternal truth."
+        },
+        {
+          "type": "narrative",
+          "text": "As his message spread, a small but dedicated community of believers gathered around him. Idris (AS) did not seek to be worshipped, but rather sought to cultivate a group of people who were as devoted to their Creator as he was. He taught them how to pray with concentration, how to read the book of nature, and how to treat one another with the dignity that comes from recognizing Allah’s presence in every life. He emphasized that the struggle for righteousness was not meant to be endured alone. By building a community rooted in mutual support and shared devotion, he ensured that the light he had kindled would have the strength to survive long after he had moved on from this temporary, material world."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Anbiya 21:85",
+          "text": "And Ishmael and Idris and Dhul-Kifl; all were among the patient.",
+          "note": "Patience is the foundation upon which great spiritual leadership and personal transformation are built."
+        },
+        {
+          "type": "narrative",
+          "text": "Idris (AS) embodied the true meaning of Tawakkul by living his life with full reliance on Allah despite the shifting sands of society. He understood that his efforts were merely the means, and the outcomes belonged entirely to the All-Knowing. Even when the majority turned away, he remained firm, his heart anchored in the promise of his Lord. This total dependence on the Divine gave him a unique kind of freedom; he was not swayed by the praise of people, nor was he crushed by their rejection. He stood tall, like a palm tree in the desert, drawing sustenance from hidden depths, reminding all who crossed his path that real power comes from being connected to the Infinite Source."
+        },
+        {
+          "type": "narrative",
+          "text": "The wisdom of Idris (AS) extended into the practical arts of daily life as well. It is often remembered that he brought structure to his community, teaching them skills that elevated their standard of living and fostered a sense of order. He believed that a society that honors its environment and maintains justice in its dealings is a society that prepares itself to receive the mercy of the Heavens. His leadership was holistic; he cared about the spiritual growth of his people just as much as their physical well-being. By bridging the gap between the mundane and the spiritual, he helped his followers see that everything, from a simple conversation to building a home, could be a meaningful act of service to the Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "As the sun dipped below the horizon, painting the sky in colors of gold and soft violet, Idris (AS) would often withdraw to contemplate. These quiet moments were the bedrock of his spiritual vitality. In the silence, he found the strength to continue his work with renewed vigor each morning. He encouraged his followers to seek these moments of solitude as well, recognizing that a soul without time for reflection becomes cluttered and noisy. His life was a symphony of balance—active in the world yet detached from its excesses, deeply connected to his people yet profoundly attuned to the unseen realm. He remained a man of integrity until his last breath, leaving a legacy of wisdom that would echo through history."
+        },
+        {
+          "type": "narrative",
+          "text": "His teachings emphasized the necessity of sincere Tawbah, the constant act of turning back to Allah with a humble heart. He taught his followers that no one is beyond the reach of divine mercy as long as they possess a genuine desire to correct their course. Every mistake was an opportunity for growth, and every sunset was a reminder that another day had passed to do good. By cultivating this habit of repentance, his people kept their hearts polished and clear, free from the stains of arrogance and forgetfulness. The impact of his life was profound, leaving behind a foundation of devotion that taught humanity that the ultimate purpose of our existence is to return to the path of truth with love and humility."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you incorporate more silence and contemplation into your daily routine to better hear the guidance of Allah?",
+          "lesson": "Just as Idris (AS) found clarity in quietude, setting aside a few minutes each day for reflection can sharpen your focus on what truly matters. Your soul needs stillness to distinguish the whispers of the world from the light of the Truth."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "What does the title 'Siddiq' signify in the context of Prophet Idris (AS)?",
+          "options": [
+            "A person of wealth",
+            "A person of absolute truthfulness",
+            "A person who traveled the earth",
+            "A person who was a scribe"
+          ],
+          "correctIndex": 1,
+          "explanation": "The term Siddiq denotes a high station of unwavering truthfulness and integrity, which defined the character of Idris (AS)."
+        },
+        {
+          "question": "How did Idris (AS) view the pursuit of knowledge?",
+          "options": [
+            "As a distraction from prayer",
+            "As a way to gain power",
+            "As a form of worship",
+            "As unnecessary for believers"
+          ],
+          "correctIndex": 2,
+          "explanation": "Idris (AS) saw the observation of the universe and the pursuit of knowledge as a way to reflect on Allah's signs."
+        },
+        {
+          "question": "What is the key takeaway from the life of Idris (AS) regarding challenges?",
+          "options": [
+            "To avoid them",
+            "To complain about them",
+            "To face them with Sabr and reliance on Allah",
+            "To use them to gain fame"
+          ],
+          "correctIndex": 2,
+          "explanation": "Prophet Idris (AS) consistently demonstrated patience and reliance on Allah, showing that faith is an active response to life's trials."
+        },
+        {
+          "question": "What does 'Tawbah' mean in the context of the teachings of Idris (AS)?",
+          "options": [
+            "The end of life",
+            "Constant repentance and turning back to Allah",
+            "The accumulation of wealth",
+            "A specific type of prayer"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tawbah is the essential, continuous act of returning to the right path and seeking Allah’s mercy for our shortcomings."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Exalted Station & Lessons from Authentic Tafsir",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "19:56-57",
+        "21:85-86"
+      ],
+      "illustrationId": "moon_stars",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "The steadfast practice of patient endurance for the sake of Allah."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Total reliance and trust in Allah’s divine plan after doing one’s best."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "The sincere act of turning back to Allah with regret and resolve."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "As we conclude our journey into the life of Prophet Idris (AS), we reflect on the profound mystery surrounding his departure from this earthly realm. The Quran provides us with a glimpse into his status, describing him not just as a prophet, but as a man of truth and absolute sincerity. Scholars of Tafsir, such as the respected Ibn Kathir, note that his elevation was both spiritual and physical, a unique honor bestowed upon him by his Creator. Imagine a man who spent his days in devotion, teaching his people the path of righteousness while remaining grounded in the simple, honest work of his hands. He existed as a beacon of light in a world that often drifted toward forgetfulness, always inviting others to the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran speaks clearly in Surah Maryam, stating that Allah raised him to a high station. When we contemplate the weight of these words, we realize it is not merely about physical height, but about the elevation of the soul. Idris (AS) lived a life defined by his commitment to his mission, never wavering when the shadows of ignorance grew long. He was a man who understood that true greatness is not measured by earthly possessions, but by one's closeness to the Divine. His life serves as a blueprint for every believer—showing that one can be an active member of society, a master of his craft, and yet maintain an heart firmly attached to the heavens above through consistent dhikr."
+        },
+        {
+          "type": "narrative",
+          "text": "In the broader context of prophetic history, Idris (AS) stands alongside those honored for their endurance. He faced the challenges of his time with grace, never raising his voice in anger but always speaking with the weight of conviction. His patience was not passive; it was a active, breathing form of Sabr that sustained him through years of calling his people to the worship of the One Creator. Every stitch he sewed into his garments was a prayer, and every lesson he taught was a seed planted for future generations. His story teaches us that we do not need to be famous to be elevated by Allah; we only need to be truthful, consistent, and deeply devoted in our private acts of worship."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Maryam 19:56-57",
+          "text": "And mention in the Book, Idris. Indeed, he was a man of truth and a prophet. And We raised him to a high station.",
+          "note": "This verse confirms that honesty in faith is the primary ladder toward achieving a high status in the sight of the Almighty."
+        },
+        {
+          "type": "narrative",
+          "text": "The memory of Prophet Idris (AS) remains alive in the heart of the Ummah, most famously recorded during the momentous journey of the Isra and Mi’raj. In the authentic narrations found in Sahih al-Bukhari, our beloved Prophet Muhammad (SAW) encountered Idris (AS) in the fourth heaven. This meeting is a testament to the fact that the righteous are never truly gone; they reside in the realm of the afterlife, honored and cherished by Allah. To be greeted by him in such a sublime location serves as a reminder to us all that our good deeds, our quiet prayers, and our moments of struggle do not go unnoticed. Allah honors those who stay true to the covenant they made with Him."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the lessons he leaves for us today in our fast-paced world. We are often obsessed with quick results and visible achievements. Yet, the life of Idris (AS) whispers a different truth: success is in the process. His life was defined by the mastery of knowledge and the discipline of his soul. Whether he was reflecting on the creation of the stars or guiding his people away from superstition, he remained steady. This is where the beauty of Tawakkul comes into play. By placing his trust in Allah, he was able to navigate the complexities of his society with a calm heart, knowing that the outcome of his efforts belonged solely to the One who knows the unseen."
+        },
+        {
+          "type": "narrative",
+          "text": "We often wonder how we can replicate such devotion when our lives are filled with noise. The answer lies in the simplicity of his example. Idris (AS) lived as a man among men, yet he was distinguished by his focus. He did not retreat from the world to find peace; he brought peace into the world through his conduct. He demonstrated that one can fulfill all worldly duties while maintaining a heart that is constantly in a state of reflection. By following the Quranic guidance of truthfulness, we too can elevate our stations. It starts with the intention to be honest in our speech and sincere in our deeds, regardless of who is watching us."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Anbiya 21:85-86",
+          "text": "And Ishmael and Idris and Dhul-Kifl—all were among the patient. And We admitted them into Our mercy. Indeed, they were of the righteous.",
+          "note": "Patience is linked to righteousness, showing that endurance during difficulty is a gateway to receiving Allah’s vast and encompassing mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "In our modern era, we face tests that threaten to pull us away from our values. Yet, when we look to the life of Idris (AS), we find comfort in his consistency. He did not seek to change the world overnight; he simply remained a man of truth. This is a profound lesson in Tawakkul. When we feel overwhelmed by the state of the world or our personal failures, we must remember that our role is to act righteously and leave the results to Allah. Just as the stars Idris (AS) likely pondered serve as guides for travelers in the dark, his legacy serves as a guide for our wandering hearts, pointing us toward the light of guidance."
+        },
+        {
+          "type": "narrative",
+          "text": "Let us also remember the importance of turning back to Allah. Even for those whom Allah elevates, the essence of the human condition is the need for forgiveness. Idris (AS) understood the value of constant repentance. Every act of Tawbah is an opportunity to renew our commitment and wipe away the dust that accumulates on the heart. By making repentance a daily habit, we mirror the character of those who are close to Allah. It is not about being perfect, but about being persistent in seeking the pleasure of the Creator. In this way, we too can walk the path of the righteous, rising above the trivial concerns of the dunya to seek the eternal home."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this series on Prophet Idris (AS), carry his example with you. Let his life be a reminder that your work, your family, and your small acts of kindness are all part of your devotion. When you walk, walk with the dignity of someone who knows they are accountable to the Most High. When you speak, speak with the clarity of one who values the truth above all. Though he lived ages ago, his spirit remains a contemporary companion for any soul striving to find its way back to the truth. May we all be granted the strength to emulate his patience, his sincerity, and his unwavering dedication to the light of the Quran in our daily lives."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, realize that the high station granted to Idris (AS) is an invitation to all of us. Allah is the most Generous and the most Kind; He does not withhold honor from those who seek Him with a sincere heart. As you navigate the challenges of the coming weeks, recall the image of the prophet in the high heavens, a man who attained his status through humility and firm belief. Keep your prayers close, your intentions pure, and your eyes set on the ultimate success. The journey of the prophets is not meant to be a historical account, but a living, breathing guide for our own spiritual ascent. Walk in the footsteps of the righteous, and find your place among the chosen."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you bring more truthfulness into your private, daily habits starting today?",
+          "lesson": "True elevation begins with honesty when no one is watching; be the same person in secret as you are in the public eye."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "What is the primary characteristic of Prophet Idris (AS) highlighted in the Quran?",
+          "options": [
+            "His great wealth",
+            "His physical strength",
+            "His truthfulness and sincerity",
+            "His travel to distant lands"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Quran explicitly describes Idris (AS) as a 'man of truth' and a prophet."
+        },
+        {
+          "question": "Where did Prophet Muhammad (SAW) meet Idris (AS) during the Mi'raj?",
+          "options": [
+            "The first heaven",
+            "The fourth heaven",
+            "The seventh heaven",
+            "By the Lote Tree"
+          ],
+          "correctIndex": 1,
+          "explanation": "Authentic Hadith reports indicate that the Prophet (SAW) encountered Idris (AS) in the fourth heaven."
+        },
+        {
+          "question": "What does the 'high station' mentioned in the Quran primarily symbolize for believers?",
+          "options": [
+            "Financial wealth",
+            "Physical altitude",
+            "Spiritual elevation and proximity to Allah",
+            "Social popularity"
+          ],
+          "correctIndex": 2,
+          "explanation": "In Tafsir, being raised to a 'high station' refers to a high spiritual rank and honor granted by Allah."
+        },
+        {
+          "question": "How can we apply the lesson of Idris (AS) to our modern daily lives?",
+          "options": [
+            "By seeking fame for our good deeds",
+            "By remaining consistent, truthful, and patient in our daily responsibilities",
+            "By avoiding all social interaction to stay pure",
+            "By expecting immediate rewards for every prayer"
+          ],
+          "correctIndex": 1,
+          "explanation": "Idris (AS) showed that balancing worldly duties with sincere, patient devotion is the path to spiritual success."
+        }
+      ]
+    }
+  ]
+}

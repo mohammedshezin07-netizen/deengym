@@ -1,0 +1,88 @@
+{
+  "surahNumber": 110,
+  "name": "سُورَةُ النَّصۡرِ",
+  "englishName": "An-Nasr",
+  "meaning": "Divine Support",
+  "revelation": "Medinan",
+  "totalVerses": 3,
+  "headline": "The Promise of Divine Victory",
+  "summary": "Full zero-truncation storybook covering all 3 verses of Surah An-Nasr (Divine Support) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Promise of Divine Victory",
+      "verseRange": "110:1 – 110:3",
+      "readMinutes": 7,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Nasr": {
+          "term": "Nasr",
+          "arabic": "نصر",
+          "meaning": "Divine aid or victory granted by Allah to those who remain patient and faithful."
+        },
+        "Fath": {
+          "term": "Fath",
+          "arabic": "فتح",
+          "meaning": "An opening or conquest that removes barriers between people and the truth."
+        },
+        "Tasbih": {
+          "term": "Tasbih",
+          "arabic": "تسبيح",
+          "meaning": "The act of declaring Allah free from imperfection and praising His majesty."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to the cozy warmth of our gathering. Imagine we are sitting together on the gentle slopes of the Makkah hills as the sun sets, casting a golden glow over the valley. Today, we are opening the beautiful pages of Surah An-Nasr. This Surah is like a soothing breeze for the soul, revealing a profound moment in the life of our beloved Prophet Muhammad (peace be upon him). It carries a weight of triumph, yet it teaches us something quite surprising about the human heart during times of success. As we explore these three short but heavy verses, let us consider how we act when things go right in our lives. Do we rush toward pride, or do we turn back to the One who made it all possible? Let us seek the {{term:Nasr}} of Allah through understanding His words."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the final days of the Prophet’s life, specifically during the Farewell Pilgrimage. They served as a subtle signal that his mission on earth was nearing its completion. The 'victory' mentioned refers to the peaceful and historic Conquest of Makkah, where the city of his birth finally opened its gates to the message of Islam without bloodshed. This was not just a military win; it was a spiritual victory, the ultimate Fath that allowed the light of faith to flourish. Scholars note that while the companions rejoiced at the news of victory, the Prophet understood the deeper implication: that his work was being brought to a beautiful, divinely ordained conclusion, and it was time to prepare his heart even more intensely for meeting his Lord."
+        },
+        {
+          "type": "quote",
+          "verseRef": "110:1",
+          "text": "When the victory of Allah has come and the conquest,",
+          "note": "Victory is not merely a triumph of strength; it is a gift that descends from the heavens when the time is right."
+        },
+        {
+          "type": "narrative",
+          "text": "When the victory arrives, it is not just about the external change in the landscape. Notice how the verse links the aid of Allah to the opening of hearts. We see people, who were once closed off or even hostile, now entering the religion of Allah in vast groups, feeling the warmth of truth they had previously resisted. This is the fruit of decades of patience, silent prayers, and relentless commitment to truth despite immense difficulty. It is a moment of unity, where the message of Islam finally reaches the hearts of the people in multitudes. It reminds us that no matter how difficult our struggle feels today, there is a time when the doors will open wide. We must remain steadfast, just as the Prophet did, trusting that the results belong to Allah alone, regardless of how long the path may seem."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the human reaction to success. Usually, when people achieve something grand, they boast or claim the credit for themselves. But here, the Quran directs the Prophet—and by extension, all of us—toward a completely different path. After witnessing such a massive victory, the command is not to celebrate or gather worldly prizes. Instead, the instruction is to turn entirely toward the Creator. We are told to engage in {{term:Tasbih}}, which is the beautiful rhythm of declaring Allah perfect and beyond any need. When success knocks on your door, let your first instinct be to bow your head in gratitude. Recognize that if you have achieved something, it is only because the Almighty opened the way for you. This creates a heart that is anchored in humility, no matter how high we climb in this life."
+        },
+        {
+          "type": "quote",
+          "verseRef": "110:3",
+          "text": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance.",
+          "note": "Even at the height of success, returning to Allah with a humble heart is the greatest victory of all."
+        },
+        {
+          "type": "narrative",
+          "text": "Why would the Prophet be asked to ask for forgiveness after accomplishing his greatest mission? It is a profound lesson for us. Even when we do good, our hearts are prone to shadows—the shadows of ego or the feeling that we did it all on our own. By seeking forgiveness, we wipe away the dust of pride that might have settled during the process of winning. We recognize that despite our best efforts, we have fallen short of the perfection that belongs to Allah alone. Asking for forgiveness is not a sign of being weak; it is the ultimate sign of a polished, conscious heart that understands that our true reliance is always on His mercy. He is the Accepter of repentance, and He loves the one who turns back to Him even when things are going perfectly well."
+        },
+        {
+          "type": "narrative",
+          "text": "Living by these verses means finding balance in your daily routine. When you succeed in a project, pass an exam, or resolve a long-standing conflict, pause for a moment. Do not just move on to the next task. Take a deep breath, offer your praise to Allah, and admit that you are merely a servant who was given the honor of witnessing His work. This makes every victory a spiritual milestone rather than a worldly trophy. It keeps your life centered, calm, and grounded. This Surah teaches us that true success is not found in the acquisition of things, but in the growth of our connection with the Divine. It invites us to walk through the doors of our own small 'victories' with a prayer on our lips and a humble spirit within our chests."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this episode, hold onto the message of the third verse. Allah is the ultimate listener. No matter what happened today, or what mistakes you think you have made while striving for your goals, His door for repentance is always open. He does not wait for us to be perfect to receive His aid. He grants us victory in His own way, and He waits for us to invite Him into that success through our gratitude. May your life be filled with moments where you see the signs of His help, and may your heart always be ready to respond with the sincere, quiet devotion of one who truly knows their Lord. Keep these words close as you go about your day, remembering that every victory, small or large, is an invitation to draw closer to the source of all peace."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When something goes well for you today, will you stop to offer a silent prayer of gratitude, or will you let the busyness of life carry you away?",
+          "encouragement": "Pause, breathe, and thank Him; you will find that gratitude makes your success last much longer in your heart."
+        }
+      ]
+    }
+  ]
+}

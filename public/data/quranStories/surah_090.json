@@ -1,0 +1,164 @@
+{
+  "surahNumber": 90,
+  "name": "سُورَةُ البَلَدِ",
+  "englishName": "Al-Balad",
+  "meaning": "The City",
+  "revelation": "Meccan",
+  "totalVerses": 20,
+  "headline": "The City and The Climb",
+  "summary": "Full zero-truncation storybook covering all 20 verses of Surah Al-Balad (The City) across 2 rich episodes.",
+  "tags": [
+    "short"
+  ],
+  "scene": "open_book",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The City and The Climb",
+      "verseRange": "90:1 – 90:12",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Balad": {
+          "term": "Balad",
+          "arabic": "البلد",
+          "meaning": "A city or a specific place, referring here to the sacred city of Makkah."
+        },
+        "Kabad": {
+          "term": "Kabad",
+          "arabic": "كَبَدٍ",
+          "meaning": "Difficulty, toil, or the persistent struggle that defines human life on earth."
+        },
+        "Aqabah": {
+          "term": "Aqabah",
+          "arabic": "عَقَبَة",
+          "meaning": "A difficult mountain pass that requires great effort to ascend or overcome."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear student of the Quran. Imagine us sitting together in a quiet corner, the weight of the world left outside, as we open the pages of Surat Al-Balad. This surah opens with a solemn oath by the city of Makkah, a place of profound sanctity and history. Allah swears by this land (90:1) and reminds the Prophet Muhammad (peace be upon him) that he is a resident of this sacred place (90:2). By invoking the oath of a father and what he fathered (90:3), the Quran draws our attention to the lineage of humanity, specifically Ibrahim and his descendants, anchoring our existence in a grand, divine narrative that spans generations. We are not here by accident; we are part of a sacred design, living in a world that is inherently designed for {{term:Balad}} and testing."
+        },
+        {
+          "type": "historical",
+          "title": "When and Why These Verses Came Down",
+          "text": "These verses were revealed in Makkah during a period when the believers were facing intense opposition. The idolaters of the Quraysh were arrogant, believing their wealth and status made them untouchable. This surah served to ground the believers, reminding them that the hardships they faced were not unique, but a fundamental part of the human experience. It addresses the misguided pride of those who thought their money could protect them from the consequences of their actions, calling them to look beyond their material comfort toward a higher moral purpose."
+        },
+        {
+          "type": "quote",
+          "verseRef": "90:1",
+          "text": "I swear by this land.",
+          "note": "Allah draws our attention to the sanctity of Makkah to signal the importance of the truth that follows."
+        },
+        {
+          "type": "narrative",
+          "text": "As we journey deeper, the Quran shifts to the reality of the human condition: We created man in distress (90:4). This {{term:Kabad}} is not meant to be a punishment, but a transformative process. From the moment we are born to the moment we return to our Creator, we face cycles of labor, growth, and challenge. Yet, many people become blinded by their own successes. Does he think that no one has power over him? (90:5). When someone accumulates wealth, they often make the mistake of claiming, ‘I have used up so much money’ (90:6), forgetting that everything they possess was a loan from the Giver of all things. They act as if their riches provide a shield, foolishly asking, ‘Does he think that no one sees him?’ (90:7). But every action, every intention, and every secret pride is witnessed by the All-Seeing."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah then asks us to reflect upon our own physical gifts, designed to help us navigate the world with wisdom. Did We not give him two eyes? (90:8). And a tongue, and two lips? (90:9). These are not mere anatomical parts; they are tools for accountability. With our eyes, we are meant to observe the signs of Allah’s creation; with our tongue and lips, we are meant to speak truth, utter kindness, and praise the One who fashioned us. Beyond these senses, Allah says: And We showed him the two ways? (90:10). We have been given the discernment to recognize right from wrong, the path of guidance from the path of error. It is a profound responsibility, yet the surah notes with a touch of divine sorrow: But he did not brave the ascent (90:11)."
+        },
+        {
+          "type": "quote",
+          "verseRef": "90:12",
+          "text": "And what will explain to you what the ascent is?",
+          "note": "A rhetorical question designed to stir our souls to prepare for the difficult, rewarding path ahead."
+        },
+        {
+          "type": "narrative",
+          "text": "This {{term:Aqabah}}, or the difficult pass, is the threshold of true growth. It represents the climb away from selfishness toward selflessness. So often, we get stuck at the base of this mountain, comfortable in our own habits and possessions. We fail to realize that the 'ascent' is not a physical journey, but a spiritual one that requires us to strip away our arrogance. It is the effort of choosing mercy when we are angry, giving charity when we feel poor, and standing for justice when it is unpopular. Many people go through life avoiding this climb, preferring the flat, easy path of indifference. However, the Quran asks us this haunting question to wake our hearts: Do we truly understand what it takes to rise?"
+        },
+        {
+          "type": "narrative",
+          "text": "Reflecting on these twelve verses helps us see that life is a series of 'passes'—moments where we are tested by our strength or our frailty. The hardship we feel in life is the resistance that allows our souls to build strength, much like a climber strengthening their grip on a jagged cliff. Allah has provided us with the vision to see the destination, the voice to pray for strength, and the freedom to choose our direction. We are not abandoned in this city of life; we are guided. The question for each of us, as we prepare for the next part of this surah, is whether we are ready to leave behind our attachment to worldly power and begin the real climb toward the pleasure of our Lord."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first half of our study, take a moment to breathe. The surah has moved from the grandeur of a holy city to the microscopic details of our own eyes and lips. This is the beauty of the Quran: it connects the macro to the micro, the heavens to the heart. You possess all the tools necessary for the journey, and the path has been clearly laid out before you. Remember that every hardship you face today is a part of your own {{term:Kabad}}, a necessary step in your ascent. Do not be discouraged by the steepness of the path; instead, find comfort in the fact that the One who created the mountains is the same One watching over your every step as you climb."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one 'difficult pass' or personal challenge you are currently facing, and how can you approach it today as a step in your spiritual growth rather than just a burden?",
+          "encouragement": "Your effort to rise today is noticed and honored by the One who loves you most."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Path of Hardship and Hope",
+      "verseRange": "90:13 – 90:20",
+      "readMinutes": 7,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Fakk": {
+          "term": "Fakk",
+          "arabic": "فَكُّ",
+          "meaning": "To break open or release something that is shackled or held captive."
+        },
+        "Rahmah": {
+          "term": "Rahmah",
+          "arabic": "رَحْمَة",
+          "meaning": "A deep, protective mercy that moves the heart to act with compassion."
+        },
+        "Muqarrabin": {
+          "term": "Muqarrabin",
+          "arabic": "مُقَرَّبِين",
+          "meaning": "Those who have become close to their Creator through righteous deeds."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler, to our quiet corner of reflection. Last time, we looked at how human life is defined by struggle, and how the ego often tricks us into thinking our wealth makes us invincible. Now, Allah opens the door to the solution—a path that is not marked by easy leisure, but by difficult, beautiful, and noble deeds. The path to climbing the steep mountain of success is paved with empathy. It is the {{term:Fakk}} of the human spirit through the liberation of others. When we see someone in chains, or trapped in a life of servitude, the Quran asks us to intervene. It is not just about writing a check; it is about recognizing the dignity of every soul that carries the breath of life, and laboring to see them free again, just as we would wish to be free ourselves."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed in Makkah when the early believers were facing immense social and economic pressure. The message was revolutionary. In a society that prized tribal status and hoarded gold, Allah defined the 'steep path' (al-aqabah) as a radical commitment to social welfare. Scholars like Ibn Kathir explain that this passage corrects the arrogance of the wealthy. They spent their fortunes boasting about their power, but the Quran redirects that energy toward the orphan, the hungry, and the destitute. It turned the concept of success upside down: true nobility is not found in what you keep for your own comfort, but in what you surrender to ease the burden of someone whose life is currently defined by sorrow or hunger."
+        },
+        {
+          "type": "quote",
+          "verseRef": "90:13-14",
+          "text": "It is the freeing of a slave, or feeding on a day of severe hunger.",
+          "note": "The steep path begins when we move beyond our own needs to notice the urgent suffering of others."
+        },
+        {
+          "type": "narrative",
+          "text": "Imagine a day of scorching heat or bitter cold, where even the comfortable feel the sting of scarcity. On such a day, the Quran commands us to feed the hungry. But it does not stop at general charity. It specifically points us toward the 'orphan of near relationship.' There is a profound {{term:Rahmah}} in this instruction, because caring for an orphan who is also family tests both our duty and our love. It demands that we look into the eyes of those closest to us who have lost their support, and offer them the sanctuary they deserve. Whether it is a neighbor, a distant cousin, or a stranger in the dust, the act of giving in times of dire need is the ultimate proof that our hearts have truly accepted the beauty of the divine message."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses continue to paint a picture of a community built on mutual support. It is not enough to simply be kind; we must become beacons of endurance for one another. To advise one another to patience means to stand as a pillar when someone else is crumbling. To advise one another to compassion means to remind one another that we are never too busy or too burdened to be gentle. This is the hallmark of those who truly believe. By embedding ourselves in this culture of goodness, we become the {{term:Muqarrabin}}, the ones who have drawn close to Allah. It is a shared journey where we lift each other up, whispering words of courage when the road becomes too steep to climb alone, and celebrating the warmth of kindness."
+        },
+        {
+          "type": "narrative",
+          "text": "These people, those who spent their days feeding the hungry and their lives encouraging patience and mercy, are given the title: the companions of the right. They are the ones who arrive at the gates of eternity with their hearts lightened by the weight of their good deeds. They walked the steep path, they stumbled, they wept, but they never turned back from the commitment to be a blessing to others. Their reward is not measured in worldly coin, but in the contentment of the soul and the presence of their Creator. They found the meaning of life by giving it away, and they found their home in the shade of Allah’s pleasure, where the hunger and the suffering of the world are finally, and forever, left behind."
+        },
+        {
+          "type": "quote",
+          "verseRef": "90:20",
+          "text": "Upon them is a padlocked Fire.",
+          "note": "Refusal to recognize the rights of others traps the soul in a prison of its own making."
+        },
+        {
+          "type": "narrative",
+          "text": "Contrast this beauty with those who defied these signs, those who saw the suffering of the world and turned their backs, choosing instead to hoard their blessings and ignore the cries of the destitute. These are the companions of the left. They chose a path of selfishness, mistaking their temporary grip on wealth for actual power. They hardened their hearts against the call of faith and the plea of the needy. The result is a sorrow that is deeper than words can express. Their arrogance has become their own trap. They are surrounded by a fire that is closed in, a barrier they built themselves through their neglect and their pride. It is a sobering lesson, meant to wake us up before our own time is spent."
+        },
+        {
+          "type": "narrative",
+          "text": "This passage serves as a mirror for our own lives. We often find ourselves in the position of the traveler on the steep mountain. Are we using our hands to pull others up, or are we using our weight to push them down? Every moment offers us a chance to choose: will we be the ones who feed the hungry, or the ones who look away? Will we be the ones who offer a word of patience, or the ones who add to the noise of the world? The Quran does not paint a picture of impossible perfection; it invites us into a process of growth. It is about the intent of the heart to move toward light, even if we are walking through the dust of this difficult world."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close our storybook tonight, remember that the smallest act—a piece of bread given to a neighbor, a patient word spoken to a child, a hand extended to someone in need—can be the deed that defines your path. The city of our life is built through these small, consistent moments of light. We do not need to be heroes of legend; we only need to be helpers of truth. So, as you lay down to rest, carry these verses with you. Let them soften the edges of your worries and expand your vision of what it means to be a believer. May we all be among those who were patient, who were kind, and who found the steep path to be a beautiful climb toward our eternal home."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Who is one person in your life—even a stranger—who might be 'in the dust' today, and what is one small, quiet way you can extend a hand of mercy to them before the sun sets tomorrow?",
+          "encouragement": "Your kindness, no matter how small, is never forgotten by the One who created the mountains."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "surahNumber": 64,
+  "name": "سُورَةُ التَّغَابُنِ",
+  "englishName": "At-Taghaabun",
+  "meaning": "Mutual Disillusion",
+  "revelation": "Medinan",
+  "totalVerses": 18,
+  "headline": "The Day of Mutual Disillusion",
+  "summary": "Full zero-truncation storybook covering all 18 verses of Surah At-Taghaabun (Mutual Disillusion) across 2 rich episodes.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Day of Mutual Disillusion",
+      "verseRange": "64:1 – 64:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Taghaabun": {
+          "term": "At-Taghaabun",
+          "arabic": "التغابن",
+          "meaning": "A state of mutual disillusion, regret, and outsmarting where some realize they lost paradise while others gained it."
+        },
+        "Qadr": {
+          "term": "Al-Qadr",
+          "arabic": "القدر",
+          "meaning": "The divine decree and precise pre-measurement of all matters by Allah."
+        },
+        "Nur": {
+          "term": "An-Nur",
+          "arabic": "النور",
+          "meaning": "The divine light of guidance sent down through the Quran to illuminate human hearts."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to 'Deen & Discipline', my dear friend. Settle in beside the gentle light of our lantern as we open our hearts to Surah At-Taghaabun, a magnificent chapter that speaks directly to the core of human choices, unseen realities, and ultimate destinies. Every single atom in the vast cosmos sings in harmony, declaring the glory of its Creator. As we read in the opening verse, everything in the heavens and the earth glorifies Allah, for to Him alone belongs absolute dominion, to Him belongs all praise, and His power encompasses every single thing without exception."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah At-Taghaabun is a beautiful Medinan surah that addresses the spiritual realities of a mixed community where families and neighbors found themselves divided by faith. Some individuals wanted to embrace Islam and migrate or join the community of believers, but their spouses or children would hold them back, saying 'Do not leave us or change your ways.' This created deep emotional tensions and hesitation. These verses descended to steady the hearts of believers, reminding them that Allah's knowledge encompasses their deepest loyalties and that true success requires trusting Him above all earthly attachments."
+        },
+        {
+          "type": "quote",
+          "verseRef": "64:1",
+          "text": "Everything in the heavens and the earth praises God. To Him belongs the Kingdom, and to Him all praise is due, and He is Able to do all things.",
+          "note": "A powerful reminder that all creation acknowledges the sovereignty and praise of the One who sustains it."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about your own life for a moment. It is He who brought you into existence from nothingness, yet human paths diverge out of free will. Among you are those who chose disbelief, and among you are those who chose faith, embracing the light of guidance. Yet, nothing you do escapes His sight. He created the heavens and the earth with absolute truth and profound purpose. He designed your physical form and shaped you in the most {{term:Qadr}} and perfect proportions, fashioning you with care. And remember, to Him is your ultimate return and final destination, where every secret will be brought into the light."
+        },
+        {
+          "type": "narrative",
+          "text": "His knowledge is all-encompassing, stretching across the farthest galaxies down to the whispers of your chest. He knows everything contained within the heavens and the earth, and He knows what you conceal in the quiet corners of your mind as well as what you openly declare. Allah knows intimately what is hidden within the human heart. Have you not heard the historical news of those who disbelieved before you? They tasted the bitter, ill consequences of their stubborn conduct in this worldly life, and an even more painful torment awaits them in the hereafter because they rejected the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "That tragic outcome happened because their messengers came to them bearing clear explanations and unmistakable proofs, but arrogance blinded them. Instead of reflecting, they mocked the messengers, asking in disbelief, 'Are human beings going to guide us?' They turned away in pride. But Allah is entirely independent of their worship; He is completely free of need, rich beyond measure, and forever worthy of all praise. Those who disbelieve stubbornly claim that they will never be resurrected after death. But our Lord commands His Prophet to declare with absolute certainty: 'Yes indeed, by my Lord, you will certainly be resurrected, and then you will be informed of everything you did, good or bad; and that is remarkably easy for God.'"
+        },
+        {
+          "type": "quote",
+          "verseRef": "64:12",
+          "text": "So obey God, and obey the Messenger. But if you turn away—it is only incumbent on Our Messenger to deliver the clear message.",
+          "note": "Obedience to Allah and His Messenger brings peace, while turning away harms no one except oneself."
+        },
+        {
+          "type": "narrative",
+          "text": "Because resurrection is certain, the Quran calls you to immediate action: believe in Allah, His Messenger, and the divine {{term:Nur}} which He has sent down to illuminate your path. Allah is fully aware of everything you do. Imagine the awe-inspiring Day when He gathers all of humanity together for the Day of Gathering and Assembly. That monumental Day is specifically named {{term:Taghaabun}}, the Day of Mutual Disillusion and Regret. It is the moment when the wrongdoers realize their immense loss while the believers perceive their incredible gain, wishing they had lived differently."
+        },
+        {
+          "type": "narrative",
+          "text": "On that remarkable Day of Mutual Disillusion, whoever truly believes in Allah and acts with moral integrity and righteousness will have their past misdeeds remitted and erased by His mercy. He will admit them into lush gardens beneath which rivers flow, where they will dwell forever in eternal peace. That, my dear friend, is the supreme achievement and ultimate success. Conversely, those who disbelieved and stubbornly denounced Our clear revelations will be the permanent inmates of the blazing Fire, dwelling therein forever. What a miserable, wretched fate to choose!"
+        },
+        {
+          "type": "narrative",
+          "text": "As we navigate the trials of daily life, trials often test our patience and resolve. Verse 11 offers a soothing balm to every anxious heart: no disaster or calamity occurs on earth or in your personal life except by Allah's leave and permission. When a hardship strikes, and a person truly believes in Allah, He guides that person's heart, granting them inner peace, contentment, and acceptance of the divine decree. Allah is fully aware of everything, knowing precisely what you need. Therefore, obey Allah and obey His beloved Messenger. If people choose to turn away, remember that the Messenger's only duty is to deliver the clear message with patience and love."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When an unexpected difficulty or hardship enters your life, how does knowing that it happened by Allah's permission change the way your heart responds?",
+          "encouragement": "May Allah fill your heart with calm surrender and guide you securely toward the supreme achievement."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Trusting the Maker Beyond the Mirror",
+      "verseRange": "64:13 – 64:18",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Tawakkul": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing complete, active trust in Allah while doing your best."
+        },
+        "Fitnah": {
+          "term": "Fitnah",
+          "arabic": "فِتْنَة",
+          "meaning": "A trial or test that reveals what is truly inside a person's heart."
+        },
+        "Shuh": {
+          "term": "Shuh",
+          "arabic": "شُحّ",
+          "meaning": "A deep, consuming stinginess and greed of the human soul."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear traveler, to our quiet corner of 'Deen & Discipline'. As the sun dips low behind the horizon, painting the evening sky in gentle shades of amber and rose, we step deeper into the concluding passages of Surah At-Taghaabun. In our first episode, we explored how this surah gets its name—the day of mutual disillusion, when people discover the true value of their choices. Now, Allah brings us right back to our daily lives, teaching us how to navigate the very things we hold closest: our families, our wealth, and our inner anxieties. It all begins with a grounding truth for the believer's heart, a reminder that no matter how loud the world's worries get, our ultimate anchor is Allah alone, calling us to true {{term:Tawakkul}}."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to authentic reports in the collections of Tirmidhi and others, some early Muslims in Makkah wanted to migrate to Madinah to join the Prophet, peace be upon him. However, when they looked at their wives and children, their families wept and held them back, saying, 'Do not leave us behind; if you go, we will be ruined.' Some companions yielded to this pressure and delayed their migration. Later, when they finally reached Madinah and saw how much knowledge and faith they had missed out on, they felt frustrated and wanted to punish their families for holding them back. It was then that Allah revealed these profound verses, explaining that while families can sometimes act as a trial that distracts from obedience, forgiveness and patience are always the highest path."
+        },
+        {
+          "type": "quote",
+          "verseRef": "64:13",
+          "text": "God, there is no god but He; and in God let the believers put their trust.",
+          "note": "When you anchor your soul in the One who controls all outcomes, every worldly fear loses its grip."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving forward, the Quran addresses a delicate reality of human emotion. Sometimes, the people we love the most can unintentionally pull us away from what pleases Allah. This is why verse 14 warns us that among our spouses and children can be those who test our loyalty, reminding us to be wise and cautious not to compromise our faith. Yet, notice the stunning balance that follows immediately after. Allah does not tell us to harden our hearts or cut ties. Instead, He teaches us grace: if you pardon, overlook, and forgive, then surely Allah is Forgiving and Merciful. The next verse expands this lens, explaining that your possessions and your children are a great {{term:Fitnah}}—a test designed to reveal where your ultimate devotion lies—while with Allah is a magnificent, endless reward."
+        },
+        {
+          "type": "narrative",
+          "text": "How do we balance caring for our families while protecting our spiritual health? Verse 16 offers a practical, compassionate rule of life. Allah does not demand the impossible from you. He tells us to be conscious of Him as much as we are able, to listen, to obey, and to spend from what He has given us for our own ultimate good. Then, the Quran points to a quiet inner battle we all face: the disease of hoarding, selfishness, and miserliness. Whoever is saved from the {{term:Shuh}}—the tight-fisted greed of their own soul—those are the ones who achieve true prosperity and success in both worlds."
+        },
+        {
+          "type": "quote",
+          "verseRef": "64:18",
+          "text": "The Knower of the Unseen and the Seen, the Almighty, the Wise.",
+          "note": "He knows every private sacrifice you make in the dark, and His wisdom directs every twist in your story."
+        },
+        {
+          "type": "narrative",
+          "text": "To help us conquer this inner stinginess, verse 17 introduces one of the most beautiful metaphors in the entire Quran. Allah asks us for a loan—not because He is in need, for He owns the heavens and the earth, but out of His infinite mercy to give us an opportunity to invest in our own eternal future. If you lend Allah a goodly loan through charity, kindness, and supporting those in need, He will multiply it for you many times over and wipe away your shortcomings. He is Al-Shakur, the One who deeply appreciates even the smallest hidden effort, and Al-Haleem, the Forbearing, who never rushes to punish us for our shortcomings."
+        },
+        {
+          "type": "narrative",
+          "text": "As this remarkable surah closes, it leaves us with the ultimate reminder of who is in charge. Verse 18 wraps our trembling hearts in absolute security by declaring that Allah is the Knower of the Unseen and the Seen, the Almighty whose power nothing can resist, and the Wise whose plans never fail. Every tear you shed in secret, every time you chose honesty over a quick profit, and every moment you bit your tongue to keep peace in your home—He saw it all. He recorded it with meticulous care, and He will reward you in ways that will make you smile on the day of mutual disillusion."
+        },
+        {
+          "type": "narrative",
+          "text": "As you close this episode of 'Deen & Discipline' tonight, let your shoulders drop and take a slow, deep breath. You do not need to figure out every single detail of tomorrow. Your family is entrusted to you, your wealth is a tool for goodness, and your heart belongs safely in the hands of the Almighty. Trust Him with your struggles, be generous with the love and resources He gave you, and walk forward knowing that the One who knows the unseen is writing a beautiful ending for your journey."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Where in your daily life can you replace a moment of anxiety or stinginess with an act of generous trust in Allah?",
+          "encouragement": "Every small step of generosity you take today is an investment in a magnificent tomorrow."
+        }
+      ]
+    }
+  ]
+}

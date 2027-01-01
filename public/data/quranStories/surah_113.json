@@ -1,0 +1,88 @@
+{
+  "surahNumber": 113,
+  "name": "سُورَةُ الفَلَقِ",
+  "englishName": "Al-Falaq",
+  "meaning": "The Dawn",
+  "revelation": "Meccan",
+  "totalVerses": 5,
+  "headline": "Finding Refuge in the Dawn",
+  "summary": "Full zero-truncation storybook covering all 5 verses of Surah Al-Falaq (The Dawn) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Finding Refuge in the Dawn",
+      "verseRange": "113:1 – 113:5",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Falaq": {
+          "term": "Al-Falaq",
+          "arabic": "الفلق",
+          "meaning": "It refers to the dawn, the moment light breaks through the darkness of night."
+        },
+        "Istiadha": {
+          "term": "Istiadha",
+          "arabic": "استعاذة",
+          "meaning": "This is the act of seeking protection and refuge with Allah from all forms of harm."
+        },
+        "Hasad": {
+          "term": "Hasad",
+          "arabic": "حسد",
+          "meaning": "This is the painful feeling of envy where one wishes for the blessings of another to be taken away."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of peace. Imagine we are sitting together in the quiet hum of a lantern-lit cave, far away from the rushing worries of the world. Tonight, we open our hearts to Surah Al-Falaq, a beautiful, protective prayer revealed by Allah to soothe our souls. When the night feels long or when you feel the weight of unseen burdens, remember that you are never truly alone. The {{term:Falaq}} is a reminder that no matter how deep the darkness of a situation may seem, light is guaranteed to break through by the command of the One who holds the heavens. This Surah is our spiritual shield, a gentle whisper of {{term:Istiadha}} that allows us to entrust our fears, our safety, and our very breath to our Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These powerful verses were revealed during a time when the Prophet Muhammad, peace and blessings be upon him, was suffering from the effects of black magic cast upon him by those who wished him harm. Through this, Allah taught him, and by extension all of us, how to find safety. By reciting these words, he found healing and protection. This episode in history serves as a profound comfort, showing us that even the best of creation faced trials, and the remedy for every struggle lies in turning back to Allah with sincerity and firm reliance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "113:1",
+          "text": "Say, ‘I take refuge with the Lord of Daybreak.’",
+          "note": "Starting with Allah as our sanctuary shifts our perspective from our fears to His infinite power."
+        },
+        {
+          "type": "narrative",
+          "text": "The first verse invites us to seek refuge specifically with the Lord of the dawn. Why the dawn? Because it represents the sudden, miraculous arrival of light after the most oppressive darkness. When you declare this, you are telling your heart that the One who can turn the pitch-black night into a brilliant morning is more than capable of turning your personal difficulties into ease. You are placing your trust in the Owner of all creation. As we move into the second verse, we acknowledge our vulnerability. Everything in this world has been created by Allah, and some of those creations carry the potential for harm, whether it is physical, emotional, or spiritual. We do not fear the creation; rather, we seek shelter with the Creator who governs all things."
+        },
+        {
+          "type": "narrative",
+          "text": "In the third verse, we look toward the darkness that gathers around us. This imagery speaks to the moments when life feels heavy and we feel surrounded by uncertainty. It is a humble admission that we are small, but our Protector is vast. When the night settles, it can bring with it a sense of loneliness or hidden dangers. By asking for protection from the evil of the darkness as it covers us, we are asking Allah to keep our hearts steady and our minds clear. We are essentially asking for a light that never fades, ensuring that even when the world feels cold or gloomy, our inner connection to Allah remains a warm, guiding beacon of safety and absolute clarity."
+        },
+        {
+          "type": "quote",
+          "verseRef": "113:5",
+          "text": "And from the evil of an envious when he envies.",
+          "note": "We protect our own peace by asking Allah to shield us from the sting of others' jealousy."
+        },
+        {
+          "type": "narrative",
+          "text": "The fourth verse touches upon a subtle harm, warning us against those who practice sorcery or dark whispers—those who blow into knots to cause discord or pain. It is a reminder that there are unseen influences in this life that seek to derail our goodness, yet they are entirely powerless against the one who is shielded by the remembrance of Allah. The final verse addresses the heavy, stinging weight of {{term:Hasad}}. Envy is a silent fire that burns the one who feels it, but it can also manifest as harm toward those who are blessed. By reciting this, we ask Allah to protect our families, our provisions, and our hearts from the negative gaze of others, allowing us to live with gratitude instead of fear."
+        },
+        {
+          "type": "narrative",
+          "text": "To recite these verses is to wrap yourself in a protective armor that no worldly negativity can pierce. These five verses are not merely words to be spoken; they are a conversation with your Sustainer. When you recite them, do so slowly, letting the meaning settle into your bones. Realize that you are asking the Lord of the universe to be your constant guardian. Whether you are facing a difficult person, a sudden trial, or a moment of deep, personal discouragement, these words serve as a bridge back to a state of tranquility. You are declaring that your ultimate reliance is upon the One who brings the dawn, and because He is with you, no shadow can remain permanently in your path."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude our time together in this cozy space, remember that the power of Surah Al-Falaq is yours to carry into your day. It is a simple tool for a complex world. Whenever you feel the prick of jealousy, the weight of darkness, or the sting of a hard situation, return to these verses. Breathe deeply, acknowledge your need for Allah, and find comfort in His promise to be your refuge. You are never left to navigate the complexities of life on your own. Keep this lantern of faith bright within your heart, and know that just as the dawn inevitably breaks, your relief and your success are only a sincere prayer away."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Which of your daily worries feels like a dark, heavy knot, and how can you hand that weight over to the Lord of Daybreak today?",
+          "encouragement": "Trust that the same Allah who commands the sunrise is managing every detail of your beautiful life."
+        }
+      ]
+    }
+  ]
+}

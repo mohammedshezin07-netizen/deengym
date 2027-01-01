@@ -1,0 +1,160 @@
+{
+  "surahNumber": 49,
+  "name": "سُورَةُ الحُجُرَاتِ",
+  "englishName": "Al-Hujuraat",
+  "meaning": "The Inner Apartments",
+  "revelation": "Medinan",
+  "totalVerses": 18,
+  "headline": "The Etiquette of Divine Love",
+  "summary": "Full zero-truncation storybook covering all 18 verses of Surah Al-Hujuraat (The Inner Apartments) across 2 rich episodes.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Etiquette of Divine Love",
+      "verseRange": "49:1 – 49:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَى",
+          "meaning": "God-consciousness that protects a person from harming others and displeasing their Creator."
+        },
+        "Gheebah": {
+          "term": "Gheebah",
+          "arabic": "غِيبَة",
+          "meaning": "Backbiting, described in the Quran as consuming the flesh of one's dead brother."
+        },
+        "Adl": {
+          "term": "Adl",
+          "arabic": "عَدْل",
+          "meaning": "Absolute justice, fairness, and equity in settling disputes between believers."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, traveler, to the quiet warmth of our offline sanctuary inside 'Deen & Discipline'. Tonight, we unfold the gentle pages of Surah Al-Hujuraat, the Surah of the Inner Apartments. This magnificent chapter of the Quran is not merely a collection of cold legal codes; rather, it is a masterclass in divine manners, social harmony, and heart purification. It teaches us how to speak, how to listen, how to verify news, and how to treat one another with immense dignity and {{term:Taqwa}}. As we walk through the first twelve verses, imagine sitting close to a warm lantern while a loving teacher guides your heart toward the beauty of noble character."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Hujuraat was revealed in Madinah during the later years of the Prophet's mission, at a time when delegations from various Arab tribes were arriving in crowds to embrace Islam. Many of these newcomers were sincere yet unrefined in urban and spiritual etiquette. Some would shout unceremoniously from outside the private living quarters of the Prophet's wives, while others engaged in hasty political debates without proper reverence. Allah revealed these verses to establish timeless manners for the entire Muslim community, bridging the gap between outer faith and inner refinement."
+        },
+        {
+          "type": "quote",
+          "verseRef": "49:1",
+          "text": "O you who have believed, do not put [yourselves] before Allah and His Messenger but fear Allah. Indeed, Allah is Hearing and Knowing.",
+          "note": "True faith means letting Allah and His Messenger lead your opinions, never running ahead of them."
+        },
+        {
+          "type": "narrative",
+          "text": "The opening verses set an unshakeable boundary of respect. Verse one commands believers never to place their own opinions, desires, or legislations above the guidance of Allah and His Messenger, peace be upon him. Following this, verse two warns against raising voices above the voice of the Prophet or speaking loudly to him as people speak to one another, lest good deeds evaporate without the person even realizing it. Yet, those who quietly lower their voices in his presence are praised in verse three as people whose hearts have been tested and purified for righteousness, earning immense forgiveness and a great reward. Verses four and five then address those who impatiently called out to the Prophet from behind his private chambers, noting that patience would have been far better for them, while reminding us of Allah's vast mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "As the Surah progresses into verse six, the focus shifts to how we handle information in our daily lives. Allah instructs us to investigate thoroughly when a troublemaker brings news, ensuring we do not harm innocent people out of ignorance and later drown in regret. Verse seven reminds us of the profound blessing of having the Messenger among us, noting that if he followed human whims in every matter, society would face severe hardship. Instead, Allah has endeared faith to our hearts, adorned it, and made disbelief and disobedience hateful to us. Verse eight confirms this is a gracious bounty and favor from a Knowing and Wise Lord, shaping our communities into places of peace."
+        },
+        {
+          "type": "quote",
+          "verseRef": "49:12",
+          "text": "O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it. And fear Allah; indeed, Allah is Accepting of repentance and Merciful.",
+          "note": "Guard your tongue and your thoughts; protecting the honor of your brother is protecting your own soul."
+        },
+        {
+          "type": "narrative",
+          "text": "The next verses turn toward social healing and unity. Verse nine commands us to make peace if two groups of believers fight, urging us to intervene and enforce {{term:Adl}} if one group aggresses against the other. Verse ten reminds us of a fundamental spiritual reality: the believers are nothing less than brothers and sisters to one another, so we must constantly repair broken ties and fear Allah so that we may receive His mercy. Moving forward, verse eleven forbids people from mocking one another, as the mocked group might actually be better in the sight of Allah. It extends this prohibition to women mocking women, and firmly bans insults and offensive nicknames, calling it wicked to return to bad habits after finding faith."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, verse twelve addresses the hidden traps of the heart and tongue. It warns us to avoid most negative assumptions, because unwarranted suspicion is a grave sin. It strictly prohibits spying on one another and committing {{term:Gheebah}}, painting a vivid, unforgettable mental image of how repulsive backbiting is—comparing it to eating the dead flesh of one's own brother. The verse closes with a gentle reminder to remain mindful of Allah, who is constantly Accepting of repentance and full of mercy for those who turn back to Him."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about how practical and transformative these divine teachings are. Surah Al-Hujuraat cleanses our society from the inside out. It purifies our speech, guards our gatherings from toxicity, heals fractured relationships, and teaches us to view one another through the lens of brotherhood and dignity. As you close this episode and step back into your daily routine, carry these gentle boundaries in your heart. Let your words be soft, your assumptions generous, and your respect for others absolute."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Which of these twelve manners—whether guarding your tongue from gossip, verifying news before spreading it, or letting go of harsh suspicions—do you need to practice most in your relationships today?",
+          "encouragement": "Every small step you take to honor your brother or sister wraps your own heart in divine peace."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The True Measure of Human Worth",
+      "verseRange": "49:13 – 49:18",
+      "readMinutes": 5,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَى",
+          "meaning": "Mindfulness and fear of God that inspires righteous living."
+        },
+        "Islam": {
+          "term": "Islam",
+          "arabic": "إِسْلَام",
+          "meaning": "Outer submission to the laws and commands of God."
+        },
+        "Iman": {
+          "term": "Iman",
+          "arabic": "إِيمَان",
+          "meaning": "Deep, unshakeable faith that settles firmly inside the human heart."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, my friend, to the quiet warmth of our lantern-lit corner. In our journey through Surah Al-Hujuraat, we have learned how to mend our social circles, how to speak with gentle respect, and how to verify news before rushing to conclusions. Now, as this magnificent chapter draws to a close, Allah zooms our vision out from the walls of Medina to look at the entire human family. He reminds us of where we all began and what truly matters in the end. Let us open our hearts together and step gracefully into verse thirteen, a timeless declaration of human dignity and equality."
+        },
+        {
+          "type": "historical",
+          "text": "This concluding section of Surah Al-Hujuraat addresses various subtle shifts in mindset among the expanding Muslim community. Some desert tribes had recently arrived in Medina, boasting of their faith and expecting special social status, while certain individuals misunderstood the difference between outwardly conforming to laws and experiencing deep, transformative belief. Allah revealed these final verses to re-establish the true scales of honor, reminding everyone that status comes not from lineage or loud claims, but from sincerity, genuine Iman, and conscious awareness of the Creator.",
+          "title": "Historical Context"
+        },
+        {
+          "type": "quote",
+          "verseRef": "49:13",
+          "text": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you.",
+          "note": "God strips away all artificial human divisions, reminding us that righteousness alone defines true nobility."
+        },
+        {
+          "type": "narrative",
+          "text": "Look at how beautifully this verse addresses every human being on earth, starting with 'O mankind.' We are not meant to divide ourselves into arrogant factions or look down on one another based on skin color, family name, or national borders. Instead, our diversity is a divine invitation to explore, appreciate, and {{term:Taqwa}}—to cultivate a heart that honors God. When we learn about each other's cultures and stories, we build bridges of empathy. In the sight of the All-Knowing Creator, the highest rank does not belong to the wealthy or the powerful, but to the one who walks through life with the deepest reverence for doing what is right."
+        },
+        {
+          "type": "narrative",
+          "text": "As the surah continues into verse fourteen, the spotlight shifts to a group of Bedouin Arabs who approached the Prophet with a proud claim. They announced, 'We have believed.' But Allah instructs His Messenger to correct their language: 'You have not yet believed; but say instead, '{{term:Islam}},' for faith has not yet entered your hearts.' This is a vital distinction in our spiritual journey. Outward submission and following religious rules are wonderful and necessary first steps, but they are just the doorway. True faith goes deeper, softening our character, aligning our private desires with God's pleasure, and transforming how we treat people when no one is watching."
+        },
+        {
+          "type": "quote",
+          "verseRef": "49:18",
+          "text": "Indeed, Allah knows the unseen aspects of the heavens and the earth. And Allah is Seeing of what you do.",
+          "note": "Every quiet sincerity and hidden struggle in your heart is completely known and deeply valued by Him."
+        },
+        {
+          "type": "narrative",
+          "text": "Verse fifteen defines the true believers with striking clarity: they are the ones who believe in Allah and His Messenger without ever entertaining doubt in their hearts, and then they strive wholeheartedly with their wealth and their very lives in God's path. They are the sincere ones, whose actions match their inner convictions. Then, in verse sixteen, Allah gently challenges anyone who tries to teach God about their own religious devotion: 'Would you acquaint Allah with your religion while Allah knows whatever is in the heavens and whatever is on the earth?' God needs no performance or grand speeches from us, because He is intimately aware of every hidden thought and microscopic intention."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving to verse seventeen, we find a powerful psychological correction. Certain people considered it a massive favor to the Prophet that they had accepted Islam, as if they were doing him or God a personal service. The response is direct and humbling: 'Do not consider your Islam a favor to me. Rather, Allah has conferred favor upon you that He has guided you to the faith, if you should be truthful.' What a profound shift in perspective! Whenever we practice our faith, pray our Salah, or give charity, we are never doing a favor for Allah. Instead, the ability to worship Him is His greatest gift to us, a profound mercy that anchors our souls in a chaotic world."
+        },
+        {
+          "type": "narrative",
+          "text": "The surah concludes gracefully with verse eighteen, reminding us once more that nothing in the universe escapes divine awareness. Whether we are struggling to purify our intentions, biting our tongue against backbiting, or trying to bridge gaps with our neighbors, God sees it all. Surah Al-Hujuraat leaves us with a polished mirror for our character, teaching us that true refinement is an inside job. It begins with how we listen, how we speak, how we verify what we hear, and ultimately, how purely we worship our Lord without needing applause from the crowd."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small area of your daily life can you shift from merely going through religious motions to nurturing a deeper, more heart-felt connection with God?",
+          "encouragement": "Take a slow, deep breath. Your sincere efforts to grow closer to Him are seen, cherished, and rewarded."
+        }
+      ]
+    }
+  ]
+}

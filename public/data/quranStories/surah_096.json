@@ -1,0 +1,160 @@
+{
+  "surahNumber": 96,
+  "name": "سُورَةُ العَلَقِ",
+  "englishName": "Al-Alaq",
+  "meaning": "The Clot",
+  "revelation": "Meccan",
+  "totalVerses": 19,
+  "headline": "The First Light in the Cave",
+  "summary": "Full zero-truncation storybook covering all 19 verses of Surah Al-Alaq (The Clot) across 2 rich episodes.",
+  "tags": [
+    "short"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The First Light in the Cave",
+      "verseRange": "96:1 – 96:12",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Iqra": {
+          "term": "Iqra",
+          "arabic": "اقرأ",
+          "meaning": "A divine command meaning read or recite, signaling the start of human enlightenment through revelation."
+        },
+        "Alaq": {
+          "term": "Alaq",
+          "arabic": "علق",
+          "meaning": "A clinging substance or blood clot, symbolizing the humble and miraculous biological origins of every human being."
+        },
+        "Tughyan": {
+          "term": "Tughyan",
+          "arabic": "طغيان",
+          "meaning": "The act of exceeding all bounds of morality and humility by rebelling against one’s Creator."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine the stillness of the Cave of Hira, high above the bustling city of Makkah. It is a place of absolute solitude, far removed from the noise of the marketplace and the complexities of tribal life. Here, the Prophet Muhammad, peace be upon him, had sought quiet for many nights. Suddenly, the silence is broken by an overwhelming presence. The Angel Jibril appears, and the first command from the Almighty ripples through the dark air: {{term:Iqra}}. It is not merely a request for words; it is a profound invitation to recognize the Source of all existence. By telling us to read in the name of our Lord who created, Allah reminds us that every spark of intelligence and every drop of knowledge we possess is a gift that must be anchored in gratitude toward our Maker."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses represent the very first revelation of the Quran. It was the month of Ramadan, and the Prophet, peace be upon him, was forty years old. Jibril came to him and squeezed him, saying, Read! The Prophet, overwhelmed and trembling, replied that he was not one who could read. This happened three times until the first five verses were revealed. These words transformed the state of the world, marking the end of the Age of Ignorance and the dawn of a new light. They emphasize that while we begin as a tiny, humble Alaq, our intellectual growth is entirely directed and facilitated by the Most Generous Lord, who uses the pen as a tool for the preservation and advancement of human civilization."
+        },
+        {
+          "type": "quote",
+          "verseRef": "96:1",
+          "text": "Read: In the Name of your Lord who created.",
+          "note": "We begin every action in the Name of Allah to align our hearts with the purpose of our creation."
+        },
+        {
+          "type": "narrative",
+          "text": "The revelation continues, peeling back the layers of human origin. We were once nothing, then a weak, clinging drop, yet Allah honors us by teaching us what we never knew. Consider the vastness of human history—all the arts, sciences, and languages—all made possible by the Creator who taught by the pen. It is a humbling realization that our intellect is not a self-made triumph. We are students of the heavens. However, as the verses shift, we see the tragic flaw of the human condition. Man, blinded by his own worldly successes, often falls into the trap of {{term:Tughyan}}. When he perceives himself to be self-sufficient, he forgets his dependence on the One who sustains every heartbeat. It is a warning against the arrogance that grows when we stop acknowledging the source of our strength."
+        },
+        {
+          "type": "narrative",
+          "text": "This passage acts as a mirror to the human soul. Why do we turn away? Why do we feel that we have no need for guidance? The Quran reminds us that all our journeys, all our triumphs, and all our failures have a final destination. To your Lord is the return, where every action is weighed against the truth. It is a cooling thought for those who feel lost and a sobering thought for those who are currently standing at the top of their world. When we realize that our return is to the One who knows the secrets of our hearts, it becomes easier to replace arrogance with a soft, pliable spirit that is always ready to learn and to grow."
+        },
+        {
+          "type": "quote",
+          "verseRef": "96:12",
+          "text": "Or advocates righteousness?",
+          "note": "The true measure of a person is not their power, but whether they promote what is good and just."
+        },
+        {
+          "type": "narrative",
+          "text": "As we move into verses nine through twelve, the tone shifts from a cosmic reflection to a specific critique of the person who stands in the way of goodness. Have you seen him who prevents a servant when he prays? This is the ultimate expression of arrogance—not only to be lost oneself, but to actively try to stop others from connecting with their Lord. It is a sad state of affairs when human power is used to block the path of prayer, which is the very thing that humbles the heart and keeps the spirit aligned with truth. When someone acts this way, the Quran asks us to pause and consider: Do you really think he is upon guidance?"
+        },
+        {
+          "type": "narrative",
+          "text": "The hypocrisy is clear. One might claim to be wise or powerful, but if their actions lead to preventing someone from turning to Allah, or if they mock the person who advocates for what is right, they have strayed far from the path. It is a call for us to observe our own surroundings. Are we supporting those who seek the light, or are we, through our speech or influence, making it difficult for others to worship? The verses highlight that true righteousness is not just a private internal feeling; it is an active effort to call others toward what is good and to protect the sanctity of the connection between the servant and the Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Let us carry these twelve verses with us like a lantern through our week. We have been created, we have been taught, and we have been blessed with the ability to distinguish between right and wrong. When you face a moment where you feel successful or powerful, remember your humble beginning as a tiny drop. When you feel a flash of ego, remember that all your knowledge is a gift from the Most Generous. And finally, use your strength to encourage others in their prayer and their search for righteousness. Being a source of support for others on their path to the Divine is one of the most noble ways to live, ensuring that we are never among those who stand in the way of someone trying to find their way home."
+        },
+        {
+          "type": "reflection",
+          "prompt": "How can you use your own knowledge or status today to uplift someone else instead of letting it make you feel self-sufficient?",
+          "encouragement": "Your smallest act of kindness is a reflection of the generosity Allah has shown you."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Drawing Near to Our Creator",
+      "verseRange": "96:13 – 96:19",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Nasiyah": {
+          "term": "Nasiyah",
+          "arabic": "نَاصِيَة",
+          "meaning": "This refers to the forelock or the front part of the hair, representing the center of decision-making and control."
+        },
+        "Sujud": {
+          "term": "Sujud",
+          "arabic": "سُجُود",
+          "meaning": "The act of prostration where one places the forehead on the ground in total surrender to Allah."
+        },
+        "Zabaniyah": {
+          "term": "Zabaniyah",
+          "arabic": "زَبَانِيَة",
+          "meaning": "These are the stern, powerful angels appointed as the guards of Hell."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear seeker of knowledge. As we settle into our quiet space today, we continue our journey through Surah Al-Alaq. Last time, we spoke of the first revelation—the command to read in the name of our Lord. Now, the tone of these final verses shifts into a powerful, heart-shaking warning. Allah turns our attention toward the arrogance of the human heart that turns away from the truth. It is a moment of deep reflection on how some people, despite knowing the truth, choose to block their ears and hide from the light, forgetting that the eyes of the Almighty see every hidden intent behind their every movement, thought, and subtle act of defiance."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed regarding Abu Jahl, a man who vehemently opposed the Prophet Muhammad (peace be upon him). Abu Jahl was known for his pride and his repeated attempts to stop the Prophet from praying at the Kaaba. He once threatened to step on the neck of the Prophet while he was in prostration. In response, these verses were sent down to expose his arrogance. It is a timeless lesson showing that no matter how much power or status an individual believes they possess on this earth, they are ultimately accountable before the Majesty of Allah, who defends His chosen servants against the mockery of the proud and the deceitful."
+        },
+        {
+          "type": "quote",
+          "verseRef": "96:13",
+          "text": "Have you seen if he denies and turns away—Does he not know that Allah sees?",
+          "note": "True sight belongs to Allah alone, so we should always act as if we are in His presence."
+        },
+        {
+          "type": "narrative",
+          "text": "The imagery here is quite striking. Allah describes how this arrogant soul will be seized by the {{term:Nasiyah}}. In the ancient Arab context, seizing someone by the forelock was a sign of total defeat and humiliation. It represents the reversal of roles for those who act with pride. The person who thought they were in control, who thought they could command others and turn away from the message of the Quran, will find themselves completely powerless. Their own intellect and their sinful decisions, which originate from the front of the mind, become the very things that lead to their downfall. It reminds us that our pride is merely a fragile illusion that cannot stand when the reality of the hereafter is finally unveiled."
+        },
+        {
+          "type": "narrative",
+          "text": "The warning continues with a haunting challenge. When this individual tries to rally his friends or his 'gang' to support his vanity, he will find no true help. Allah contrasts this empty human support with the {{term:Zabaniyah}}, the mighty, unyielding angels of Hell. While the arrogant person thinks they have allies who can protect them, they will soon face a power that is absolute and just. This serves as a vital reminder for us: do not be swayed by the pressure of people who call you away from goodness. Do not fear their influence or their opinions, for their power is fleeting, and their companionship will offer no protection when we stand before the One who created the heavens and the earth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "96:19",
+          "text": "No! Do not obey him. But prostrate and draw near.",
+          "note": "When the world tries to pull you away, bow down to Allah and find your strength in closeness to Him."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verse of this beautiful Surah is a gentle, guiding hand. After the stern warnings regarding those who choose arrogance, Allah gives the believers a clear instruction. 'No! Do not obey him,' He tells us—referring to anyone who tries to distract us from our faith. Instead, we are commanded to perform {{term:Sujud}}. There is a profound beauty in this contrast. While the arrogant remain standing in their pride, the believer finds true greatness by placing their forehead on the ground in humble submission. It is in this exact moment of bowing low that we actually draw closest to our Creator. It is the ultimate antidote to the arrogance that the previous verses condemned, bringing peace to the spirit."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about this for a moment. In the noise of the world, where people are constantly fighting for recognition, social status, or power, the Quran invites us to a different path. It invites us to hide our faces in the dust before Allah. When we pray, we are not just going through motions; we are intentionally rejecting the 'gangs' of worldly distractions and turning our hearts toward the only Source of guidance. This prostration is our sanctuary. It is where we find our true identity as servants of the Most Merciful. Every time your forehead touches the prayer mat, you are literally and metaphorically drawing yourself closer to the source of all light, wisdom, and eternal safety."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let us carry this lesson of humility into our daily lives. The story of Al-Alaq begins with the command to 'read' and ends with the command to 'prostrate'. This cycle represents the complete life of a believer: seeking knowledge with a hungry mind and then surrendering that knowledge through a humble heart. We are not expected to be perfect, but we are expected to keep moving toward Him. Whatever you face today, remember that your status is not measured by the opinion of those who turn away from truth, but by the sincerity of your heart when you bow before your Creator in the quiet of your room."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Is there a situation in your life right now where you feel pressured to follow 'the crowd' instead of doing what you know is right in the eyes of Allah?",
+          "encouragement": "Trust in Allah's gaze upon you, and find your courage in the stillness of your own prostration."
+        }
+      ]
+    }
+  ]
+}

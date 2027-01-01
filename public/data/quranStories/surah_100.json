@@ -1,0 +1,88 @@
+{
+  "surahNumber": 100,
+  "name": "سُورَةُ العَادِيَاتِ",
+  "englishName": "Al-Aadiyaat",
+  "meaning": "The Chargers",
+  "revelation": "Meccan",
+  "totalVerses": 11,
+  "headline": "The Chargers and the Hidden Heart",
+  "summary": "Full zero-truncation storybook covering all 11 verses of Surah Al-Aadiyaat (The Chargers) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "desert_sunset",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Chargers and the Hidden Heart",
+      "verseRange": "100:1 – 100:11",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Khuyl": {
+          "term": "Al-Aadiyaat",
+          "arabic": "الْعَادِيَاتِ",
+          "meaning": "This refers to the swift, panting war horses that charge into battle with immense energy."
+        },
+        "Kanud": {
+          "term": "Kanud",
+          "arabic": "كَنُودٌ",
+          "meaning": "A person who forgets the many favors of their Lord and focuses only on what they lack."
+        },
+        "Hubb": {
+          "term": "Hubb al-Khayr",
+          "arabic": "حُبِّ الْخَيْرِ",
+          "meaning": "An intense, overpowering attachment to wealth and worldly possessions."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Peace be upon you, dear traveler. As the golden sun dips behind the dunes, casting long shadows across our path, let us sit together and open the pages of the Quran. Today, we turn to a Surah that captures a scene of incredible intensity. Allah starts by taking an oath on the horses of the battlefield. Imagine the desert silence being broken by the heavy, rhythmic panting of these majestic creatures—‘By the racers, panting.’ They are the {{term:Khuyl}} that rush forward with singular focus. In these first verses, we witness the raw power of movement: they strike their hooves against the stones, ‘igniting sparks,’ and raiding at dawn before the world has fully woken up. It is a portrait of energy and loyalty that reminds us how we should perhaps approach our own devotion to the Almighty."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Scholars like Ibn Kathir relate that this Surah was revealed after the Prophet Muhammad (peace be upon him) sent a cavalry unit to investigate news of an impending threat. Days passed without word, and the people of Madinah were anxious. When the horses finally returned, having successfully completed their mission and caused a stir of dust in the process, Allah revealed these verses to describe their swiftness and bravery, using them as a powerful metaphor to contrast the loyalty of the animal with the often-forgotten gratitude of the human heart."
+        },
+        {
+          "type": "quote",
+          "verseRef": "100:1",
+          "text": "By the racers, panting,",
+          "note": "Think of the focused energy these creatures show as a mirror for our own spiritual ambition."
+        },
+        {
+          "type": "narrative",
+          "text": "The imagery continues with the horses ‘raising clouds of dust’ as they move with purpose, ‘storming into the midst’ of the enemy lines collectively. They do not waver; they act as one unit, fully committed to their mission. It is a breathtaking visual, but then, the Surah shifts dramatically. Allah turns our gaze from the desert battlefield to the landscape of the human soul. ‘Indeed, the human being is ungrateful to his Lord,’ and ‘he bears witness to that.’ This is a heavy realization to carry. We, who are blessed with so much, often struggle with being {{term:Kanud}}. We are prone to counting our trials while losing sight of the countless blessings that sustain our very existence every single second of the day."
+        },
+        {
+          "type": "narrative",
+          "text": "The rhythm of the Surah slows here, becoming more intimate and personal. The Quran points to a deep-seated struggle within us: ‘And he is fierce in his love of wealth.’ This intense {{term:Hubb}} for the things of this world often blinds us to the greater reality. We chase after material security with the same speed and vigor that the horses show in battle, yet we often forget that this pursuit is temporary. We accumulate, we hoard, and we build, but the heart often becomes a closed room where the love of the Creator is crowded out by the love of the coin and the comfort. The Surah is not just a lesson about horses; it is a gentle, firm wake-up call to examine what truly sits at the center of our desires."
+        },
+        {
+          "type": "quote",
+          "verseRef": "100:11",
+          "text": "Their Lord, on that Day, is fully informed of them.",
+          "note": "Rest your heart in the knowledge that your sincerity is seen, even when no one else notices."
+        },
+        {
+          "type": "narrative",
+          "text": "Then comes the turning point—a question that invites us to pause and reflect on the inevitable end of this journey. ‘Does he not know? When the contents of the graves are scattered around.’ This verse humbles the pride of the world. All our efforts, our gathered wealth, and our hidden intentions will be brought out into the open. The earth will give up its secrets. On that Day, the deepest, most quiet thoughts buried within our hearts will also be obtained and revealed. Nothing is lost, and nothing is truly hidden from the One who created the heavens and the earth. It is a sobering thought, but one that brings immense relief to those who try to live with a sincere heart, because they know that their quiet struggles are valued."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider how the Surah began with the chaotic, dusty scene of a charge and ends with the stillness of the Day of Judgment. We move from the outer world of action to the inner world of the heart. The horses charge to conquer, but we are asked to charge toward truth and gratitude. The lesson here is clear: our true wealth is not what we leave in the bank, but what we keep within our hearts. When the time comes to stand before our Lord, the only things that will shine like those sparks on the stones are the deeds we performed with genuine intention and the gratitude we practiced when it was difficult to see the light."
+        },
+        {
+          "type": "narrative",
+          "text": "So, as we conclude our time together, let the rhythm of these verses settle in your mind. The next time you feel the rush of the world, or the grip of wanting more, remember the racers. Remember that their strength came from their focus. Your focus, too, determines your outcome. You are not just a wanderer in this desert of life; you are a traveler headed toward an encounter where everything will be made clear. Let your heart be full of gratitude, and do not let your love for the temporary items of this life outpace your love for the Eternal. May your deeds be full of the same purpose and commitment as the chargers, and may your heart always be soft toward the One who knows it best."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If everything inside your heart were to be revealed tomorrow, what is one thing you would feel proud of, and one thing you would ask Allah to help you improve?",
+          "encouragement": "Be gentle with yourself, for your Lord is the Most Merciful and loves to guide the sincere."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "surahNumber": 47,
+  "name": "سُورَةُ مُحَمَّدٍ",
+  "englishName": "Muhammad",
+  "meaning": "Muhammad",
+  "revelation": "Medinan",
+  "totalVerses": 38,
+  "headline": "The Path of Truth and Light",
+  "summary": "Full zero-truncation storybook covering all 38 verses of Surah Muhammad (Muhammad) across 3 rich episodes.",
+  "tags": [
+    "prophets"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Path of Truth and Light",
+      "verseRange": "47:1 – 47:12",
+      "readMinutes": 5,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Batil": {
+          "term": "Batil",
+          "arabic": "بَاطِل",
+          "meaning": "Falsehood or vanity that has no lasting foundation or real substance."
+        },
+        "Haqq": {
+          "term": "Haqq",
+          "arabic": "حَقّ",
+          "meaning": "The ultimate truth and reality established by God."
+        },
+        "Nusrah": {
+          "term": "Nusrah",
+          "arabic": "نُصْرَة",
+          "meaning": "Divine support, help, and victory granted to the believers."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of knowledge, to the calm and quiet space of our journey through Surah Muhammad. Picture yourself sitting beneath the vast evening sky, where the stars remind us of the immense order and purpose woven into the universe. In this opening episode, we step directly into verses 1 through 12, where the Quran draws a sharp, luminous line between two entirely different ways of walking through life. Those who choose to disbelieve and actively block others from the path of God find that their efforts amount to nothing; all their grand works are completely wasted by {{term:Batil}} and divine decree. They invest their energy into fleeting illusions, missing the eternal beauty that is laid out right before their eyes."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to the scholars of Tafsir, Surah Muhammad was revealed in Madinah during a time of intense trial and military friction between the early Muslim community and the opposing tribes of Quraysh. As the believers prepared to defend their freedom of worship and their homes, questions arose regarding the rules of engagement, how to handle prisoners of war, and the profound contrast between those who championed justice and those who fought to extinguish the light of Islam."
+        },
+        {
+          "type": "quote",
+          "verseRef": "47:1",
+          "text": "Those who disbelieve and repel from the path of God—He nullifies their works.",
+          "note": "A clear reminder that opposition to divine truth ultimately crumbles into dust."
+        },
+        {
+          "type": "narrative",
+          "text": "In stark contrast to the tragic loss of the disbelievers, those who anchor their hearts in faith, perform righteous deeds, and genuinely accept what was sent down to Muhammad—knowing with complete certainty that it is the undeniable {{term:Haqq}} from their Lord—experience a profound spiritual transformation. God wipes away their past misdeeds, cleanses their slates, and actively relieves their worldly concerns and anxieties. This is because truth has weight, substance, and eternal continuity. While falsehood promises much and delivers emptiness, the guidance brought by the Prophet aligns the human soul with the very mechanics of creation, bringing inner peace, clarity, and steady purpose to daily existence."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses then address the difficult realities of early conflict with striking directness. When believers encounter those who wage war against them, they are instructed to stand firm, striking at the necks until the enemy is routed and subdued, after which prisoners must be bound securely. Yet, even in the midst of battle, Islam introduces supreme mercy: once the dust settles, captives are either released purely by grace or freed through ransom, allowing human dignity to prevail once the heavy burdens of war are laid down. God explains that had He willed otherwise, He could have defeated the opponents by His own immediate command without human struggle, but He ordained this testing process so that human character, loyalty, and sacrifice could be genuinely proven."
+        },
+        {
+          "type": "quote",
+          "verseRef": "47:7",
+          "text": "O you who believe! If you support God, He will support you, and will strengthen your foothold.",
+          "note": "A powerful promise that divine backing accompanies our sincere efforts for good."
+        },
+        {
+          "type": "narrative",
+          "text": "For those brave souls who give their lives in the way of God, their sacrifices are never lost or wasted; rather, God guides them forward, improves their state of mind, and admits them directly into the Paradise He has vividly described to them. Meanwhile, those who reject faith face absolute perdition because they secretly harbored a deep dislike for the divine revelation itself, causing their earthly deeds to dissolve into complete worthlessness. Have these stubborn deniers not traveled across the earth to witness the tragic physical and spiritual ruins left behind by arrogant nations of the past? God poured destruction over those ancient societies, and a similarly stark consequence awaits all who stubbornly reject divine guidance today."
+        },
+        {
+          "type": "narrative",
+          "text": "This immense difference in destiny exists because God is the active Master, Protector, and Ally of those who believe, while those who reject faith walk through life completely unprotected, stripped of true divine {{term:Nusrah}}. While the believers are promised lush gardens beneath which pure rivers flow, the disbelievers live only for immediate physical gratification, eating, drinking, and indulging their base impulses just as grazing livestock eat in a field without reflection or higher purpose. Ultimately, when their short time on earth ends, the Fire becomes their permanent, sorrowful dwelling because they chose animalistic indulgence over human spiritual awakening."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first segment of our journey through Surah Muhammad, let us carry these vivid pictures in our hearts. We are reminded that our daily choices matter deeply, whether we are facing a grand test or navigating the quiet moments of an ordinary Tuesday. By aligning ourselves with truth, seeking divine support through righteous action, and rejecting empty distractions, we build a life that leaves a lasting, beautiful footprint on both this world and the next."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what areas of your daily routine do you find yourself drifting toward temporary distractions instead of focusing on what truly lasts?",
+          "encouragement": "May your steps today be firmly planted in truth, purpose, and inner peace."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Clear Signs And The Sealed Hearts",
+      "verseRange": "47:13 – 47:24",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَى",
+          "meaning": "Mindfulness of God that protects a person from harmful deeds."
+        },
+        "nifaq": {
+          "term": "Nifaq",
+          "arabic": "نِفَاق",
+          "meaning": "Hypocrisy where outward belief hides an inward rejection of truth."
+        },
+        "tadabbur": {
+          "term": "Tadabbur",
+          "arabic": "تَدَبُّر",
+          "meaning": "Deep, reflective contemplation over the meaning of the Quranic verses."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to the quiet corners of 'Deen & Discipline', where we sit beside the gentle light of revelation. In our last gathering, we witnessed the striking contrast between those who disbelieve and follow falsehood, and those who anchor their lives in the light of truth sent down upon Muhammad, peace be upon him. Now, as we step into verses 13 through 24 of Surah Muhammad, the ayaat take us deeper into human psychology, spiritual clarity, and the stark reality of choices. Allah begins by reminding the believers of historical reality, comforting the Prophet and his companions who had to leave their beloved homes in Makkah. How many civilizations far mightier and more powerful than the city that drove you out were completely dismantled when they opposed divine guidance, leaving no helper behind?"
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "As explained by commentators like Ibn Kathir, these verses address the profound anxiety of the early Muslim community during the turbulent times of Madinah. When the believers were commanded to prepare for physical defense and struggle against aggression, various internal elements showed their true colors. The sincere believers embraced the rulings with complete submission, while those harboring hidden doubt and spiritual hesitation began to panic, dreading the reality of conflict. Allah reveals their psychological state, contrasting them sharply with the steadfast guidance granted to the righteous."
+        },
+        {
+          "type": "quote",
+          "verseRef": "47:14",
+          "text": "Is he who stands upon evidence from his Lord, like someone whose evil deed is made to appear good to him? And they follow their own desires?",
+          "note": "A powerful question that challenges us to examine whether our choices are guided by divine truth or personal impulse."
+        },
+        {
+          "type": "narrative",
+          "text": "This piercing rhetorical question sets up a vivid imagery of the afterlife, contrasting the destinations of two completely different paths. Allah describes the ultimate promise given to the righteous who cultivate {{term:taqwa}}: gardens beneath which rivers flow. These are not ordinary streams, but rivers of pure water that never go stale, rivers of milk whose taste remains forever fresh, rivers of delightful wine that carry no intoxication or headache, and rivers of strained, pure honey. Alongside every imaginable fruit and the ultimate gift of forgiveness from their Lord, this stands in terrifying contrast to those who abide in the Fire forever, forced to drink boiling, scalding water that tears through their inner bowels. This imagery is designed to wake up our hearts from slumber, reminding us that worldly comfort is fleeting, while the eternal destination is shaped by our daily choices."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses then zoom in on the complex social fabric of Madinah, describing the behavior of certain individuals who would sit in the gatherings of the Prophet. They would listen to his words, but the moment they walked away from his presence, they would dismissively ask those who possessed true knowledge, 'What did he say just now?' Their hearts had been sealed by Allah because they continually chose to follow their own fleeting desires over divine truth. In stark contrast, Allah tells us that for those who are already walking on the path of guidance, He increases them in guidance and grants them deeper inner righteousness. Meanwhile, these hesitant skeptics wait blindly for the final Hour to overtake them suddenly, ignoring the clear tokens and signs of its approach that have already manifested."
+        },
+        {
+          "type": "quote",
+          "verseRef": "47:19",
+          "text": "Know that there is no god but God, and ask forgiveness for your sin, and for the believing men and believing women. God knows your movements, and your resting-place.",
+          "note": "A divine command anchoring the Prophet—and all of us—in constant remembrance, repentance, and awareness of God."
+        },
+        {
+          "type": "narrative",
+          "text": "In verse 19, a powerful and comforting instruction is given directly to the Messenger of peace and blessings. He is told to anchor his certainty in the ultimate truth of Monotheism, and to seek forgiveness not only for himself, but for all believing men and believing women. This reminds us that even the purest of hearts constantly turn back to Allah in humility. The verse concludes with a comforting reassurance: Allah knows every single movement we make during our busy days, and every resting place where we seek quietness at night. Nothing escapes His compassionate awareness, whether it is an unspoken worry in our chest or a quiet step we take toward goodness."
+        },
+        {
+          "type": "narrative",
+          "text": "As the passage continues into verses 20 through 24, we encounter a fascinating portrait of human inconsistency. The sincere believers used to ask when a chapter would be sent down to guide them further. Yet, when a decisive chapter was revealed—one that explicitly mentioned the trial of fighting and standing firm for justice—those in whose hearts resided spiritual sickness or {{term:nifaq}} would look at the Prophet with the terrifying, glassy stare of someone fainting at death. Their mouths would speak words of obedience and polite agreement, but their hearts were far from true. Allah warns that if they had been genuinely loyal to Him when the matter was settled, it would have been vastly better for them. If they turn away now, they risk spreading corruption on earth and severing the sacred ties of family relationship, earning a state where Allah deafens their ears and blinds their sight."
+        },
+        {
+          "type": "narrative",
+          "text": "We reach the final verse of our episode, a profound wake-up call that resonates across the centuries. Allah asks a direct question that pierces through intellectual laziness and spiritual distraction: 'Will they not ponder the Quran? Or are there locks upon their hearts?' This is an invitation to engage in deep {{term:tadabbur}}, unlocking our hearts so that the words of the Creator can transform our character, soften our worries, and guide our steps through every single season of life."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life presents difficult tests that require courage and sacrifice, do I look for guidance with an open heart, or do I find myself hesitating out of fear and personal desire?",
+          "encouragement": "May Allah unlock our hearts to the beauty of His Book and grant us the courage to walk sincerely in His light."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "Courage, Sincerity, and the Test of Hearts",
+      "verseRange": "47:25 – 47:38",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Nifaq": {
+          "term": "Nifaq",
+          "arabic": "نِفَاق",
+          "meaning": "Hypocrisy, where a person hides disbelief while pretending outwardly to believe."
+        },
+        "Infaq": {
+          "term": "Infaq",
+          "arabic": "إِنْفَاق",
+          "meaning": "Spending one's wealth sincerely for the sake of Allah without expecting worldly return."
+        },
+        "Dunya": {
+          "term": "Dunya",
+          "arabic": "دُنْيَا",
+          "meaning": "The temporary, fleeting material world and its passing distractions."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of 'Deen & Discipline' as we turn the final pages of Surah Muhammad. In our last gathering, we explored the fierce realities of spiritual courage and the clear differences between those with alive hearts and those who turn away. Now, in verses 47:25 through 47:38, the Quran zooms in on the hidden corners of human psychology, addressing the subtle dangers of {{term:Nifaq}}, the inevitability of trials, the traps of material greed, and the true independence of our Creator. Let us open our hearts together and walk through these profound final lessons with patience and deep reflection."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "As the Muslim community grew stronger in Madinah, distinct groups emerged. Alongside sincere believers, there were those who harbored secret doubts or secretly sympathized with the enemies of Islam. When difficult military commands or financial contributions were requested, their true loyalties surfaced. Verses 47:25 through 47:38 were revealed to expose these hidden diseases of the heart, warn the believers against complacency, encourage steadfastness during times of conflict, and remind humanity that Allah does not need our wealth—we are the ones who desperately need His mercy."
+        },
+        {
+          "type": "quote",
+          "verseRef": "47:25",
+          "text": "Indeed, those who reverted back [to disbelief] after guidance had become clear to them - Satan enticed them and prolonged hope for them.",
+          "note": "A sobering reminder of how whispering doubts can trick a person into delaying true repentance."
+        },
+        {
+          "type": "narrative",
+          "text": "The passage begins in verse 47:25 by describing those who turned away from divine light after it had already shined brightly in their lives. Satan made their rebellion look attractive to them, whispering false promises of a long life and endless worldly security. Verse 47:26 explains the root of this betrayal: they whispered to those who hated God's revelation, saying, 'We will obey you in certain matters.' While they hid their secret thoughts from the community, Allah knew their exact intentions. Verse 47:27 paints a striking, powerful scene of their final departure at death, when the angels take their souls while striking their faces and their backs. Verse 47:28 confirms why this severe outcome befell them—because they actively pursued what displeased Allah and despised His pleasure, rendering all their apparent deeds entirely worthless."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving forward to verses 47:29 and 47:30, Allah addresses the question of inner sickness. Do those with disease in their hearts truly think Allah will never expose their malice? Although Allah could easily point them out to Prophet Muhammad by distinct physical marks, He instead chose a more subtle test: we recognize their true nature through the bitter tone of their speech and their hidden grievances. Verse 47:31 introduces a universal law of faith: 'We will certainly test you, until We know those among you who strive, and those who are steadfast, and We will test your reactions.' Trials are not meant to crush us; they are the purifying fire that separates sincere devotion from superficial claims."
+        },
+        {
+          "type": "quote",
+          "verseRef": "47:38",
+          "text": "Here you are, being called to spend in the cause of God. Among you are those who withhold; but whoever withholds is withholding against his own soul. God is the Rich, while you are the needy.",
+          "note": "A powerful call to generosity that reminds us charity always benefits the giver first."
+        },
+        {
+          "type": "narrative",
+          "text": "Continuing through verses 47:32 through 47:35, the Surah warns that those who disbelieve, hinder others, and oppose the Messenger after guidance has come can never harm Allah in the slightest; instead, they only ruin their own spiritual standing. Believers are commanded in verse 47:33 to obey Allah and the Messenger and to guard their deeds from being invalidated by disobedience or arrogance. Verse 47:34 issues a stern reminder about those who die in active denial of truth. Then, verse 47:35 offers timeless guidance for times of struggle: do not grow weak, timid, or prematurely call for peace out of fear when you hold the upper hand, because Allah is right there with you, guarding your efforts and rewarding your perseverance."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, verses 47:36 through 47:38 address the transient nature of the {{term:Dunya}} and the ultimate test of wealth. Verse 47:36 reminds us that worldly life is nothing more than play and pastime, but true faith and righteousness bring magnificent eternal rewards without placing unfair demands on our possessions. Verse 47:37 notes human hesitation, stating that if Allah were to pressure us for all our wealth, our inner stinginess would quickly show. Verse 47:38 brings this powerful Surah to a majestic close by noting that whoever withholds from {{term:Infaq}} is only harming their own soul. Allah is completely free of need, while we are the ones standing in constant need of His endless grace."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close Surah Muhammad here in 'Deen & Discipline', let us carry its core spirit forward into our daily lives. This Surah asks us to align our outward actions with our inward intentions, to love the path of the Prophet sincerely, and to give generously without fear of poverty. When trials come our way, let us welcome them as opportunities to prove our steadfastness, remembering always that our Lord is endlessly generous, ever-watchful, and deeply appreciative of every quiet, sincere effort we make for His sake."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When financial or personal sacrifices are asked of you for a noble cause, does your heart open with trust, or do you hesitate out of fear for your own security?",
+          "encouragement": "May Allah purify our hearts from greed, anchor our souls in steadfast faith, and make us among those who spend and strive with joyful sincerity."
+        }
+      ]
+    }
+  ]
+}

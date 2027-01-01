@@ -1,0 +1,88 @@
+{
+  "surahNumber": 103,
+  "name": "سُورَةُ العَصۡرِ",
+  "englishName": "Al-Asr",
+  "meaning": "The Declining Day, Epoch",
+  "revelation": "Meccan",
+  "totalVerses": 3,
+  "headline": "The Profitable Life in Time",
+  "summary": "Full zero-truncation storybook covering all 3 verses of Surah Al-Asr (The Declining Day, Epoch) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Profitable Life in Time",
+      "verseRange": "103:1 – 103:3",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Al-Asr": {
+          "term": "Al-Asr",
+          "arabic": "العصر",
+          "meaning": "This refers to the passage of time, specifically the late afternoon period when shadows lengthen and the day draws to a close."
+        },
+        "Khusr": {
+          "term": "Khusr",
+          "arabic": "خسر",
+          "meaning": "A state of profound loss or bankruptcy that occurs when someone trades their eternal future for temporary gain."
+        },
+        "Sabr": {
+          "term": "Sabr",
+          "arabic": "صبر",
+          "meaning": "Steadfast patience and perseverance in remaining faithful to Allah regardless of the external circumstances."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine, my dear friend, we are sitting on the rugged hills of Makkah as the sun begins its golden descent. The air cools, the long shadows of the mountains stretch across the valley, and the world pauses in that final, reflective hour of the day. This is the moment Allah calls us to ponder. In our lives, we often rush through our hours as if they are infinite, filling our pockets with tasks and our minds with worries. Yet, the Quran pulls us back with a gentle, heavy breath: “By time.” It is a solemn oath by the very thing we consume every single second of our existence. This {{term:Al-Asr}} is not just a measure of hours; it is the currency of our souls, and Allah is reminding us that this capital is dwindling even as we speak."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Asr is one of the shortest yet most profound chapters in the Quran. It was revealed in Makkah during a time when the early Muslims were enduring immense pressure and ridicule from the Quraish. Imam Al-Shafi‘i famously said that if the Quran had only revealed this Surah, it would have been enough for humanity to find its way to success. The context here is a reminder of perspective; while the world saw the believers as people losing their status, their wealth, and their safety, Allah revealed these verses to clarify who the true losers actually are. It shifts the definition of 'loss' from material failure to the spiritual bankruptcy of the soul that ignores its purpose."
+        },
+        {
+          "type": "quote",
+          "verseRef": "103:1",
+          "text": "By time,",
+          "note": "Allah swears by the passage of time to emphasize its absolute value in our lives."
+        },
+        {
+          "type": "narrative",
+          "text": "After setting the stage with that heavy oath, Allah delivers a sobering reality. “Indeed, mankind is in loss.” This is the universal condition of the human being who drifts through existence without a compass. When we live only for the present moment, only for the collection of temporary goods or the pursuit of passing praise, we fall into a state of {{term:Khusr}}. Imagine a merchant who travels across the desert to a marketplace, carrying precious jewels, only to trade them for worthless pebbles that crumble in the heat. That is the tragedy of a life lived without direction. It is a state of bankruptcy that does not necessarily mean you are poor in money, but that you are losing your most precious investment: your own life."
+        },
+        {
+          "type": "narrative",
+          "text": "We often feel that we have enough time to improve tomorrow, but the verse does not say that the human is in danger of loss—it says we are already in it. We are like travelers on a ship whose ice blocks are melting in the sun; we are constantly diminishing. However, the beauty of the Quran is that it never leaves us in a state of despair. After describing the general state of humanity, the doors of hope are flung wide open. Allah identifies four traits that act as a lifeboat, shielding us from this loss. These are not merely thoughts; they are active, vibrant choices we make in how we spend our remaining breath, helping us navigate this world with purpose and intentionality."
+        },
+        {
+          "type": "quote",
+          "verseRef": "103:3",
+          "text": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+          "note": "The four pillars of success provide a rescue plan for the human soul."
+        },
+        {
+          "type": "narrative",
+          "text": "The first two requirements are the foundation: faith and action. Belief in the heart is the engine, but righteous deeds are the wheels that move us forward. We believe in the One who created the time we live in, and we translate that belief into actions that please Him. But look closely at the final two, for they emphasize that we are not meant to walk this path alone. We are social beings meant to lift each other up. We are encouraged to advise one another toward the truth, speaking what is right even when the noise of the world tries to drown it out. This keeps us anchored in the reality of our faith when we might otherwise drift away into the currents of societal pressure."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, there is the command to advise one another to {{term:Sabr}}. This is the crown of the believer's character. Life is full of trials, and the path of righteousness is rarely the easiest one. We need one another to remind us that the struggle is worth it. When a friend is tired, when the darkness feels overwhelming, and when the finish line seems too far away, we offer them our strength. We remind them that Allah is with those who persevere. This mutual support system is what keeps the community of believers whole. It is a beautiful cycle of care where no one is left to struggle in isolation, and every act of patience is bolstered by the collective love and encouragement of those around us."
+        },
+        {
+          "type": "narrative",
+          "text": "As the sun dips below the horizon and the Makkah hills turn to a soft, deep purple, reflect on your own day. How have you spent the precious moments you were given? Have you nurtured your belief with good works? Have you been a source of truth for your brothers and sisters? Have you offered a hand of support to those who need the strength to keep going? This short chapter is a complete manual for a life that wins. By honoring our time and filling it with faith, action, truth, and patience, we are not just passing through the world; we are planting seeds that will bloom in eternity. Let this be your reminder as you close your app—that every hour is an opportunity to change your path from loss to lasting success."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you could look back at the last 24 hours of your life, which of the four qualities—faith, righteous deeds, truth, or patience—would you like to cultivate more starting right now?",
+          "encouragement": "Take a deep breath and start anew; your time is a gift, and every moment is your chance to shine."
+        }
+      ]
+    }
+  ]
+}

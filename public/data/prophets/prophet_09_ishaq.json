@@ -1,0 +1,294 @@
+{
+  "number": 9,
+  "id": "ishaq",
+  "slug": "ishaq",
+  "filename": "prophet_09_ishaq.json",
+  "name": "Ishaq (AS)",
+  "arabicName": "إِسْحَاقُ",
+  "title": "The Blessed Glad Tidings",
+  "era": "Canaan (Palestine)",
+  "isUluAlAzm": false,
+  "summary": "Born as a joyful miracle to Ibrahim and Sarah in their old age, anchoring a blessed line of Prophets.",
+  "coverScene": "olive_tree",
+  "episodeCount": 2,
+  "totalWords": 2660,
+  "totalMinutes": 15,
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Miraculous Glad Tidings in Old Age",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "11:71-73",
+        "37:112-113",
+        "51:28-30"
+      ],
+      "illustrationId": "olive_tree",
+      "vocab": {
+        "Key1": {
+          "term": "Basharah",
+          "arabic": "بِشَارَة",
+          "meaning": "The joyous news or glad tidings that bring comfort to the soul."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust and reliance upon Allah after doing one's part."
+        },
+        "Key3": {
+          "term": "Qadr",
+          "arabic": "قَدَر",
+          "meaning": "The divine decree and the perfect measurement of all things by Allah."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The golden sun hung low over the plains of Hebron, casting long, peaceful shadows across the dwelling of Prophet Ibrahim (AS). It was a day like many others, quiet and still, yet the air carried a hidden weight of destiny. Inside, Sarah (AS) was busy with her daily household affairs, her heart long accustomed to the rhythmic patience of life. She and Ibrahim (AS) had spent their youth and then their aging years in unwavering devotion, their souls anchored by deep Basharah that Allah would never abandon those who hold firm to His cord. Though they were without children, their home was filled with the light of closeness to their Creator, a love that transcended the standard measures of worldly wealth or legacy."
+        },
+        {
+          "type": "narrative",
+          "text": "Suddenly, strangers appeared at the threshold—tall, noble-looking men with faces radiating an otherworldly calm. Ibrahim (AS) greeted them with the honor due to guests, immediately preparing a feast of roasted calf. He noticed, however, that his guests did not reach for the food. Their hands remained still, their gaze focused. A flicker of natural apprehension touched Ibrahim's heart; it was a sign in those days that guests who refused hospitality might bring a message of difficulty or trial. The atmosphere shifted, becoming charged with a divine intensity. Yet, the visitors soon spoke, their voices like clear water. They were not there to bring harm, but to unveil a secret of the unseen, sent by the Lord of the worlds to honor a loyal servant."
+        },
+        {
+          "type": "narrative",
+          "text": "‘Do not be afraid,’ they said, their presence calming the mounting tension. They revealed their true nature: they were angels sent on a mission of immense joy. The news they carried was so monumental that it seemed to defy the natural laws of biology and time. They spoke of the birth of a son, Ishaq, who would be followed by a grandson, Ya’qub. These were not mere promises; they were decrees inscribed in the heavens. Ibrahim (AS) stood in humble disbelief, not from a lack of faith, but from the sheer wonder of the miracle. He was an old man, and his wife, Sarah, had long passed the age of childbearing. The concept felt like a beautiful dream surfacing in the wake of reality."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Hud 11:71",
+          "text": "And his wife was standing, and she smiled; then We gave her good tidings of Ishaq, and after Ishaq, Ya’qub.",
+          "note": "Sarah's laughter was a reaction of human amazement at the unfolding of Allah's infinite power."
+        },
+        {
+          "type": "narrative",
+          "text": "Sarah (AS), standing nearby, heard these words and could not contain her sudden, instinctive laughter. She covered her face, her eyes dancing with the disbelief of a heart that had long ago reconciled with its limitations. She wondered aloud, ‘Woe to me! Shall I bear a child while I am an old woman, and this, my husband, is an old man?’ It was a moment of profound, honest humanity. Her laughter was not one of cynicism or mockery, but of pure astonishment at how Allah’s Tawakkul and timing work in ways that human reason simply cannot calculate. She felt the heavy curtains of age being drawn back, revealing a horizon she had stopped looking toward, as the angels stood as witnesses to the impossible."
+        },
+        {
+          "type": "narrative",
+          "text": "The angels replied with a gentle, corrective wisdom that resonated through the room. ‘Do you marvel at the command of Allah? The mercy of Allah and His blessings be upon you, people of the house. Indeed, He is Praiseworthy and Honorable.’ In that instant, Sarah’s laughter turned to silent, tearful gratitude. The shock subsided, replaced by a radiant peace. She realized that nothing is ever truly ‘finished’ or ‘impossible’ for the One who brings the green sprout from the parched desert earth. The limitations of the body, the tally of years, and the logic of the world were all secondary to the sovereign will of Allah. Their house, once quiet, was now being prepared for the laughter of children and the generations to come."
+        },
+        {
+          "type": "narrative",
+          "text": "The angels’ words solidified in the atmosphere, creating a sanctuary of hope. They explained that this child, Ishaq, would be a prophet, a man of intellect and deep spiritual insight. Through him, the lineage of faith would flourish, eventually leading to the blessed Ya’qub. Ibrahim (AS) stood back, his heart overflowing with gratitude. He understood that this was not just a gift for them personally; it was a continuation of the message of Tawhid, a promise that the light of guidance would not be extinguished but passed down through pure and righteous descendants. He accepted this responsibility with the same spirit that had seen him through the fires of his youth, recognizing that every gift is a test of servitude."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Adh-Dhariyat 51:29",
+          "text": "And his wife approached with a cry [of wonder] and struck her face and said, ‘[I am] a barren old woman!’",
+          "note": "Even in our most vulnerable moments of doubt, Allah's promise remains steady and certain."
+        },
+        {
+          "type": "narrative",
+          "text": "As the visitors departed, the household of Ibrahim (AS) felt permanently altered. The presence of the angels left a lingering sense of holiness in the corners of their home. Every day became a period of quiet preparation. Sarah moved with a new lightness, her spirit renewed by the promise of the future. She practiced deep Tawakkul, realizing that the child growing within her was a sign for all the worlds, a testimony that Allah is the All-Hearing and the All-Seeing. They did not boast or hurry; they simply lived in the quiet beauty of a miracle waiting to manifest. The olive trees outside seemed to sway with a greater grace, as if acknowledging the birth that would change history."
+        },
+        {
+          "type": "narrative",
+          "text": "Ibrahim (AS) spent much time in reflection, often turning his gaze toward the sky where the stars mirrored the endless possibilities of Allah’s decree. He realized that the test of old age was no different than the test of youth; it required the same surrender to the divine timeline. He had learned that one should never put a ceiling on the mercy of the Most Merciful. The birth of Ishaq was destined to be a beacon, a living proof that the connection between a believer and their Lord is never severed by time or circumstance. His heart was settled, knowing that every moment of their long journey had been meticulously curated to bring them to this specific, blessed point in time."
+        },
+        {
+          "type": "narrative",
+          "text": "In the quiet hours of the night, Sarah would sometimes pause, feeling the stirrings of the miracle she carried. She understood now that the laughter she had shared with the angels was the beginning of her true journey of faith. It was a bridge between the life she had known and the life she was entering. She surrendered her former identity as the ‘barren woman’ and embraced the role of the mother of a prophet. This transformation was a journey of the soul, a profound Qadr that invited her to see the world through the lens of Allah’s power rather than human frailty. Her life was a lesson that the end of one chapter is only the opening of another glorious one."
+        },
+        {
+          "type": "narrative",
+          "text": "When the day finally arrived, the house of Ibrahim and Sarah echoed with the cry of a newborn. It was not just a child; it was a manifestation of divine love and a testament to the fact that Allah hears every whispered prayer, even those spoken in the hidden chambers of the heart decades prior. As they held baby Ishaq, the memory of the angels’ visit felt like a soft whisper from the past. The legacy had begun, and the promise was kept. Ishaq, the child of laughter and glad tidings, became the joy of their eyes and the next link in the golden chain of prophethood, proving to all who would listen that with Allah, there is no impossibility."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "Is there a dream in your life that you have set aside because you feel the 'time' has passed?",
+          "lesson": "Remember that Allah is not bound by human limitations or the constraints of time. Trust that His timing is always the most perfect, and never stop making Dua for the impossible."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
+        "transliteration": "Rabbi hab li minas-saliheen",
+        "meaning": "My Lord, grant me [a child] from among the righteous.",
+        "context": "This is the heartfelt dua of Prophet Ibrahim (AS) as found in Surah As-Saffat 37:100, asking for a righteous heir after years of patience.",
+        "source": "Surah As-Saffat 37:100"
+      },
+      "quiz": [
+        {
+          "question": "Why did Sarah (AS) laugh when she heard the news of the angels?",
+          "options": [
+            "She was mocking the angels",
+            "She was in total disbelief due to her old age",
+            "She was expressing wonder at the amazing divine decree",
+            "She did not believe the angels were real"
+          ],
+          "correctIndex": 2,
+          "explanation": "Her laughter was a human reaction of astonishment at the realization that Allah can grant life even in old age."
+        },
+        {
+          "question": "What does the name Ishaq (AS) represent in the context of the story?",
+          "options": [
+            "A legacy of wealth",
+            "Glad tidings of a miracle",
+            "The end of prophecy",
+            "A sign of military strength"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ishaq (AS) was the personification of the glad tidings promised by Allah to Ibrahim and Sarah."
+        },
+        {
+          "question": "Who followed Ishaq (AS) in the prophetic lineage mentioned by the angels?",
+          "options": [
+            "Isma’il",
+            "Ya’qub",
+            "Yusuf",
+            "Musa"
+          ],
+          "correctIndex": 1,
+          "explanation": "The angels specifically mentioned that after Ishaq would come his son, Ya’qub."
+        },
+        {
+          "question": "What is the primary lesson from the story of Ibrahim and Sarah’s old age?",
+          "options": [
+            "Age stops all possibilities",
+            "Angels only visit young people",
+            "Nothing is impossible for the power of Allah",
+            "One should never show emotion"
+          ],
+          "correctIndex": 2,
+          "explanation": "The story serves as a reminder that human limitations never constrain the will and power of Allah."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Character, Prophethood & The Blessed Lineage in Authentic Tafsir",
+      "estimatedReadMinutes": 7,
+      "keyQuranRefs": [
+        "21:72-73",
+        "38:45-47",
+        "6:84"
+      ],
+      "illustrationId": "open_book",
+      "vocab": {
+        "Key1": {
+          "term": "Ihsan",
+          "arabic": "إِحْسَان",
+          "meaning": "To worship Allah as if you see Him, or knowing He sees you."
+        },
+        "Key2": {
+          "term": "Nubuwwah",
+          "arabic": "نُبُوَّة",
+          "meaning": "The state of being a Prophet chosen by Allah to convey His message."
+        },
+        "Key3": {
+          "term": "Barakah",
+          "arabic": "بَرَكَة",
+          "meaning": "The divine blessing that creates growth and goodness in one’s life."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "Prophet Ishaq (AS) stands in history not merely as a child of promise, but as a pillar of unwavering faith. Born into a household of immense spiritual stature, he lived his life under the guidance of his father, Ibrahim (AS). As he grew into adulthood, Allah chose him to carry the mantle of Nubuwwah, a responsibility he fulfilled with profound grace. In the lands of the Levant, he became a beacon of light, inviting people toward the oneness of Allah with deep insight and wisdom. His life was defined by a quiet, consistent devotion that mirrored the teachings of his father, ensuring that the light of the sacred message continued to burn brightly for future generations in the Levant."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran describes Ishaq (AS) as a man of strength and vision. He did not lead through loud proclamations alone, but through the weight of his character and his ability to see the truth behind the veils of worldly distraction. When he stood to call his people, his words carried the weight of divine authority, yet they were delivered with a heart full of mercy. He understood that guiding a community required both the firm resolve of a leader and the gentle approach of a compassionate teacher. His daily life was a testament to his commitment to the covenant of Allah, showing us that true greatness lies in the consistency of our service to the Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "In the tafsir of scholars like Ibn Kathir, we find that Ishaq (AS) was distinguished by his dedication to worship. He spent his nights in humble prostration, his heart constantly tethered to the heavens. While many looked at the material world for security, he relied solely on the promise of his Lord. This deep-rooted Ihsan allowed him to navigate the complexities of tribal life and the pressures of leadership without ever losing his spiritual focus. He taught his people that the strength of a nation is not found in its wealth or its soldiers, but in the sincerity of its prayers and the purity of its intentions, living as a true servant of the Most Merciful."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Sad 38:45-46",
+          "text": "And remember Our servants, Ibrahim, Ishaq, and Ya’qub—those of strength and vision. Indeed, We chose them for an exclusive quality: remembrance of the home of the Hereafter.",
+          "note": "Their legacy remains a guide for those who seek to prioritize eternal success over temporary gain."
+        },
+        {
+          "type": "narrative",
+          "text": "His household was a nursery of faith, where he raised his son, Ya’qub (AS). Ishaq (AS) invested his greatest efforts into the spiritual education of his offspring, ensuring they understood the gravity of their lineage and the responsibilities that came with it. By integrating the remembrance of Allah into the daily rhythms of family life, he demonstrated how a Prophet builds a legacy that outlasts his own time. He taught Ya’qub (AS) to find strength in difficulty and to view every trial as an opportunity to turn back to Allah. This was the essence of his parenting: teaching the younger generation that their identity was anchored in their submission to the divine decree."
+        },
+        {
+          "type": "narrative",
+          "text": "Ishaq (AS) remained a symbol of stability throughout his long life. Whether dealing with neighboring tribes or settling disputes within his own community, his decisions were always balanced by the light of guidance. He never allowed anger or impatience to dictate his actions, for his heart had been tempered by long years of patience. He understood that the mission of a Prophet was to bridge the gap between people and their Creator through patience and clarity. In every step, he walked with humility, acknowledging that every success he achieved was a result of the immense Barakah granted to him by Allah, maintaining a spirit of total gratitude."
+        },
+        {
+          "type": "narrative",
+          "text": "As the years passed, his wisdom grew like a deep-rooted olive tree. He became a reference point for those who were lost, offering advice that settled the soul and sharpened the mind. He taught his followers that the greatest insight one can possess is the knowledge of one's own limitations before the greatness of Allah. By recognizing his own poverty toward his Creator, he became the richest of men in terms of spiritual peace. He proved that a life dedicated to the truth is never a life of loss, even if it is marked by persistent challenges from those who refuse to hear the message of the righteous prophets."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Anbiya 21:73",
+          "text": "And We made them leaders guiding by Our command. And We inspired to them the doing of good deeds, establishment of prayer, and giving of zakah; and they were worshippers of Us.",
+          "note": "True leadership is a divine responsibility that balances spiritual worship with active service to the community."
+        },
+        {
+          "type": "narrative",
+          "text": "The trials that Ishaq (AS) faced only served to solidify his character. He lived during a time where the call to righteousness was often met with resistance, yet he remained steadfast. He knew that the path to Jannah was never meant to be easy and that his duty was to endure for the sake of the message. His life serves as a beautiful reminder to us today that being a person of faith does not mean being free from tests; rather, it means meeting every test with the calm certainty that Allah is watching and that the outcome belongs to Him alone, provided one remains on the straight path."
+        },
+        {
+          "type": "narrative",
+          "text": "Watching his son Ya’qub (AS) grow, Ishaq (AS) saw the continuation of the promise that Allah had made to his father Ibrahim (AS). He felt the profound weight of this divine lineage, knowing that through him, the message of monotheism was being passed down to the next generation. This realization brought him immense joy, not for worldly fame, but for the preservation of the truth. He nurtured Ya’qub (AS) with the same care he had received, ensuring that the legacy was not just a title but a living, breathing reality in the character of his son, teaching him that the greatest honor is the privilege of worshipping Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "In his final years, Ishaq (AS) remained as active as his health allowed, continuing his work of inviting people to Allah. His final legacy was one of peace and submission, as he spent his twilight hours in constant remembrance of his Lord. He had lived a full life, marked by trials and triumphs, but he remained focused on the ultimate destination. His passing was not a moment of sorrow, but the peaceful completion of a life that had fully fulfilled its purpose. He left behind a legacy that would continue through his descendants, illuminating the world with the eternal truth of the oneness of Allah, the Most High."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, we reflect on the life of Ishaq (AS) and find a mirror for our own lives. We are encouraged to cultivate the same deep insight, the same steadfastness in our prayers, and the same commitment to raising our families upon the truth. His story is not just a relic of the past; it is a roadmap for the present. By walking in the footsteps of such Prophets, we find the strength to face our own challenges with grace and gratitude. May we, like Ishaq (AS), strive to be people of light, leaving behind a legacy of faith that benefits our world long after our own journey concludes."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you cultivate a legacy of faith in your own family today?",
+          "lesson": "Just like Ishaq (AS) guided his children through his actions, your consistency in prayer and character is the best lesson for those around you. Small, intentional acts of worship repeated daily create a foundation of faith that lasts for generations."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "Which quality does the Quran emphasize about Prophet Ishaq (AS) and his family?",
+          "options": [
+            "Wealth and military strength",
+            "Strength in sight and vision",
+            "Ability to speak many languages",
+            "Skill in farming and trade"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Quran explicitly praises Ishaq (AS) as a man of 'strength and vision' in his spiritual affairs."
+        },
+        {
+          "question": "What was the main focus of Ishaq (AS) in raising his son Ya’qub (AS)?",
+          "options": [
+            "Teaching him how to lead a tribe",
+            "Ensuring he was a skilled hunter",
+            "Instilling deep faith and the worship of Allah",
+            "Preparing him for trade in distant lands"
+          ],
+          "correctIndex": 2,
+          "explanation": "The primary focus of a Prophet is always the transmission of the message and the nurturing of faith in the next generation."
+        },
+        {
+          "question": "What does the Quran note about the leadership of Ishaq (AS)?",
+          "options": [
+            "He led through fear and force",
+            "He led by Allah's command",
+            "He avoided leadership duties",
+            "He ruled through inheritance only"
+          ],
+          "correctIndex": 1,
+          "explanation": "Prophets are described as leaders who guide their people according to the commands and laws of Allah."
+        },
+        {
+          "question": "What did the life of Ishaq (AS) prove about spiritual trials?",
+          "options": [
+            "They only happen to those who lack faith",
+            "They are meant to be avoided at all costs",
+            "They are opportunities to turn back to Allah with patience",
+            "They are a sign of a bad life"
+          ],
+          "correctIndex": 2,
+          "explanation": "In Islam, trials are seen as a means to test and refine a believer’s faith and reliance on their Creator."
+        }
+      ]
+    }
+  ]
+}

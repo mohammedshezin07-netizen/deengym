@@ -1,0 +1,160 @@
+{
+  "surahNumber": 58,
+  "name": "سُورَةُ المُجَادلَةِ",
+  "englishName": "Al-Mujaadila",
+  "meaning": "The Pleading Woman",
+  "revelation": "Medinan",
+  "totalVerses": 22,
+  "headline": "The Pleadings Heard Above the Heavens",
+  "summary": "Full zero-truncation storybook covering all 22 verses of Surah Al-Mujaadila (The Pleading Woman) across 2 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "desert_sunset",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Pleadings Heard Above the Heavens",
+      "verseRange": "58:1 – 58:12",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Mujadilah": {
+          "term": "Al-Mujadilah",
+          "arabic": "المجادلة",
+          "meaning": "The woman who disputed or argued, referring to Khawlah bint Tha'labah."
+        },
+        "Zihar": {
+          "term": "Zihar",
+          "arabic": "الظِّهَار",
+          "meaning": "A pre-Islamic custom where a husband declared his wife like his mother to banish her without divorce."
+        },
+        "Najwa": {
+          "term": "Najwa",
+          "arabic": "النَّجْوَى",
+          "meaning": "Private consultation or whispering meant to exclude, scheme, or cause anxiety."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to Deen & Discipline, my dear friend. Settle in as we open Surah Al-Mujaadila, a luminous chapter of divine justice, tender mercy, and profound manners. This surah opens with a scene of breathtaking intimacy between the Creator and His creation. We enter a moment where a distressed woman brings her broken heart directly to the Messenger of Allah, peace be upon him. Little does she know that her words are echoing past the walls of Madinah, past the clouds, directly to the Throne of the One who listens to every whisper of the oppressed. This surah teaches us that no cry of a believer is ever lost, no matter how small or forgotten they feel in the vastness of the world."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to authentic traditions and commentaries by scholars like Ibn Kathir, the opening verses descended regarding Khawlah bint Tha'labah and her husband, Aws ibn al-Samit. In a moment of anger, Aws pronounced 'zihar' upon her, saying she was to him like his mother's back, which under ignorant Arab custom permanently forbade her from him while keeping her bound in marriage without support. Devastated, Khawlah rushed to the Prophet, pleading her case and arguing for her family. Aisha, the Mother of the Believers, sat nearby and later remarked that her ears could not catch everything Khawlah whispered, yet the All-Hearing Lord above the seven heavens heard every syllable, instantly revealing these verses to vindicate her."
+        },
+        {
+          "type": "quote",
+          "verseRef": "58:1",
+          "text": "Certainly has Allah heard the speech of the one who argues with you, concerning her husband and directs her complaint to Allah. And Allah hears your dialogue; indeed, Allah is Hearing and Seeing.",
+          "note": "Even when human doors close or people fail to listen, the Almighty hears every syllable of your sincere plea."
+        },
+        {
+          "type": "narrative",
+          "text": "The divine legislation immediately dismantles the cruel pre-Islamic practice of {{term:Zihar}}. Allah firmly declares that equating a wife to a mother is an objectionable statement and a falsehood, because true mothers are only those who gave birth. To correct this wrong, Allah establishes strict expiation for those who wish to retract their words. A husband must free a slave, and if he cannot find one, he must fast for two consecutive months before touching his wife again. If he is truly unable, he must feed sixty needy persons. This rigorous ruling serves a vital purpose: it teaches respect for marital bonds, discourages reckless oaths, and anchors society in moral accountability while offering a clear pathway of mercy and sincere repentance."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving forward through the surah, Allah warns those who oppose Him and His Messenger that they will inevitably be subdued, just like past rebellious nations. He reminds humanity of the ultimate Day of Resurrection, when everyone will be brought back and informed of every single deed they performed. People easily forget their small missteps or hidden wrongdoings, but Allah has kept a complete, precise count of everything. He is a Witness over all things, and nothing in the universe escapes His infinite knowledge. This leads into one of the most comforting yet sobering reminders in the Quran regarding divine omnipresence and human privacy."
+        },
+        {
+          "type": "quote",
+          "verseRef": "58:7",
+          "text": "There is in no private conversation three but that He is the fourth of them, nor are there five but that He is the sixth of them - and no less than that and no more except that He is with them wherever they are.",
+          "note": "You are never truly lonely or forgotten; the Lord of the worlds is always present with His supreme knowledge and care."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses then address the misuse of private gatherings, known as {{term:Najwa}}. The hypocrites in Madinah used to whisper among themselves in sinful plots, defiance of the Messenger, and aggression, greeting the Prophet with insults disguised as greetings while mocking the lack of immediate divine punishment. Allah firmly forbids the believers from participating in such secretive conspiracies of sin and transgression, commanding them instead to converse about righteousness and piety. Private whisperings that cause anxiety among believers are the handiwork of Satan, but Satan has no real power to harm those who place their complete trust in Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "As the episode unfolds, practical social etiquette is taught for community gatherings. Believers are instructed to make space for one another when asked to spread out in assemblies, and to rise when asked to leave, displaying mutual respect and humility. Allah promises to elevate those who truly believe and those who are granted sacred knowledge by many degrees. Finally, verse 12 outlines a specific temporary ruling for those wishing to consult the Prophet privately: they were asked to offer a small charity beforehand as an act of purification. Yet, recognizing human limitation, Allah immediately grants relief for those who lack the financial means, reaffirming His endless forgiveness and mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first half of Surah Al-Mujaadila, let us reflect on how intimately Allah cares for the details of human dignity. From a distressed woman pleading at the door to the quietest whispers in our hearts, everything is known, weighed, and met with perfect divine wisdom. Let us purify our private conversations, honor our gatherings with remembrance and virtue, and always remember that true elevation comes from faith paired with knowledge."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In moments of personal distress or injustice, do you turn to Allah with the same confidence and persistence that Khawlah demonstrated?",
+          "encouragement": "Speak to your Lord freely today; His hearing is closer to you than your own breath."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The True Measure of Loyalty",
+      "verseRange": "58:13 – 58:22",
+      "readMinutes": 5,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Zakah": {
+          "term": "Zakah",
+          "arabic": "زَكَاة",
+          "meaning": "A mandatory purification charity given from one's wealth to those in need."
+        },
+        "Hypocrisy": {
+          "term": "Nifaq",
+          "arabic": "نِفَاق",
+          "meaning": "To outwardly claim faith while inwardly concealing disbelief and alliance with enemies."
+        },
+        "Hizbullah": {
+          "term": "Hizbullah",
+          "arabic": "حِزْبُ اللَّهِ",
+          "meaning": "The ultimate party and allies of Allah who achieve true success."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of reflection inside Deen & Discipline. In our last gathering, we witnessed how Allah honored a pleading woman who sought justice with a heavy heart, and we learned about the sacred etiquette of private whispering. As Surah Al-Mujaadila draws to its magnificent close, Allah addresses a practical dilemma that faced the early believers in Madinah. When people rushed to seek private consultations with the Prophet, they were initially commanded to offer charity beforehand to test their sincerity and help the poor. But many found this difficult, feeling reluctant to give away their wealth before every single private conversation. With immense mercy, Allah lightens this burden, turning a strict rule into an act of ease."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to mainstream Tafsir like Ibn Kathir, verse 58:13 was revealed when believers felt financially strained by the requirement to give charity before privately consulting the Prophet. Seeing this hardship, Allah abrogated the requirement with deep compassion, instructing them instead to focus on the core pillars of faith—establishing regular prayers, giving Zakah, and obeying Allah and His Messenger—while assuring them that He is fully aware of every sincere effort they make in their daily lives."
+        },
+        {
+          "type": "quote",
+          "verseRef": "58:13",
+          "text": "Are you reluctant to offer charity before your conversation? If you do not do so, and God pardons you, then perform the prayer, and give alms, and obey God and His Messenger. God is Aware of what you do.",
+          "note": "Allah always replaces hardship with mercy, guiding us back to the essentials of prayer, purity, and obedience."
+        },
+        {
+          "type": "narrative",
+          "text": "As the Surah transitions from personal manners to spiritual loyalty, it exposes a dangerous disease affecting the community: {{term:Hypocrisy}}. Allah draws our attention to a group of people who secretly befriended the open enemies of Islam, passing confidential information to them while swearing false oaths to the believers that they were on their side. They thought their cunning double game would protect them, but Allah declares that neither their accumulated possessions nor their children will avail them against His decree. They live in self-deception, allowing Satan to take hold of them so completely that they forget the remembrance of Allah. They imagine they are standing on solid ground, yet the Quran unmasks them clearly as the ultimate losers."
+        },
+        {
+          "type": "narrative",
+          "text": "History and divine law have established an immutable reality: those who foolishly choose to oppose Allah and His Messenger will always end up among the lowest and most humbled. People may scheme, empires may rise, and opposition may roar, but Allah has written a decree that cannot be broken. He explicitly proclaims, 'I will certainly prevail, I and My messengers.' This is not just a historical statement; it is a profound anchor for every believer living in difficult times. When truth faces opposition, victory belongs solely to the Almighty, whose power and might transcend human imagination. Our duty is simply to remain steadfast on His path, trusting that His promise is absolute and unfailing."
+        },
+        {
+          "type": "quote",
+          "verseRef": "58:22",
+          "text": "You will not find a people who believe in God and the Last Day, loving those who oppose God and His Messenger, even if they were their parents, or their children, or their siblings, or their close relatives.",
+          "note": "True faith requires deep emotional alignment with what Allah loves, rising above even our strongest earthly attachments."
+        },
+        {
+          "type": "narrative",
+          "text": "The Surah culminates in one of the most breathtaking verses in the entire Quran, describing the true {{term:Hizbullah}}—the party of Allah. True faith runs so deep in the human heart that it reorders our loyalties. A genuine believer cannot hold deep affection for those who openly wage war against the divine message, even if those opponents happen to be parents, children, siblings, or lifelong relatives. To those who maintain this pure, uncompromising loyalty, Allah grants an extraordinary reward. He inscribes faith directly into their hearts and supports them with a special, invisible spirit of tranquility and strength from Himself."
+        },
+        {
+          "type": "narrative",
+          "text": "For these devoted souls, the final destination is magnificent beyond description. Allah prepares for them gardens underneath which rivers flow, places of eternal peace and belonging where grief and exhaustion never reach. The ultimate triumph, however, is not just the physical beauty of Paradise, but the divine emotional climax mentioned at the very end: Allah is entirely pleased with them, and they are radiantly pleased with Him. They look upon their Creator's grace and feel complete, overflowing contentment. They are the true party of Allah, and without a shadow of a doubt, it is Allah's party that achieves ultimate and eternal success."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close our time reflecting on Surah Al-Mujaadila, let us carry its lessons into the quiet corners of our private lives. From the vulnerable woman pleading at the door to the grand declaration of divine victory, this Surah teaches us that Allah sees our private whispers, counts our sincere efforts, and honors those who stand firm in loyalty to His light. May we always find ourselves among His devoted party, walking through life with hearts anchored entirely in His pleasure."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In moments when fitting in with people around you clashes with your Islamic values, where does your truest loyalty lie?",
+          "encouragement": "May Allah anchor your heart firmly in His love, making you proud to stand with His truth."
+        }
+      ]
+    }
+  ]
+}

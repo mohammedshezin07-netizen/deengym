@@ -1,0 +1,520 @@
+{
+  "surahNumber": 25,
+  "name": "سُورَةُ الفُرۡقَانِ",
+  "englishName": "Al-Furqaan",
+  "meaning": "The Criterion",
+  "revelation": "Meccan",
+  "totalVerses": 77,
+  "headline": "The Criterion of Truth and Light",
+  "summary": "Full zero-truncation storybook covering all 77 verses of Surah Al-Furqaan (The Criterion) across 7 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "olive_tree",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Criterion of Truth and Light",
+      "verseRange": "25:1 – 25:12",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Furqan": {
+          "term": "Al-Furqan",
+          "arabic": "الْفُرْقَان",
+          "meaning": "The standard or criterion that clearly separates truth from falsehood."
+        },
+        "Mulk": {
+          "term": "Al-Mulk",
+          "arabic": "الْمُلْك",
+          "meaning": "The absolute kingdom, dominion, and complete sovereignty over all existence."
+        },
+        "Hour": {
+          "term": "As-Sa'ah",
+          "arabic": "السَّاعَة",
+          "meaning": "The ultimate appointed Hour of resurrection and final accountability."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to the quiet shade of Surah Al-Furqan. Imagine sitting beneath an old olive tree as a gentle breeze cools the heat of the day. Here, Allah introduces Himself with breathtaking majesty, declaring that supreme blessing belongs to the One who sent down the {{term:Furqan}} upon His beloved servant, Prophet Muhammad, peace be upon him. This divine standard was given so that humanity across all eras might have a clear warning, cutting through the darkness of doubt just as dawn cuts through the night. It is a light meant to steady our hearts when the world feels loud, confusing, and overwhelming."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the early years of Islam in Makkah, the Prophet Muhammad and his small community faced intense mockery and skepticism from the Quraysh leaders. Troubled by the rapid spread of the Quran and its powerful impact on sincere listeners, the disbelievers gathered in secret assemblies to figure out how to discredit the message. They hurled accusations, claiming the Prophet was fabricating stories, taking dictation from others, or simply reciting ancient legends. In response to these doubts and the human criticisms against the Prophet's ordinary lifestyle, Allah revealed these opening verses of Surah Al-Furqan to defend His messenger, establish His absolute oneness, and lay down the ultimate reality of His divine authority."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:1",
+          "text": "Blessed is He who sent down the Criterion upon His servant, to be a warning to humanity.",
+          "note": "Allah initiates this surah by magnifying His own supreme blessing of guidance."
+        },
+        {
+          "type": "narrative",
+          "text": "The opening verses gently unfold the magnificent reality of our Creator. He is the One to whom belongs the entire {{term:Mulk}} of the heavens and the earth. He took no son, shares His kingship with no partner, and created every single thing with precise measure and flawless design. Yet, despite this self-evident majesty, people often turn away to worship helpless substitutes—false idols and worldly distractions that create nothing, but are themselves created. These manufactured deities possess no power to harm or benefit even themselves, nor do they hold any authority over life, death, or resurrection. It is a timeless reminder of how foolish it is to depend on anything other than the eternal Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "As the surah continues, we witness the human tendency to question divine wisdom out of pride. Those who disbelieve look at the Quran and dismiss it as a fabricated lie, claiming that others assisted the Prophet in writing it or that it is merely a collection of ancient legends dictated to him morning and evening. Allah refutes their cynical claims directly, reminding them that the Quran was revealed by the One who knows every secret hidden within the heavens and the earth. And wonderfully, right after asserting His supreme knowledge, Allah emphasizes His mercy: He is always Forgiving and Merciful to those who turn back to Him in sincere repentance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:12",
+          "text": "When it sees them from a distant place, they will hear it raging and roaring.",
+          "note": "A sobering reminder of the reality awaiting those who persistently deny the final accountability."
+        },
+        {
+          "type": "narrative",
+          "text": "The skeptics of Makkah also raised objections against the human nature of the Prophet himself, asking in arrogant bewilderment: What sort of messenger is this who eats food and walks in the marketplaces? Why was an angel not sent down alongside him to serve as a warner? Why was a hidden treasure not dropped from the sky for him, or why does he not own a lavish garden from which he eats without labor? They even whispered to one another that the believers were simply following a man under the influence of magic. Allah observes their strange comparisons and notes that they have wandered so far off the path of truth that they can no longer find their way back on their own."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah comforts His messenger and the believers by reminding them of His boundless power. If He willed, He could easily grant the Prophet far better things right here in this world—lush gardens beneath which rivers flow and magnificent palaces built with gold and luxury. But true nobility in the sight of Allah does not rest on earthly wealth or angelic form; it rests on faith and submission. The tragic root of their rebellion is deeper still, for they openly deny the {{term:Hour}} of judgment. Because of this persistent denial, Allah has prepared a fierce blazing fire for them."
+        },
+        {
+          "type": "narrative",
+          "text": "When that blazing punishment finally sees the deniers approaching from a distant place, its fury and roaring will be heard across the horizons, filling the heart with dread. This powerful contrast between the cool shade of divine guidance and the roaring heat of accountability invites us to pause. It asks us to check where our own loyalties lie. Are we seeking the fleeting approval of a noisy world, or are we anchoring our hearts in the timeless guidance of Al-Furqan? As we close this first episode, let us carry this peaceful awareness into our day, remembering that the One who formed the stars is also the One who tenderly sent down guidance for our souls."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When worldly distractions or doubts make your path feel confusing, how often do you return to the Quran as your personal criterion to clear your vision?",
+          "encouragement": "May Allah make His book the spring of your heart and the clear light of your daily decisions."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Contrast of Eternity and Pride",
+      "verseRange": "25:13 – 25:24",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Shackled": {
+          "term": "Muqarranun",
+          "arabic": "مُقَرَّنِينَ",
+          "meaning": "Bound together in chains tightly within a confined space."
+        },
+        "ScatteredDust": {
+          "term": "Haba'an Manthura",
+          "arabic": "هَبَاءً مَنْثُورًا",
+          "meaning": "Worthless dust particles floating aimlessly in sunbeams, representing unaccepted deeds."
+        },
+        "Insolent": {
+          "term": "Utuwwa",
+          "arabic": "عُتُوًّا",
+          "meaning": "Exceeding all bounds in arrogance and stubborn defiance against the truth."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear friend, as we sit together under the quiet evening sky in our cozy corner of 'Deen & Discipline'. In our journey through Surah Al-Furqaan, we left off listening to the fierce complaints of those who denied the final hour. Now, the Quran pulls back the curtain to show us the chilling reality of that denial. Imagine a scene of absolute confinement. When those who rejected truth are thrown into the Fire, they are {{term:Shackled}} tightly in a narrow place, stripped of all comfort and space. In that agonizing squeeze, they do not just cry out for relief—they plead for their own destruction. They scream, 'Oh, let us die! Let us be ended!' But the chilling response echoes back that they should not ask for just one death, but for a great many deaths, because the torment they face is continuous, unending, and far beyond what a single death could ever cure."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In early Makkah, the leaders of the Quraysh looked at the struggling, humble companions of Prophet Muhammad (peace be upon him) with utter disdain. They mocked Bilal, Ammar, and Suhaib because of their poverty, demanding to know why God would choose such ordinary folk while ignoring the wealthy tribal elites. Verses 25:13 through 25:24 were revealed to shatter this worldly standard of value, contrasting the false pride of the arrogant deniers with the eternal dignity awaiting the patient believers."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:13",
+          "text": "And when they are thrown into it, into a tight place, shackled, they will plead there for death.",
+          "note": "A vivid snapshot of the regret felt by those who refused to soften their hearts in this life."
+        },
+        {
+          "type": "narrative",
+          "text": "After painting this stark, sobering portrait of regret, the Divine Voice turns our gaze toward the magnificent alternative, offering a comforting comparison that heals the weary heart. The Almighty instructs His beloved Messenger to ask a profound question that cuts straight to the core of human purpose: Is this terrifying confinement better, or is the Garden of Eternity promised to the righteous? This Paradise is not just a temporary resting place; it is both a generous reward and a permanent destination where every longing of the human soul is fulfilled. Whatever they desire, whatever brings joy to their eyes and peace to their hearts, will be theirs to keep forever. Allah reminds us that this extraordinary promise is not something impossible; it is a binding promise upon your Lord, a reality that is constantly requested through sincere prayer and righteous striving."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses then draw us into a deeply dramatic courtroom scene on the Day of Judgment. Allah gathers the deniers alongside the false idols, objects, and beings that they worshiped besides Him. With absolute majesty, the Creator poses a searching question to those false objects of worship: 'Was it you who misled these servants of Mine, or did they themselves stray from the path?' The response from those false objects is immediate and startling. They declare their complete innocence, saying, 'Glory be to You! It was not fitting for us to take any lords or protectors besides You.' They explain that the true root of the deviation was worldly temptation; God had given those human beings and their ancestors so many worldly comforts, luxuries, and enjoyments that they simply forgot the divine message, becoming a ruined people consumed by their own abundance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:24",
+          "text": "The companions of Paradise on that Day will be better lodged, and more fairly accommodated.",
+          "note": "A gentle reminder that the patience of believers in this transient world leads to ultimate comfort."
+        },
+        {
+          "type": "narrative",
+          "text": "As the discourse addresses the Prophet directly, it acknowledges the painful rejection he faced from his own community. The disbelievers mock his words, but the Quran reassures him that he has no power to force guidance upon them or avert their ultimate punishment. Whoever chooses injustice among them will certainly be made to taste a grievous penalty. To soothe the Prophet's heart, Allah reminds him of a timeless truth about all previous messengers. Every single prophet sent before Muhammad—from Noah to Moses—was a human being who ate food and walked in the marketplaces, facing hunger, fatigue, and public ridicule. Allah reminds humanity that He has designed life so that people serve as tests and trials for one another. Will you maintain patience when tested by the arrogance of others? Your Lord is always watching, fully aware of every tear shed and every act of perseverance."
+        },
+        {
+          "type": "narrative",
+          "text": "The passage then exposes the deep-seated root of the disbelievers' arrogance. Those who harbor no hope of meeting their Lord mockingly ask why angels are not sent down to them, or why they cannot see Allah directly with their own physical eyes. They have grown excessively proud within themselves, trapped in an attitude of profound and rebellious {{term:Insolent}}. But on the Day when they finally do see those angels, there will be no good news for the sinners. Instead, the angels will bar their way with a stern barrier, declaring that safety and refuge are completely forbidden to them. Furthermore, looking back at all the grand, impressive worldly deeds those arrogant people performed out of pride or hypocrisy, Allah will examine them and turn them into {{term:ScatteredDust}}, worthless and vanishing into nothingness because they lacked the foundational light of sincere faith."
+        },
+        {
+          "type": "narrative",
+          "text": "In contrast to that bleak scene of vanishing dust, the final verse of this block brings us back to warmth, peace, and divine mercy. The companions of Paradise on that momentous Day will find themselves in a far superior dwelling and a vastly better resting place. They traded the temporary hardships, mockery, and patient struggles of Makkah's dusty alleys for eternal peace and exquisite accommodation with their Lord. As we close this episode, let us carry this peaceful vision in our hearts, knowing that every act of patience for the sake of Allah is being carefully watched and beautifully rewarded."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When worldly comforts or distractions make it easy to forget your spiritual purpose, how do you gently bring your heart back to remembrance?",
+          "encouragement": "May your daily steps remain anchored in the promise of the Garden of Eternity."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The True Path and Companionship",
+      "verseRange": "25:25 – 25:36",
+      "readMinutes": 5,
+      "scene": "open_book",
+      "vocab": {
+        "AlFurqan": {
+          "term": "Al-Furqan",
+          "arabic": "الفرقان",
+          "meaning": "The Criterion that distinguishes between truth and falsehood."
+        },
+        "Zalim": {
+          "term": "Zalim",
+          "arabic": "ظالم",
+          "meaning": "A wrongdoer who harms his own soul by rejecting guidance."
+        },
+        "Wahiy": {
+          "term": "Wahiy",
+          "arabic": "وحي",
+          "meaning": "Divine inspiration sent down by Allah to His messengers."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of 'Deen & Discipline'. As we turn the pages of Surah Al-Furqan, our journey brings us to a powerful shift in scenery. We move from the stubborn arguments of those who deny the truth to the breathtaking and sobering reality of the Day of Judgment. Allah reminds us of a moment when the familiar fabric of our world will tear apart, and the unseen realms will become fully manifest before every human eye. This is not meant to frighten us into despair, but to awaken our hearts {{term:AlFurqan}} so we can choose our steps carefully while we still have breath in our lungs."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In Makkah, the leaders of the Quraysh constantly mocked the Prophet Muhammad, peace be upon him, questioning why the Quran was not revealed all at once like previous scriptures, and rejecting the vivid descriptions of the afterlife. In response, these verses were revealed to comfort the Prophet's heart, explain the wisdom behind the gradual descent of revelation, and warn humanity about the severe consequences of bad companionship and spiritual negligence."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:25",
+          "text": "And the Day when the heaven will split open with clouds, and the angels will be sent down in successive descent.",
+          "note": "A striking reminder of the majesty of the unseen world breaking through our daily reality."
+        },
+        {
+          "type": "narrative",
+          "text": "When that great Day arrives, the sky will split open with clouds, and the angels will descend in endless streams. On that day, true sovereignty and complete authority will belong entirely to the Most Merciful, and the disbelievers will find it a terribly difficult day to bear. The human being {{term:Zalim}} who spent a lifetime chasing worldly illusions will suddenly see the truth with absolute clarity. Overwhelmed by regret, he will bite his hands in bitter anguish, wishing deeply that he had chosen a different path in life, a path closely aligned with the Messenger of Allah instead of following empty desires and deceptive social pressures."
+        },
+        {
+          "type": "narrative",
+          "text": "The sorrow of that person will deepen as he looks at the companions he chose in the worldly life. He will cry out in absolute grief, lamenting the day he took a certain friend who led him away from the divine remembrance after it had reached him. The Quran captures this haunting reality by reminding us that Satan has always been a betrayer of man, leaving him stranded when he needs help the most. Adding to this profound scene, the Prophet Muhammad will voice a poignant complaint to his Lord, stating that his people had abandoned this Quran, treating it as something obsolete or disconnected from their daily choices."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:36",
+          "text": "And We said, 'Go both of you to the people who have denied Our signs.' Then We destroyed them with complete destruction.",
+          "note": "History serves as a gentle teacher, showing that rejecting divine light leads only to ruin."
+        },
+        {
+          "type": "narrative",
+          "text": "To comfort His beloved Prophet, Allah points out a timeless pattern in human history. Just as the Quraysh oppose the message today, Allah has assigned enemies from among the wicked {{term:Wahiy}} to every single prophet of the past. Yet, Allah reminds Muhammad, peace be upon him, that His guidance and support are more than enough. When the disbelievers mockingly asked why the Quran was not revealed all at once, Allah explains the profound wisdom behind its gradual descent: it was sent in stages precisely to strengthen the heart of the Prophet, addressing real-life situations with the ultimate truth and the finest explanations."
+        },
+        {
+          "type": "narrative",
+          "text": "No matter what complex arguments or cynical questions the deniers brought forward, Allah always provided His Messenger with the clear, unshakeable truth. Those who stubbornly turn away from this light and are eventually herded into Hell upon their faces are described as holding the worst possible position and being furthest away from the straight path. To ground these lessons, Allah recalls the history of Moses and his brother Aaron, whom He equipped with the scripture before sending them to a people who repeatedly denied divine signs, resulting in their complete and sobering destruction."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this episode, let us hold these verses close to our hearts. They remind us that the company we keep today shapes our destination tomorrow. By staying close to the Quran and surrounding ourselves with people who remind us of Allah, we protect our souls from deep regret. Take a moment to breathe deeply, thank Allah for His gentle guidance, and let His words steady your footsteps as you walk through your day."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Look closely at the company you keep: do your closest friendships draw you closer to Allah and His Quran, or do they pull you toward forgetfulness?",
+          "encouragement": "May Allah grant us loyal friends who walk with us gently toward His eternal mercy."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "Echoes of History and Merciful Shadows",
+      "verseRange": "25:37 – 25:48",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Zulm": {
+          "term": "Zulm",
+          "arabic": "ظُلْم",
+          "meaning": "Placing something where it does not belong, often translated as wrongdoing or tyranny."
+        },
+        "Hawa": {
+          "term": "Hawa",
+          "arabic": "هَوَى",
+          "meaning": "Following blind personal desires and whims instead of divine guidance."
+        },
+        "Zill": {
+          "term": "Zill",
+          "arabic": "ظِلّ",
+          "meaning": "The gentle shade or shadow that Allah extends across the earth as a sign of His mercy."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, my dear friend, as we sit together beneath the quiet evening sky inside our cozy sanctuary. In our journey through Surah Al-Furqaan, Allah turns our gaze backward through the corridors of time. He reminds the human heart that societies rise and fall upon their moral choices. When the people of Noah rejected the noble messengers who came to guide them out of darkness, Allah intervened with immense justice. He flooded the earth, drowning the stubborn oppressors, and transformed their tragic fate into an eternal {{term:Zulm}} warning for all future generations. For every single person who persists in willful wrongdoing, a painful retribution has been meticulously prepared by the Most Wise, ensuring that no injustice goes unanswered."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "As reported in classical commentaries like Tafsir Ibn Kathir, the polytheists of Makkah continuously taunted the Prophet Muhammad, peace be upon him, dismissing his warnings about past nations. They believed their wealth, trade routes, and stone-carved mountains made them invincible. These verses were revealed to shake their false sense of security, reminding them that mighty civilizations like 'Aad, Thamud, and the companions of the well of Arras had far greater power, yet were utterly devastated because they mocked divine truth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:37",
+          "text": "And the people of Noah - when they denied the messengers, We drowned them, and We made them for mankind a sign. And We have prepared for the wrongdoers a painful punishment.",
+          "note": "History is not merely a collection of old stories, but a living compass for human accountability."
+        },
+        {
+          "type": "narrative",
+          "text": "The tragic roll call of history continues as Allah mentions the proud tribes of 'Aad and Thamud, along with the inhabitants of Arras and numerous generations stretching between them. To each of these proud communities, Allah presented clear parables and vivid warnings through His prophets, yet they stubbornly turned away. Because they chose arrogance over humility, Allah devastated them utterly. The travelers of Makkah frequently passed the ruined towns during their seasonal trading journeys. They literally came upon the ruined city that was drenched by the terrible rain of stones, such as the city of Lut. They saw the physical scars etched into the landscape with their own eyes. Yet, despite witnessing these haunting remnants, their hearts remained sealed because they did not expect resurrection or accountability before their Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "When the stubborn disbelievers of Makkah looked at the final Messenger, peace be upon him, they did not see a seeker of truth. Instead, they pointed fingers and reduced him to bitter mockery, whispering among themselves with arrogant scorn, 'Is this the one whom Allah has sent as a messenger?' They boasted of their stubborn loyalty to their carved idols, claiming that Muhammad almost misled them away from their false gods had they not patiently and stubbornly adhered to them. Allah immediately counters their grand delusion with a piercing reality check. Very soon, when they finally witness the overwhelming torment of the Day of Judgment, they will realize with absolute clarity who was truly farthest astray in his way."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:48",
+          "text": "And it is He who sends the winds as good tidings before His mercy, and We send down from the sky pure water.",
+          "note": "Every drop of rain is a whispered reminder of divine compassion descending upon a thirsty earth."
+        },
+        {
+          "type": "narrative",
+          "text": "Then, Allah draws our attention to a profound psychological and spiritual disease that plagues humanity in every single era. Have you ever paused to observe the person who takes his own {{term:Hawa}} as his ultimate god? When a human being bows down entirely to his passing impulses, selfish desires, and emotional whims, he effectively worships himself rather than the Lord of the worlds. Can anyone act as an agent or guardian for such a stubborn soul? Do you assume that most of these lost souls genuinely hear truth or use their God-given reason? Allah states that they are remarkably like livestock, eating, sleeping, and following their instincts without higher purpose. In fact, because they possess intellect yet refuse to use it for spiritual awakening, they are even more astray in their path."
+        },
+        {
+          "type": "narrative",
+          "text": "To shake us out of our daily distractions, Allah directs our eyes outward toward the majestic wonders of the natural world, starting with the quiet miracle of shade. Have you not carefully considered your Lord and how He extends the gentle {{term:Zill}} across the earth? If Allah had willed, He could have made that shadow completely stationary and unchanging. Instead, He made the sun an active pointer and indicator to it. Then, as time progresses, Allah withdraws that shadow toward Himself gradually and gracefully. It is precisely He who has designed the night to act as a comforting garment for your tired body, and made sleep as a profound means of physical and mental rest, while making the daytime a vibrant revival for your daily labor."
+        },
+        {
+          "type": "narrative",
+          "text": "As our episode draws to a gentle close, we marvel at the intricate balance of the cosmos orchestrated by the Most Merciful. It is our Lord who continuously sends forth the winds as joyful bearers of good tidings, carrying the scent of rain just before His immense mercy unfolds. From the vast open sky, He pours down pure, life-giving water that revives barren lands, quenches parched throats, and brings forth green gardens from dry earth. Every single element of this creation speaks of a loving Creator who sustains us, guides us, and invites us back to His light. May our hearts always remain soft, receptive, and deeply grateful for the Criterion He has placed in our hands."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When worldly desires whisper to your heart, how often do you pause to check if you are following divine truth or personal whim?",
+          "encouragement": "May every breath of wind and drop of rain remind your soul of the boundless mercy waiting for you."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "Water, Winds, and the Merciful Creator",
+      "verseRange": "25:49 – 25:60",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "FurqaanCriterion": {
+          "term": "Al-Furqaan",
+          "arabic": "الفرقان",
+          "meaning": "The ultimate criterion that clearly separates truth from falsehood in human life."
+        },
+        "BarzakhBarrier": {
+          "term": "Barzakh",
+          "arabic": "برزخ",
+          "meaning": "A natural unseen barrier or partition that keeps two distinct bodies of water from mixing."
+        },
+        "TawakkulTrust": {
+          "term": "Tawakkul",
+          "arabic": "توكل",
+          "meaning": "Complete, heartfelt reliance and dependence upon Allah alone while doing your best effort."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner inside Deen & Discipline. As the evening shadows lengthen across the ancient hills of Arabia, let us open our hearts once more to the magnificent flow of Surah Al-{{term:FurqaanCriterion}}. In our previous gatherings, we witnessed how the Creator challenged the human intellect with the beauty of shadows, the gift of sleep, and the cooling winds that herald His mercy. Now, in verses 49 through 60, Allah draws our eyes to the most vital substance of earthly life: water. He reminds us that He sends down pure rain from the sky to revive dead lands, quenching the thirst of countless herds of livestock and human beings alike. It is a stunning display of divine power that we witness every time a barren valley turns green after a sudden downpour."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "During the early years in Makkah, the Prophet Muhammad and his small band of followers faced relentless mockery from the Meccan aristocracy. The disbelievers arrogantly questioned why a human could be a messenger, or why a warner was not sent to every single town simultaneously with dramatic cosmic spectacles. These verses descended to comfort the Prophet's heart, teaching him that guidance is distributed by divine wisdom, and instructing him to stand firm, relying solely on the Ever-Living Lord who never dies."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:49",
+          "text": "To revive dead lands thereby, and to provide drink for the multitude of animals and humans We created.",
+          "note": "Every drop of rain falling on dry earth is a personal letter of mercy from your Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah explains in verse 50 that He has circulated this water among humanity in various ways so that people might reflect and remember His grace, yet most people persist in thanklessness. In verse 51, He notes that had He willed, He could have sent a distinct warner to every single city on earth. Yet, He chose to send one final Messenger for all of humanity. Therefore, in verse 52, He commands the Prophet with timeless resolve: 'So do not obey the disbelievers, but strive against them with it, a mighty struggle.' Here, striving with the Quran means using its luminous arguments, gentle wisdom, and undeniable truth to answer every doubt without ever compromising the core message of faith."
+        },
+        {
+          "type": "narrative",
+          "text": "Next, the Quran turns our gaze to one of the most breathtaking wonders of the physical world. In verse 53, Allah describes how He releases two seas simultaneously: one fresh and sweet, and the other salty and bitter, placing between them a {{term:BarzakhBarrier}}—an impassable boundary that keeps them distinct. Right beside this miracle of nature, verse 54 reminds us of our own origin: Allah created the human being out of a humble drop of fluid, establishing deep lineages, families, and marriage ties. Your Lord is truly omnipotent, capable of shaping galaxies and knitting human hearts together in love and kinship. Yet, astonishingly, verse 55 points out that many people turn away to worship things that can neither benefit nor harm them, acting as willing assistants to Satan against their own Lord."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:60",
+          "text": "And when it is said to them, 'Bow down to the Merciful,' they say, 'And what is the Merciful? Are we to bow down to whatever you command us?' And it increases their aversion.",
+          "note": "Arrogance builds walls around the heart, making the sweetest name of God sound foreign and strange."
+        },
+        {
+          "type": "narrative",
+          "text": "As the surah moves toward its powerful conclusion, Allah consoles His beloved Messenger in verse 56, reminding him that he was sent only as a herald of good news and a warner, not as a warden forcing people to believe. In verse 57, the Prophet is instructed to declare a profound truth: 'I ask of you no payment for this—only that whoever wills may take a path to his Lord.' The Prophet desired nothing from them except their own spiritual success. Following this, verse 58 offers a soothing balm to every believer's soul: 'And put your trust in the Living, the One who never dies; and celebrate His praise.' This is the essence of {{term:TawakkulTrust}}—anchoring your hope in the One who remains when everything else fades, knowing He is fully acquainted with every secret burden in your heart."
+        },
+        {
+          "type": "narrative",
+          "text": "Verse 59 continues this majestic description of the Creator, reminding us that He formed the heavens, the earth, and everything between them in six cosmic stages, before establishing Himself above the Throne. He is Al-Rahman, the Most Merciful, whose mercy encompasses all things. The verse invites anyone seeking truth to ask about Him someone who is truly well-informed—the prophets and those who carry divine revelation. Finally, verse 56 through 60 closes with a poignant snapshot of human stubbornness: when the proud disbelievers are invited to bow down in humility before the Most Merciful, their arrogance flares up, and they cynically ask who this 'Merciful' is, retreating further into their defensive shells."
+        },
+        {
+          "type": "narrative",
+          "text": "My dear friend, as we close this episode beneath the quiet glow of our digital lantern, let these verses reshape how you view your day. When you drink a glass of fresh water, remember the dead land brought to life. When you face resistance or doubt from the world around you, remember the command to strive patiently with the Quran. Most of all, when the trials of life feel overwhelming, release your worries into the hands of the Ever-Living who never dies, and let your tongue softly praise the Most Merciful who fashioned you from dust and blessed you with faith."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life feels dry and barren like a drought-stricken land, how can you consciously turn back to the Most Merciful and renew your trust in Him?",
+          "encouragement": "Just as gentle rain revives the earth after a drought, a single sincere whisper of remembrance can instantly revive a weary heart."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 6,
+      "title": "The Noble Traits of Ar-Rahman",
+      "verseRange": "25:61 – 25:72",
+      "readMinutes": 5,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Ibad": {
+          "term": "Ibad-ur-Rahman",
+          "arabic": "عِبَادُ الرَّحْمٰنِ",
+          "meaning": "The devoted servants of the Most Merciful whose beautiful qualities are outlined in these verses."
+        },
+        "FurqanSpending": {
+          "term": "Wasat",
+          "arabic": "وَسَط",
+          "meaning": "The balanced, just middle path of spending without extravagance or stinginess."
+        },
+        "Tawbah": {
+          "term": "Tawbah Nasuha",
+          "arabic": "تَوْبَة نَصُوح",
+          "meaning": "A sincere, complete repentance that turns a person away from sin and toward righteousness."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear seeker of peace, to our quiet corner in 'Deen & Discipline'. As the sun dips below the horizon and paints the evening sky in soft hues of amber and violet, we turn our hearts to a magnificent shift in Surah Al-Furqan. Having described the majestic signs of the universe and the majesty of the Creator, Allah now turns our attention to the living proof of His guidance: His special servants, the {{term:Ibad}} who walk softly upon the earth. The passage opens in verse sixty-one by praising the One who has placed in the sky great constellations, and placed therein a burning lamp, which is the sun, and a luminous moon. Following this breathtaking cosmic artistry, verse sixty-two reminds us that it is He who made the night and the day alternate in a continuous succession, specifically designed for whoever desires to reflect upon His greatness or desires to show deep, heartfelt gratitude to their Maker."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to the scholars of Tafsir, when the polytheists of Makkah mockingly argued that they could not possibly know this 'Most Merciful' whom the Prophet was inviting them to worship, these verses were revealed to paint a living, breathing portrait of Ar-Rahman's true servants. This sublime passage defines Islam not merely as a set of rituals, but as a complete transformation of character, ethics, and nightly devotion, showing the world exactly what a heart connected to the Divine looks like in daily life."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:63",
+          "text": "The servants of the Merciful are those who walk the earth in humility, and when the ignorant address them, they say, 'Peace.'",
+          "note": "True strength is found in gentle dignity and calm restraint when facing provocation."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving forward into verses sixty-four, sixty-five, and sixty-six, we find these devoted souls transforming their private nights into sanctuaries of worship. They are those who pass the night prostrating themselves to their Lord and standing up in quiet prayer, whispering a deeply moving supplication: 'Our Lord, avert from us the suffering of Hell, for its suffering is continuous; it is indeed a miserable residence and destination.' Notice how their high status of worship does not make them arrogant or presumptuous about their salvation. Instead, they harbor a profound, healthy awe of the Hereafter, constantly asking their Lord to shield them from the fire, recognizing that safety is entirely a gift of His boundless mercy and grace."
+        },
+        {
+          "type": "narrative",
+          "text": "As we journey into verse sixty-seven, the portrait expands to encompass everyday practical habits, particularly how we manage our wealth. These servants are those who, when they spend, are neither wasteful nor stingy, but choose the {{term:FurqanSpending}} middle course between that. They understand that money is a trust from Allah, avoiding the trap of reckless extravagance on one hand and miserable miserliness on the other. They balance their obligations with grace and wisdom. Furthermore, verses sixty-eight and sixty-nine lay down the absolute red lines of faith and morality: they do not invoke alongside Allah any other deity, they do not take a human life which Allah has made sacred except in the pursuit of justice, and they do not commit unlawful sexual intercourse. Whoever crosses these severe boundaries faces multiplied humiliation and punishment on the Day of Resurrection, dwelling therein forever."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:70",
+          "text": "Except for those who repent, and believe, and do good deeds. These—God will replace their bad deeds with good deeds. God is ever Forgiving and Merciful.",
+          "note": "No matter how heavy our past mistakes, Allah's mercy can wipe them clean and turn them into radiant rewards."
+        },
+        {
+          "type": "narrative",
+          "text": "SubhanAllah! What an ocean of mercy opens up in verses seventy and seventy-one! Even after describing the gravest of sins, Allah immediately extends a lifeline of hope. He declares that anyone who turns back to Him in sincere {{term:Tawbah}}, anchors their heart in true faith, and follows it up with righteous actions will experience a miracle: Allah will literally replace their bad deeds with good deeds! Their past misdeeds are erased and substituted with virtues in the record. Verse seventy-one reinforces this comforting truth, reminding us that whoever repents and acts righteously has truly inclined toward Allah with a full and accepted return."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the magnificent description of Ar-Rahman's servants concludes in verse seventy-two with their refined social integrity. They are those who do not bear false witness, and when they come across falsehood, vain talk, or indecencies, they pass by with dignity, refusing to let idle chatter stain their pure hearts or waste their precious time. They maintain their self-respect and protect their spiritual focus."
+        },
+        {
+          "type": "narrative",
+          "text": "Dear friend, as we close this episode beneath the quiet evening lights, let these twelve verses settle gently into your soul. To be a servant of the Most Merciful is to walk gently, speak peace in the face of harshness, spend with balanced wisdom, guard one's moral integrity, and run back to Allah with an open, hopeful heart whenever we stumble. May Allah make you and me among His beloved servants."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Which of these beautiful traits of the servants of Ar-Rahman—humility, nightly prayer, financial balance, or guarding your tongue—feels most important for you to nurture this week?",
+          "encouragement": "Take one small step today, and let Allah's infinite mercy wrap around your sincere efforts."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 7,
+      "title": "The Gracious Servants Home at Last",
+      "verseRange": "25:73 – 25:77",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Ibad": {
+          "term": "Ibad al-Rahman",
+          "arabic": "عِبَادُ الرَّحْمٰنِ",
+          "meaning": "The devoted servants of the Most Merciful whose beautiful traits are outlined throughout this chapter."
+        },
+        "QurratulAyn": {
+          "term": "Qurratul-Ayn",
+          "arabic": "قُرَّةُ أَعْيُنٍ",
+          "meaning": "A cooling of the eyes, representing deep peace, joy, and emotional comfort."
+        },
+        "Ghurfah": {
+          "term": "Ghurfah",
+          "arabic": "غُرْفَة",
+          "meaning": "A lofty, secure, and magnificent chamber or high-rise room in Paradise."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our final quiet gathering in the glow of the lantern, inside our digital sanctuary. We have journeyed long and deep through Surah Al-Furqaan, watching the sparks of arrogance from the disbelievers dissolve against the calm, radiant character of the true {{term:Ibad}}. Now, as this magnificent chapter draws to its close, Allah brings us to the breathtaking climax of the story. We see the final portrait of those who walked through life with humility, who spent their nights in prayer, who guarded their wealth and their dignity, and who refused to trade the eternal for the temporary. These concluding verses tie together every single lesson of patience, faith, and devotion, showing us not only how these servants lived, but precisely where their extraordinary journey ends."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "As Tafsir scholars like Ibn Kathir and Al-Sa'di explain, these closing verses of Surah Al-Furqaan were revealed in Makkah during a time of intense social pressure. The early Muslims were a small, marginalized group surrounded by a society steeped in idolatry, arrogance, and moral corruption. The pagan leaders mocked the believers for their poverty and their humble posture in prayer. Yet Allah revealed these verses to validate the inner beauty and spiritual dignity of the believers. He contrasted the loud, boastful pride of the Quraysh with the quiet, tearful midnight prayers of His servants. These passages served as both a soothing balm for bruised hearts and a clear roadmap for anyone seeking ultimate success, ensuring that patience in the face of ridicule would be rewarded beyond human imagination."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:73",
+          "text": "And those who, when reminded of the verses of their Lord, do not fall upon them deaf and blind.",
+          "note": "True faith engages a person with awake ears and an open heart."
+        },
+        {
+          "type": "narrative",
+          "text": "Notice the striking imagery in this verse. When the signs of Allah are recited to the true servants, they do not react like those who bury their heads in the sand. They do not turn a blind eye or block their ears out of stubborn pride. Instead, they listen with total presence. Every instruction, every warning, and every promise in the Quran penetrates their minds and softens their hearts. They allow the words of their Creator to reshape their worldview. If they hear a command, they strive to implement it; if they hear a prohibition, they step back immediately. Their relationship with revelation is alive, dynamic, and deeply receptive, contrasting sharply with those who choose ignorance over truth."
+        },
+        {
+          "type": "narrative",
+          "text": "From listening intently to the word of Allah, the portrait shifts naturally to their intimate family supplications. The believers are not isolated hermits; they live within families, raising children and sharing homes. Their deepest wish for their loved ones is captured in an unforgettable prayer: 'Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.' This is the beautiful concept of {{term:QurratulAyn}}. They do not merely pray for worldly wealth or high status for their children; they pray that their families become a source of profound inner peace and spiritual joy. They want to look at their spouses and children and see people who love Allah, establishing a generational legacy of goodness that inspires others to follow the path of righteousness."
+        },
+        {
+          "type": "quote",
+          "verseRef": "25:77",
+          "text": "Say, 'What would my Lord care for you if not for your supplication?' For you [disbelievers] have denied, so your denial is going to be adherent.",
+          "note": "Human worth and divine attention are anchored entirely in sincere turning to God through prayer and humility."
+        },
+        {
+          "type": "narrative",
+          "text": "As the chapter reaches its ultimate resolution, Allah unveils the magnificent destination awaiting these dedicated souls. Because they patiently endured the hardships, the mockeries, and the trials of worldly life for His sake, they are granted an extraordinary reward. They are awarded the {{term:Ghurfah}}, a lofty, secure, and magnificent chamber in Paradise. When they arrive at the gates of this eternal abode, they are not met with silence or suspicion; instead, they are greeted by angels with warm greetings and words of peace. They enter into eternal security, dwelling in peace forever. Allah reminds us that this settlement and residence is the best possible destination, far surpassing any temporary luxury this fleeting world could ever offer."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the Surah closes with a profound existential question directed at those who stubbornly reject faith: 'What would my Lord care for you if not for your supplication?' Human beings derive their true worth, honor, and significance from turning to Allah in humble need, prayer, and worship. Without turning to God, human arrogance holds no weight in the scales of eternity. Because the deniers chose to reject this divine lifeline and persisted in their stubborn denial, the consequences of their choice will inevitably catch up with them. Yet for those who listened, wept, prayed, and held fast to the guidance of Al-Furqaan, the doors of eternal peace are flung wide open."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this final chapter of Surah Al-Furqaan inside our quiet sanctuary, let us carry these lessons into our daily routines. Let us remember that true success is not measured by applause, wealth, or status, but by a heart that trembles in awe before Allah, a family that brings cooling peace to our eyes, and a patient spirit that endures trials with grace. May Allah make us among His devoted servants who dwell forever in the lofty chambers of Paradise, greeted with peace and eternal mercy."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look at your daily life and your family, how often do you make the du'a for Qurratul-Ayn, and what is one step you can take today to bring more Quranic light into your home?",
+          "encouragement": "May every sincere prayer you whisper for your loved ones build a bridge of light straight to the eternal chambers of Paradise."
+        }
+      ]
+    }
+  ]
+}

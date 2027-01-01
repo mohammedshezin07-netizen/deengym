@@ -1,0 +1,238 @@
+{
+  "surahNumber": 32,
+  "name": "سُورَةُ السَّجۡدَةِ",
+  "englishName": "As-Sajda",
+  "meaning": "The Prostration",
+  "revelation": "Meccan",
+  "totalVerses": 30,
+  "headline": "The Master Architect of the Universe",
+  "summary": "Full zero-truncation storybook covering all 30 verses of Surah As-Sajda (The Prostration) across 3 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "olive_tree",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Master Architect of the Universe",
+      "verseRange": "32:1 – 32:12",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "LordOfWorlds": {
+          "term": "Rabb al-Alamin",
+          "arabic": "رَبِّ الْعَالَمِينَ",
+          "meaning": "The ultimate Lord, Sustainer, and Cherisher of every single realm of existence."
+        },
+        "AngelOfDeath": {
+          "term": "Malak al-Mawt",
+          "arabic": "مَلَكُ الْمَوْتِ",
+          "meaning": "The specific angel entrusted with taking human souls at the appointed time of death."
+        },
+        "DivineBreath": {
+          "term": "Ruh",
+          "arabic": "رُوح",
+          "meaning": "The sacred life-force and spirit breathed into human creation by the command of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet sanctuary inside Deen & Discipline. Tonight, we open our hearts to Surah As-Sajda, a magnificent Meccan surah that wraps the soul in the gentle embrace of certainty. We begin with the mysterious {{term:LordOfWorlds}} opening letters, Alif, Lam, Meem, reminding us that the supreme knowledge of these Quranic letters belongs entirely to Allah. Following this opening, Allah establishes the absolute truth of His divine text. He tells us that the revelation of this Book, without a single shadow of a doubt, descends directly from the {{term:LordOfWorlds}}, bringing absolute light to a world shrouded in darkness and confusion."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "During the intense years in Makkah, the pagan leaders frequently mocked the Prophet Muhammad, claiming he fabricated the Quran himself to gain worldly fame or power. In response to these unfounded accusations and deep-seated skepticism about human resurrection, Allah revealed the opening verses of Surah As-Sajda. This passage was sent down to firmly comfort the Prophet, defend the divine origin of the revelation, and gently awaken the hearts of the people who had never before received a prophetic warner, guiding them toward profound reflection on their own creation and ultimate destiny."
+        },
+        {
+          "type": "quote",
+          "verseRef": "32:3",
+          "text": "Yet they say, 'He made it up.' In fact, it is the Truth from your Lord, to warn a people who received no warner before you, that they may be guided.",
+          "note": "When human doubt whispers against the truth, Allah's steady guidance remains our absolute anchor."
+        },
+        {
+          "type": "narrative",
+          "text": "As we journey deeper into this passage, Allah turns our gaze toward the magnificent architecture of the cosmos. He is the One who fashioned the heavens, the earth, and everything existing between them across six magnificent cosmic stages, before establishing His supreme majesty over the Throne. Outside of His infinite mercy, you possess no true master and no intercessor to save you from accountability. Will you not reflect upon this grand reality? He regulates every single affair from the highest heavens down to the earth, managing human destinies with exquisite precision. Then, all matters ascend back to Him on a Day whose measurement is a thousand years by human count, reminding us that time is entirely within His divine control."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses continue to paint a breathtaking portrait of divine power coupled with supreme compassion. He is the Knower of the unseen and the visible, the Powerful, the Merciful, who perfects every single thing He creates. Think about the incredible origin of human life itself. He began the creation of man from simple clay, shaping our physical foundation from the earth beneath our feet. Then, He arranged the continuation of our lineage from an insignificant fluid, showing how greatness springs forth from humble origins. He carefully proportioned every limb and facial feature, and then breathed into humanity His sacred {{term:DivineBreath}}. He blessed us with the faculties of hearing, eyesight, and deep inner hearts to ponder His creation. Yet, despite these overwhelming gifts of perception and intellect, how rarely do human beings express true gratitude!"
+        },
+        {
+          "type": "quote",
+          "verseRef": "32:9",
+          "text": "Then He proportioned him and breathed into him of His Spirit. Then He gave you the hearing, and the eyesight, and the brains—but rarely do you give thanks.",
+          "note": "Every breath and heartbeat is an unearned gift from the Creator, waiting to be acknowledged with a sincere Alhamdulillah."
+        },
+        {
+          "type": "narrative",
+          "text": "Despite these clear signs written across the universe and within human anatomy, stubborn disbelief still surfaces. The disbelievers mockingly ask a cynical question, saying that once our physical bodies decompose and vanish into the earth, will we truly be recreated in a brand new form? In truth, their underlying sickness is not merely confusion about physics; rather, they stubbornly deny the reality of meeting their Lord altogether. They treat the final accounting of their deeds as an impossibility because they prefer the temporary comfort of this worldly life over the eternal accountability that awaits them."
+        },
+        {
+          "type": "narrative",
+          "text": "To shake them out of this careless slumber, Allah instructs the Prophet Muhammad to give them an undeniable reality check. Tell them clearly that the specific {{term:AngelOfDeath}} who has been put in charge of their souls will reclaim them at their appointed hour, leaving not a single moment to spare. After that inevitable transition, every single human being will be returned to their Lord for judgment. This profound reminder bridges the gap between our temporary existence on earth and our permanent standing before the Divine, urging us to prepare our hearts before the final curtain falls."
+        },
+        {
+          "type": "narrative",
+          "text": "The passage reaches a sobering and unforgettable climax as it describes the terrifying scene of accountability. If only you could witness the guilty ones on that Day, hanging their heads in deep regret before their Lord, pleading for a second chance! They will cry out, 'Our Lord, we have seen and we have heard the truth with our own eyes and ears, so send us back to the mortal world and we will act righteously; we are now completely convinced.' But that earthly door of test and trial will be firmly closed, turning this vivid description into a powerful wake-up call for those of us living and breathing right now."
+        },
+        {
+          "type": "quote",
+          "verseRef": "32:12",
+          "text": "If only you could see the guilty, bowing their heads before their Lord: 'Our Lord, we have seen and we have heard, so send us back, and we will act righteously; we are now convinced.'",
+          "note": "Let us wake our hearts today, while our return to the world is still possible through sincere repentance and good deeds."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look at the intricate gifts of hearing, sight, and intellect that Allah blessed you with today, how are you using them to express gratitude?",
+          "encouragement": "May your heart remain soft, awake, and deeply thankful to the Master Architect of your soul."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Path of Prostration and Patience",
+      "verseRange": "32:13 – 32:24",
+      "readMinutes": 5,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Sajdah": {
+          "term": "Sajdah",
+          "arabic": "السَّجْدَة",
+          "meaning": "The physical act of prostration, placing one's forehead on the earth in ultimate humility before Allah."
+        },
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "التَّقْوَى",
+          "meaning": "God-consciousness and inner reverence that protects a person from straying off the straight path."
+        },
+        "Sabr": {
+          "term": "Sabr",
+          "arabic": "الصَّبْر",
+          "meaning": "Steadfast patience and perseverance through trials while maintaining beautiful trust in Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "As our journey through Surah As-Sajda continues under the quiet evening sky, the verses take us deep into the realities of human choice and divine justice. Imagine standing at a great crossroad where every decision echoes into eternity. Allah reminds us that human agency is real, yet His sovereign decree remains absolute. If He had willed, every single soul on earth could have been forced into guidance. But love, faith, and obedience hold true value only when chosen freely. Because human beings and jinn were given free will, a solemn declaration from the Creator stands firm: that Hell will be filled with those who knowingly turned away from His light."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Makkah during the early years of Islam was a place of immense ideological friction. The disbelievers arrogantly mocked the idea of resurrection and accountability after death, demanding physical proof or punishment immediately if the Quran was true. In response, these verses descended to shake the complacency of the proud, contrasting the miserable eternal regret of the defiant with the radiant peace of believers who willingly humble themselves before their Lord every single night."
+        },
+        {
+          "type": "quote",
+          "verseRef": "32:13",
+          "text": "Had We willed, We could have given every soul its guidance, but the declaration from Me will come true: 'I will fill Hell with jinn and humans, altogether.'",
+          "note": "A sobering reminder that divine guidance is a precious gift meant to be sought and cherished with deep gratitude."
+        },
+        {
+          "type": "narrative",
+          "text": "For those who chose arrogance over {{term:Sajdah}}, the moment of accountability brings a terrible awakening. They are told to taste the punishment because they completely forgot the reality of this appointed Day, choosing instead to live as if this worldly life was all there was. In return, the Quran uses a powerful expression: 'We have forgotten you.' This does not mean Allah forgets out of human weakness or oversight; rather, it means they are treated like forgotten outcasts, abandoned to the consequences of their own stubborn denial. They face the eternal torment of the Fire, bearing the exact bitter fruit of what their hands used to do in the fleeting days of the world."
+        },
+        {
+          "type": "narrative",
+          "text": "In stunning contrast, the surah paints a portrait of the true believers whose hearts vibrate with {{term:Taqwa}}. When they hear the verses of their Lord, they do not turn away with pride; instead, they immediately fall down in prostration. They glorify Allah with praise, acknowledging His absolute perfection above all human flaws. While others sleep soundly through the quiet hours of the night, these believers gently lift their sides away from comfortable beds. They rise in the darkness to converse privately with their Lord, calling upon Him with a delicate balance of deep reverence and hopeful aspiration, while generously spending from the lawful provisions He has blessed them with."
+        },
+        {
+          "type": "quote",
+          "verseRef": "32:24",
+          "text": "And We appointed leaders from among them, guiding by Our command, as long as they persevered and were certain of Our communications.",
+          "note": "True leadership in faith requires both unshakeable certainty in divine revelation and patient endurance through hardship."
+        },
+        {
+          "type": "narrative",
+          "text": "What awaits such devoted souls defies human imagination. The Quran unveils a profound promise that no created eye has ever seen, no ear has ever heard, and no human heart has ever conceived: a hidden comfort for the eyes, prepared exclusively as a reward for their righteous deeds. The text then poses a timeless, piercing question: Is someone who is faithful and obedient ever equal to someone who is a rebellious sinner? Certainly not. While the faithful inherit the Gardens of Shelter as hospitable accommodation, the transgressors find themselves trapped in the Fire. Every single time they attempt to escape its crushing walls, they are forced right back inside, greeted by the stinging reminder to taste the very punishment they used to mock and deny."
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, in His boundless mercy, Allah does not leave humanity without wake-up calls. He decrees that disobedient people will often taste a nearer, lesser punishment in this worldly life—such as drought, hardship, illness, or societal distress—before the arrival of the greater, ultimate torment. Why? So that they might pause, reflect, and repent before it is too late. Yet, despite these gentle warnings, the Quran points out that no person is more deeply unjust than the one who hears the reminders of his Lord, understands them, and then deliberately turns away. Against such unrepentant criminals, divine retribution is certain and absolute."
+        },
+        {
+          "type": "narrative",
+          "text": "To anchor the hearts of the believers in Makkah who were facing severe persecution, Allah reminds them of history. He gave the scripture to Moses, reassuring the Prophet Muhammad that he should never doubt his momentous encounter with divine truth. The Torah was established as a clear source of guidance for the Children of Israel. Furthermore, Allah raised leaders from among them who guided the people by His specific command, but they achieved this prestigious station only through two essential qualities: {{term:Sabr}} and absolute certainty in divine signs. When patience met deep conviction, they stood firm as lighthouses for humanity."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life brings a sudden trial or discomfort, do you view it as a harsh blow or as a gentle warning from a loving Creator meant to guide you back to Him?",
+          "encouragement": "May your heart always recognize the gentle wake-up calls of your Lord and turn toward Him with humility."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Ultimate Justice and Living Signs",
+      "verseRange": "32:25 – 32:30",
+      "readMinutes": 5,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Fasl": {
+          "term": "Al-Fasl",
+          "arabic": "الْفَصْل",
+          "meaning": "The ultimate decision or final judgment that settles all disputes between people."
+        },
+        "Haya": {
+          "term": "Al-Haya",
+          "arabic": "الْحَيَا",
+          "meaning": "Life-giving rainwater sent by Allah to revive barren earth and sustain all creatures."
+        },
+        "Sabr": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Beautiful, steadfast patience while trusting Allah's perfect timing and wisdom."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear friend, to the final peaceful pages of Surah As-Sajda inside our cozy lantern-lit corner. As we journey through these concluding verses together, we find our hearts anchored in profound certainty. Human beings have always argued about truth, ethics, and destiny, often leaving injustices unresolved in this temporary world. But our Creator reassures us with a magnificent promise that sets every broken scale straight. He reminds us that true {{term:Fasl}} is coming, where absolute justice will finally prevail over every human division."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "During the challenging years in Makkah, the leaders of the Quraysh frequently mocked the Prophet Muhammad and his companions, challenging them about when this promised judgment or victory would actually occur. They looked at their own worldly power and wealth, doubting that any resurrection or final reckoning would ever take place. These verses were revealed by Allah to comfort the believers, reminding them that history is filled with the ruins of arrogant nations, and that Allah's divine timeline is entirely precise, absolute, and unshakeable."
+        },
+        {
+          "type": "quote",
+          "verseRef": "32:25",
+          "text": "Indeed, your Lord will judge between them on the Day of Resurrection concerning that over which they used to differ.",
+          "note": "Every unanswered question and unfair dispute in this life will find its perfect resolution in the court of the Most Just."
+        },
+        {
+          "type": "narrative",
+          "text": "To help us wake up from spiritual slumber, Allah directs our attention to the physical world right outside our doors. He asks us to look at the ruins of ancient civilizations that once walked the very earth we tread upon today. Generations who thought they would live forever were swept away by their own transgression. When we travel across lands and pass by empty dwellings and forgotten monuments, those silent places are filled with signs for anyone willing to listen. Yet, hearts that choose arrogance often remain deaf to the whispers of history, failing to take a simple lesson from those who vanished before them."
+        },
+        {
+          "type": "narrative",
+          "text": "Beyond human history, Allah points us toward the daily miracle of {{term:Haya}} that sustains all life on earth. Have they not seen how He drives heavy rain-clouds toward dry, cracked, barren land, pouring down water that bursts open the soil with vibrant green crops? From these plants, both their livestock and the people themselves eat, drink, and find nourishment. It is a stunning display of mercy happening right before our eyes every single season. Yet, people look at these wonders with distracted eyes, missing the divine hand that lovingly manages the entire ecosystem for our survival."
+        },
+        {
+          "type": "quote",
+          "verseRef": "32:30",
+          "text": "So turn away from them and wait. Indeed, they are waiting.",
+          "note": "Stay focused on your noble purpose, maintaining beautiful patience while leaving the final outcome entirely in Allah's hands."
+        },
+        {
+          "type": "narrative",
+          "text": "Despite seeing these countless signs in nature and history, the skeptics continue their taunts out of stubborn denial. They demand to know the exact timeline of the ultimate triumph, asking mockingly, 'When will this conquest be, if you are truthful?' They treat a solemn divine reality like a game or a political contest. But Allah instructs His beloved Messenger to give them a very sobering answer regarding their impatient demands. He explains that on the actual day when Allah's victory unfolds, late-found faith will not help anyone who spent their entire life rejecting truth, and no extra time or respite will be granted."
+        },
+        {
+          "type": "narrative",
+          "text": "That is why these final verses close with such a calm, protective instruction for the Prophet and, by extension, for every believer walking a righteous path. When faced with stubborn mockery and endless arguments from those who refuse to reflect, do not exhaust your spirit trying to force them to believe. Instead, practice deep {{term:Sabr}}, turn away from their idle talk with grace, and wait. Just as they are waiting for their doubts to be validated, you wait for the undeniable promise of Allah to manifest in its own perfect time."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close our time with Surah As-Sajda, let us carry this peaceful reassurance deep into our daily lives. Whenever you feel overwhelmed by the noise, the rushing world, or the injustices around you, remember the gentle rhythm of these verses. Allah is watching, the earth is singing His praises through every drop of rain and sprouting seed, and His ultimate justice is never late. Wrap your heart in gratitude, bow your head in humble prostration whenever you need grounding, and trust that your Lord's promise is always true."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In moments when people mock your values or delay your peace, how can you practice graceful patience instead of reacting with frustration?",
+          "encouragement": "May Allah grant you a heart that stays wonderfully calm, trusting His perfect timing in all things."
+        }
+      ]
+    }
+  ]
+}

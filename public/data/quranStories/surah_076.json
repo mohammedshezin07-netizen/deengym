@@ -1,0 +1,237 @@
+{
+  "surahNumber": 76,
+  "name": "سُورَةُ الإِنسَانِ",
+  "englishName": "Al-Insaan",
+  "meaning": "Man",
+  "revelation": "Medinan",
+  "totalVerses": 31,
+  "headline": "The Journey of the Soul",
+  "summary": "Full zero-truncation storybook covering all 31 verses of Surah Al-Insaan (Man) across 3 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "open_book",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Journey of the Soul",
+      "verseRange": "76:1 – 76:12",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Kafur": {
+          "term": "Kafur",
+          "arabic": "كَافُورٍ",
+          "meaning": "A cooling, fragrant substance from Paradise that refreshes the hearts of the righteous."
+        },
+        "Ikhlas": {
+          "term": "Ikhlas",
+          "arabic": "إِخْلَاص",
+          "meaning": "The purity of intention where one acts solely for the pleasure of Allah."
+        },
+        "Sabar": {
+          "term": "Sabar",
+          "arabic": "صَبْر",
+          "meaning": "Patient perseverance in remaining steadfast upon obedience and avoiding prohibitions."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear student, to the first pages of Surah Al-Insaan. Imagine sitting with me as the evening light fades, opening the pages of the Quran to uncover the mystery of our own creation. Have you ever wondered where you were before you existed? Allah asks us, ‘Has there come upon man a period of time when he was nothing to be mentioned?’ We were once unknown, hidden in the vast timeline of existence until Allah willed us into being. He created us from a mixture of elements, a delicate spark of life, to test our potential. He gave us the {{term:Kafur}} of spirit—our hearing and our sight—not just to perceive the world, but to discern the truth. This is the beginning of our story, a reminder that we are all travelers who were once absent, but are now here to seek our purpose."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir often connect these verses to the deep spirit of charity found in the household of Ali and Fatimah, may Allah be pleased with them. It is reported that they once fasted for three consecutive days, promising to fulfill their vows. Each evening, as they prepared to break their fast, a needy person, an orphan, and a captive came to their door. Each time, they gave away their own food, remaining hungry themselves while feeding those in need solely for the sake of Allah. These verses celebrate that supreme devotion, reminding us that the righteous are defined not just by their prayers, but by the quiet, selfless kindness they show when they are most in need themselves."
+        },
+        {
+          "type": "quote",
+          "verseRef": "76:1",
+          "text": "Has there come upon man a period of time when he was nothing to be mentioned?",
+          "note": "Reflect on how we were brought into existence from nothing by the grace of our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "Once created, we find ourselves at a crossroads. Allah says that He guided us to the way, whether we choose to be grateful or ungrateful. This is the great test of life. Some will turn away, and for those who reject the truth, the Quran describes a future marked by shackles and a searing fire. Yet, the heart finds solace in the mention of the righteous. They are described as drinking from a cup mixed with {{term:Kafur}}, a spring that gushes forth in abundance for those who served Allah with excellence. These believers are not just ordinary people; they are those who keep their promises and live in constant mindfulness of the Day of Judgment, a day whose terror is widespread and difficult for those who have ignored their purpose."
+        },
+        {
+          "type": "narrative",
+          "text": "What truly sets the righteous apart is their internal state of {{term:Ikhlas}}. When they feed the poor, the orphan, or the captive, they do not ask for a ‘thank you’ or a reward from the people. Their hearts are fixed entirely upon the countenance of Allah. They feed others for the love of Him, whispering in their hearts, ‘We only feed you for the sake of Allah. We want from you neither compensation, nor gratitude.’ They know that the world is fleeting, and they hold a deep, respectful fear of the austere Day that makes faces turn grim. This fear is not paralyzing; rather, it is a compass that keeps them oriented toward goodness, ensuring that their actions are never tainted by the desire for worldly praise or recognition."
+        },
+        {
+          "type": "quote",
+          "verseRef": "76:12",
+          "text": "And will reward them for their patience with a Garden and silk.",
+          "note": "Allah acknowledges every moment of our struggle, turning our earthly endurance into eternal beauty."
+        },
+        {
+          "type": "narrative",
+          "text": "Because they maintained this sincere dedication, Allah promises them protection from the darkness of that grim Day. He will bestow upon them a radiance—a glow upon their faces—and a joy that fills their entire being. Think of the beauty of this promise: after a lifetime of choosing the harder, steeper path of righteousness, they are greeted with the warmth of Allah’s pleasure. It is a divine compensation for their {{term:Sabar}}. Life is often a series of challenges, and sticking to the right path when everyone else is drifting away requires deep, steady endurance. This patience is the seed from which the gardens of Paradise grow. Every time you hold your tongue, every time you give from what you love, and every time you choose kindness over pride, you are planting a tree in that garden."
+        },
+        {
+          "type": "narrative",
+          "text": "The silk garments mentioned in the verses represent the ultimate transformation of the human spirit. In this life, we often wear the weight of our struggles and the dust of our labors. But in the next, the reward for our restraint is to be draped in the garments of honor and ease. The transition from our fragile beginnings—where we were ‘nothing mentioned’—to this glorious eternal state is all by the mercy of Allah. He is the one who granted us the hearing and the sight, the guidance to see the path, and the strength to walk it with patience. Everything we achieve is a manifestation of His grace. As we close this first part of our study, let us carry the peace of this realization into our hearts."
+        },
+        {
+          "type": "narrative",
+          "text": "Take a moment to breathe deeply and reflect on your own journey. We are all currently in that period of testing. The same Lord who guided you to pick up this story is the same Lord who sees your secret acts of kindness and your private moments of patience. Do not feel discouraged if your good deeds go unseen by people, for the One who matters most is watching. He is the Architect of the heavens and the Provider of the springs in Paradise. As you move through your day, remember that you are here by divine intent. You are not a random occurrence; you are a creation with a path, a purpose, and a promised reward that is far greater than anything this fleeting world can offer you."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Who is one person in your life you can show kindness to today, strictly for the sake of Allah, without needing them to ever know or thank you?",
+          "encouragement": "Let your hidden deeds be the secret treasure you build for the Day that matters most."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Reward of Patient Hearts",
+      "verseRange": "76:13 – 76:24",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Zanjabeel": {
+          "term": "Zanjabeel",
+          "arabic": "زنجبيل",
+          "meaning": "Ginger, which was considered a refined, aromatic flavor in the culture of that time."
+        },
+        "Salsabeel": {
+          "term": "Salsabeel",
+          "arabic": "سلسبيل",
+          "meaning": "A fountain in Paradise known for its smooth, sweet, and easy-to-swallow water."
+        },
+        "Istiqaamah": {
+          "term": "Istiqaamah",
+          "arabic": "استقامة",
+          "meaning": "Constancy and steadfastness upon the path of Allah regardless of the difficulties faced."
+        },
+        "Niamah": {
+          "term": "Niamah",
+          "arabic": "نعمة",
+          "meaning": "A blessing or favor bestowed upon a human being by the Creator."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of reflection. As we move deeper into the verses of Surah Al-Insaan, picture yourself stepping into a space of absolute peace. The previous verses spoke of the righteous who feared the Day of Judgment and fed the needy for the sake of Allah alone. Now, we witness the beautiful outcome of that sincerity. The dwellers of Paradise find themselves reclining on comfortable, adorned couches. Imagine a place where there is no exhaustion, no scorching heat of the sun, and no biting cold of the winter frost. Everything is perfectly balanced. This {{term:Niamah}} is not just a place of comfort, but a place of total harmony with one's surroundings, where even the atmosphere feels like a gentle, loving embrace from the One who created it."
+        },
+        {
+          "type": "historical",
+          "title": "The Context of Divine Comfort",
+          "text": "These verses were revealed to reassure the believers in Makkah who were suffering from severe hardships, poverty, and persecution. While the enemies of the Prophet (peace be upon him) lived in worldly luxury, the believers were often hungry or cold. These ayahs served as a heavenly balm, shifting their focus from the temporary trials of this life to the eternal rewards of the next. By describing the refined atmosphere and the exquisite provision of Paradise, Allah was telling His servants that their patience had not gone unnoticed and that a reality far superior to their current struggle awaited them."
+        },
+        {
+          "type": "quote",
+          "verseRef": "76:13",
+          "text": "They will be reclining therein on adorned couches. They will not see therein any burning sun or freezing cold.",
+          "note": "Allah removes every discomfort so that the heart can finally be at rest."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the gardens of Paradise, where the trees do not stand far off, but lean down in respect and service to the believers. The shade hovers near, and the fruits are easily reachable, brought low in total compliance to the inhabitant. Around them, youth pass by with vessels of silver and crystal-clear cups. These are not ordinary glasses; they are delicate, like polished silver, yet transparent as glass. Every detail is measured to perfection by the Creator. The dwellers are served a drink mixed with {{term:Zanjabeel}}, a flavor that is both comforting and exhilarating, drawn from a unique fountain known as {{term:Salsabeel}}. It is a drink of pure sweetness, perfectly crafted for those who spent their worldly days seeking only the pleasure of their Lord."
+        },
+        {
+          "type": "narrative",
+          "text": "As you gaze across this vast, beautiful kingdom, your eyes meet only bliss. You see young men who are eternal, always full of life and service, appearing as lovely as scattered pearls. This is the grandeur of the reward, a place where authority and ease are granted to those who remained humble on Earth. They are adorned in fine green silk and heavy brocade, with silver bracelets shining on their wrists. But the greatest gift is yet to come: their Lord provides them with a drink that purifies the soul from all remnants of worldly sorrow and bitterness. The angels will whisper to them the most validating words a human could ever hope to hear: ‘This is a reward for you. Your efforts are well appreciated.’"
+        },
+        {
+          "type": "quote",
+          "verseRef": "76:24",
+          "text": "So be patient for the decision of your Lord, and do not obey the sinner or the blasphemer among them.",
+          "note": "Endurance in faith is the bridge between temporary struggle and eternal appreciation."
+        },
+        {
+          "type": "narrative",
+          "text": "After describing the glory of the reward, the Quran turns to the Messenger (peace be upon him). It reveals that the Quran is not sent all at once, but progressively, to anchor the heart and clarify the path. The instruction here is clear: possess {{term:Istiqaamah}}. Be patient with the judgment of your Lord, for His timing is always the best timing. Even when those who deny the truth raise their voices or pressure you to abandon your values, do not yield to them. Do not let their sins or their ungratefulness influence your choices or dim your light. Stand firm, because your life is a journey toward that ultimate meeting with your Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "It is remarkable how the Quran balances these two realities. On one hand, it gives us a vivid, sensory description of the peace of Paradise to inspire our longing. On the other, it provides a stern, necessary command for the present: stay the course. We are living in a time where the voices of the arrogant and the ungrateful are loud, often trying to make us feel embarrassed for our faith or our choices to do good. But Allah reminds us that their opinion holds no weight against His divine assessment. The reward for being patient, for choosing the right path when it is difficult, and for ignoring the pull of those who reject the truth, is worth every moment of struggle we endure here."
+        },
+        {
+          "type": "narrative",
+          "text": "Let this thought settle into your heart as you close this episode today. The comfort of the 'adorned couches' and the 'pure drink' are not just rewards for a distant future; they are the result of a mindset you build right now. When you choose to be patient, when you choose kindness over conflict, and when you choose to stay loyal to Allah’s guidance despite the noise of the world, you are preparing for that eternal life. You are, in essence, building your home in Jannah with every act of sincerity. Never forget that your Lord is watching, and He is deeply appreciative of every ounce of effort you put into maintaining your connection with Him."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one area of your life today where you are struggling to be patient, and how can remembering the promise of Allah's 'appreciation' help you stay firm?",
+          "encouragement": "Your silent efforts are seen by the One who loves you most; keep going."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Path Toward Eternal Mercy",
+      "verseRange": "76:25 – 76:31",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Dhikr": {
+          "term": "Dhikr",
+          "arabic": "ذِكْر",
+          "meaning": "The act of remembering Allah through constant praise and mention of His attributes."
+        },
+        "Sujud": {
+          "term": "Sujud",
+          "arabic": "سُجُود",
+          "meaning": "The act of prostration where a believer places their forehead on the ground in humble submission."
+        },
+        "Mashiyyah": {
+          "term": "Mashiyyah",
+          "arabic": "مَشِيئَة",
+          "meaning": "The divine Will of Allah that encompasses and precedes all human desire."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our final study of Surah Al-Insaan. As we sit here in the quiet glow of our lantern, think of this chapter as a gentle map for the human soul. Allah has guided us through the reality of our creation, the challenges of this test, and the beautiful rewards awaiting those who remain steadfast. Now, we arrive at the closing verses, which act as a beautiful toolkit for our daily lives. Allah tells us to ‘mention the name of your Lord morning and evening.’ This is our anchor in a world that feels like a shifting tide. Through consistent {{term:Dhikr}}, we tether our hearts to the One who never leaves us, finding peace in the early quiet of dawn and the reflective stillness of the sunset."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These final verses were revealed to the Prophet Muhammad (peace be upon him) in Makkah during a period of immense pressure from the Quraysh. The disbelievers were obsessed with material gain and mocking the concept of the afterlife. Allah responded by grounding the believers in spiritual discipline. These verses teach us that regardless of how much external pressure we face, our internal connection to Allah is the true source of our strength. Tafsir scholars like Ibn Kathir explain that the command to remember Allah is the ultimate remedy for the heart, ensuring that we do not lose our way amidst the noise and distractions of the temporary world around us."
+        },
+        {
+          "type": "quote",
+          "verseRef": "76:25",
+          "text": "And mention the Name of your Lord, morning and evening.",
+          "note": "Making time for Allah is the greatest investment you will ever make."
+        },
+        {
+          "type": "narrative",
+          "text": "The guidance continues deeper into the night. We are invited to perform {{term:Sujud}} and spend long hours exalting our Creator. There is something profoundly sacred about the night, a time when the world sleeps and the believer whispers their secrets to the Heavens. It is here, in the stillness, that our ego softens and our spirit rises. While many are distracted by the fleeting pleasures of this life—those who love the immediate comforts while ignoring the gravity of the hereafter—the believer remains focused on the bigger picture. We must be mindful not to let the sparkle of the present life blind us to the weight and seriousness of the day we will eventually face before our Lord."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah reminds us of His power to sustain and replace. He says, ‘We created them, and strengthened their frame; and whenever We will, We can replace them with others like them.’ This is not meant to frighten us, but to humble us. It serves as a reminder that we are here by His decree, kept strong by His grace. It teaches us to hold life with an open hand, recognizing that our existence is a fragile gift. If we think we are self-sufficient, we are mistaken. Everything about our form, our intellect, and our capability is a trust from the Almighty. Recognizing this dependence is the first step toward true liberation from the arrogance of the world."
+        },
+        {
+          "type": "narrative",
+          "text": "‘This is a reminder; so whoever wills, let him take a path to his Lord.’ The invitation is wide open. The Quran is the map, and the path is clearly marked for anyone who chooses to seek it. However, we must balance this with the reality of our own limitations. We cannot exert our own will unless Allah wills it. This beautiful concept of {{term:Mashiyyah}} reminds us that even our desire to be good, our longing for Jannah, and our ability to pray are gifts from Allah. He is the All-Knowing who understands the depths of our hearts, and He is the Wise who manages our affairs in ways we may not immediately comprehend."
+        },
+        {
+          "type": "quote",
+          "verseRef": "76:31",
+          "text": "He admits into His mercy whomever He wills. But as for the wrongdoers, He has prepared for them a painful punishment.",
+          "note": "Allah’s mercy is vast, encompassing all things for those who turn to Him."
+        },
+        {
+          "type": "narrative",
+          "text": "The chapter concludes with a powerful contrast. Allah’s mercy is a vast, welcoming ocean, and He invites whomever He wills into its cool, refreshing depths. It is not just our actions that save us, but that Divine mercy. We strive, we work, and we pray, but we always hope for the grace of the Most Merciful. Conversely, the wrongdoers who intentionally turn away and reject the truth face the consequence of their own choices. This is not arbitrary; it is the natural result of rejecting the very hand that feeds us. May we always be among those who seek that mercy with sincerity and humbleness."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let us hold onto these verses as our daily compass. Remember the Lord in your mornings, find stillness in your nights, and always remain conscious that your strength belongs to Him. You have the power to choose your path, but you rely on Allah to walk it. Stay connected, stay disciplined, and keep your heart soft toward the Quran. This Surah is not just a collection of verses; it is a companion for your journey, designed to pull you closer to your Creator every single time you recite it. Carry this light with you, and let it illuminate the way forward, no matter how dark the road may seem."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one specific moment in your day where you can stop everything to purely remember Allah?",
+          "encouragement": "Even one minute of sincere focus can change the trajectory of your entire day."
+        }
+      ]
+    }
+  ]
+}

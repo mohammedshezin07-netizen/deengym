@@ -1,0 +1,160 @@
+{
+  "surahNumber": 71,
+  "name": "سُورَةُ نُوحٍ",
+  "englishName": "Nooh",
+  "meaning": "Noah",
+  "revelation": "Meccan",
+  "totalVerses": 28,
+  "headline": "The Prophet Noah’s Patient Call",
+  "summary": "Full zero-truncation storybook covering all 28 verses of Surah Nooh (Noah) across 2 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "ark_waves",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Prophet Noah’s Patient Call",
+      "verseRange": "71:1 – 71:12",
+      "readMinutes": 6,
+      "scene": "ark_waves",
+      "vocab": {
+        "Dawah": {
+          "term": "Dawah",
+          "arabic": "دَعْوَة",
+          "meaning": "The act of inviting others to understand and follow the path of Allah with wisdom and kindness."
+        },
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَى",
+          "meaning": "A state of heart-centered awareness and reverence for Allah that guides one to avoid harm."
+        },
+        "Istighfar": {
+          "term": "Istighfar",
+          "arabic": "اسْتِغْفَار",
+          "meaning": "The act of sincerely seeking forgiveness and mercy from Allah for one's shortcomings."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker, to this quiet corner of our app. Tonight, we sit by the shore, listening to the rhythm of the tide, as we revisit the story of Prophet Noah. Imagine a man chosen by Allah, standing tall against the storms of disbelief. The weight of his mission was immense, for he was tasked with a long and challenging {{term:Dawah}}. His people had wandered far from the truth, caught in the illusions of this temporary world. Like a beacon in the darkest night, Noah stood firm, his heart radiating with the light of guidance. We begin our journey today by looking into his voice, his struggle, and the relentless love he held for those who had forgotten their Creator. Let us open our hearts to these ancient, living words."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Nooh is a Makkan revelation, revealed at a time when the Prophet Muhammad (peace be upon him) and his followers were facing immense rejection from the Quraysh. The story of Noah served as a profound comfort and a roadmap for the believers. It illustrates the incredible patience of a Prophet who spent nearly a thousand years inviting his people to righteousness, showing the believers that truth is often met with resistance, yet patience remains the key to eventual victory."
+        },
+        {
+          "type": "quote",
+          "verseRef": "71:1",
+          "text": "Indeed, We sent Noah to his people, saying, 'Warn your people before there comes to them a painful punishment.'",
+          "note": "A gentle warning is a manifestation of Allah’s infinite mercy, wanting us to return to safety before the time runs out."
+        },
+        {
+          "type": "narrative",
+          "text": "Noah began his mission with clarity and soft speech, showing the true essence of {{term:Taqwa}}. He didn't come to condemn; he came to rescue. He told his people, ‘Worship Allah, fear Him and obey me.’ It is a beautiful call to realign our lives with our purpose. When he spoke of Allah’s forgiveness, he wasn't just offering empty words; he was offering them a chance at a new beginning, a reprieve from the shadows they had built around themselves. He wanted them to understand that every delay in worldly punishment is actually a gift of time—a window to change, if only they could realize that once the final hour arrives, no power on earth can defer it for even a single moment."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the exhaustion Noah must have felt, speaking day and night, under the scorching sun and beneath the silent stars. He reported to Allah, ‘My Lord, indeed I invited my people night and day.’ Yet, the tragedy of their pride grew deeper. Instead of listening, they reacted with visceral rejection. When he called them toward the light of forgiveness, they didn't just ignore him; they physically blocked their own senses. They put their fingers in their ears and wrapped themselves in their garments, as if they could hide from the truth by refusing to hear or see it. This is the heavy price of arrogance—a self-imposed blindness that prevents the heart from accepting the simple, life-giving message of the Divine."
+        },
+        {
+          "type": "narrative",
+          "text": "Noah did not give up. His love for his people was relentless, spanning every possible approach. He tried calling them in the open squares where crowds gathered, and he tried whispering to them in the intimacy of private conversations. He pleaded with them, saying, ‘Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver.’ He taught them that {{term:Istighfar}} is not just a word on the tongue, but a key that unlocks the treasures of heaven. When we look at how he described the blessings that follow sincere repentance, we see the deep, tangible connection between our spiritual state and the physical world—how our turning to Allah brings prosperity to our souls, our homes, and our communities."
+        },
+        {
+          "type": "quote",
+          "verseRef": "71:12",
+          "text": "And give you increase in wealth and children and provide for you gardens and provide for you rivers.",
+          "note": "When we prioritize our connection with Allah, He provides for us in ways that blossom across all aspects of our lives."
+        },
+        {
+          "type": "narrative",
+          "text": "Noah’s promise was that the rains would fall as a blessing rather than a burden, bringing life to the gardens and rivers of their hearts. This imagery reminds us that Allah is not distant; He is the Provider who cares for our daily needs and our future legacies. The gardens and rivers represent the peace and abundance that flow into a life lived in obedience to the Creator. It is a beautiful lesson: we seek Him, and in return, He cares for our children, our sustenance, and our joy. The tragedy remains that his people chose to stay in their state of stubbornness, missing out on the vast, flowing blessings that were standing just on the other side of their repentance."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this first part of the story, let us pause and consider the persistent nature of Noah. He remained steadfast despite being surrounded by those who turned away. This is not just history; it is a mirror for our own lives. We all have moments where we are called to change, to listen, and to seek forgiveness. Sometimes, we might even feel that internal resistance, that desire to cover our ears or hide from a difficult truth. But Noah’s story reminds us that there is a gentle invitation always waiting. You are invited to ask, to turn, and to be restored. The door of the Most Forgiving is never locked for those who are brave enough to knock with a sincere, humble heart."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what area of your life are you holding onto 'arrogance' or stubbornness that might be keeping you from accepting a gentle nudge toward goodness or growth?",
+          "encouragement": "Allah’s forgiveness is like a rushing river; don't be afraid to step into the water and let it wash away the weight you have been carrying."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Call of the Prophet",
+      "verseRange": "71:13 – 71:28",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Tafakkur": {
+          "term": "Tafakkur",
+          "arabic": "تَفَكُّر",
+          "meaning": "Deep contemplation and reflection upon the signs of Allah in the universe."
+        },
+        "Fitrah": {
+          "term": "Fitrah",
+          "arabic": "فِطْرَة",
+          "meaning": "The natural, innate human disposition to recognize and worship the Creator."
+        },
+        "Istighfar": {
+          "term": "Istighfar",
+          "arabic": "اسْتِغْفَار",
+          "meaning": "The act of seeking forgiveness from Allah for one's shortcomings."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine sitting under the vast, deepening sky of the desert, where the Prophet Nuh, peace be upon him, stands before his people. He speaks to their hearts, urging them to practice {{term:Tafakkur}} by looking at the world around them. He asks, ‘What is the matter with you, that you do not appreciate God’s Greatness?’ He reminds them that they were not created in an instant, but brought into being in stages, moving from a drop of fluid to a complex human form. Every fiber of our being is a testament to a Creator who knows us intimately, yet his people remained veiled by their own stubbornness, refusing to acknowledge the Power that breathed life into their very souls."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period when the Prophet Muhammad, peace be upon him, faced severe opposition from the Quraysh, mirroring the struggle of Prophet Nuh. As noted by Ibn Kathir, Nuh used these arguments—creation, the heavens, and the life cycle—to appeal to the natural disposition, or Fitrah, of his people. The specific idols mentioned, such as Wadd and Suwa, were historical figures from the time of Nuh whose images were later transformed into objects of worship by Shaytan’s whispers. This historical context illustrates how the patterns of disbelief have remained consistent throughout human history, as have the persistent, compassionate invitations of the Prophets."
+        },
+        {
+          "type": "quote",
+          "verseRef": "71:13",
+          "text": "‘What is the matter with you, that you do not appreciate God’s Greatness?’",
+          "note": "Pause for a moment to consider the grandeur of your own existence."
+        },
+        {
+          "type": "narrative",
+          "text": "Nuh points toward the heavens, where the seven layers are stacked with precision. He asks them to consider the moon, placed as a soft light in the night, and the sun, burning like a brilliant lamp. He reminds them that just as Allah caused them to grow from the earth like plants, He has designed the earth itself as a vast, open space, a carpet spread out so that they may walk its diverse roads. This natural {{term:Fitrah}} within them should have led them to gratitude, yet they looked at the earth and the sky and saw only obstacles rather than the signs of a loving, generous Master who provides for every one of His servants."
+        },
+        {
+          "type": "narrative",
+          "text": "With a heavy heart, Nuh turns to his Creator. He reports the exhaustion of his mission, saying, ‘My Lord, they have defied me, and followed him whose wealth and children increase him only in perdition.’ The leaders of his people were consumed by the temporary glitz of this world, conspiring against the truth while clinging to their ancient idols—Wadd, Suwa, Yaghoos, Yaooq, and Nassr. These symbols had become more than just stones to them; they were anchors of arrogance that kept them tethered to their confusion. Nuh watches, knowing that those who follow only their worldly status eventually lose their way, drifting further from the light of guidance."
+        },
+        {
+          "type": "narrative",
+          "text": "The consequences of their persistent rebellion were inevitable. Because of their sins, they were overtaken by the rising waters, and in the transition between this life and the next, they found themselves facing the reality of the Fire. They had no one to help them, for they had chosen helpers of straw and stone. Nuh, seeing their hearts were sealed, prayed for their end, not out of malice, but because he knew their continued presence would only lead more people into the darkness of disbelief. He realized that if these people remained, their influence would only produce a cycle of wickedness and rejection of the truth that would span generations."
+        },
+        {
+          "type": "quote",
+          "verseRef": "71:28",
+          "text": "‘My Lord! Forgive me and my parents, and anyone who enters my home in faith, and all the believing men and believing women; and do not increase the wrongdoers except in perdition.’",
+          "note": "A powerful prayer that connects our personal faith to the community of believers."
+        },
+        {
+          "type": "narrative",
+          "text": "In his final plea, Nuh embodies the spirit of {{term:Istighfar}}. He begins by asking for forgiveness for himself and his parents, showing the deep humility of a Prophet who recognizes his own need for Allah’s mercy. He then expands his prayer to include every person who enters his home—a metaphor for the family of faith—and every believing man and woman throughout time. This moment is a beautiful reminder that our faith is not a solitary path; it is a shared journey. We pray for our families, for our brothers and sisters, and for the purity of our own homes, asking that they remain places where the light of faith can safely flourish."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let us hold onto the lessons of Nuh’s life. He spent centuries calling his people with patience, even when they repaid him with conspiracy and pride. He remained anchored in the truth, knowing that the earth and heavens were created for a purpose, and that our return is back to the One who originated our existence. Today, take a moment to look at the sky or the road beneath your feet. Recognize that your life is a carefully planned series of stages. When the world feels difficult, remember that you have the same key Nuh used: turn to your Lord, seek His forgiveness, and invite others to find the peace of belief."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look at the world around you today, what is one detail—a star, a tree, or a person—that reminds you most clearly of Allah’s care for you?",
+          "encouragement": "Let your gratitude be the first thing you offer to your Creator today."
+        }
+      ]
+    }
+  ]
+}

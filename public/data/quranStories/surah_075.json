@@ -1,0 +1,236 @@
+{
+  "surahNumber": 75,
+  "name": "سُورَةُ القِيَامَةِ",
+  "englishName": "Al-Qiyaama",
+  "meaning": "The Resurrection",
+  "revelation": "Meccan",
+  "totalVerses": 40,
+  "headline": "The Promise of the Final Day",
+  "summary": "Full zero-truncation storybook covering all 40 verses of Surah Al-Qiyaama (The Resurrection) across 3 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Promise of the Final Day",
+      "verseRange": "75:1 – 75:12",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Qiyaamah": {
+          "term": "Al-Qiyaamah",
+          "arabic": "القيامة",
+          "meaning": "The Day of Resurrection when all of humanity will be raised from their graves to stand before their Creator."
+        },
+        "Nafs": {
+          "term": "An-Nafs al-Lawwamah",
+          "arabic": "النفس اللوامة",
+          "meaning": "The self-reproaching soul that blames itself for wrongdoing and strives toward goodness and righteousness."
+        },
+        "Banaan": {
+          "term": "Banaan",
+          "arabic": "بَنَان",
+          "meaning": "The fingertips and extremities that distinguish every human being through their unique patterns."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine sitting quietly under the vast, starlit sky, feeling the cool breeze of the Makkah hills against your skin. You are pondering the purpose of your existence, wondering what comes after this life concludes. The opening of Surah Al-Qiyaamah invites us into this very contemplation. Allah begins by swearing an oath, a powerful way to draw our attention to a truth that is absolute and certain. By invoking the {{term:Qiyaamah}}, the Lord of the worlds anchors our hearts in the reality that this life is not an end, but a bridge. He further calls upon the {{term:Nafs}} al-lawwamah, that internal voice of conscience that pulls us back from transgression, urging us to recognize that our accountability is inherent to our human nature. This is a gentle reminder that deep down, we know we are heading toward a grand encounter."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the early Makkan period when the leaders of the Quraysh were actively mocking the concept of the afterlife. A man named Adi bin Rabi‘ah came to the Prophet Muhammad, peace be upon him, and asked him to describe the Day of Resurrection, saying that even if he saw it with his own eyes, he would not believe it until he could ask the Prophet directly. He was skeptical, questioning how bones could be reassembled. This Surah was revealed as a direct response to such doubts, clarifying that the One who created the complex, intricate design of human anatomy is surely capable of bringing it back to life."
+        },
+        {
+          "type": "quote",
+          "verseRef": "75:1",
+          "text": "I swear by the Day of Resurrection.",
+          "note": "A powerful oath from the Creator to sharpen our focus on the inevitable arrival of the final meeting."
+        },
+        {
+          "type": "narrative",
+          "text": "The skepticism displayed by those who doubted the resurrection is addressed with a touch of profound majesty. Allah asks, 'Does man think that We will not reassemble his bones?' This is a rhetorical question that pierces through the arrogance of human logic. To show His immense power, Allah draws our attention to our very own hands. He mentions that He is capable of reconstructing our {{term:Banaan}}, our fingertips. In our modern age, we understand that these patterns are unique to every individual who has ever lived, yet even without that scientific detail, the message is clear: the Creator who mastered the microscopic details of your body can easily recreate your entire being. This is a lesson in humility, reminding us that we are crafted by a masterful hand that never loses track of a single atom."
+        },
+        {
+          "type": "narrative",
+          "text": "Despite this evidence, human beings often find themselves trapped in a cycle of procrastination and denial. We desire to continue in our habits, often pushing thoughts of accountability to the horizon. We might ask, with a casual or perhaps dismissive tone, 'When is the Day of Resurrection?' as if the date somehow changes the reality of the event. Yet, the Surah shifts the atmosphere from the mundane to the cataclysmic. When that moment finally arrives, vision will be dazzled, overwhelmed by the sheer scale of what is unfolding. It is a scene of profound transition, where the familiar landmarks of our world—the sun and the moon—will lose their usual order, reflecting the absolute shift from the temporary to the eternal realm."
+        },
+        {
+          "type": "quote",
+          "verseRef": "75:12",
+          "text": "To your Lord on that Day is the settlement.",
+          "note": "A final destination where all paths conclude, returning the servant to the presence of the Almighty."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the celestial imagery presented in verses seven through nine. The moon will be eclipsed, stripped of its reflected light, and the sun and the moon will be joined together in a cosmic collision of purpose. This describes a complete restructuring of the heavens as we know them. The human response to this reality is one of sudden, crushing realization. We will search for a place to hide, a way to escape the weight of our deeds and the gravity of the judgment. The question, 'Where is the escape?' will be the cry of the lost, but the answer provided by Allah is firm and absolute: 'No indeed! There is no refuge.' There is no corner of the universe left to hide in, for everything belongs to the One who owns the Day."
+        },
+        {
+          "type": "narrative",
+          "text": "This leads us to the final verse of this passage, which carries a weight of deep, soul-stirring permanence. 'To your Lord on that Day is the settlement.' Think of this as the final resting place of all our efforts, our intentions, and our prayers. All the noise of the world, the busyness of our daily errands, and the confusion of our hearts will settle into the reality of His divine presence. It is not a place of chaotic wandering, but a place of reckoning where every soul finds its destined spot. By framing the end as a return to the Lord, the Quran transforms our fear of the unknown into a call to prepare ourselves through good deeds, knowing that we are walking toward an encounter with our Master."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first chapter of our journey through Surah Al-Qiyaamah, let these verses settle in your heart like a soft rain after a long, dry season. We are not just wandering through time; we are moving toward a singular destination. The fingerprints on your hands are a reminder of His artistry, and the conscience in your soul is a compass pointing toward your Creator. Whenever you feel overwhelmed by the demands of the world, remember that your ultimate settlement is not in a house of brick or a career of success, but in the mercy and judgment of Allah. Walk today with the awareness that everything you do is written down, and every moment is an opportunity to prepare for the day when the sun and the moon will meet."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew that your final settlement with your Lord was closer than you think, which habit would you change today to make that meeting a source of joy?",
+          "encouragement": "Trust in His mercy, for every step toward Him is a step toward true peace."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Mirror of Our Deeds",
+      "verseRange": "75:13 – 75:24",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Yawm": {
+          "term": "Yawm",
+          "arabic": "يَوْم",
+          "meaning": "A specific day or time period, often referring to the Day of Judgment."
+        },
+        "Qiyaamah": {
+          "term": "Qiyaamah",
+          "arabic": "قِيَامَة",
+          "meaning": "The standing up or the resurrection of all humanity to face their Creator."
+        },
+        "Aakhirah": {
+          "term": "Aakhirah",
+          "arabic": "آخِرَة",
+          "meaning": "The eternal afterlife that follows our short stay in this world."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine standing in a vast, open space as the sun sets on the world we know. On that momentous {{term:Yawm}}, every single breath we took, every quiet intention we harbored, and every deed we performed will be laid bare before us. We will be informed of everything we sent ahead as preparation for our true home, and everything we left behind, whether it was a legacy of good or a shadow of neglected duties. It is a moment of absolute clarity, where the archives of our life are opened. The reality of the {{term:Qiyaamah}} is that it is not merely a judgment by an outside force; it is an unveiling of the very self we have constructed, piece by piece, through our daily choices in this fleeting life."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The middle section of this passage is deeply personal to the Prophet Muhammad (peace be upon him). As the Angel Gabriel would recite the Quran to him, the Prophet would move his tongue rapidly, fearing he might forget the words before they were fully memorized. Allah comforted him, promising that the preservation of the Quran was His responsibility. This teaches us that the guidance we hold in our hands today was protected by the Almighty Himself, ensuring that the revelation remained pure and intact through the Prophet’s heart and lips. It serves as a reminder to pause, listen, and truly absorb the words of Allah rather than rushing through them."
+        },
+        {
+          "type": "quote",
+          "verseRef": "75:13",
+          "text": "On that Day man will be informed of everything he put forward, and everything he left behind.",
+          "note": "Our entire life's ledger is meticulously kept, and nothing is forgotten by the All-Knowing."
+        },
+        {
+          "type": "narrative",
+          "text": "It is quite sobering to realize that on that day, man will be evidence against himself. Even if he tries to offer excuses, or seeks to justify his shortcomings with clever words, his own limbs will bear witness to what he has done. This is not to scare us into despair, but to invite us into a deep, honest reflection right now. When we recognize that we are the primary witnesses to our own character, we begin to live with more integrity. We start to understand that the {{term:Aakhirah}} is the mirror reflecting our true image. Knowing this helps us shift our focus from the noise of the immediate, temporary world to the lasting value of our character and our connection with our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "We often find ourselves trapped in the love of the immediate life, distracted by the shiny, fleeting things that surround us daily. We become so preoccupied with the 'now'—our comfort, our status, and our small worries—that we disregard the grand horizon of the Hereafter. Yet, the verses warn us gently: do not be fooled by the fast-paced allure of this world. Like a traveler who forgets to pack for the journey because they are too busy decorating their rest stop, we sometimes lose sight of our final destination. The Quran asks us to look up, to expand our vision, and to remember that this current life is just a brief morning before the sunrise of the next."
+        },
+        {
+          "type": "quote",
+          "verseRef": "75:24",
+          "text": "And faces on that Day will be gloomy.",
+          "note": "A heavy heart is often the result of ignoring the higher purpose we were created to fulfill."
+        },
+        {
+          "type": "narrative",
+          "text": "As the scene unfolds, a vivid contrast emerges between the people who arrived with radiant faces and those whose countenances are filled with gloom. The radiance of the believers is not merely a physical glow; it is the light of their faith, the brightness of their sincerity, and the joy of their closeness to Allah. They are rewarded with the ultimate gift: looking towards their Lord. This vision is the peak of all beauty and peace. In contrast, those who spent their days turning away from the truth, burying their heads in the sand of worldly desires, will find their faces clouded by regret and the weight of their own choices. The difference between these two states is written in the hearts of the people today."
+        },
+        {
+          "type": "narrative",
+          "text": "Take a moment to breathe and consider the rhythm of your own soul. Are we running so fast that we miss the guidance given to us? We must slow down, just as the Prophet was instructed to do when receiving the revelation. By slowing our recitation and deepening our understanding, we allow the message of the Quran to settle into our hearts, providing us with the clarity we need to navigate life's challenges. When we align our daily habits with the eternal perspective, we cease to be hurried by the world and instead become grounded in the peace that comes from knowing our true purpose in this grand, divine story."
+        },
+        {
+          "type": "narrative",
+          "text": "This life is the sowing season, and the Hereafter is the harvest. If we keep our eyes on the horizon, we can walk through these days with confidence, knowing that we are preparing for a beauty beyond imagination. Let this knowledge be a comfort to you as you go about your tasks. Whether you are working, resting, or serving those you love, remember that every action has a weight and a place in your final account. Embrace the opportunity to be among those with radiant faces by simply remembering your Lord in your quietest moments and holding fast to the truth you have received, making your life a beautiful testimony of your faith."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one thing you are currently holding onto from this 'immediate life' that is actually keeping you from looking toward your Lord?",
+          "encouragement": "Be gentle with your heart, for every small step toward clarity is a victory."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Journey Toward The Creator",
+      "verseRange": "75:25 – 75:40",
+      "readMinutes": 7,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Al-Qiyamah": {
+          "term": "Al-Qiyamah",
+          "arabic": "القيامة",
+          "meaning": "The Day of Resurrection when all people are brought back to life to stand before Allah."
+        },
+        "Saja": {
+          "term": "Saja",
+          "arabic": "سجى",
+          "meaning": "To cover, settle, or become still, describing the stillness of a soul leaving the body."
+        },
+        "Tafakkur": {
+          "term": "Tafakkur",
+          "arabic": "تفكر",
+          "meaning": "Deep reflective thought or contemplation on the signs of Allah in one’s own existence."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine sitting quietly by the lantern light as we explore the final, solemn moments of this Surah. The Quran draws a vivid picture of a reality that often stays hidden from our busy eyes until the very last breath. We are told of those who look at their lives and suddenly realize that a ‘back-breaker’ has befallen them. This is the moment of deep, existential realization where the truth of the hereafter is no longer a concept, but a tangible, undeniable weight. It is the end of worldly excuses and the beginning of accountability. As we contemplate this {{term:Al-Qiyamah}}, we are reminded that our time here is a precious, fleeting trust. The path forward is lit by the light of faith, and it is our responsibility to walk that path with sincerity and care before the final curtain of this life is drawn."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed to address those who denied the resurrection and lived in blatant arrogance. Historical accounts, particularly in the Tafsir of scholars like Ibn Kathir, note that the description of the soul reaching the collarbones serves as a stark warning to the skeptics of Makkah. They mocked the idea of a physical revival after death, yet the Quran challenges their pride by detailing the very origin of their creation—a humble drop of fluid—to humble their hearts and prove that the One who created them from nothing is certainly capable of bringing them back to life."
+        },
+        {
+          "type": "quote",
+          "verseRef": "75:25",
+          "text": "Realizing that a back-breaker has befallen them.",
+          "note": "When the truth finally manifests, the weight of a life spent in heedlessness becomes clear."
+        },
+        {
+          "type": "narrative",
+          "text": "As the soul begins its final journey, the transition becomes intense and intimate. The Quran speaks of the soul reaching the breastbones, and the people around the dying person cry out, asking if there is a healer who can save them. They frantically look for a cure, but the dying person knows the truth. They realize this is the time of separation, the moment of departure from everything they once loved. The imagery here is profound—the leg entwined with the leg—a sign of exhaustion and the final struggle as the soul prepares for the ultimate journey. To your Lord on that Day is the drive, and there is no turning back. It is a moment of total {{term:Saja}}, where the body becomes still and the soul faces the reality of its meeting with its Maker."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran then turns its focus to the one who lived without acknowledging this reality. This person did not believe in the message, nor did they bow their head in prayer to their Lord. Instead, they chose to deny the truth, turning away in arrogance. The tragedy is that they would walk among their family, full of pride, swaggering with a false sense of security. They lived as if their actions had no weight and their choices would never be questioned. Yet, the verses repeatedly warn, ‘Woe to you; and woe. Then again: Woe to you; and woe.’ This is not just a threat; it is a mercy-filled warning to wake us up from the deep slumber of pride before it is too late to change our course."
+        },
+        {
+          "type": "narrative",
+          "text": "Does man really think that he will be left without a purpose? It is a question that invites deep {{term:Tafakkur}}. We are asked to look at our beginnings: were we not just a drop of emitted fluid? From that small, humble drop, Allah crafted and proportioned us into the complex, thinking, feeling beings we are today. He split our nature into two, the male and the female, weaving together the beautiful tapestry of human life. This creative process is a sign, a fingerprint of the Divine that surrounds us every single day. If He was able to create us from nothing, to give us shape, heart, and soul, how could anyone doubt His ability to revive the dead? The very act of our existence is the strongest argument for our return."
+        },
+        {
+          "type": "quote",
+          "verseRef": "75:40",
+          "text": "Is He not Able to revive the dead?",
+          "note": "The entire process of our creation is the ultimate proof of His power to restore us."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the balance of it all. The Quran doesn’t just ask us to look at the sky or the stars, but to look into the mirror of our own lives. From the tiny beginnings in the womb to the final breath in this world, every stage is a demonstration of Allah’s infinite power and grace. When we understand that we were not created for nothing, our entire perspective changes. Our prayers, our kindness, and our choices are no longer just daily routines; they become our contribution to the purpose for which we were made. We are not here by accident; we are here by design. And that design is leading us toward a meeting that defines our eternal destiny, urging us to prepare our hearts with sincerity and love for our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter of Surah Al-Qiyaama, let the beauty of these verses settle in your heart. We have journeyed from the Day of Resurrection, through the signs of our own creation, to the importance of turning back to Allah today. Life is short, but it is filled with these small, golden opportunities to seek forgiveness and draw closer to the One who knows our deepest struggles. Let your life be a testament to the belief that you were created for a reason. Keep your connection with your Lord strong through your prayers, and let your actions reflect the hope of that meeting. You are never left neglected or without guidance; you are always under the watch of the One who holds your soul in His hands."
+        },
+        {
+          "type": "narrative",
+          "text": "In the quiet moments of your evening, remember that every sunset is a reflection of the ending of a cycle, and every sunrise is a reminder of a new beginning. We are all on this grand, shared journey toward our Lord. The wisdom found in these sixteen verses is a map for the soul, guiding us away from the traps of pride and towards the warmth of humility and obedience. As you move forward in your daily life, carry this awareness with you—a gentle lantern that lights your way. Trust in the Creator who brought you into this world, and trust in His promise to bring you back for a new, eternal beginning. May your heart always find peace in the remembrance of Allah, our true and ultimate destination."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you were to look at your life today, what is one habit you can change to live more like someone who knows they are returning to their Creator?",
+          "encouragement": "Take this small step today, and watch how it softens your heart for the hereafter."
+        }
+      ]
+    }
+  ]
+}

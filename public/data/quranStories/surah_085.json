@@ -1,0 +1,160 @@
+{
+  "surahNumber": 85,
+  "name": "سُورَةُ البُرُوجِ",
+  "englishName": "Al-Burooj",
+  "meaning": "The Constellations",
+  "revelation": "Meccan",
+  "totalVerses": 22,
+  "headline": "The Light of Steadfast Hearts",
+  "summary": "Full zero-truncation storybook covering all 22 verses of Surah Al-Burooj (The Constellations) across 2 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "moon_stars",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Light of Steadfast Hearts",
+      "verseRange": "85:1 – 85:12",
+      "readMinutes": 7,
+      "scene": "moon_stars",
+      "vocab": {
+        "Burooj": {
+          "term": "Al-Burooj",
+          "arabic": "البروج",
+          "meaning": "The towering constellations or star-clusters that map the vast night sky."
+        },
+        "Shahid": {
+          "term": "Ash-Shahid",
+          "arabic": "الشاهد",
+          "meaning": "The witness who observes and testifies to the actions of humanity."
+        },
+        "Mashiid": {
+          "term": "Al-Mashhood",
+          "arabic": "المشهود",
+          "meaning": "The day or the gathering that is witnessed by all creatures."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of peace. Tonight, let us sit together beneath the watchful beauty of the night sky. Imagine looking up into the darkness and seeing the brilliance of the stars. Allah begins this Surah by drawing our gaze toward the heavens. He swears by the sky containing great {{term:Burooj}}, the mighty constellations that have guarded our horizon for ages. This is not just a display of beauty; it is an oath of ultimate truth. When Allah points to something as vast and permanent as the stars, He is calling us to pause and reflect on the permanence of His decree. Alongside this, He swears by the Promised Day, a time that is surely coming, and by the {{term:Shahid}}, the one who bears witness, and the {{term:Mashiid}}, the event that shall be witnessed by every soul. It is a reminder that everything is recorded."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses recount the story of the People of the Trench, known in Arabic as Ashab al-Ukhdud. Scholars tell us this refers to a pious community of believers in ancient times who refused to abandon their faith despite the brutal tyranny of a wicked king. The king attempted to force them back into disbelief by digging a massive trench, filling it with blazing fire, and throwing those who stood firm into the flames. This historical event serves as a profound parable in the Quran, highlighting how the oppressors thought their cruelty would erase the believers, yet the hearts of the martyrs remained steadfast in their connection to Allah until their final breath. The Surah came down in Makkah when the early Muslims were suffering under the persecution of the Quraish, providing them with solace and a reminder that their trials were not unseen."
+        },
+        {
+          "type": "quote",
+          "verseRef": "85:1",
+          "text": "By the sky containing great stars.",
+          "note": "A reminder that even in the vast darkness, the light of Allah’s creation is constant and ordered."
+        },
+        {
+          "type": "narrative",
+          "text": "The narrative turns to a chilling moment in history: 'Destroyed were the People of the Trench. The fire supplied with fuel. While they sat around it. And were witnessing what they did to the believers.' These verses describe the heartless pride of those tyrants. They sat on the edges of the pit, watching the suffering of the righteous as if it were a game or a victory. But what was the crime of these believers? They were persecuted for no other reason than their submission to Allah, the Exalted in Might, the Praiseworthy. They held onto their belief when holding on meant losing everything. It teaches us that true power does not belong to the one who holds the sword or the fire, but to the One who owns the dominion of the heavens and the earth, for He is the ultimate witness over everything."
+        },
+        {
+          "type": "narrative",
+          "text": "It is deeply moving to consider how these ancient martyrs held their composure. They did not bow to the threats of the king because they knew that their souls were already in the hands of the Creator. Their hearts were anchored in the truth, making their suffering, though immense, a pathway to an eternal reward. When we face our own small trenches—the moments where standing for what is right feels dangerous or isolating—we can remember their strength. Allah reminds us that those who tempt and torture the believers, men and women, and then do not turn back in sincere repentance, have a dark fate waiting. They have earned the punishment of Hell, and the punishment of the Burning Fire. Justice, in the end, is absolute and total, for no one escapes the sight of the One who watches the hearts."
+        },
+        {
+          "type": "quote",
+          "verseRef": "85:12",
+          "text": "The onslaught of your Lord is severe.",
+          "note": "A sobering reminder that divine justice is inevitable and perfectly balanced."
+        },
+        {
+          "type": "narrative",
+          "text": "Despite the imagery of fire and judgment, this Surah is also a beautiful promise. Allah tells us that those who believe and do righteous deeds—those who keep their prayers, guard their tongues, and help the oppressed—will have Gardens beneath which rivers flow. This is the great triumph. While the tyrants have their fleeting moments of cruel power, the believers have an eternity of peace. The contrast is sharp and intentional; it is meant to comfort the worried heart. When life feels like a trial, remember that the rivers in those Gardens are waiting for those who remained patient. The struggle of this life is short, but the peace of the next is infinite. We strive, we trust, and we hold on, knowing that our every struggle for the sake of goodness is being written down."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the relief in knowing that Allah sees every private tear and every silent prayer. Nothing is wasted. The tyrants of the trench thought they had the final word, but they were only hastening the believers to their reward. This is the beauty of our faith. We are invited to see beyond the immediate, beyond the fire, and beyond the fear. We are invited to see the constellations, the promise, and the witness. We are invited to see that the dominion belongs solely to Him. When we live with this awareness, the world becomes a different place. We find ourselves less afraid of the opinions of others and more focused on the pleasure of our Lord. We become like the stars—steady, shining, and anchored in the truth of the One who placed us here."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this first part of our journey through Al-Burooj, let the stillness of the night settle into your heart. Tonight, when you glance out of your window, remember the verses we have pondered. Every star above you is a sign of a promise that will be fulfilled. The Promised Day is drawing closer with every passing hour. We have seen the bravery of the people of the past, and we have heard the warning to the tyrants. Let these words be a blanket of comfort for your spirit. You are seen, you are known, and your righteous efforts are being recorded by the One who never sleeps. You are walking a path that has been walked by the most beloved of Allah, and the end of that path is the cool, flowing water of Paradise."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small way can I stand up for the truth today, even if it feels difficult or unpopular?",
+          "encouragement": "Your silent, steady patience is a form of worship that is seen and honored by your Creator."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Light of the Preserved Tablet",
+      "verseRange": "85:13 – 85:22",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Al-Wadud": {
+          "term": "Al-Wadud",
+          "arabic": "الودود",
+          "meaning": "The Loving, the One who loves His righteous servants and is beloved by their hearts."
+        },
+        "Al-Arsh": {
+          "term": "Al-Arsh",
+          "arabic": "العرش",
+          "meaning": "The majestic, glorious Throne of Allah that encompasses the entire creation."
+        },
+        "Al-Lawh": {
+          "term": "Al-Lawh",
+          "arabic": "اللوح",
+          "meaning": "The Preserved Tablet upon which Allah has written everything that will occur until the Day of Judgment."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear seeker of light. As the sun dips behind the dunes, casting long, amber shadows across the sand, we continue our journey through Surah Al-Burooj. In our last gathering, we spoke of the trial of the believers who faced fire for their faith. Now, as the shadows lengthen, Allah turns our gaze toward His infinite power. We are reminded that while the tyrants of this world may seem strong, it is Allah who is the {{term:Al-Wadud}}, the source of all affection and mercy. He is the One who began our creation from nothing, and He is the One who will repeat it at the end of time. There is a profound comfort in knowing that the One who sustains the galaxies is the same One who holds your heart with deep love and careful attention."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These closing verses of Surah Al-Burooj were revealed in Makkah during a period of intense persecution for the early Muslims. As the companions of the Prophet Muhammad (peace be upon him) faced mockery and physical threats from the Quraish, Allah revealed these words to provide solace. The mention of Pharaoh and Thamood serves as a historical reminder: no matter how powerful or organized an army of oppressors may seem, they are insignificant compared to the might of the Creator. These verses act as a firm shield for the believer, turning their focus from the small, temporary threats of their enemies to the absolute, unchanging reality of Allah’s eternal promise."
+        },
+        {
+          "type": "quote",
+          "verseRef": "85:13",
+          "text": "Indeed, it is He who originates creation and repeats.",
+          "note": "He who brought you into this world is perfectly capable of bringing you back to Himself."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the majesty of the {{term:Al-Arsh}}, the Glorious Throne. It is not just a symbol of sovereignty, but a testament to the reality that Allah governs all affairs. When we feel overwhelmed by the complexities of our lives or the news of the world, we must remember that He is the Doer of whatever He wills. Nothing happens outside of His divine decree. His power is not a cold, distant force; it is guided by His perfect wisdom and His boundless love for those who remain steadfast. You are not a forgotten soul in a vast, empty universe; you are a creation of the Possessor of the Throne, who knows exactly what you are going through and who is actively orchestrating the outcome of your journey for your ultimate good."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran then asks a rhetorical, soul-searching question: ‘Has there reached you the story of the legions—those of Pharaoh and Thamood?’ History is filled with the echoes of those who thought they were untouchable. Pharaoh, with his vast power and arrogance, and Thamood, with their grand, carved mountains, both faded into silence when they stood against the truth. It is a gentle warning for those who currently walk in pride, ignoring the signs of Allah. The truth is that those who persist in denial are only hurting themselves, as Allah encompasses them from all sides. They cannot run from the truth, nor can they hide from the divine reach. It is a humbling perspective that reminds us to stay grounded, regardless of our own worldly standing or the challenges we face."
+        },
+        {
+          "type": "quote",
+          "verseRef": "85:22",
+          "text": "In a Preserved Tablet.",
+          "note": "Your struggle, your hope, and your destination are written in a place of eternal honor."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, we reach the beautiful conclusion of this Surah. Allah calls the Quran an ‘honored Quran,’ a message of such dignity that it does not depend on the approval of men to be true. It is inscribed in a {{term:Al-Lawh}}, a secret, protected space where the reality of every soul is recorded. This tells us that the words of Allah are not affected by the chaotic nature of human opinion or the shifting tides of history. They are fixed, radiant, and eternally valid. When you open your Mushaf, remember that you are holding a fragment of this eternal truth. Each page is a beacon, a light that pierces through the darkness of our everyday struggles and leads us back to the comfort of the Divine presence, where we truly belong."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the strength this provides you. When people doubt your faith, or when you feel isolated in your values, you are standing upon the firm ground of the Preserved Tablet. The world might change, technology might evolve, and people might come and go, but the core of your existence is tied to something far more stable. You are living out a story that has been seen and written with infinite care. The struggles you face today are not random; they are part of a grander design meant to purify your heart and bring you closer to the Almighty. Rest your soul in that knowledge, for the One who wrote the stars in the heavens is the same One who is currently writing the chapters of your life with mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let the quiet of the evening soak into your spirit. The story of Surah Al-Burooj is the story of every believer who has stood tall in the face of fire, knowing that their Lord is the Owner of the Throne. May your heart find the same stillness that the stars possess in the night sky. May you carry the confidence of these verses with you into your tomorrow, knowing that you are never alone and that the truth is always protected. Walk through your week with your head held high, not because of your own strength, but because you are protected by the One who originates and repeats, the One who loves you more than you can imagine."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew your story was written on the Preserved Tablet with infinite mercy, what is one fear you could let go of today?",
+          "encouragement": "Let your heart find rest, for your path is known to the One who loves you most."
+        }
+      ]
+    }
+  ]
+}

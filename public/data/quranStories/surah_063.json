@@ -1,0 +1,88 @@
+{
+  "surahNumber": 63,
+  "name": "سُورَةُ المُنَافِقُونَ",
+  "englishName": "Al-Munaafiqoon",
+  "meaning": "The Hypocrites",
+  "revelation": "Medinan",
+  "totalVerses": 11,
+  "headline": "The Masks We Wear Inside",
+  "summary": "Full zero-truncation storybook covering all 11 verses of Surah Al-Munaafiqoon (The Hypocrites) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Masks We Wear Inside",
+      "verseRange": "63:1 – 63:11",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "munafiq": {
+          "term": "Munafiq",
+          "arabic": "مُنَافِق",
+          "meaning": "A person who outwardly displays faith while concealing disbelief or deceit in their heart."
+        },
+        "shubha": {
+          "term": "Shubha",
+          "arabic": "شُبْهَة",
+          "meaning": "A state of inner doubt or confusion that distorts how a person perceives truth."
+        },
+        "dhikr": {
+          "term": "Dhikr",
+          "arabic": "ذِكْر",
+          "meaning": "The continuous remembrance of Allah that keeps the heart alive and awake."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to Deen & Discipline, my dear friend. Settle in beside the warm lantern light as we open Surah Al-Munaafiqoon, a deeply revealing chapter that addresses the disease of the {{term:munafiq}}. In our daily lives, we often worry about external obstacles, enemies we can see, or open hardships. But this surah draws our gaze inward, exposing a quiet spiritual danger that lurks deep within human psychology: the hidden split between what a tongue professes and what a heart truly harbors. When the hypocrites come to you, O Muhammad, they say, 'We testify that you are the Messenger of Allah.' They use sacred words like a shield, not because their souls have tasted the sweetness of faith, but because they want a safe harbor. Yet Allah knows that you are His Messenger, and Allah testifies that the hypocrites are liars."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "This surah was revealed during a period when the Muslim community in Madinah was growing in social and political strength. Figures like Abdullah ibn Ubayy ibn Salul, the leader of the local hypocrites, realized they could no longer openly oppose the Prophet Muhammad without losing their standing. They adopted a cunning strategy of outward conformity, attending gatherings and offering smooth testimonies of faith. However, their true loyalties fractured whenever worldly interests clashed with divine commands. Through divine revelation, Allah exposed their inner mechanics, dismantling their false oaths and showing the Believers that danger often wears a pleasant, reassuring smile."
+        },
+        {
+          "type": "quote",
+          "verseRef": "63:4",
+          "text": "And when you see them, their forms please you, and if they speak, you listen to their speech. [They are] as if they were pieces of wood propped up - they think that every shout is against them. They are the enemy, so beware of them.",
+          "note": "Smooth words and impressive appearances can mask an empty, fearful heart."
+        },
+        {
+          "type": "narrative",
+          "text": "It is fascinating to observe how Allah describes their physical presentation compared to their spiritual reality. They dress well, speak eloquently, and present themselves with impressive form, resembling solid timber propped up against a wall. But timber left unanchored serves no real purpose; it is hollow inside. Because their conscience is constantly uneasy, gnawed by guilt and paranoia, they live in deep anxiety. They think every sudden shout or loud noise in the street is aimed directly at exposing them. They carry an internal {{term:shubha}} that corrupts their perception. They believed, then disbelieved, sealing their hearts so thoroughly that they lost the capacity to understand deep spiritual truths. When invited to seek the Prophet's forgiveness, they arrogantly turn their heads away, proving that their pride outweighs their desire for mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "The sickness in their hearts also manifested in economic sabotage and social manipulation. They were the ones who told people not to spend on those supporting the Messenger of Allah, hoping to starve the community out of existence. They foolishly thought they held the keys to sustenance, completely forgetting that to Allah belong the depositories of the heavens and the earth. Their arrogance reached its peak when they returned to Al-Madinah after an expedition, and their leader boasted that the more honored and powerful faction would surely expel the humble believers. How blind they were! True honor does not belong to earthly titles or tribal power; it belongs entirely to Allah, His Messenger, and the believers. Yet the hypocrites are trapped in their ignorance, failing to recognize where true majesty resides."
+        },
+        {
+          "type": "quote",
+          "verseRef": "63:9",
+          "text": "O you who have believed, let not your wealth and your children divert you from remembrance of Allah. And whoever does that - then those are the losers.",
+          "note": "A direct, loving warning from our Creator to keep our daily priorities anchored in what truly lasts."
+        },
+        {
+          "type": "narrative",
+          "text": "As Surah Al-Munaafiqoon reaches its powerful conclusion, the address shifts directly to the believers with a gentle yet urgent wake-up call. Wealth, businesses, comfortable homes, and beloved children are immense blessings from Allah, but they can easily become a quiet distraction. When managing our daily affairs pushes the remembrance of Allah out of our schedules, we begin down a dangerous path of spiritual erosion. To protect our hearts from hypocrisy and negligence, Allah commands us to give freely in His path from the provisions He has given us, doing so before the final reality of death approaches any one of us unexpectedly."
+        },
+        {
+          "type": "narrative",
+          "text": "Imagine the regret of a soul standing at the threshold of eternity, pleading, 'My Lord, if only You would delay me for a brief term so I would give charity and be among the righteous!' It is a universal human wish—to have just one more hour, one more day to fix our accounts, mend broken ties, and pour our wealth into eternal good deeds. But the divine decree is absolute: Allah will never delay a soul when its appointed time has arrived. Every second we possess right now is a gift of grace. Allah is fully Acquainted with every single action we perform, seeing both the public deeds we display to others and the private intentions we keep hidden in our chests."
+        },
+        {
+          "type": "narrative",
+          "text": "As you step away from this quiet session of Deen & Discipline, carry these verses with you into the bustle of your day. Let them inspire you to check your intentions, to align what is in your heart with what you say, and to keep your {{term:dhikr}} alive no matter how busy life becomes. May Allah protect our hearts from hypocrisy, purify our hidden motives, and make us among those whose faith is sincere, steadfast, and deeply rooted in His love."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Take a quiet moment today to examine your private intentions: Are there areas of your life where your outward actions do not match what you truly value inside?",
+          "encouragement": "Small moments of honest self-reflection are the first steps toward a purified heart."
+        }
+      ]
+    }
+  ]
+}

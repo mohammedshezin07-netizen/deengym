@@ -1,0 +1,845 @@
+{
+  "number": 24,
+  "id": "isa",
+  "slug": "isa",
+  "filename": "prophet_24_isa.json",
+  "name": "Isa (AS)",
+  "arabicName": "عِيسَىٰ",
+  "title": "Spirit & Word from Allah",
+  "era": "Palestine (Bethlehem & Nazareth)",
+  "isUluAlAzm": true,
+  "summary": "Born miraculously to the noble Maryam, speaking from the cradle, healing with Allah’s permission, and calling purely to the One God.",
+  "coverScene": "olive_tree",
+  "episodeCount": 6,
+  "totalWords": 8551,
+  "totalMinutes": 51,
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Maryam's Devotion & The Miraculous Birth",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "19:16-28",
+        "3:42-47"
+      ],
+      "illustrationId": "moon_stars",
+      "vocab": {
+        "Key1": {
+          "term": "Ibadah",
+          "arabic": "عِبَادَة",
+          "meaning": "Acts of worship performed with complete submission and love for Allah."
+        },
+        "Key2": {
+          "term": "Khushu",
+          "arabic": "خُشُوع",
+          "meaning": "The state of heart-felt humility and focus during worship."
+        },
+        "Key3": {
+          "term": "Istiqamah",
+          "arabic": "اِسْتِقَامَة",
+          "meaning": "Steadfastness and consistency in remaining on the straight path."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "In the quiet corners of the temple, away from the bustling streets of Jerusalem, lived Maryam (AS). She was a woman of singular purity, chosen by Allah to be a sign for all humanity. Her life was defined by profound Ibadah, a constant internal dialogue with her Creator. One day, while she was sequestered in her private chamber, the air shifted, charged with a celestial presence. She had placed a veil between herself and the world to ensure her solitude, yet she found herself not alone. Before her stood a figure of breathtaking perfection—Jibril (AS), the trustworthy spirit, manifested in the form of a perfect man. Maryam did not tremble with fear of the world, but rather, her heart turned instantly toward the Almighty, seeking His protection."
+        },
+        {
+          "type": "narrative",
+          "text": "The angel spoke with a voice that echoed the majesty of the heavens, telling her that he had been sent by her Lord to grant her a gift: a pure, holy son. Maryam, anchored in her modesty and intellect, questioned how this could come to be, as no man had ever touched her, nor was she unchaste. Jibril (AS) reassured her that this was a decree of Allah, a matter simple for the One who brings life from nothing. This child would be a mercy and a miracle. With a heart trembling in awe, Maryam accepted the divine plan. She was not merely a mother; she was the vessel for a word from Allah, a spirit granted by Him, destined to alter the course of history forever."
+        },
+        {
+          "type": "narrative",
+          "text": "As the pregnancy progressed, Maryam (AS) felt the weight of society’s eyes upon her. Fearing the whispers of those who would not understand, she withdrew far from her home, traveling toward the east. She sought a place of seclusion where she could carry out the divine will in peace. She chose a quiet, desolate spot beneath the trunk of a withered date palm tree. The burden of labor began to overwhelm her, and in her deep agony, she cried out, wishing she had passed away long before, forgotten by all. She was human, and her heart felt the crushing weight of isolation, yet she remained the most patient of women, holding onto her faith when everything around her seemed to crumble into uncertainty."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Maryam 19:20",
+          "text": "She said, ‘How can I have a son when no man has touched me, and I have not been unchaste?’",
+          "note": "Maryam's response demonstrates her absolute commitment to purity even when faced with the impossible."
+        },
+        {
+          "type": "narrative",
+          "text": "Suddenly, a soothing voice called out from beneath her, comforting her in her darkest hour. Some scholars suggest it was Jibril, others believe it was the newborn Isa himself, speaking by the permission of Allah to calm his mother. The voice told her not to grieve, for her Lord had provided a stream of cool, clear water running beneath her. She was instructed to shake the trunk of the dry, barren date tree, which miraculously dropped fresh, ripe dates into her lap. This was not merely food; it was a divine gesture, a reminder that sustenance and ease come directly from Allah. With a deep sense of Khushu, she ate and drank, finding peace as the physical exhaustion of her labor began to fade away."
+        },
+        {
+          "type": "narrative",
+          "text": "The atmosphere under the date palm was thick with divine light. Maryam (AS) had been sustained when she had nothing, and she was comforted when she was entirely alone. The dates that fell from the dead wood were a symbol of how Allah turns the impossible into reality. She realized that her seclusion was not a flight from danger, but a preparation for a greater purpose. She had been tested with isolation and fear, and she had responded with total reliance on her Creator. As she held her infant, a profound silence enveloped the grove. There was no fear left, only a complete submission to the reality of the miracle that was now resting in her arms, a son given as a gift."
+        },
+        {
+          "type": "narrative",
+          "text": "She knew that her return to her people would be the greatest test yet. She was instructed to tell them, should she encounter anyone, that she had vowed a fast of silence to the Most Merciful and would not speak to any person this day. This was a command of divine wisdom—to spare her from the need to defend herself with human words when her miracle would speak louder than any argument. Her silence was not a sign of weakness; it was a shield of dignity. She prepared herself to face her family and kin, not as a woman seeking approval, but as a servant of Allah, carrying the most precious burden any woman had ever been entrusted to hold."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Maryam 19:26",
+          "text": "So eat and drink and be glad. And if you see any human, say, ‘I have vowed a fast to the Most Merciful, so I will not speak to any human today.’",
+          "note": "Silence can be a form of profound protection when one entrusts their affairs entirely to Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "When she finally appeared, carrying the child, the people were shocked. They looked at her with accusations, questioning her virtue and her actions. They spoke words that stung, yet she remained perfectly composed. She simply pointed toward the child in her arms. This gesture was the ultimate act of faith. She was not interested in their opinions or their judgment; she knew who had chosen her and what she carried. She stood amidst the crowd with an unshakable Istiqamah, refusing to engage in their petty discourse. Her gaze was soft but resolute, directed at the child, the embodiment of Allah’s promise. She let the silence do the work, knowing that the truth eventually rises above the loudest of voices."
+        },
+        {
+          "type": "narrative",
+          "text": "The people asked, ‘How can we speak to one who is still in the cradle?’ Their confusion was natural, for they were trapped in the limitations of the physical world. Yet, the miracle was already unfolding. The infant began to speak, his words clear, wise, and undeniable. He declared himself a servant of Allah, chosen for prophecy and blessed wherever he might be. This was the moment that redefined history, shattering the doubts of the skeptics and validating Maryam’s years of devotion. She stood there, the mother of the Messiah, a beacon of integrity and patience. Her journey from the temple to the date tree was a path of divine refinement, proving that those who are close to Allah are never truly left alone."
+        },
+        {
+          "type": "narrative",
+          "text": "In the presence of her son’s first words, Maryam (AS) felt the deep peace of Allah’s acceptance. Every tear she had shed, every moment of loneliness, and every doubt she had faced was justified in this single moment of light. She understood now that she was never an outcast; she was the most honored woman of all worlds, chosen because of her heart’s purity. She walked away from the scene with her son, leaving behind the whispers of the people. Her life had been transformed from a private life of worship to the public manifestation of a divine sign. She had lived the life of a true servant, showing all generations that to be loved by Allah is the only status that truly matters."
+        },
+        {
+          "type": "narrative",
+          "text": "As the sun began to set, casting long, golden shadows across the landscape, Maryam’s story remained a guiding star for all who walk the path of faith. She showed us that even when the world demands an explanation, our primary allegiance is to the One who knows what is in our hearts. Her devotion to Allah was absolute, and in return, He provided for her in ways that defied natural laws. We are invited to reflect on her journey—not just as a historical event, but as a living example of how we, too, can face our trials with quiet strength. The miracle of Isa (AS) started with a mother who knew how to turn to Allah in every single breath of her life."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you find strength in your own 'seclusion' or quiet moments when life feels overwhelming?",
+          "lesson": "True strength comes from anchoring yourself in constant remembrance of Allah rather than the opinions of others. When you prioritize His command, He turns your moments of isolation into opportunities for profound growth."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "What was the first thing Maryam (AS) was instructed to do when she felt the pains of labor?",
+          "options": [
+            "Go back to the temple and ask for help",
+            "Seek shade and eat of the fruit and water provided by Allah",
+            "Explain her situation to the people of her town",
+            "Pray for her own death immediately"
+          ],
+          "correctIndex": 1,
+          "explanation": "Allah comforted Maryam by providing a flowing stream and fresh dates to sustain her during her time of need."
+        },
+        {
+          "question": "Why did Maryam (AS) choose not to speak to the people when she returned with her son?",
+          "options": [
+            "She was too ashamed of her situation",
+            "She had taken a vow of silence to the Most Merciful",
+            "She was unable to speak due to her labor pains",
+            "She did not know the people who were questioning her"
+          ],
+          "correctIndex": 1,
+          "explanation": "Following divine instruction, Maryam took a vow of silence to let the truth of the miracle speak for itself."
+        },
+        {
+          "question": "What did the infant Isa (AS) declare when he spoke from the cradle?",
+          "options": [
+            "That he was the leader of the children of Israel",
+            "That he was a servant of Allah and a Prophet",
+            "That he had come to change all the laws of the Torah",
+            "That he would build a new temple for the people"
+          ],
+          "correctIndex": 1,
+          "explanation": "Isa (AS) miraculously identified himself as a servant of Allah and a blessed messenger."
+        },
+        {
+          "question": "What does Maryam's story teach us about the opinions of others?",
+          "options": [
+            "We must always explain ourselves to please everyone",
+            "Human judgment is more important than divine approval",
+            "Faith and reliance on Allah matter more than worldly criticism",
+            "Silence is a sign of weakness in the face of accusation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Maryam (AS) demonstrated that true strength lies in focusing on one's relationship with Allah rather than the judgments of others."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Speaking from the Cradle & Childhood",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "19:29-34",
+        "3:48-49"
+      ],
+      "illustrationId": "olive_tree",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Patient perseverance and endurance for the sake of Allah."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust and reliance in Allah’s plan."
+        },
+        "Key3": {
+          "term": "Ibadah",
+          "arabic": "عِبَادَة",
+          "meaning": "Any action or intention performed to gain the pleasure of Allah."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The air in Jerusalem was heavy with the heat of the afternoon sun, yet Maryam felt a cooling calm descend upon her heart. She held her newborn son, Isa, close to her chest. She had been instructed by the Divine to fast from speech, to offer her silence as a form of Sabr against the questioning stares of her community. As she walked toward her people, she felt the weight of their gaze upon her. They were a people who prized lineage and reputation, and she arrived before them alone, carrying a child whose birth defied the ordinary laws of nature. She looked ahead with steady eyes, her heart anchored firmly to her Lord, knowing that truth would soon silence every whisper of doubt."
+        },
+        {
+          "type": "narrative",
+          "text": "The people approached her, their faces etched with confusion and judgmental curiosity. They whispered among themselves, pointing at the infant wrapped in swaddling clothes. 'O Maryam,' they said, 'you have surely done a strange thing.' They invoked the names of her righteous kin, Harun and Imran, questioning how she could bear a child without a father. Maryam remained perfectly still. Her silence was not a confession of guilt, but a testament to her absolute reliance on the Creator. She remembered the Divine command: if anyone questions you, simply point to the child. She did not need to defend herself with human words, for the Truth was about to bear witness in a way that would shatter their misconceptions forever."
+        },
+        {
+          "type": "narrative",
+          "text": "She gestured toward the cradle where the infant Isa lay. A ripple of disbelief passed through the crowd. They were insulted, thinking she was mocking them by asking them to speak to an infant who had only just entered the world. 'How can we speak to one who is a child in the cradle?' they demanded, their voices rising in frustration. Yet, in that moment, the atmosphere changed. The sunlight seemed to catch the dust motes dancing in the air as a profound stillness fell over the gathering. The infant Isa moved, his small frame shifting as he prepared to deliver a message that would be etched in history—a miracle meant to restore the honor of his mother and proclaim the glory of Allah."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Maryam 19:30",
+          "text": "‘Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet.’",
+          "note": "Prophet Isa (AS) began his life by establishing his identity as a humble servant of the Almighty."
+        },
+        {
+          "type": "narrative",
+          "text": "The voice of the infant was clear, powerful, and devoid of the tremors of childhood. It reached every ear in the assembly. He identified himself not as a god or a son of the divine, but as a devoted servant of Allah. This was the ultimate display of Sabr, as the child immediately cleared his mother’s name by speaking from the cradle. He announced that he had been granted the Scripture and appointed as a prophet. The crowd stood frozen, their previous arrogance replaced by utter astonishment. The miracle was undeniable. The newborn spoke with the wisdom of the ages, declaring that Allah had blessed him wherever he might be and had enjoined upon him prayer and charity for as long as he lived."
+        },
+        {
+          "type": "narrative",
+          "text": "He spoke of his deep compassion for his mother, explaining that Allah had made him dutiful to her and had protected him from the misery of arrogance or rebellion. It was a beautiful, concise summary of the purpose of human life: to recognize one’s place as a creation of the Most High, to be kind to one’s parents, and to remain steadfast in prayer. The people, who had come with stones in their hearts, found their hostility melting away in the presence of this living sign. The message of Isa (AS) was one of pure monotheism, calling all who listened to recognize the unity of the Creator and the sanctity of a life dedicated to His obedience and His mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "As Isa (AS) grew, his childhood was unlike that of others. He was a boy marked by a gravity of purpose, his eyes reflecting a deep connection to the heavens. While other children played, Isa was often found contemplating the beauty of the creation, his soul deeply rooted in Tawakkul. He understood that every breath he took was by the decree of Allah. His mother, Maryam, watched him with a heart full of gratitude, witnessing how he moved through the world with a gentleness that was otherworldly. Even as a child, he possessed a natural inclination toward truth and justice, serving as a beacon of light in a community that had drifted far from the teachings of the earlier prophets."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Ali 'Imran 3:49",
+          "text": "‘I have come to you with a sign from your Lord: I will create for you out of clay the likeness of a bird, then I will breathe into it and it will become a bird by the permission of Allah.’",
+          "note": "Isa (AS) performed miracles only by the explicit permission of Allah, emphasizing his role as a human messenger."
+        },
+        {
+          "type": "narrative",
+          "text": "As he grew into his youth, his presence became a source of comfort to the poor and the marginalized. He carried the spirit of prophethood, and his words were always tempered by mercy. People came to him not just for wisdom, but to witness the signs that Allah had granted him. Whether it was healing the blind or the leper, or bringing clarity to those who were lost, Isa (AS) always directed their hearts back to the Source of all healing. He moved with a quiet, profound grace, never seeking fame or status, but only the pleasure of the One who sent him. Every step he took was a demonstration of absolute, unwavering submission to the Divine will."
+        },
+        {
+          "type": "narrative",
+          "text": "The lessons he imparted to his people were centered on the cleansing of the heart. He taught that true life is found not in the accumulation of worldly goods, but in the sincerity of one’s Ibadah. He challenged the religious elite who had turned faith into a set of empty rituals, calling them instead to the spirit of the law, which was love, mercy, and genuine humility before the Creator. His life was a reflection of the light that he carried, a light that shone even in the darkest corners of society. He reminded everyone that the Almighty is the Lord of all, and that salvation is found in acknowledging His sovereignty and living a life of uprightness and purity."
+        },
+        {
+          "type": "narrative",
+          "text": "Years passed, and the boy who spoke from the cradle matured into a man of iron resolve and softest heart. He traveled across the land, his voice echoing in the valleys and hills, calling the wayward back to the straight path. He lived simply, often eating what nature provided, his focus entirely on the mission entrusted to him. The miracles he performed were never for show; they were intended to awaken the dormant souls of his people, to remind them that the Creator is closer to them than their own jugular veins. He was a living bridge between the earth and the heavens, a guide whose every action served as a reminder of the ultimate reality of our existence."
+        },
+        {
+          "type": "narrative",
+          "text": "As the sun set behind the olive groves, casting long shadows across the path, Isa (AS) would often sit in silent communion with his Lord. His life was a testament to the fact that when one gives everything to Allah, He provides all that is needed. His childhood, beginning with the miracle of the cradle, was only the dawn of a mission that would touch the lives of generations to come. He remained a beacon of hope, his story a gentle reminder to us all that no matter how difficult the trial, the truth is always a light that eventually pierces through the darkest clouds, guided by the infinite mercy of the Creator."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you embody the same level of trust in Allah’s plan during times when people misunderstand your intentions?",
+          "lesson": "Just as Isa (AS) remained composed, remember that your integrity before Allah is what matters most; let your character speak louder than the noise of others."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "وَجَعَلَنِي مُبَارَكًا أَيْنَ مَا كُنتُ",
+        "transliteration": "Wa ja'alani mubarakan ayna ma kuntu.",
+        "meaning": "And He has made me blessed wherever I may be.",
+        "context": "Recited by Isa (AS) as he spoke from the cradle to confirm the blessings granted to him by Allah.",
+        "source": "Surah Maryam 19:31"
+      },
+      "quiz": [
+        {
+          "question": "Why did Maryam (AS) remain silent when questioned by her people?",
+          "options": [
+            "She was afraid to speak",
+            "She was following a divine command to fast from speech",
+            "She did not know what to say",
+            "She was angry at their accusations"
+          ],
+          "correctIndex": 1,
+          "explanation": "Maryam (AS) obeyed Allah's instruction to offer her silence, trusting that He would defend her honor."
+        },
+        {
+          "question": "What was the main purpose of Isa (AS) speaking from the cradle?",
+          "options": [
+            "To show off his power",
+            "To ask for food",
+            "To declare his servitude to Allah and defend his mother",
+            "To demand leadership of the people"
+          ],
+          "correctIndex": 2,
+          "explanation": "The miracle served to confirm his prophetic mission and clear his mother of the false accusations made against her."
+        },
+        {
+          "question": "How did Isa (AS) describe his relationship with his mother?",
+          "options": [
+            "He said he was indifferent",
+            "He said he was made dutiful and kind to her",
+            "He said he was superior to her",
+            "He said she was his servant"
+          ],
+          "correctIndex": 1,
+          "explanation": "Isa (AS) emphasized that Allah had made him dutiful and compassionate toward his mother as part of his character."
+        },
+        {
+          "question": "What is the key takeaway regarding the miracles of Isa (AS)?",
+          "options": [
+            "They were performed by his own will",
+            "They were meant to prove he was a god",
+            "They were performed only by the permission of Allah",
+            "They were illusions for the people"
+          ],
+          "correctIndex": 2,
+          "explanation": "Every miracle performed by Isa (AS) was done solely by the permission of Allah to demonstrate His power and guidance."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "Miracles of Healing & Calling Bani Israel",
+      "estimatedReadMinutes": 9,
+      "keyQuranRefs": [
+        "3:49-51",
+        "5:110"
+      ],
+      "illustrationId": "ark_waves",
+      "vocab": {
+        "Key1": {
+          "term": "Bi-idhnillah",
+          "arabic": "بِإِذْنِ اللَّهِ",
+          "meaning": "By the permission of Allah; an acknowledgement that all power originates from Him alone."
+        },
+        "Key2": {
+          "term": "Injil",
+          "arabic": "إِنْجِيل",
+          "meaning": "The divine book of guidance revealed to Prophet Isa (AS) to confirm the Torah."
+        },
+        "Key3": {
+          "term": "Ayah",
+          "arabic": "آيَة",
+          "meaning": "A sign or miracle from Allah that points toward the truth of His existence and message."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The golden sunlight of Judea filtered through the olive branches as the young Prophet Isa (AS) walked among the people of Bani Israel. His heart carried a heavy, sacred burden: the Injil. This divine revelation was not merely a book; it was a light, a guide, and a confirmation of the Torah that came before it. As he walked, his presence brought a quiet stillness to the bustling marketplaces. He spoke with a wisdom that transcended his years, calling the people toward the worship of the One Creator. He reminded them that Allah is his Lord and their Lord, urging them to walk the straight path. He was a vessel of mercy, sent to clear the cobwebs of worldly distraction and restore the pure faith of Ibrahim."
+        },
+        {
+          "type": "narrative",
+          "text": "Among the crowd stood those who were skeptical, their eyes narrowed with doubt. They demanded proof of his claims, wondering how a man could speak with such absolute certainty about the unseen. With profound humility, Isa (AS) knelt upon the dusty earth. He took a handful of clay and, with steady fingers, began to shape it into the form of a bird. The onlookers gathered close, their breath catching in their throats. He breathed life into the molded clay, and by the command of his Creator, it took flight. It was a miraculous Ayah, yet Isa (AS) remained anchored in his devotion. He reminded them immediately, ‘This is only Bi-idhnillah.’ He never sought glory for himself, for he knew that every breath taken in this world belonged to the Almighty."
+        },
+        {
+          "type": "narrative",
+          "text": "The news of the clay bird spread like wildfire through the streets, and soon, the desperate and the forgotten began to seek him out. Men who had lived in total darkness, unable to see the brilliance of the sun or the faces of their beloved families, found hope in his path. Isa (AS) would approach them with a gentle smile, placing his hands upon their eyes, praying for their restoration. Sight returned to them, transforming their lives instantly. He also encountered those suffering from the heavy weight of leprosy, their skin scarred and bodies weakened. With the same sincere prayer, their illnesses vanished. Yet, amidst the joy and weeping of the healed, he repeated the same constant truth: ‘None of this happens except Bi-idhnillah.’"
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Imran 3:49",
+          "text": "And I will inform you of what you eat and what you store in your houses. Indeed in that is a sign for you, if you are believers.",
+          "note": "Prophet Isa (AS) provided clear proofs to his people to strengthen their hearts."
+        },
+        {
+          "type": "narrative",
+          "text": "Isa (AS) was not only a healer of the body but a guardian of the truth. He knew the hidden secrets of the people, not because he was a mystic, but because Allah granted him insight. He would gently tell families what they had eaten or what they had safely hidden away in their homes. These revelations were not meant to frighten, but to demonstrate that Allah’s knowledge encompasses all things, seen and unseen. This required deep Sabr from the people who were used to hiding behind masks of social propriety. He urged them to look inward, to cleanse their hearts from hypocrisy, and to replace their empty rituals with a sincere, soul-deep relationship with their Maker. He was a teacher of the spirit, guiding them back to the essence of monotheism."
+        },
+        {
+          "type": "narrative",
+          "text": "The greatest challenges, however, came from the religious elite who felt threatened by his influence. They questioned his authority, asking how he could claim such intimacy with the divine. Isa (AS) did not argue or engage in prideful debates. Instead, he stood firm, his voice calm and melodic. He spoke of the grace of Allah, explaining that his existence was a manifestation of His divine will. He became a living mirror for the people, reflecting the mercy and justice of the Creator. When the sick cried out to him, he would turn his face toward the heavens, seeking aid not from his own power, but from the Source of all existence. His life was an act of constant worship, showing them that the greatest power lies in complete surrender."
+        },
+        {
+          "type": "narrative",
+          "text": "One afternoon, he stood before a grave, the somber atmosphere heavy with the grief of a mourning family. To the onlookers, the situation seemed impossible, a finality that could not be reversed. With quiet confidence and a heart full of trust in Allah’s boundless capacity, Isa (AS) called upon the soul to return. The earth itself seemed to tremble as the deceased sat up, alive and breathing once more. The crowd gasped in awe, their knees buckling as they witnessed life restored from the silence of the grave. Isa (AS) looked at the faces of the stunned onlookers, his expression unchanging in its humility. He clarified for them once more that he was but a servant, and his actions were entirely dependent upon Bi-idhnillah."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Ma'idah 5:110",
+          "text": "And when you bring forth the dead by My permission; and when you restrained the Children of Israel from you when you brought them clear proofs.",
+          "note": "Allah granted Isa (AS) miraculous powers to prove his prophethood to a stubborn generation."
+        },
+        {
+          "type": "narrative",
+          "text": "The path he walked required immense Tawakkul. He lived without worldly possessions, moving from village to village with nothing but his faith and the guidance of the scripture. He taught his followers, the disciples, to also place their total trust in the Creator rather than the accumulation of gold or the approval of men. He explained that a life lived for the sake of Allah is the only life that carries true weight in the hereafter. Even when he faced hostility and plans of betrayal, he did not falter. He knew that the one who protects his soul through unwavering reliance on Allah will never truly be alone, even if the entire world turns its back on him."
+        },
+        {
+          "type": "narrative",
+          "text": "His message was consistent, weaving through his miracles like a golden thread. He was the Word and the Spirit, a clear sign of Allah’s infinite creativity. He wanted his people to understand that their physical health, their wealth, and their very existence were all blessings that necessitated gratitude. Every healing, every act of reviving the dead, served as a reminder that the One who created them from nothing could also recreate them on the Day of Judgment. He urged them to look at the world around them—the birds in the sky, the rain upon the earth, and the beat of their own hearts—as evidence of the Majesty of Allah. He was the gentle shepherd leading the lost back to the fold."
+        },
+        {
+          "type": "narrative",
+          "text": "As the sun began to dip behind the hills, Isa (AS) found a quiet place to sit and reflect. He thought of the guidance he had brought and the people who were still stumbling in the dark. He prayed for them, his heart overflowing with a parent’s love for a child. He wanted them to turn toward Tawbah, to seek the forgiveness of the One who loves to forgive. He knew the struggles of the human heart, the tendency to forget, and the ease with which people can be led astray. He did not judge them for their ignorance; he pitied their distance from the truth. His entire existence was a bridge, a path for the lost to find their way home to the mercy of their Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "By the end of his days among them, his miracles remained a testament to the fact that Allah is truly capable of all things. The blind who saw, the leper who was cleansed, and the dead who walked again were not merely events; they were invitations to ponder. They were calls to awaken the heart and acknowledge the Divine Presence that sustains every atom. Isa (AS) walked forward, his footsteps steady on the dry earth, leaving behind a legacy of pure faith and humble obedience. He remained until his final moment, a sign for the worlds, a whisper of peace in a chaotic era, and a shining example of what it means to be a servant of Allah, relying on His permission for all that is good."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When you face a challenge that seems impossible, do you look to your own limited resources, or do you remember that all change happens by the permission of Allah?",
+          "lesson": "True strength comes from acknowledging our dependence on Allah while acting with integrity. Like Isa (AS), we can remain humble and firm in faith, knowing that everything is under the control of the Almighty."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "رَبَّنَا أَنزِلْ عَلَيْنَا مَائِدَةً مِّنَ السَّمَاءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَآخِرِنَا وَآيَةً مِّنكَ ۖ وَارْزُقْنَا وَأَنتَ خَيْرُ الرَّازِقِينَ",
+        "transliteration": "Rabbana anzil 'alayna ma'idatan minas-sama'i takunu lana 'idan li-awwalina wa akhirina wa ayatan minka warzuqna wa anta khayrur-raziqin.",
+        "meaning": "O Allah, our Lord, send down to us a table [spread with food] from the heaven to be for us a festival for the first of us and the last of us and a sign from You. And provide for us, and You are the best of providers.",
+        "context": "Recited by Prophet Isa (AS) when his disciples asked for a miraculous sign of food to confirm their faith.",
+        "source": "Surah Al-Ma'idah 5:114"
+      },
+      "quiz": [
+        {
+          "question": "What was the main phrase Prophet Isa (AS) used to remind people that miracles come from Allah?",
+          "options": [
+            "Masha'Allah",
+            "Bi-idhnillah",
+            "Subhanallah",
+            "Alhamdulillah"
+          ],
+          "correctIndex": 1,
+          "explanation": "He used the phrase 'bi-idhnillah' to emphasize that all power and miracles are by the permission of Allah alone."
+        },
+        {
+          "question": "What sacred book was revealed to Prophet Isa (AS)?",
+          "options": [
+            "The Torah",
+            "The Injil",
+            "The Zabur",
+            "The Quran"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Injil (Gospel) was the divine book of guidance revealed to Prophet Isa (AS)."
+        },
+        {
+          "question": "Which of these is NOT a miracle attributed to Prophet Isa (AS) in the Quran?",
+          "options": [
+            "Molding clay into a bird",
+            "Healing the blind",
+            "Healing the leper",
+            "Parting the Red Sea"
+          ],
+          "correctIndex": 3,
+          "explanation": "Parting the Red Sea was a miracle performed through Prophet Musa (AS), not Isa (AS)."
+        },
+        {
+          "question": "Why did Prophet Isa (AS) perform miracles like healing the sick?",
+          "options": [
+            "To become famous",
+            "To prove his prophethood and show Allah's power",
+            "To earn money from the people",
+            "To show he was a god"
+          ],
+          "correctIndex": 1,
+          "explanation": "His miracles served as signs (ayat) to confirm his mission and lead people to believe in the One true God."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "The Disciples & The Table Spread from Heaven",
+      "estimatedReadMinutes": 9,
+      "keyQuranRefs": [
+        "3:52-53",
+        "5:111-115"
+      ],
+      "illustrationId": "open_book",
+      "vocab": {
+        "Key1": {
+          "term": "Hawariyyun",
+          "arabic": "حَوَارِيُّونَ",
+          "meaning": "The loyal disciples and sincere supporters of Prophet Isa."
+        },
+        "Key2": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Steadfast patience and perseverance in the face of life's trials."
+        },
+        "Key3": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust and reliance solely upon Allah."
+        },
+        "Key4": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "The sincere act of turning back to Allah in repentance and humility."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "The sun dipped low over the hills of Palestine, casting long, golden shadows across the dust-covered path. Prophet Isa (AS), the 'Spirit and Word from Allah', walked with a heart heavy with the weight of his mission. He was constantly surrounded by those who doubted and those who conspired, yet his spirit remained anchored in the remembrance of his Creator. He looked at the small group of devoted followers walking beside him—those pure souls known as the Hawariyyun. They were simple men, filled with light, who had recognized the truth in his message when the world had turned away. Isa (AS) stopped, turned to them with a gentle gaze, and asked, ‘Who will be my helpers in the cause of Allah?’"
+        },
+        {
+          "type": "narrative",
+          "text": "The response was immediate, resolute, and filled with a rare, burning sincerity. They stood tall, their faces illuminated by the conviction of their faith. With voices steady and hearts united, they declared, ‘We are the helpers of Allah! We have believed in Allah, and bear witness that we are Muslims—those who have submitted our will to Him.’ In that moment, the air felt charged with a divine promise. They were not merely followers; they were companions who had tasted the sweetness of guidance and were ready to forsake worldly comforts for the sake of the Almighty. Isa (AS) smiled, feeling the strength of their bond, as they pledged their loyalty to the path of truth, come what may in their journey."
+        },
+        {
+          "type": "narrative",
+          "text": "As the days turned into weeks, the mission grew more demanding. The Hawariyyun faced immense pressure from those who rejected their message, and they felt a deep, human desire to see a sign that would settle their hearts and solidify their certainty. They approached Isa (AS) with profound humility, asking, ‘O Isa, son of Maryam, is your Lord able to send down to us a table spread with food from heaven?’ They did not ask out of doubt, but out of a desire for increased conviction, a miracle that would serve as a ‘Feast’ for themselves and for the generations to come. They wanted to witness the absolute power of the Creator manifesting in a way that left no room for hesitation."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Ma’idah 5:112",
+          "text": "Remember when the disciples said, 'O Isa, son of Maryam, can your Lord send down to us a table spread with food from heaven?' Isa said, 'Fear Allah, if you are indeed believers.'",
+          "note": "This teaches us that true faith seeks closeness to Allah through devotion rather than constant demands for miracles."
+        },
+        {
+          "type": "narrative",
+          "text": "Isa (AS) reminded them to practice Sabr and maintain a reverent fear of Allah. He understood that while miracles are gifts, the true essence of religion lies in the quiet, consistent struggle to remain upright when there is no spectacle to witness. Yet, he saw their sincerity and their genuine longing to worship Allah with even greater clarity. He knew that for their hearts to grow, they needed to see the Hand of the Almighty provide for them when the earth could not. With his hands raised toward the vast, starlit canopy of the sky, Isa (AS) turned to his Lord. He realized that the test of faith often requires a moment of total surrender to the infinite power of the Provider."
+        },
+        {
+          "type": "narrative",
+          "text": "The prayer of Isa (AS) was a masterclass in humility and absolute Tawakkul. He did not ask for wealth or prestige, but for a sign that would be a source of mercy and sustenance for his people. He called upon Allah, the All-Hearing and All-Knowing, saying, ‘O Allah, our Lord! Send down to us a table from heaven that it may be for us a festival—for the first of us and the last of us—and a sign from You.’ His voice was soft yet resonant, carrying the weight of a Prophet who knew that every blessing comes only from the One who fashioned the heavens. He stood in silence, waiting for the decree of the Almighty, his heart perfectly still in the presence of his Lord."
+        },
+        {
+          "type": "narrative",
+          "text": "As the final words of his supplication drifted into the night air, the atmosphere changed completely. The disciples stood trembling with awe as a brilliant light descended from above. It was as if the sky itself had opened to bestow a divine gift. A magnificent, glowing table appeared, hovering just above the ground, covered with exquisite, heavenly foods that defied earthly comparison. The fragrance of paradise seemed to permeate the clearing, and the light reflected off the faces of the disciples, who fell into prostration out of pure gratitude. It was not just a meal; it was a physical manifestation of Allah’s care for those who seek His pleasure and remain firm on the path of truth, despite all earthly obstacles."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Ma’idah 5:114",
+          "text": "Isa, son of Maryam, said, 'O Allah, our Lord! Send down to us a table spread with food from heaven, that it may be for us a day of celebration, for the first of us and the last of us, and a sign from You. And provide for us, for You are the best of providers.'",
+          "note": "This shows how a Prophet leads his community to thank Allah for both spiritual and physical provisions."
+        },
+        {
+          "type": "narrative",
+          "text": "They gathered around the table, not to indulge in greed, but to partake in a feast that solidified their bond with the Creator. Each bite served as a reminder of the unseen help that Allah grants to the faithful. Isa (AS) watched them, his heart overflowing with joy, knowing that this miracle would serve as a testimony for their faith. He understood that the greatest blessing was not the food itself, but the peace of mind that now rested in their chests. They were no longer the simple men who had feared the path ahead; they were now witnesses to the divine reality. They understood that no matter how difficult the journey, the Sustainer of all worlds was watching over their every step."
+        },
+        {
+          "type": "narrative",
+          "text": "After they had eaten, they realized the gravity of the blessing they had received. They sought Tawbah for any moment of weakness they had harbored, recognizing that such a manifestation of power demanded a higher level of gratitude. They vowed to carry the message of Isa (AS) with renewed vigor, knowing that their lives were now irrevocably linked to this divine encounter. Isa (AS) guided them in their reflections, ensuring they understood that these miracles were not magic to be flaunted, but signs meant to bring people closer to the worship of the One God. Their hearts were now fully prepared for the challenges that lay ahead in their struggle to spread the light of truth throughout the land."
+        },
+        {
+          "type": "narrative",
+          "text": "As the night deepened, the table vanished as quickly as it had arrived, leaving behind a silence that was profound and sacred. The disciples remained in reflection, their hearts anchored in the remembrance of the Almighty. They walked back toward the city, their steps lighter than they had ever been. The fear that had once gripped them was replaced by a calm, steady light of certainty. They realized that their mission was not just about words, but about embodying the trust they placed in Allah. They were the helpers of the truth, and they carried the secret of the heavenly feast within their souls, a source of strength that would sustain them through all the trials of their future lives."
+        },
+        {
+          "type": "narrative",
+          "text": "In the end, this experience taught them that the 'Table' was a symbol of Allah’s infinite provision and His responsiveness to the sincere seeker. Whether it was the food from heaven or the daily sustenance they earned with their own hands, it all came from the same source. Isa (AS) taught them that the most important miracle is not a table from the sky, but the presence of faith in a heart that refuses to lose hope. As they prepared for the coming days, they did so with their eyes fixed on the hereafter, knowing that their Lord was, and would always be, the Best of Providers for those who rely upon Him with a sincere, loving, and obedient spirit."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "When you feel overwhelmed by your responsibilities, do you turn to Allah with the same confidence Isa (AS) had?",
+          "lesson": "True strength comes from trusting that Allah is the ultimate Provider for your needs. Focus on your spiritual conviction, and trust that He will grant you the help you require at the perfect time."
+        }
+      ],
+      "duaOfTheProphet": {
+        "arabic": "اللَّهُمَّ رَبَّنَا أَنزِلْ عَلَيْنَا مَائِدَةً مِّنَ السَّمَاءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَآخِرِنَا وَآيَةً مِّنكَ ۖ وَارْزُقْنَا وَأَنتَ خَيْرُ الرَّازِقِينَ",
+        "transliteration": "Allahumma Rabbana anzil 'alayna ma'idatan minas-sama'i takunu lana 'idan li-awwalina wa akhirina wa ayatan minka, warzuqna wa anta khayrur-raziqin.",
+        "meaning": "O Allah, our Lord! Send down to us a table spread with food from heaven, that it may be for us a day of celebration, for the first of us and the last of us, and a sign from You. And provide for us, for You are the best of providers.",
+        "context": "Recited by Prophet Isa (AS) when his disciples asked for a miraculous sign to increase their certainty in Allah.",
+        "source": "Surah Al-Ma’idah 5:114"
+      },
+      "quiz": [
+        {
+          "question": "Why did the disciples ask Isa (AS) for the table from heaven?",
+          "options": [
+            "To gain wealth",
+            "To increase their certainty of faith",
+            "To host a feast for the city",
+            "To prove they were more powerful than others"
+          ],
+          "correctIndex": 1,
+          "explanation": "They asked for the miracle specifically to satisfy their hearts and increase their firm belief in the truth of Isa (AS)."
+        },
+        {
+          "question": "What does the term 'Hawariyyun' refer to in this story?",
+          "options": [
+            "The enemies of Isa (AS)",
+            "The Roman authorities",
+            "The loyal and sincere disciples of Isa (AS)",
+            "The people of the city who doubted"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Hawariyyun are the chosen, loyal companions who stood by Prophet Isa (AS) and helped him in the cause of Allah."
+        },
+        {
+          "question": "What is the core lesson regarding the 'Table' miracle?",
+          "options": [
+            "Allah provides for the believers in miraculous ways",
+            "Prophets should perform magic shows",
+            "Miracles are only for the wealthy",
+            "Physical food is more important than spiritual faith"
+          ],
+          "correctIndex": 0,
+          "explanation": "The miracle was a manifestation of Allah’s care and power, proving that He is the ultimate Provider for those who trust Him."
+        },
+        {
+          "question": "How did Isa (AS) react to the disciples' request?",
+          "options": [
+            "He refused them immediately",
+            "He performed the miracle without prayer",
+            "He told them to fear Allah and rely on Him",
+            "He ignored them to show his status"
+          ],
+          "correctIndex": 2,
+          "explanation": "Isa (AS) advised them to maintain the proper etiquette of faith and the fear of Allah before seeking signs."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "The Plot & Allah Raising Him",
+      "estimatedReadMinutes": 9,
+      "keyQuranRefs": [
+        "4:157-159",
+        "3:54-55"
+      ],
+      "illustrationId": "moon_stars",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Beautiful, patient endurance through life's most difficult tests."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one's complete reliance on Allah while doing one's best."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Turning back to Allah with a sincere and repentant heart."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "As the sun dipped low over the horizon of Jerusalem, shadows stretched long and thin across the limestone streets, mirroring the growing darkness in the hearts of the religious elite. Isa (AS) walked with a grace that troubled those who clung to power rather than truth. He had brought the message of Allah, healing the sick and teaching the people to look toward the hereafter, yet the leaders of his time saw his influence as a threat to their status. They began to whisper in hidden corners, their voices dripping with resentment. They were not merely rejecting his words; they were concocting a conspiracy to silence him forever. It was a time of immense Sabr, as the Prophet felt the tightening circle of those who wished to end his mission."
+        },
+        {
+          "type": "narrative",
+          "text": "The atmosphere in the city became suffocating. The conspirators, fueled by arrogance and a refusal to acknowledge the clear signs Isa (AS) presented, mobilized their resources to corner him. They imagined they could extinguish the light of Allah with their worldly schemes. They overlooked the simple reality that the One who sent Isa (AS) into this world was the All-Seeing and All-Hearing, protecting him from every shadow of harm. Even as his followers felt the tremors of uncertainty, Isa (AS) remained composed, his heart anchored in the remembrance of his Creator. He knew that the machinations of the people were nothing compared to the divine decree. While they plotted to entrap him, they were actually trapping themselves in their own defiance and ultimate loss."
+        },
+        {
+          "type": "narrative",
+          "text": "In the quiet of the evening, the air thick with tension, the plotters believed their moment had finally arrived. They approached the place where they thought they could seize him, convinced that their physical strength would triumph over the message of truth. They were blinded by their own pride, unable to perceive the unseen protection that surrounded the Messenger of Allah. They looked upon one another with greedy eyes, ready to commit a grave injustice, completely unaware that their efforts were destined for futility. They claimed to have taken his life and placed him upon a cross, but this was a grand deception that would hold no weight before the truth of the Heavens. Their narrative was a fabrication, a veil of falsehood drawn over their eyes."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah An-Nisa 4:157",
+          "text": "And for their saying, 'Indeed, we have killed the Messiah, Isa, the son of Maryam, the messenger of Allah.' And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them. And indeed, those who differ over it are in doubt about it. They have no knowledge of it except the following of assumption. And they did not kill him, for certain.",
+          "note": "Allah clarifies the truth of the event, exposing the futility of human plots against His decree."
+        },
+        {
+          "type": "narrative",
+          "text": "The confusion that fell upon the conspirators was a direct result of their arrogance. As they turned their hostility toward the one they thought was Isa (AS), they became the architects of their own confusion. Deep within, they sensed that something was fundamentally wrong, yet they persisted in their deceit. It is a powerful lesson in how those who oppose the truth often fall into cycles of doubt and internal conflict. Isa (AS) meanwhile, was completely beyond their grasp, elevated to a place of safety that no human hand could ever reach. This is the ultimate Sabr, where the believer stands firm, knowing that Allah is the best of planners, and the plots of the wicked will always fail against the majesty of the Divine."
+        },
+        {
+          "type": "narrative",
+          "text": "While the world below argued and debated, spinning myths and half-truths, the reality was unfolding in the majesty of the heavens. Allah honored His Messenger, lifting him up, away from the cruelty and malice of the people who sought to demean him. This was not a defeat, but a crowning victory of divine protection. Imagine the calm that descended upon Isa (AS) as he was raised; the noise of the city, the shouts of the angry, and the weight of the earthly struggle simply faded into silence. He was safe, held in the care of the One who never sleeps. The truth remained perfectly preserved in the Quran, a beacon for all generations to follow, untouched by the shadows of historical speculation or human distortion."
+        },
+        {
+          "type": "narrative",
+          "text": "The people on earth remained divided, clinging to their assumptions and their cultural fables. Many followed the path of conjecture, building entire belief systems on a moment that never actually occurred. But for those who hold fast to the words of the Quran, the reality is as clear as a full moon in the desert sky. Allah has informed us that Isa (AS) was not killed; he was raised, and he remains a living sign of Allah’s power and compassion. It is a reminder that no matter how loud the voices of falsehood may become, they cannot change a single iota of what Allah has decreed. The truth does not need the approval of the majority; it only needs the testimony of the Almighty."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Ali 'Imran 3:55",
+          "text": "So Allah said, 'O Isa, indeed I will take you and raise you to Myself and purify you from those who disbelieve and make those who follow you [in submission to Allah alone] superior to those who disbelieve until the Day of Resurrection.'",
+          "note": "A beautiful promise of honor and ultimate victory for those who truly follow the message of the Prophets."
+        },
+        {
+          "type": "narrative",
+          "text": "Every step of this journey requires immense Tawakkul. When the world seems to be turning against everything you stand for, when the pressure to compromise your faith becomes heavy, remember the story of Isa (AS). He faced the greatest trial of his life, yet he never once wavered in his trust. He knew that the ultimate outcome of every situation rests solely with the Creator of the heavens and the earth. Just as Isa (AS) was protected from the hands of his enemies, Allah is capable of protecting every soul that clings to the truth. Relying on Allah is not a sign of weakness; it is the ultimate expression of strength, acknowledging that we are limited, but His power is infinite and eternal."
+        },
+        {
+          "type": "narrative",
+          "text": "The raising of Isa (AS) serves as a profound comfort to all believers who feel misunderstood or marginalized. We live in a world that often prizes the loud and the aggressive, yet the story of the Prophets teaches us that greatness is found in obedience and purity of intent. Isa (AS) was not concerned with winning arguments or convincing the stubborn hearts of the leadership; his heart was fixed on the pleasure of Allah. When the world tries to pin us down or define us by their limited understanding, we can find solace in knowing that our true worth and our true standing are known only to Allah. We are invited to let go of the need for worldly validation and seek only His acceptance."
+        },
+        {
+          "type": "narrative",
+          "text": "Reflecting on these events, we are reminded of the importance of checking our own hearts. Are we among those who blindly follow hearsay, or do we seek the light of the Quran? The story of the plot against Isa (AS) is not just a historical account; it is a mirror for our own time. It challenges us to look beyond the surface of what people say and to search for the truth that Allah has provided for us. In every trial, there is an opportunity to turn back to Him, to engage in sincere Tawbah, and to realign our lives with His guidance. No matter what mistakes we have made or how far we have wandered, the door to Allah's mercy is always open for those who seek."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let the image of that night linger in your mind—the contrast between the small, darkened hearts of the plotters and the vast, infinite mercy of Allah, who raised His Messenger above all their malice. It is a story of hope, a testament that righteousness is never truly defeated. The light of Isa (AS) continues to shine through the divine word, guiding us away from the traps of the world and toward the peace of eternity. Let us hold firmly to the guidance of the Quran, for in it is the clear proof against every doubt. May we be counted among those who follow the truth with certainty and whose hearts are never shaken by the shifting winds of human deception."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you cultivate a heart that seeks Allah’s approval over the validation of those around you?",
+          "lesson": "True peace comes when we realize that our ultimate destination and our true worth are determined by Allah alone. By focusing on His pleasure, we detach ourselves from the anxieties of how others perceive our journey of faith."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "What does the Quran explicitly state regarding the fate of Isa (AS)?",
+          "options": [
+            "He was martyred by his enemies",
+            "He escaped to a distant land",
+            "He was neither killed nor crucified",
+            "He was hidden by his disciples"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Quran clearly states that they did not kill or crucify him, but that Allah raised him to Himself."
+        },
+        {
+          "question": "Why did the leaders of that time plot against Isa (AS)?",
+          "options": [
+            "Because he broke the law",
+            "Out of jealousy and fear of losing their status",
+            "Because he stole from them",
+            "Because he refused to pray"
+          ],
+          "correctIndex": 1,
+          "explanation": "The religious elite felt their own worldly power and influence threatened by the truth Isa (AS) was spreading."
+        },
+        {
+          "question": "What is the meaning of Tawakkul in the context of this episode?",
+          "options": [
+            "Running away from problems",
+            "Fighting back with weapons",
+            "Complete reliance on Allah's decree",
+            "Ignoring everyone's advice"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tawakkul is trusting that Allah is the best of planners, even when situations seem impossible to human eyes."
+        },
+        {
+          "question": "How should a believer respond to social pressure and rumors?",
+          "options": [
+            "By arguing loudly with everyone",
+            "By sticking to the truth of the Quran",
+            "By changing their beliefs to fit in",
+            "By seeking revenge against those who lie"
+          ],
+          "correctIndex": 1,
+          "explanation": "Believers are encouraged to anchor their lives in the Quran, which provides the ultimate light against the darkness of falsehood."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 6,
+      "title": "Mercy, Truth & Clarifying His Message in the Quran",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "5:116-118",
+        "19:35-36"
+      ],
+      "illustrationId": "lantern_cave",
+      "vocab": {
+        "Key1": {
+          "term": "Tawhid",
+          "arabic": "تَوْحِيد",
+          "meaning": "The fundamental belief in the absolute, singular oneness of Allah."
+        },
+        "Key2": {
+          "term": "Fitrah",
+          "arabic": "فِطْرَة",
+          "meaning": "The natural, innate disposition of a human being to recognize their Creator."
+        },
+        "Key3": {
+          "term": "Rahmah",
+          "arabic": "رَحْمَة",
+          "meaning": "The vast, encompassing mercy and compassion of Allah."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine standing on the vast, open plains of the Day of Judgment. The sun hangs low, and the hearts of all humanity are gathered in deep, trembling anticipation. Among the most noble of souls stands Isa (AS), the Spirit and Word from Allah. He is not there for himself, for he was a pure messenger of the truth, but rather he stands as a witness to the message he was sent to deliver. The air is heavy with the gravity of accountability. In this breathtaking scene, Allah, the All-Knowing, addresses His prophet. This is not a moment of confusion, but a moment of ultimate manifestation of truth, where the veil is lifted entirely, and the purpose of the Tawhid he preached shines brighter than the morning light."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah asks, ‘O Isa, son of Maryam, did you say to the people, “Take me and my mother as deities besides Allah?”’ The question echoes across the assembly, silencing the heartbeat of every listener. Isa (AS) trembles with humility, not because of fear of punishment, but from the sheer awe of being in the presence of his Creator. He bows his head and replies, ‘Exalted are You! It was not for me to say that to which I had no right. If I had said it, You would have known it. You know what is within my inner self, but I do not know what is within Your Self. Indeed, it is You who is the Knower of all that is hidden.’"
+        },
+        {
+          "type": "narrative",
+          "text": "Isa (AS) continues, his voice steady yet filled with a profound sense of devotion. He states clearly, ‘I said not to them except what You commanded me: “Worship Allah, my Lord and your Lord.”’ He describes himself as a mere witness over them while he remained among them. This moment is the final seal on his mission, clarifying that he was only a servant—a man chosen, gifted with miracles, and filled with light, but ultimately a worshipper of the One who sustained him. By distancing himself from the claims others fabricated, he preserves the purity of his message. The crowds realize that the love and respect for Isa (AS) should never lead to the worship of him, but only to the worship of the One who sent him."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Ma'idah 5:116",
+          "text": "And [beware the Day] when Allah will say, ‘O Isa, son of Maryam, did you say to the people, “Take me and my mother as deities besides Allah?”’ He will say, ‘Exalted are You! It was not for me to say that to which I had no right.’",
+          "note": "Isa (AS) humbly rejects any claim to divinity, reasserting the absolute oneness of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "In the depth of this dialogue, we see the true meaning of Fitrah. Every human soul was created with the knowledge that Allah is the only deity worthy of worship. When Isa (AS) speaks, he is appealing to that innate human truth that existed long before any corrupted traditions were formed. He is essentially reminding every soul present of the original covenant. His life, from the miracle of his birth to his ascension, was a testament to Allah’s power and complete independence from any partners. As he stands there, he embodies the perfect model of a prophet who remained steadfast, never wavering from the path, even when his teachings were misunderstood or twisted by those who came long after him."
+        },
+        {
+          "type": "narrative",
+          "text": "The conversation takes a turn that reveals the heart of a prophet whose soul was forged in deep empathy. Isa (AS) knows that many among his followers had lost their way, falling into the very traps he had warned against. Yet, when he addresses the state of these people before the Almighty, he speaks with a mercy that brings tears to the eyes of the angels. He says, ‘If You punish them, indeed they are Your servants; but if You forgive them, indeed it is You who is the Exalted in Might, the Wise.’ This is not a plea to ignore truth, but a manifestation of his desire for the ultimate salvation of those he once shepherded through the valleys of the earth."
+        },
+        {
+          "type": "narrative",
+          "text": "In this powerful plea, Isa (AS) places the fate of his people entirely in the hands of the All-Merciful. He does not claim authority to save them himself; he does not hold power over their destiny. Instead, he highlights the two divine attributes—Power and Wisdom. If Allah chooses to punish them for their disbelief, they remain His servants, under His ultimate authority. If He chooses to forgive them, it is a testament to His boundless grace. This humility is the hallmark of the Prophets—to constantly point back to Allah, to acknowledge His infinite wisdom, and to accept His decree without ever suggesting that any human, even the most beloved, can override the decision of the Divine."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Ma'idah 5:118",
+          "text": "If You should punish them, indeed they are Your servants; but if You forgive them, indeed it is You who is the Exalted in Might, the Wise.",
+          "note": "A beautiful declaration of submission that highlights that true intercession rests solely with Allah’s permission."
+        },
+        {
+          "type": "narrative",
+          "text": "As the scene unfolds, one feels the weight of responsibility. Isa (AS) had been given the Gospel—the light and guidance—and he had faithfully delivered it. He had walked the dusty roads, healed the sick, and brought the dead to life with Allah’s permission, all to show that the source of life and power belongs solely to the Creator. Through his journey, we learn that the path to heaven is not found in complex rituals or elevated status, but in simple, sincere obedience. His life was an act of constant Rahmah, reaching out to the broken, the outcast, and the needy, teaching them that their relationship with Allah was the only bridge that mattered."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran records these moments to ensure that we are never confused about the nature of our religion. Just as the moon reflects the light of the sun, the Prophets reflect the guidance of Allah. They are not the source of the light, but the vessels through which it is revealed. By studying these episodes, we find clarity in our own lives. We are reminded that when we face challenges, trials, or even the questioning of our faith, the solution is always to return to the basics: the singular worship of Allah and the following of the clear message brought by His messengers. This keeps our hearts anchored when the storms of doubt begin to blow."
+        },
+        {
+          "type": "narrative",
+          "text": "The legacy of Isa (AS) is one of purity and unwavering integrity. He did not seek followers for his own glory. He sought followers for the sake of the One who sent him. Every miracle he performed was a finger pointing upward, toward the heavens, inviting the hearts of the people to look beyond the material world. Even in the final reckoning, he remains the humble servant. For us, the readers of his story, the lesson is clear: to be truly close to Allah, we must cultivate the same spirit of surrender, the same deep sincerity, and the same passionate commitment to the truth that defined the life and mission of the noble Prophet Isa (AS)."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter on the life of Isa (AS), let us carry the image of his humility into our daily lives. Whether we are in times of prosperity or hardship, we possess the ability to turn to Allah with the same confidence and surrender. The story of his life is not just a historical account; it is a living map for the soul. Let the truth of his message resonate within you, clearing away any cobwebs of misunderstanding. Know that you are walking a path tread by the best of creation, a path that leads directly to the presence of the One who knows every secret thought, every hidden tear, and every sincere aspiration of your heart."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you practice the same 'witness' of truth that Isa (AS) showed, in your own daily interactions?",
+          "lesson": "True integrity means standing for the truth of Allah's oneness even when it is difficult or unpopular. Like Isa (AS), let your character and your words consistently point people toward the mercy and majesty of the Creator."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "What is the primary message Isa (AS) clarifies on the Day of Judgment?",
+          "options": [
+            "That he is the son of God",
+            "That he and his mother should be worshipped",
+            "That he was a servant who preached the oneness of Allah",
+            "That he holds the power to forgive sins"
+          ],
+          "correctIndex": 2,
+          "explanation": "Isa (AS) firmly clarifies that he only called the people to worship the one true God, Allah."
+        },
+        {
+          "question": "What does Isa (AS) say will happen if Allah decides to punish his followers?",
+          "options": [
+            "He will demand they be released",
+            "He says they remain Allah's servants and Allah is the Wise",
+            "He says he will intercede immediately",
+            "He asks for them to be forgiven regardless of their deeds"
+          ],
+          "correctIndex": 1,
+          "explanation": "Isa (AS) shows supreme humility, acknowledging that all judgment rests with Allah's infinite wisdom."
+        },
+        {
+          "question": "What does 'Tawhid' mean in the context of the Prophet's message?",
+          "options": [
+            "The history of the prophets",
+            "The belief in multiple gods",
+            "The absolute oneness of Allah",
+            "The miracle of birth"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tawhid is the core belief in the singularity and uniqueness of Allah, which is the foundation of every prophet's message."
+        },
+        {
+          "question": "Why did Isa (AS) perform miracles during his life?",
+          "options": [
+            "To prove he was a god",
+            "To gain followers for his own fame",
+            "To point people toward Allah's power",
+            "To become a king"
+          ],
+          "correctIndex": 2,
+          "explanation": "The miracles of the Prophets were signs from Allah intended to guide people to acknowledge His greatness."
+        }
+      ]
+    }
+  ]
+}

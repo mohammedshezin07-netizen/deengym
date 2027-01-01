@@ -1,0 +1,88 @@
+{
+  "surahNumber": 105,
+  "name": "سُورَةُ الفِيلِ",
+  "englishName": "Al-Fil",
+  "meaning": "The Elephant",
+  "revelation": "Meccan",
+  "totalVerses": 5,
+  "headline": "The Year of the Mighty Elephant",
+  "summary": "Full zero-truncation storybook covering all 5 verses of Surah Al-Fil (The Elephant) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "makkah_hills",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Year of the Mighty Elephant",
+      "verseRange": "105:1 – 105:5",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Fil": {
+          "term": "Al-Fil",
+          "arabic": "الْفِيلِ",
+          "meaning": "An elephant, referring specifically to the massive animal used by the army of Abraha."
+        },
+        "Kayd": {
+          "term": "Kayd",
+          "arabic": "كَيْدَ",
+          "meaning": "A calculated, deceptive plan or plot designed to achieve a hidden harmful goal."
+        },
+        "Ababil": {
+          "term": "Ababil",
+          "arabic": "أَبَابِيلَ",
+          "meaning": "Groups or flocks of birds gathered together from different directions in large numbers."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to our quiet corner of reflection. Tonight, we sit beneath the vast, still sky to ponder a story that pulses with the heartbeat of history. Imagine a time before the Prophet, peace be upon him, had even begun his mission—a year the Arabs called the Year of the Elephant. It was a time of immense tension, when a powerful ruler sought to destroy the sanctuary of the Kaaba, the House of Allah. The Quran invites us to reflect upon this, not just as a dusty legend, but as a living lesson about true power. Allah begins by asking us to consider how He dealt with the {{term:Fil}}, showing us that no matter how loud the drums of war beat, the ultimate authority rests solely in the hands of the One who created the heavens and the earth."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Fil was revealed in Makkah during a period when the early Muslims were few and faced immense opposition from the Quraish. Its revelation served as a divine reminder of how Allah protected His House against Abraha al-Ashram, the governor of Yemen. Abraha had built a grand cathedral, hoping to divert the yearly pilgrimage away from Makkah. Enraged by the lack of interest, he marched toward the Kaaba with a massive army, spearheaded by a formidable, hulking elephant. The people of Makkah, defenseless and terrified, fled to the surrounding hills. This Surah was revealed to reassure the Prophet and his companions that just as Allah protected the House from the arrogance of Abraha, He would also protect the message of Islam from those who plotted against it."
+        },
+        {
+          "type": "quote",
+          "verseRef": "105:1",
+          "text": "Have you not considered, O Muhammad, how your Lord dealt with the companions of the elephant?",
+          "note": "We are invited to observe that worldly greatness is nothing compared to the divine decree."
+        },
+        {
+          "type": "narrative",
+          "text": "The pride of the enemy was vast, yet their strategy was built on shadows. The Surah continues by questioning, ‘Did He not make their plan go wrong?’ This is a profound moment for us to sit with. Every {{term:Kayd}}, or deceptive plot, that is woven in the darkness to harm the righteous is eventually unraveled by the light of Allah’s truth. Abraha believed his strength, his soldiers, and his beast could override the will of the Creator. He walked with heavy steps, thinking he had already secured his prize. Yet, the wisdom of the Divine is so much sharper than the blades of men. While the enemy focused on the logistics of conquest, they failed to account for the One who holds the keys to every outcome, turning their supposed victory into a humiliating path toward their own destruction."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the scene as the sky began to shift. The air was not filled with the arrows of soldiers, but with the fluttering of wings. The Quran describes that ‘He sent against them swarms of birds.’ These were not ordinary creatures, but manifestations of divine intervention. These {{term:Ababil}} came in organized, relentless waves, descending from the horizon like a storm of justice. It is a striking image of how the smallest of creations can be used to bring down the mightiest of tyrants. When we feel overwhelmed by the problems of our own lives, remember this: Allah does not need a massive army to fix a situation. He can alter the course of history using the most unexpected means, turning the tide with simple, quiet, yet unstoppable power that leaves no room for human resistance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "105:5",
+          "text": "And He made them like eaten straw.",
+          "note": "Divine justice leaves nothing behind but the hollow memory of human arrogance."
+        },
+        {
+          "type": "narrative",
+          "text": "The precision of the punishment was complete. The birds were ‘striking them with stones of hard clay,’ each one hitting its mark with frightening accuracy. These were not random rocks; they were vessels of consequence, sent to humble those who dared to challenge the sanctity of the sacred. The imagery here is visceral and sobering. The soldiers, who had felt so invincible just moments before, were quickly reduced to nothing. There is a deep, heavy silence in these verses that reminds us of the fragility of human pride. When we push against what is right, when we let arrogance cloud our judgment, we are only setting ourselves up for a fall. Allah simply let their own pride become the instrument of their end, exposing the emptiness of their worldly strength."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the Surah paints the aftermath with haunting imagery: ‘And He made them like chewed-up leaves.’ Imagine a field of grain that has been ravaged by insects, leaving nothing but broken, worthless stalks behind. That is what remained of the mighty army that set out to destroy the Kaaba. It is a powerful metaphor for the ultimate end of all who walk the path of oppression. The beauty of this reflection is that it teaches us to anchor our hope in Allah rather than in worldly defenses. The things that seem formidable today—the pressures of our jobs, the weight of our anxieties, or the challenges we face—are never greater than the One who turned back the elephant. Everything is under His watch, and everything will ultimately bend to His perfect, divine justice."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let the warmth of this truth settle into your heart. The world may look chaotic, and the plans of the arrogant may seem successful for a season, but the story of the elephant is a timeless marker. It is a reminder that we are small, yet we are protected. We are limited, yet we are cared for by the Most High. Whenever you feel small, or whenever you worry about the state of the world, remember that no matter how large the 'elephant' in your life may appear, it is nothing against the help of Allah. Keep your heart attached to Him, trust in His wisdom, and know that every plot against goodness will eventually be made like the straw that is scattered by the wind."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one 'elephant' of worry or fear you are facing, and how can remembering Allah's power help you let it go today?",
+          "encouragement": "Trust that the One who controls the skies is already watching over your path."
+        }
+      ]
+    }
+  ]
+}

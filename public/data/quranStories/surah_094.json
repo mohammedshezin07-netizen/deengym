@@ -1,0 +1,89 @@
+{
+  "surahNumber": 94,
+  "name": "سُورَةُ الشَّرۡحِ",
+  "englishName": "Ash-Sharh",
+  "meaning": "The Consolation",
+  "revelation": "Meccan",
+  "totalVerses": 8,
+  "headline": "A Breath of Divine Comfort",
+  "summary": "Full zero-truncation storybook covering all 8 verses of Surah Ash-Sharh (The Consolation) across 1 rich episode.",
+  "tags": [
+    "short",
+    "comfort"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "A Breath of Divine Comfort",
+      "verseRange": "94:1 – 94:8",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Sharh": {
+          "term": "Sharh",
+          "arabic": "شرح",
+          "meaning": "It refers to the opening, expanding, or soothing of the chest with light and guidance."
+        },
+        "Usr": {
+          "term": "Usr",
+          "arabic": "عسر",
+          "meaning": "This word describes a state of hardship, difficulty, or a tight situation that feels overwhelming."
+        },
+        "Yusr": {
+          "term": "Yusr",
+          "arabic": "يسر",
+          "meaning": "This represents ease, comfort, or a state of flowing grace that follows a struggle."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear friend. Come closer to the lantern light and let us settle our hearts. Life often feels like a long, winding road where the backpack of our worries grows heavy, and sometimes our chests feel tight, as if they cannot take in a full, cooling breath. We are beginning our journey through Surah Ash-Sharh, a beautiful chapter that acts like a soft hand upon a tired heart. Imagine the Prophet Muhammad, peace be upon him, standing in the stillness of the desert night. Allah, the Most High, addresses him with the most tender of questions. This Surah is not just a collection of verses; it is a divine promise, a sacred{{term:Sharh}} that allows us to find peace even when the world feels far too small and the mountains of our responsibilities seem far too high to climb."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "This Surah was revealed in Makkah during a period when the Prophet was facing immense opposition and personal sorrow. His mission was difficult, and the mockery from the Quraysh weighed heavily upon his spirit. Scholars note that these verses were sent to reassure him that his mission would be successful and his name would be honored. It is a source of profound consolation for every believer who feels their mission or their life struggles are becoming too much to bear. It serves as a reminder that the pain of the present is not the end of the story, but rather a bridge toward a greater, promised expansion of the soul."
+        },
+        {
+          "type": "quote",
+          "verseRef": "94:1",
+          "text": "Did We not soothe your heart?",
+          "note": "Allah reminds us that He is the true source of our peace and inner expansion."
+        },
+        {
+          "type": "narrative",
+          "text": "The first three verses ask: Did We not soothe your heart? And lift from you your burden, which weighed down your back? This is a profound moment of reflection. Often, we carry invisible weights—our mistakes, our fears for the future, or the pressures of our daily lives. Allah acknowledges that these burdens exist, but He reminds the Prophet, and by extension all of us, that He is the One who lightens the load. When your chest feels constricted, remember that Allah is the One who brings the {{term:Sharh}}. He is the One who removes the heavy rocks from your path so that you can stand tall again. You are never carrying your burdens alone because the One who fashioned your heart is also the One who knows how to open it back up."
+        },
+        {
+          "type": "narrative",
+          "text": "Verse four mentions a beautiful promise: And raised for you your reputation. Even when the world ignored or slandered the Prophet, Allah ensured his name was exalted in the heavens and on earth. This is a powerful lesson for us, too. You might feel overlooked, misunderstood, or small in the eyes of others. But when you align your life with Allah, your true worth is established in the only place that matters. Following this, the Surah gives us one of the most famous and comforting principles in the Quran: With hardship comes ease. Notice that it does not say 'after' hardship, but rather 'with' it. In the very middle of your {{term:Usr}}, there is already the seed of {{term:Yusr}} waiting to bloom."
+        },
+        {
+          "type": "quote",
+          "verseRef": "94:8",
+          "text": "And to your Lord turn for everything.",
+          "note": "In the end, our ultimate peace is found only in our connection to our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "The repetition in verses five and six serves to hammer home this truth into our consciousness. We must trust that the hardship is not an eternal state; it is a necessary process. It is a time for growth, for turning back, and for deepening our sincerity. Once this truth settles into our bones, we reach the final instructions of the Surah. When your work is done, turn to devotion. And to your Lord, turn for everything. It tells us that our life is not just about the work we do, the jobs we hold, or the tasks we finish. True success is found in the transition from our worldly duties to the stillness of prayer, where we direct all our longing back to the One who listens."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of it as a constant rhythm: you work, you struggle, you feel the weight, and then you turn back to Allah. This is the secret of the believers. We are not expected to be machines that never tire. We are humans who are meant to feel, to weep, and then to find our way to the prayer mat. The 'turning' mentioned in the final verse is a beautiful act of devotion. It means that when you finish one task, you do not just jump into the next distraction. You pause. You stand up for worship. You bring all your hidden desires, your secret pains, and your quiet hopes directly to your Lord, because only He is capable of fulfilling the deep, infinite longings of a human heart."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter today, remember that the expansion of your heart is not a one-time event, but a lifelong relationship with your Creator. Whenever you feel overwhelmed by the 'weight' upon your back, whisper these verses to yourself. Remind your soul that 'with hardship comes ease'. Allow your heart to expand under the gaze of your Lord. You are not meant to carry the world on your shoulders; you are meant to be a servant who finds freedom in the arms of the Divine. Keep your eyes on the One who raises your repute, and let your longing be directed solely toward Him, for He is your constant companion, your listener, and your ultimate source of comfort."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When was the last time you felt a moment of ease appear right in the middle of a difficult situation?",
+          "encouragement": "Take a deep breath and thank Allah for that hidden mercy today."
+        }
+      ]
+    }
+  ]
+}

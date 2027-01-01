@@ -1,0 +1,305 @@
+{
+  "surahNumber": 14,
+  "name": "سُورَةُ إِبۡرَاهِيمَ",
+  "englishName": "Ibrahim",
+  "meaning": "Abraham",
+  "revelation": "Meccan",
+  "totalVerses": 52,
+  "headline": "From Deep Darkness to Radiant Light",
+  "summary": "Full zero-truncation storybook covering all 52 verses of Surah Ibrahim (Abraham) across 4 rich episodes.",
+  "tags": [
+    "prophets",
+    "gratitude"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "From Deep Darkness to Radiant Light",
+      "verseRange": "14:1 – 14:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Hidayah": {
+          "term": "Hidayah",
+          "arabic": "هداية",
+          "meaning": "This refers to the divine guidance that leads a human heart toward the truth and away from confusion."
+        },
+        "Shukr": {
+          "term": "Shukr",
+          "arabic": "شكر",
+          "meaning": "This is the practice of being genuinely thankful to Allah for His blessings, both the visible and the hidden."
+        },
+        "Risalah": {
+          "term": "Risalah",
+          "arabic": "رسالة",
+          "meaning": "This is the message or mission of prophecy brought by messengers to guide humanity toward their Creator."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of knowledge, to our cozy corner. Imagine we are sitting by the soft glow of a lantern, opening the pages of the Mushaf to Surah Ibrahim. This Surah is like a bridge that helps us cross from the shadows of confusion into the clarity of faith. It begins with the mysterious letters Alif, Lam, Ra, which remind us that the Quran is not just a book, but a divine {{term:Hidayah}} sent to pull us out of the suffocating darknesses of worldly distraction and into the beautiful, expansive light of Allah. He is the Exalted in Might and the Praiseworthy, the One who owns every star in the sky and every grain of sand on the earth. Woe to those who turn away, for they choose a path that leads only to a difficult end."
+        },
+        {
+          "type": "historical",
+          "title": "The Context of the Message",
+          "text": "Surah Ibrahim was revealed in Makkah during a time of intense pressure for the Prophet Muhammad and his early followers. The Quraysh were actively trying to discredit his message, preferring their ancestral traditions over the call to monotheism. These verses serve as a timeless reminder that every nation in history was sent a messenger who spoke their own language, making the truth plain and simple. The Surah centers on the legacy of Prophet Ibrahim, whose supplications define the spiritual landscape of our faith, reminding us that rejection of the truth is an old human struggle, not a new one."
+        },
+        {
+          "type": "quote",
+          "verseRef": "14:1",
+          "text": "Alif, Lam, Ra. A Scripture that We revealed to you, that you may bring humanity from darkness to light—with the permission of their Lord—to the path of the Almighty, the Praiseworthy.",
+          "note": "Think of this guidance as a lighthouse keeping your heart safe from the rough seas of life."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran explains that those who prioritize the fleeting gains of this life over the eternal Hereafter are truly the ones who have gone astray. They work hard to make the path of Allah seem crooked or confusing to others, but their efforts are in vain. Allah tells us that every messenger throughout time was sent with a clear {{term:Risalah}}, speaking the language of his people to ensure no one had an excuse for not understanding the message of Tawhid. It is a profound mystery of divine wisdom that Allah guides whom He wills and allows those who stubbornly reject the truth to wander into their own confusion, for He remains the All-Wise, the Mighty."
+        },
+        {
+          "type": "narrative",
+          "text": "We are then reminded of Moses, who was sent with signs to deliver his people from the heavy shadows of Pharaoh. Pharaoh was a tyrant, afflicting them with terrible suffering, yet in that struggle was a profound test from Allah. Moses stood firm, telling his people to remember the favors they received and to recognize the importance of gratitude. This brings us to a golden rule for our souls: if we practice {{term:Shukr}}, showing true appreciation for what we have, Allah promises to give us even more. Conversely, to deny these blessings is to invite a severe outcome, for Allah is completely independent of our worship; our faith benefits only us, while He is the Worthy of all Praise."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the stories of the people who came before, like the nations of Noah, Aad, and Thamud. Their messengers arrived with clear proof, yet these people chose to cover their mouths in rejection and dismiss the call with shallow excuses of doubt. When their messengers asked how they could possibly doubt the Creator of the heavens and the earth, the people relied on the shallow argument that the messengers were just human beings like themselves. They wanted to hold onto the ways of their ancestors rather than open their hearts to the light. They demanded miracles, but the messengers gently explained that they were only human, and any sign or miracle occurred only by the permission and will of Allah."
+        },
+        {
+          "type": "quote",
+          "verseRef": "14:12",
+          "text": "And why should we not trust in God, when He has guided us in our ways? We will persevere in the face of your persecution. And upon God the reliant should rely.",
+          "note": "True strength comes from trusting Allah even when others mock your journey."
+        },
+        {
+          "type": "narrative",
+          "text": "The messengers in these verses held firm to their faith, even when they were threatened with harm. They didn't rely on their own strength, but on the One who guided them to the truth. They understood that if Allah has granted you the light of faith, why would you let the noise of the world disturb your peace? They chose patience and steadfastness, placing their absolute trust in Allah. This serves as a powerful reminder for us today: when we face challenges, trials, or people who make us feel uncertain about our beliefs, we should remember that our firm foundation is not in our own intellect, but in the guidance we have been graciously given by our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first part of our journey through Surah Ibrahim, take a moment to breathe and reflect. The invitation to leave the darkness of doubt and enter the light of certainty is open to you at this very moment. You do not need to be a scholar or a hero to grasp these truths; you simply need a heart that is willing to be thankful and a spirit that chooses to rely on Allah. Whether life feels easy or the path feels difficult, remember that the Lord of the heavens and the earth is the same Lord who sent the messengers to guide you home. Let this knowledge be your comfort as you move forward in your day, keeping your heart anchored in the hope of His grace and His eternal promise."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small area of your life can you show more gratitude today to invite Allah's promised increase?",
+          "encouragement": "Your small acts of thankfulness are seeds that grow into beautiful trees of faith."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Roots of True Faith",
+      "verseRange": "14:13 – 14:24",
+      "readMinutes": 7,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تقوى",
+          "meaning": "An inner state of God-consciousness that helps a person stay away from what displeases their Creator."
+        },
+        "Batil": {
+          "term": "Batil",
+          "arabic": "باطل",
+          "meaning": "Anything that is false, hollow, or has no lasting substance in the sight of Allah."
+        },
+        "Jannah": {
+          "term": "Jannah",
+          "arabic": "جنة",
+          "meaning": "The eternal paradise promised by Allah to those who believe and perform good deeds."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine, dear reader, the weight of the trials faced by the messengers of old. They were people of peace, yet they were met with threats of exile and forced conversion. The disbelievers sought to silence the truth through power and intimidation, telling the prophets to either return to their ways or leave their land. But Allah, in His infinite mercy, provided comfort through revelation, promising that the era of the oppressors would surely come to an end. This is the nature of {{term:Taqwa}}, where even in the shadow of threats, the heart finds solace in the promise of the Divine. Allah promises that for those who fear His position and tremble at the thought of His displeasure, there is a future where they will find rest, peace, and stability on the very land that once sought to cast them out."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, including Ibn Kathir, explain that these verses were revealed during the Makkan period when the Prophet Muhammad (peace be upon him) and his followers were experiencing intense pressure from the Quraysh. The disbelievers were not just rejecting the message; they were actively threatening to expel the believers from their homes. These verses serve as both a historical account of the struggles of past nations and a profound source of consolation for the early Muslims. They affirm the sunnah—the established way of Allah—that while tyrants may seem powerful for a moment, their ultimate destination is disappointment, for their authority is as flimsy as smoke, and their pride leads only to their own ruin."
+        },
+        {
+          "type": "quote",
+          "verseRef": "14:13",
+          "text": "Those who disbelieved said to their messengers, “We will expel you from our land, unless you return to our religion.” And their Lord inspired them: “We will destroy the wrongdoers.”",
+          "note": "When the world tries to push you away from your faith, remember that your ultimate home is with the One who created you."
+        },
+        {
+          "type": "narrative",
+          "text": "We then see a terrifying portrait of what happens to the stubborn tyrant. When they seek victory while rejecting the truth, they find only bitter defeat. The Quran describes their future vividly—a place where they will be forced to drink from sources that are foul and putrid. They will try to gulp this drink in their misery, but it will not pass, for death will seem to be attacking them from every side, yet they will not be granted the relief of death. This is the ultimate {{term:Batil}}—the state of chasing shadows that lead to endless suffering. It is a harsh reminder that when we build our lives on arrogance and rejection, we are building castles on sand that will surely wash away during the storm of the Day of Judgment."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the image of ashes in a storm. Allah compares the deeds of those who reject Him to a pile of ashes left out on a windy day. Just as the wind sweeps away the dust until nothing remains, the efforts and worldly successes of the disbelievers will be scattered and rendered useless because they were not anchored in faith. They think they have gained something through their pride, but they have no control over what they earned. This is the utmost misguidance. Meanwhile, Allah reminds us of His creative power, showing us that He created the heavens and the earth with purpose and truth. If He willed, He could replace us with an entirely new creation in a heartbeat, and that is not difficult for the Creator of all things."
+        },
+        {
+          "type": "quote",
+          "verseRef": "14:24",
+          "text": "Do you not see how God presents a parable? A good word is like a good tree—its root is firm, and its branches are in the sky.",
+          "note": "A heart filled with faith is like a tree that reaches for the heavens, grounded deeply in the soil of truth."
+        },
+        {
+          "type": "narrative",
+          "text": "As the Day of Judgment arrives, a chilling dialogue will unfold between the followers and the arrogant leaders who led them astray. The weak will plead, asking if there is any way to shield them from Allah’s punishment, but the leaders will simply shrug, admitting that they were lost themselves. Then, the most unsettling scene of all takes place: Satan himself will speak. When the matter is settled and there is no more chance for change, the devil will admit that while he invited them to sin, he had no real authority over them. He will tell them to blame their own choices, not him, and he will openly reject their worship. It is a sobering lesson on the power of our own free will and the importance of choosing our companions wisely."
+        },
+        {
+          "type": "narrative",
+          "text": "But look at the beautiful contrast for the righteous! Those who believed and did good deeds are welcomed into {{term:Jannah}}, a place where gardens are cooled by flowing rivers. They will dwell there forever by the permission of their Lord. The most striking detail is their greeting: they will greet one another with the word ‘Peace.’ It is a environment of total safety, free from the anxiety, conflict, and disappointment of the world. Their lives were like a tree with deep, solid roots—the good words and faith they carried inside them were anchored firmly in their souls, allowing their character to grow and reach toward the heavens, bearing fruit through every season of their lives."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about this as you close your day. Just as a tree cannot flourish without deep roots, your faith cannot withstand the storms of life without a strong, firm foundation. Do you seek to build your reputation on the winds of praise, or are you digging your roots deep into the soil of sincerity? Every good word you speak, every prayer you offer, and every act of kindness you perform is a nutrient for that tree. In a world that often feels like a stormy day blowing away the ashes of superficial goals, your faith in Allah remains the only thing that can stay grounded. Keep your roots deep, keep your intentions pure, and watch how the branches of your good deeds grow toward the light, reaching for the eternal success promised to those who remain steadfast."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If your faith were a tree, what are the 'roots' that keep you grounded during your most difficult days?",
+          "encouragement": "Take a moment to nurture those roots with a quiet prayer today."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "Roots of Faith, Fruits of Peace",
+      "verseRange": "14:25 – 14:36",
+      "readMinutes": 7,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Tawheed": {
+          "term": "Tawheed",
+          "arabic": "توحيد",
+          "meaning": "The fundamental Islamic belief in the absolute oneness of Allah."
+        },
+        "Shirk": {
+          "term": "Shirk",
+          "arabic": "شرك",
+          "meaning": "The act of associating partners with Allah, which is the gravest injustice."
+        },
+        "Fitrah": {
+          "term": "Fitrah",
+          "arabic": "فطرة",
+          "meaning": "The innate, pure human disposition towards recognizing and worshipping the Creator."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "As the golden sun begins to dip behind the rolling dunes, imagine yourself sitting under the shade of a sturdy, ancient tree. Allah describes the believer like this tree, whose roots are buried deep and whose branches reach toward the sky. It produces its fruit all the time, by the permission of its Lord, just as a heart grounded in {{term:Tawheed}} bears the fruit of good deeds in every season. The believer is constant, reliable, and deeply connected to the source of life. Allah presents these parables to the people so they may reflect on the stability that comes from a soul anchored in truth, never wavering even when the winds of life turn cold or harsh. This inner stillness is a gift for those who choose to nurture their connection with the Divine, ensuring they remain steady amidst the shifting sands of worldly existence."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period, a time of intense trial for the Prophet Muhammad and his companions. The early Muslims were facing persecution for their rejection of idol worship. These verses serve as a divine reassurance, contrasting the 'firm word' of faith with the 'bad word' of disbelief. The parable of the tree is a direct response to those who mocked the followers of the Prophet, reminding the believers that while the disbelievers may feel powerful today, their foundation is shallow and destined for ruin. The mention of Prophet Ibrahim is meant to comfort the Prophet Muhammad, linking his current struggle to the legacy of the patriarch who built the foundations of Makkah and prayed for the safety of his descendants and the Ummah."
+        },
+        {
+          "type": "quote",
+          "verseRef": "14:25",
+          "text": "It yields its fruits every season by the will of its Lord. God presents the parables to the people, so that they may reflect.",
+          "note": "A heart rooted in faith will always bear the fruits of kindness, no matter how harsh the world around it becomes."
+        },
+        {
+          "type": "narrative",
+          "text": "In sharp contrast, we see the 'bad tree'—a metaphor for the word of disbelief and the emptiness of {{term:Shirk}}. This tree is uprooted from the surface of the earth, lacking the deep, stabilizing roots needed to survive the storms of life. Without a foundation, it has no permanence, no growth, and no fruit. It is a hollow existence that offers no shelter or nourishment. Allah tells us that He keeps firm those who believe, securing their hearts with the firm word in this life and the next. While the wicked lead themselves astray by rejecting the truth, the believer finds their steps guided by the Almighty. This is a profound mercy, as it reminds us that our endurance is not merely our own effort, but a sustained grace from the One who truly does whatever He wills."
+        },
+        {
+          "type": "narrative",
+          "text": "We must look at those who exchanged the immense favor of Allah for disbelief, choosing to drag their families into the house of ruin. That destination, the Fire, is a heavy price to pay for a momentary ego. They set up rivals to Allah, attempting to mislead others from the straight path. To these people, the message is stern yet clear: enjoy your transient pleasures, for your eventual destination is the fire. This warning acts as a mirror to our own lives, urging us to be mindful of our choices. We are called to establish our prayers and be generous with what we have been given—both in secret and in public—before the arrival of a Day where currency has no value, and empty friendships provide no protection against the consequences of our deeds."
+        },
+        {
+          "type": "quote",
+          "verseRef": "14:36",
+          "text": "‘My Lord, they have led many people astray. Whoever follows me belongs with me; and whoever disobeys me—You are Forgiving and Merciful.’",
+          "note": "The true essence of leadership is inviting others to the path of light, while leaving the final judgment of their hearts to the infinite Mercy of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "Reflect now on the majesty of the Creator, who fashioned the heavens and the earth, sending down life-giving rain to produce fruits for your sustenance. He is the One who committed the vast oceans to your service, allowing ships to sail at His command, and He subjected the rivers to flow for your benefit. His mastery over the universe is constant, as the sun and the moon move in their precise orbits, and the transition of night and day marks the rhythm of our lives. These are not merely natural phenomena; they are signs of His love and care for humanity. He has given you something of everything you asked of Him, yet, when we try to count His blessings, they are truly beyond enumeration. How often do we forget to pause and offer our sincere gratitude to Him?"
+        },
+        {
+          "type": "narrative",
+          "text": "The human tendency is often towards ingratitude and injustice against the {{term:Fitrah}} within us. We are quick to complain about what we lack while failing to see the infinite provisions that sustain us every breath. This segment of the Surah turns our attention to Ibrahim, the father of the prophets. Even after all his trials, his first prayer for his city was for its security and peace. He begged Allah to keep him and his sons away from the worship of idols. This teaches us that even the most righteous of people are constantly vigilant against the corruption of their hearts. They recognize that faith is a fragile gift that must be protected, nurtured, and guarded against the subtle temptations that lead astray, ensuring our devotion remains pure and solely for the One."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this part of the journey through Surah Ibrahim, remember the legacy of the Khalil, the Friend of Allah. His prayer is a template for our own prayers for our families and communities. He expressed a deep, human compassion, knowing that some would stray, yet he left their final outcome in the hands of the Forgiving and the Merciful. This teaches us to be firm in our own principles while maintaining a heart of mercy for those around us. As the stars begin to twinkle above, let your heart settle into the truth of these verses. You are being invited to root your life in faith, to be the tree that provides shade, to be the person who is thankful, and to be a witness to the profound, unending mercy of your Lord."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you were to count the blessings you received today, which one would you choose to start with, and how can you show your gratitude for it right now?",
+          "encouragement": "Small acts of gratitude open the doors to even greater blessings in your life."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "The Legacy of Ibrahim’s Prayer",
+      "verseRange": "14:37 – 14:52",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Tawakkul": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one's complete trust and reliance in Allah's plan."
+        },
+        "Ikhlas": {
+          "term": "Ikhlas",
+          "arabic": "إِخْلَاص",
+          "meaning": "Sincerity of intention in every act done for the sake of Allah."
+        },
+        "Akhirah": {
+          "term": "Akhirah",
+          "arabic": "آخِرَة",
+          "meaning": "The eternal life of the Hereafter that follows our time on earth."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear friend. Imagine sitting with me as the lantern light flickers softly against these cave walls. We are tracing the final heartbeats of Surah Ibrahim. Our Prophet Ibrahim (peace be upon him) stands in the barren, uncultivated valley of Makkah. He has left his family there, not out of neglect, but with deep {{term:Tawakkul}}. He looks toward the Sacred House and makes a heartfelt plea. He does not ask for riches or worldly fame; he asks for his offspring to be people who establish prayer. He prays that the hearts of people everywhere might yearn for that sacred ground, and that they may be provided with fruits, so that they learn to be grateful. His life is a testament to the power of a believer’s conversation with their Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, such as Ibn Kathir, explain that these final verses of Surah Ibrahim serve as a spiritual bridge between the legacy of the prophets and the warnings for those who reject the truth. The earlier verses depict the supplications of Ibrahim as he settled Hajar and baby Ismail in Makkah, while the latter part of the Surah addresses the polytheists of Makkah, reminding them that they are not beyond the reach of divine justice. These verses were revealed to comfort the Prophet Muhammad (peace be upon him) during the difficult years in Makkah, affirming that Allah is fully aware of the schemes of the oppressors and that the truth will ultimately prevail, just as it did for the prophets before him."
+        },
+        {
+          "type": "quote",
+          "verseRef": "14:37",
+          "text": "“Our Lord, I have settled some of my offspring in a valley of no vegetation, by Your Sacred House, our Lord, so that they may perform the prayers.”",
+          "note": "True success begins when we place our loved ones under the protection of Allah through our sincere prayers."
+        },
+        {
+          "type": "narrative",
+          "text": "As the Surah unfolds, Ibrahim continues his conversation with Allah, knowing that nothing, whether concealed in his heart or declared by his tongue, is hidden from the Almighty. He expresses immense gratitude for being granted children in his old age—Ishmael and Isaac. With {{term:Ikhlas}}, he asks that he and his descendants be consistent in their prayers. He does not pray for himself alone; he includes his parents and all believers in his request for forgiveness on the Day of Reckoning. This teaches us that the mark of a righteous person is their constant desire to see goodness spread to those around them, spanning generations and crossing the boundaries of time."
+        },
+        {
+          "type": "narrative",
+          "text": "The tone then shifts, carrying a stern warning to those who persist in wrongdoing. We are told to never imagine that Allah is unaware of the oppressors. He gives them a period of respite, but their final destination is a Day when sights will be frozen in absolute terror. On that Day, the wicked will look up with fixed, unblinking gazes, their hearts feeling completely empty. They will beg for just a little more time to do good, to follow the messengers they previously ignored. Yet, it will be said to them: did you not once swear that your ways would never change? They lived in the homes of those who were destroyed before them, seeing the clear lessons, but they chose to remain blind to the signs."
+        },
+        {
+          "type": "quote",
+          "verseRef": "14:52",
+          "text": "“This is a proclamation for mankind, that they may be warned thereby, and know that He is One God, and that people of understanding may remember.”",
+          "note": "The Quran is not just a book; it is a light that clears the fog from our hearts and minds."
+        },
+        {
+          "type": "narrative",
+          "text": "Even though their plans were massive, enough to potentially move mountains, Allah reminds us that their schemes are always within His grasp. Do not think that Allah breaks His promises to His messengers; He is the Mighty and the Avenger. On the day the earth and heavens are transformed into a new reality, every single soul will emerge before the One, the Irresistible. The sinners will be seen chained together, dressed in garments of burning pitch, with the Fire covering their faces. This is how each soul will be repaid for its choices, for Allah is swift and precise in His accounting. Nothing is forgotten, and every small act of good or evil will be balanced with perfect justice."
+        },
+        {
+          "type": "narrative",
+          "text": "We conclude with the realization that this Quran is a notification, a light meant to awaken our sleeping souls to the reality of the {{term:Akhirah}}. It is a reminder for every human being that there is only one God, worthy of all devotion. When we read these verses, we are being invited to join the ranks of those with understanding—those who pause, reflect, and allow the word of Allah to transform their behavior. The legacy of Ibrahim is not just history; it is a living guidance. By accepting this message, we find the courage to live a life of gratitude, the patience to endure trials, and the hope that our own prayers will one day echo in the chambers of mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "So, as you step away from this quiet moment, carry the strength of Ibrahim with you. Remember that when life feels like a valley with no vegetation, your connection to Allah remains your greatest provision. Your prayers for your family, your quiet gratitude, and your commitment to the truth are the anchors that hold you steady in an ever-changing world. The accountability of that final day should not bring despair, but rather a focused clarity to live beautifully today. May your heart be among those that incline toward the truth, and may you find yourself among those who, having heard the reminder, chose to act with wisdom and grace until the very end."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you could offer one sincere prayer for your family today, much like Ibrahim’s prayer for his children, what is the most important quality you would ask Allah to instill in them?",
+          "encouragement": "Whatever you whisper in prayer today, know that the Hearer of all supplications is listening with boundless mercy."
+        }
+      ]
+    }
+  ]
+}

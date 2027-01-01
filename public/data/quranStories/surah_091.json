@@ -1,0 +1,93 @@
+{
+  "surahNumber": 91,
+  "name": "سُورَةُ الشَّمۡسِ",
+  "englishName": "Ash-Shams",
+  "meaning": "The Sun",
+  "revelation": "Meccan",
+  "totalVerses": 15,
+  "headline": "The Light Within Your Soul",
+  "summary": "Full zero-truncation storybook covering all 15 verses of Surah Ash-Shams (The Sun) across 1 rich episode.",
+  "tags": [
+    "short",
+    "gratitude"
+  ],
+  "scene": "desert_sunset",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Light Within Your Soul",
+      "verseRange": "91:1 – 91:15",
+      "readMinutes": 7,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Tazkiyah": {
+          "term": "Tazkiyah",
+          "arabic": "تزكية",
+          "meaning": "The process of purifying the heart and soul from impurities and ego-driven desires."
+        },
+        "Fitrah": {
+          "term": "Fitrah",
+          "arabic": "فطرة",
+          "meaning": "The natural, innate disposition of a human being toward truth and goodness."
+        },
+        "Thamud": {
+          "term": "Thamud",
+          "arabic": "ثمود",
+          "meaning": "An ancient powerful civilization known for carving homes into mountains who rejected their prophet."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine sitting quietly as the sun dips below the horizon, painting the sky in colors only Allah could design. Surah Ash-Shams begins with these breathtaking oaths by the sun and its glorious light. Have you ever noticed how the moon patiently waits to follow the sun? Or how the day reveals the world in all its detail, only for the night to arrive like a soft velvet blanket, concealing the earth in shadows? These are not just cycles of nature; they are deliberate signs of the One who built the sky and leveled the earth. When we observe the {{term:Fitrah}} within us, we recognize that just as there is order in the heavens, there is a design for our own inner world, crafted with care by the Architect of everything."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Ash-Shams is a Makki revelation, sent during a time when the Prophet Muhammad (peace be upon him) and his followers were facing intense opposition. The Surah emphasizes individual accountability, serving as a powerful reminder to the Meccan disbelievers that their choices have eternal consequences. By referencing the story of the people of Thamud, Allah reminds the audience that arrogance does not grant immunity from divine justice, and that those who reject the truth eventually face the outcome of their own corruption."
+        },
+        {
+          "type": "quote",
+          "verseRef": "91:1",
+          "text": "By the sun and its brightness.",
+          "note": "Everything in the universe moves with a purpose, showing us that our lives too are guided by divine wisdom."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah draws our attention to the human soul, an incredible creation that He proportioned with perfect balance. He did not leave us in the dark; He inspired the soul to recognize the path of wickedness and the path of righteousness. This is the ultimate test of our existence. Success is not measured by the wealth we accumulate or the status we build, but by the {{term:Tazkiyah}}—the active purification of our hearts. When we choose to polish our character and steer away from darkness, we are reaching for the success Allah promised. Conversely, when we bury our soul under the weight of sins and disregard our conscience, we are heading toward a devastating failure that impacts our peace of mind and our standing with our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "History teaches us through the tragedy of {{term:Thamud}}. They were a gifted, powerful people who built vast dwellings, yet their hearts became hardened by pride. They denied the messenger who came to warn them, not because they lacked proof, but because their arrogance blinded them. When the Prophet Salih (peace be upon him) brought them a miraculous she-camel from Allah, he gave them a simple, clear command: let her drink. The water was a test for their community. By threatening the she-camel, they were really challenging the authority of Allah. They chose to follow their most wretched individual, a leader who incited them to commit a crime of immense proportions, showing that the influence of a corrupt heart can pull an entire community toward destruction."
+        },
+        {
+          "type": "narrative",
+          "text": "The rebellion of Thamud was not just a historical event; it was a total rejection of goodness. They mocked the messenger and hamstrung the she-camel, an act of sheer cruelty. Because they had crossed the final boundary, Allah sent down a punishment that swept them away entirely. He leveled them for their sins, showing that when a society abandons its moral compass and actively fights against the truth, it cannot stand. Their destruction was absolute, serving as a sobering lesson for all generations that follow. It reminds us that our earthly power, no matter how great, is fragile compared to the sovereignty of the One who holds the stars in place and sustains the cycle of the sun and the moon."
+        },
+        {
+          "type": "quote",
+          "verseRef": "91:15",
+          "text": "And He does not fear the consequence thereof.",
+          "note": "Allah is beyond the reach of human opposition; His justice is absolute and perfect."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, reflect on the power of your choices. Each day is a sunrise, a new opportunity to feed your soul with good deeds and light. Just as the night covers the earth, we might hide our mistakes from others, but we must remember that Allah sees everything. The story of Thamud is a call to awaken our hearts before our time is up. Do not let your pride be the barrier between you and the guidance you need. Instead, strive to be among those who cleanse their hearts and hold onto their purpose, even when the world around you seems to be drifting toward the ways of those who came before."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the balance Allah placed in your soul. Every time you hold back a harsh word, give charity, or pray with focus, you are choosing righteousness. Every time you ignore your inner alarm bells, you risk covering that inner light with darkness. You are the architect of your own afterlife, guided by the clear signs of the Quran. Let the imagery of the sun, the moon, and the day inspire you to live with clarity. You have been given a soul capable of recognizing beauty and truth; nurture it, protect it, and keep it clean. Walk through your day with the awareness that Allah is watching, not to punish, but to witness your sincere effort to find Him and to succeed in the journey that matters most."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, remember that the destruction of those who rebelled was an act of justice, not a sign of fear. Allah does not fear any consequences, for everything returns to Him. This should bring you comfort: if you are living in truth, you have nothing to fear because you are under the care of the Most Merciful. Let your heart be like the day that reveals the truth, open and honest, rather than the darkness that hides corruption. May your light grow brighter every day, and may your deeds reflect a soul that has found the path to purification. This is the wisdom of the sun and the soul, a timeless rhythm that connects us to the heavens and prepares us for the final return to our Sustainer."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one area of your life where you feel you need to perform more 'Tazkiyah' (purification) to better align with your natural goodness?",
+          "encouragement": "Take this intention to your next prayer and ask Allah to soften your heart and guide your steps."
+        }
+      ]
+    }
+  ]
+}

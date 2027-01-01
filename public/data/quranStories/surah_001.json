@@ -1,0 +1,103 @@
+{
+  "surahNumber": 1,
+  "name": "سُورَةُ ٱلْفَاتِحَةِ",
+  "englishName": "Al-Faatiha",
+  "meaning": "The Opening",
+  "revelation": "Meccan",
+  "totalVerses": 7,
+  "headline": "The Doorway to a Quiet Heart",
+  "summary": "Full zero-truncation storybook covering all 7 verses of Surah Al-Faatiha (The Opening) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "open_book",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Doorway to a Quiet Heart",
+      "verseRange": "1:1 – 1:7",
+      "readMinutes": 7,
+      "scene": "open_book",
+      "vocab": {
+        "Basmalah": {
+          "term": "Basmalah",
+          "arabic": "بَسْمَلَة",
+          "meaning": "The opening phrase 'Bismillah ir-Rahman ir-Rahim,' meaning 'In the name of Allah, the Entirely Merciful, the Especially Merciful.'"
+        },
+        "Rabb": {
+          "term": "Rabb",
+          "arabic": "رَبّ",
+          "meaning": "The Lord, Creator, and caring Sustainer who nurtures and guides all of creation stage by stage."
+        },
+        "Ibadah": {
+          "term": "Ibadah",
+          "arabic": "عِبَادَة",
+          "meaning": "Loving worship, devotion, and obedience offered sincerely to Allah alone."
+        },
+        "Sirat": {
+          "term": "Sirat",
+          "arabic": "صِرَاط",
+          "meaning": "A clear, wide, and direct road leading safely home, used in the Quran for the straight path to Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Picture yourself stepping up to a quiet, carved wooden door at dusk. A warm lantern glows on the stone beside you, and inside waits a vast library holding every comfort, answer, and light your heart will ever search for. Surah Al-Faatiha—literally \"The Opening\"—is the key that unlocks that door. You probably know these seven short verses by heart and whisper them at least seventeen times a day during prayer. Yet when life grows busy, it is so easy to rush past familiar words without letting them sink in. Tonight, let us slow down, take a calm breath, and walk through Al-Faatiha one gentle step at a time."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Faatiha was revealed early in Makkah, during the quiet, courageous beginnings of Islam when the Prophet Muhammad (peace be upon him) and his companions were first establishing the daily prayer. Unlike many longer chapters revealed piece by piece over years, mainstream scholars teach that Al-Faatiha was revealed together as a single, complete gift. Because it gathers the core message of the entire Quran—who Allah is, why we exist, and how to walk home to Him—it is known as Umm al-Kitab (the Mother of the Book), Al-Shafiyah (the Healing), and the \"seven oft-repeated verses.\" In an authentic Hadith Qudsi recorded in Sahih Muslim, Allah reveals that He divided Al-Faatiha between Himself and His servant into two halves—half in praise of Him, and half as a deeply personal conversation of prayer."
+        },
+        {
+          "type": "quote",
+          "verseRef": "1:1",
+          "text": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+          "note": "Every meaningful beginning starts by placing your trust in mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "Before you praise Allah, before you ask Him for anything at all, the very first line places the {{term:Basmalah}} on your lips. Saying Bismillah means you are stepping forward not on your own fragile strength, but leaning gently on the name of Allah. Notice how the verse pairs two shades of mercy: Ar-Rahman, the vast, overflowing mercy that blankets every single creature on earth—believer and disbeliever, sparrow and whale—and Ar-Rahim, the tender, enduring mercy specially promised to those who turn back to Him. Classic scholars like Ibn Kathir remind us that when you begin your meals, your work, or even a hard conversation with this phrase, ordinary moments quietly transform into sheltered, blessed spaces."
+        },
+        {
+          "type": "narrative",
+          "text": "With your heart anchored in mercy, the second verse rises naturally: all praise belongs to Allah, {{term:Rabb}} of all the worlds. In English we say \"Lord,\" yet Rabb carries a warmer richness—it means the One who creates, nourishes, heals, and gently raises every leaf, galaxy, and heartbeat stage by stage. Then verse three repeats Ar-Rahman, Ar-Rahim right before verse four announces that He is Sovereign of the Day of Judgment. Think about the kindness of that order. One day every choice will be weighed with perfect justice, and yet the Judge waiting on that throne is the very same One whose mercy surrounds you today. Praise fills us with love; accountability keeps our feet steady."
+        },
+        {
+          "type": "quote",
+          "verseRef": "1:5",
+          "text": "It is You we worship and You we ask for help.",
+          "note": "Here, talking about Allah turns into speaking straight to Him."
+        },
+        {
+          "type": "narrative",
+          "text": "Something breathtaking happens in the fifth verse. For the first four lines, we spoke about Allah. Now, suddenly, the curtain parts and we speak directly to Him: \"It is You.\" As Imam Al-Sa'di explains, placing \"You\" first is a quiet vow of sincerity—meaning Him alone, never ego, status, or the approval of crowds. First comes {{term:Ibadah}}, loving obedience and devotion, and immediately after comes asking for His help. Because without His strength, even a single prayer or good habit feels too heavy to carry. And notice we say \"we,\" never \"I.\" Even when you pray alone in a silent room at dawn, your voice rises alongside millions of brothers and sisters around the globe."
+        },
+        {
+          "type": "narrative",
+          "text": "Now your heart is humble, grateful, and leaning on Allah. If He invited you right then to ask for one gift above all others, what would you request? Comfort? Money? An easier week? Instead, in verse six, Allah Himself puts the single greatest wish on your tongue: guide us to the {{term:Sirat}} al-Mustaqim—the straight path. You might wonder why a believing heart still begs for guidance seventeen times a day. It is because guidance is not a ticket you stamp once in your life; it is fresh light for every turn ahead. A kind word instead of a sharp reply, patience in traffic, choosing honesty when no one sees—every small step needs His light."
+        },
+        {
+          "type": "quote",
+          "verseRef": "1:7",
+          "text": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.",
+          "note": "Guidance has both clear footprints to follow and quiet dangers to avoid."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verse paints the straight path so we can actually recognize it. We ask to walk with those Allah has blessed—whom the Quran elsewhere describes as the prophets, the truthful, the martyrs, and the righteous. They are people who paired sound knowledge with sincere, living action. Then we ask for protection from two imbalances that scholars like Ibn Kathir and Maariful Quran explain gently as warnings for every human heart. One path belongs to those who know the truth clearly yet turn away out of pride or stubbornness, evoking Allah's anger. The other belongs to those who wander with passion and guesswork without seeking true knowledge, ending up astray. Al-Faatiha teaches us to hold both lamps together: honest learning and humble obedience."
+        },
+        {
+          "type": "narrative",
+          "text": "Think back to that Hadith Qudsi whenever you finish these seven verses. When you say \"Praise be to Allah,\" He responds, \"My servant has praised Me.\" When you speak of His mercy, He says, \"My servant has extolled Me.\" When you declare Him Sovereign of the final day, He says, \"My servant has glorified Me.\" When you promise your worship and ask for help, He says, \"This is between Me and My servant, and My servant shall have what he asks for.\" And when you ask for the straight path, He replies that it is yours. Next time you stand on your prayer mat, do not hurry. Pause after each verse, breathe, and remember: the Lord of the worlds is truly listening."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Which single verse of Al-Faatiha felt loudest to your heart tonight, and how can you pause on it for two extra seconds during your next prayer?",
+          "encouragement": "You never have to walk the straight path perfectly today—just honestly, one prayer at a time."
+        }
+      ]
+    }
+  ]
+}

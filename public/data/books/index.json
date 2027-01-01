@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2026-12-30",
+  "books": [
+    {
+      "id": "seerah-vol-1",
+      "title": "Seerah Volume 1: The Light of Makkah — Birth, Youth & First Revelation",
+      "subtitle": "From the Year of the Elephant to standing at Mount Safa",
+      "category": "seerah",
+      "description": "Begin the journey of Prophet Muhammad ﷺ — Arabia before Islam, his blessed birth and desert childhood, youth as Al-Amin, marriage to Khadijah (RA), Cave Hira, and the first call to truth.",
+      "coverScene": "makkah_hills",
+      "chapterCount": 5,
+      "totalWords": 8189,
+      "totalMinutes": 46,
+      "filename": "seerah-vol-1.json"
+    },
+    {
+      "id": "seerah-vol-2",
+      "title": "Seerah Volume 2: Trials, Patience & The Night Journey",
+      "subtitle": "From boycott and grief to the highest heavens",
+      "category": "seerah",
+      "description": "Walk through the hardest years in Makkah — steadfast faith during the boycott, the Year of Sorrow, the mercy of Ta’if, and the awe-inspiring journey of Isra and Mi’raj.",
+      "coverScene": "moon_stars",
+      "chapterCount": 5,
+      "totalWords": 8502,
+      "totalMinutes": 48,
+      "filename": "seerah-vol-2.json"
+    },
+    {
+      "id": "seerah-vol-3",
+      "title": "Seerah Volume 3: The Hijrah & Building Madinah",
+      "subtitle": "Leaving home for Allah and planting a community of mercy",
+      "category": "seerah",
+      "description": "Follow the pledges of Aqabah, the dramatic migration through Cave of Thawr, the joy of arrival in Madinah, the bond of brotherhood, and the courage of the early defense of faith.",
+      "coverScene": "madinah_palms",
+      "chapterCount": 5,
+      "totalWords": 8393,
+      "totalMinutes": 47,
+      "filename": "seerah-vol-3.json"
+    },
+    {
+      "id": "seerah-vol-4",
+      "title": "Seerah Volume 4: Victory, Mercy & Eternal Legacy",
+      "subtitle": "From Hudaybiyyah to the Farewell Sermon",
+      "category": "seerah",
+      "description": "Witness the wisdom of patience at Hudaybiyyah, the astonishing forgiveness at the Conquest of Makkah, the timeless charter of the Farewell Sermon, and the enduring light of the Prophet’s ﷺ example.",
+      "coverScene": "olive_tree",
+      "chapterCount": 5,
+      "totalWords": 8389,
+      "totalMinutes": 49,
+      "filename": "seerah-vol-4.json"
+    },
+    {
+      "id": "quran-story-book",
+      "title": "The Story of the Quran",
+      "subtitle": "From the first “Read” to a living miracle preserved forever",
+      "category": "quran",
+      "description": "Discover how the Quran descended over twenty-three transformative years, how it was cherished in memory and parchment, compiled with utmost care, and how its guidance still speaks directly to every human heart.",
+      "coverScene": "open_book",
+      "chapterCount": 5,
+      "totalWords": 8258,
+      "totalMinutes": 46,
+      "filename": "quran-story-book.json"
+    }
+  ]
+}

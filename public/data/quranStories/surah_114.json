@@ -1,0 +1,88 @@
+{
+  "surahNumber": 114,
+  "name": "سُورَةُ النَّاسِ",
+  "englishName": "An-Naas",
+  "meaning": "Mankind",
+  "revelation": "Meccan",
+  "totalVerses": 6,
+  "headline": "Finding Refuge in Allah’s Protection",
+  "summary": "Full zero-truncation storybook covering all 6 verses of Surah An-Naas (Mankind) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Finding Refuge in Allah’s Protection",
+      "verseRange": "114:1 – 114:6",
+      "readMinutes": 7,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Rabb": {
+          "term": "Rabb",
+          "arabic": "رَبّ",
+          "meaning": "The Lord and Cherisher who creates, sustains, and guides all of existence."
+        },
+        "Waswas": {
+          "term": "Waswas",
+          "arabic": "وَسْوَاس",
+          "meaning": "The subtle, persistent whisper that suggests evil or doubt into the human heart."
+        },
+        "Jinn": {
+          "term": "Jinn",
+          "arabic": "جِنّ",
+          "meaning": "Beings created from smokeless fire who share the capacity for free will and choice with humans."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear student of the Quran, to this quiet sanctuary. Imagine sitting with me as the golden hour fades, the warmth of the lantern casting soft shadows against the cave walls. We are opening the final chapter of the Holy Quran, Surah An-Naas. It is a powerful shield, a spiritual embrace from our Creator. In this life, we often feel the weight of invisible pressures—fears, doubts, and worries that seem to appear from nowhere. Allah, in His infinite mercy, has given us these verses to act as a fortress. As we step into these words, let us breathe deeply and prepare our hearts to receive the protection of the {{term:Rabb}}, the one who sustains every fiber of our being. This Surah is not just a recitation; it is a conversation with the One who knows every secret thought resting within your chest."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, such as Imam Ibn Kathir, explain that these final two Surahs, Al-Falaq and An-Naas, were revealed during a period when the Prophet Muhammad (peace be upon him) was targeted by the black magic of Labid ibn al-A'sam. The enemy attempted to harm the Prophet by using his hair and items from a comb. Allah revealed these verses as a means of healing and safeguarding. When the Prophet recited them, the knots used in the magic were undone, and he felt immediate relief. While these verses carry the weight of that historical moment, their application is timeless. They are specifically designed for every believer who seeks to protect their faith and peace of mind from the negative influences that seek to disrupt our inner connection with Allah."
+        },
+        {
+          "type": "quote",
+          "verseRef": "114:1",
+          "text": "Say, ‘I seek refuge in the Lord of mankind,’",
+          "note": "We begin by acknowledging our total dependence on the One who loves and guides us."
+        },
+        {
+          "type": "narrative",
+          "text": "The opening verse is a declaration of trust. When we say ‘I seek refuge,’ we are metaphorically running to the safest place in the universe. We call upon the {{term:Rabb}}, the Lord of all humanity. In the second and third verses, Allah describes Himself as the King and the God of mankind. This is a profound shift in focus. By acknowledging Him as our King, we recognize His absolute authority over every situation. By acknowledging Him as our God, we submit our worship and our love solely to Him. When you feel overwhelmed by the noise of the world, remember this hierarchy. The person who fears the King of all humanity does not need to fear the small, petty pressures of the world. He is the master of all existence, and He is listening to your specific request for safety right now."
+        },
+        {
+          "type": "narrative",
+          "text": "Now we address the source of our inner struggle. Verse four speaks of the {{term:Waswas}}, the sneaky whisperer who retreats when the name of Allah is mentioned. This whisperer is persistent and subtle. It does not shout; it suggests. It plants a tiny doubt about your worth, a small worry about your future, or an unkind thought about a friend. It thrives on shadows, waiting for moments when you are distracted or tired. But notice how this verse teaches us to frame the problem: the evil is not in the events themselves, but in the insidious nature of the whisper that tries to disconnect us from our faith. Recognizing this pattern is the first step toward reclaiming your peace. You are not your thoughts, and you are certainly not the voice that invites you toward despair or pride."
+        },
+        {
+          "type": "quote",
+          "verseRef": "114:6",
+          "text": "‘From among jinn and among people.’",
+          "note": "The sources of negative influence are varied, but Allah’s protection covers them all."
+        },
+        {
+          "type": "narrative",
+          "text": "Verse five highlights where this whispering takes place: into the very hearts and chests of mankind. This is the most intimate space we possess, the seat of our intention and our faith. The whisperer seeks to occupy this space to foster anxiety or arrogance. Then, verse six gives us the full picture of where these influences originate: from both the {{term:Jinn}} and our fellow human beings. Sometimes, the negative influence comes from the unseen, but often, it comes from the people around us—those who might encourage us to abandon our values or lose hope. By acknowledging both sources, we learn to guard our hearts against all forms of negativity, whether they are invisible impulses or the words of others that discourage us from doing what is right."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this episode, reflect on the beauty of this protection. Allah did not just ask us to be strong on our own; He gave us a way to lean on His strength. This Surah is the final seal of the Quran, reminding us that after all our learning, our growth, and our trials, our ultimate destination is reliance on Him. The whisperer is weak, and its strategy of sneaking around reveals its lack of true power. By turning to the King of mankind, you are aligning yourself with the ultimate Source of security. No matter how loud the world gets or how persistent the doubts in your heart may feel, remember these six verses. They are the armor you carry with you throughout every day, a silent prayer that turns your heart back to the Source of all light."
+        },
+        {
+          "type": "narrative",
+          "text": "Take a moment to sit in the silence created by these verses. You have explored the depths of Surah An-Naas, learning that your refuge is not in the opinions of others or your own shaky strength, but in the unwavering authority of your Creator. As you go back into your daily routine, carry this sense of security with you. When you feel a nudge of worry or a whisper of hesitation, recite these verses softly to yourself. They are more than just words; they are an invitation to step out of the chaos and into the sanctuary of divine presence. You are protected, you are known, and you are never truly alone, for your Lord is the Sovereign and the God of all existence, holding your heart in His care."
+        },
+        {
+          "type": "reflection",
+          "prompt": "What is one recurring 'whisper' or doubt that you find challenging, and how can remembering Allah as 'The King' help you silence it today?",
+          "encouragement": "Be gentle with your heart, for Allah loves the one who turns to Him for protection."
+        }
+      ]
+    }
+  ]
+}

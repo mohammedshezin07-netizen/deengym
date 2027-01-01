@@ -1,0 +1,736 @@
+{
+  "surahNumber": 5,
+  "name": "سُورَةُ المَائـِدَةِ",
+  "englishName": "Al-Maaida",
+  "meaning": "The Table",
+  "revelation": "Medinan",
+  "totalVerses": 120,
+  "headline": "The Grand Covenant of Divine Guidance",
+  "summary": "Full zero-truncation storybook covering all 120 verses of Surah Al-Maaida (The Table) across 10 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Grand Covenant of Divine Guidance",
+      "verseRange": "5:1 – 5:12",
+      "readMinutes": 5,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Covenants": {
+          "term": "Uqud",
+          "arabic": "عُقُود",
+          "meaning": "All binding obligations, promises, and legal agreements made between people or with God."
+        },
+        "Ihram": {
+          "term": "Ihram",
+          "arabic": "إِحْرَام",
+          "meaning": "The sacred state of spiritual and physical purity entered by pilgrims for Hajj or Umrah."
+        },
+        "Purification": {
+          "term": "Tahara",
+          "arabic": "طَهَارَة",
+          "meaning": "Spiritual and physical cleanliness achieved through water or clean soil before prayer."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, my dear friend, to the quiet warmth of our sanctuary. Tonight, we open the pages of Surah Al-Maaida, a magnificent chapter revealed in Medina during a time when the Islamic community was expanding, maturing, and learning how to structure an entire society upon divine ethics. Surah Al-Maaida begins by calling upon our deepest sense of honor, reminding us of our {{term:Covenants}} and the sacred duties we carry. As we walk through verses 1 through 12, we find an exquisite blend of legal rulings, dietary guidelines, laws of purity, and reminders of past nations, all designed to wrap our hearts in gratitude and keep our feet firmly planted on the straight path of justice."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Maaida was revealed during the later years in Medina, close to the Farewell Pilgrimage. Scholars of Tafsir explain that it addresses the final stages of legislation for the Muslim ummah. It provides clear rulings on personal conduct, dietary laws, pilgrimage boundaries, justice in the face of hostility, and spiritual purification, cementing the completion of Islam as a comprehensive way of life."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:1",
+          "text": "O you who have believed, fulfill all contracts. Lawful for you are the animals of grazing livestock except for that which is recited to you in this Qur'an - hunting not being permitted while you are in the state of ihram.",
+          "note": "God opens this profound surah by reminding us that keeping our word is foundational to faith."
+        },
+        {
+          "type": "narrative",
+          "text": "The opening verses set a tone of supreme mindfulness. Believers are commanded to honor every lawful commitment they make. Grazing livestock are permitted for consumption, with specific exceptions, but during the sacred state of {{term:Ihram}}, hunting wild game is restricted to test our discipline and respect for God's sanctuary. We are taught not to let past grievances or the hatred of those who once barred us from the Sacred Mosque push us into transgression. Instead, the Quran charts a revolutionary path for human interaction: cooperate with one another in righteousness and piety, but never cooperate in sin and hostility. Fear God, for His justice is absolute."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving forward to verses 3 through 5, the Quran outlines clear dietary boundaries, prohibiting carrion, flowing blood, swine flesh, and animals dedicated to other than God, along with those killed by violence or wild beasts. Yet, divine mercy shines brightly at the end of verse 3: whoever is driven by severe hunger without any intentional leaning toward sin finds God forgiving and merciful. The text then answers questions about lawful foods, permitting the catch of trained hunting animals like dogs and falcons when God's name is mentioned over them. Furthermore, the food and chaste women of the People of the Scripture are made lawful for believers, provided marriages are built on genuine chastity rather than secret illicit relations."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:3",
+          "text": "This day I have perfected for you your religion and completed My favor upon you and have approved for you Islam as religion.",
+          "note": "A monumental declaration marking the completion of God's guidance for humanity."
+        },
+        {
+          "type": "narrative",
+          "text": "Verse 6 introduces the beautiful law of {{term:Purification}}, detailing how to prepare for prayer through Wudu. When rising for salah, we wash our faces, arms to the elbows, wipe our heads, and wash our feet to the ankles. If water is unavailable due to illness, travel, or natural needs, dry ablution with clean sand or earth provides a pure alternative. God explicitly notes that these rules are never meant to burden us; rather, they are designed to purify our bodies and souls, completing His blessings so that we may live in constant gratitude. We are reminded in verse 7 of our eternal covenant, echoing our profound declaration of 'We hear and we obey.'"
+        },
+        {
+          "type": "narrative",
+          "text": "As we journey through verses 8 to 11, the Quran elevates our moral responsibility to breathtaking heights. Believers are commanded to stand firmly as witnesses for justice, never allowing personal hatred toward any group to deflect us from absolute fairness. Justice is declared to be closest to true God-consciousness. Verses 9 and 10 contrast the immense forgiveness and great reward promised to righteous doers with the painful reality awaiting those who reject clear signs. Verse 11 gently recalls how God protected the fledgling Muslim community when hostile hands were stretched out against them, teaching us to place our absolute trust in Him alone."
+        },
+        {
+          "type": "narrative",
+          "text": "The episode concludes in verse 12 by looking back at the Children of Israel, reminding us of the twelve leaders appointed among them and the divine pledge established. God promised His constant presence if they established prayer, gave charity, believed in His messengers, supported them, and gave a righteous loan to God. In return, He promised to erase their misdeeds and admit them into gardens watered by flowing rivers. Yet, those who broke their covenant and disbelieved after that clear guidance strayed far from the soundness of the way. Let us hold fast to our own covenant with our Lord, walking each day with integrity, gratitude, and steadfast devotion."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what area of your daily life—whether in keeping promises, treating others justly, or maintaining your daily prayers—can you better honor your covenant with God today?",
+          "encouragement": "May your steps today be guided by integrity and your heart filled with the peace of obedience."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Weight of Broken Covenants",
+      "verseRange": "5:13 – 5:24",
+      "readMinutes": 5,
+      "scene": "open_book",
+      "vocab": {
+        "qaswa": {
+          "term": "Qaswa",
+          "arabic": "قَسْوَة",
+          "meaning": "A spiritual hardness of the heart that blocks out divine light and mercy."
+        },
+        "noor": {
+          "term": "Noor",
+          "arabic": "نُور",
+          "meaning": "Divine light that pierces through darkness and guides humanity to peace."
+        },
+        "awliya": {
+          "term": "Awliya",
+          "arabic": "أَوْلِيَاء",
+          "meaning": "Close friends, protectors, or those who claim a special kinship with the Almighty."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of 'Deen & Discipline'. In our journey through Surah Al-Maaida, we now step into verses 13 through 24. Here, the divine narrative addresses the consequences of breaking sacred promises and turning away from divine guidance. When communities repeatedly violate their covenants with the Creator, a heavy spiritual {{term:qaswa}} settles over their hearts, making them rigid and unreceptive to truth. They begin to twist words out of their proper contexts, conveniently forgetting portions of the reminders given to them. Yet, even amidst widespread deceit and broken trust, mercy remains a guiding pillar, teaching us that patience and forgiveness are marks of high character."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "As explained by commentators like Ibn Kathir and Al-Sa'di, these verses address the historical attitudes of preceding religious communities who altered scriptures, broke their covenants with God, and fell into sectarian animosity. By reminding the early Muslim community of these past errors, the Quran serves as a vital wake-up call to guard their own faith, unity, and adherence to the final revelation brought by Prophet Muhammad, peace be upon him."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:13",
+          "text": "So for their breaking of the covenant We cursed them and made their hearts hard. They distort words from their proper usages and have forgotten a portion of that of which they were reminded.",
+          "note": "A timeless warning about the danger of letting a broken promise harden our inner spiritual core."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses continue by turning toward those who identified as Christians, noting how they too neglected portions of their reminder, which ultimately sparked enduring internal divisions and animosities that persist until the Day of Judgment. Into this fractured spiritual landscape, a profound {{term:noor}} arrives. The final Messenger of Allah comes to clear up what had been hidden and overlooked by human tampering. This clear Book is not just an archive of old stories; it is an active, breathing compass designed to pull wandering souls out of various layers of darkness and guide them onto a peaceful, straight path."
+        },
+        {
+          "type": "narrative",
+          "text": "The discourse then directly challenges theological errors that compromise pure monotheism. It addresses those who elevate human beings—such as Jesus, the son of Mary, and his noble mother—to divine status, or those who arrogantly claim a special, untouchable status as divine {{term:awliya}} or children of God. The Quran dismantles this illusion with simple, irrefutable logic: if you are truly His favored darlings, why does He hold you accountable and punish you for your sins? In reality, all human beings stand equally before the Creator. Dominion belongs entirely to Him, and every single soul will ultimately return to Him for judgment."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:24",
+          "text": "They said, 'O Moses, indeed we will not enter it, ever, as long as they are within it; so go, you and your Lord, and fight. Indeed, we are remaining right here.'",
+          "note": "A shocking display of fear and defiance that contrasts sharply with true courage and trust in divine help."
+        },
+        {
+          "type": "narrative",
+          "text": "To illustrate the danger of lacking resolve and gratitude, the narrative shifts backward in time to the legacy of Prophet Moses. He reminded his people of the immense blessings bestowed upon them—how God had appointed prophets from among their ranks, granted them sovereignty, and given them provisions unlike any other nation of their time. Moses urged them with courage and faith to enter the Holy Land that had been assigned to them, warning them not to turn back in cowardice lest they return as complete losers."
+        },
+        {
+          "type": "narrative",
+          "text": "However, fear paralyzed the majority of the community. Looking at the tyrannical, powerful people inhabiting the land, they balked, declaring they would never set foot inside until those giants departed. Amidst this collective cowardice, a shining example of faith emerged. Two God-fearing men, blessed by divine grace, stepped forward and urged their brothers to trust the Almighty, promising that victory awaited them at the gates if they simply relied on God. Yet, the frightened crowd refused to listen, responding with arrogant defiance: 'Go ahead, you and your Lord, and fight; we are staying right here!'"
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this episode, we reflect on the sharp contrast between those who embrace divine light with open, trusting hearts and those who shrink back in fear and disobedience. Surah Al-Maaida reminds us that faith is not merely a label we inherit; it is an active, daily commitment to trust our Creator, obey His guidance, and step forward into our challenges with courage rather than making excuses from the safety of the sidelines."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When facing a difficult task or a personal trial, do you find yourself stepping forward with trust in God's help, or do you hesitate and leave the work to others?",
+          "encouragement": "May your heart remain soft, responsive, and filled with courageous trust in your Creator."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Weight of a Single Life",
+      "verseRange": "5:25 – 5:36",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَى",
+          "meaning": "A heart-protecting awareness of God that guides a person away from harm."
+        },
+        "sabr": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Beautiful patience and steadfastness when facing extreme tests."
+        },
+        "fasad": {
+          "term": "Fasad",
+          "arabic": "فَسَاد",
+          "meaning": "Spreading corruption, injustice, or harm across the earth."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner inside Deen & Discipline, my dear friend. Tonight, our journey through Surah Al-Maaida brings us to a profound turning point. In our last gathering, we witnessed the Children of Israel hesitate at the edge of the sacred land, allowing fear to block their blessings. Now, faced with their stubborn rebellion, Moses stands before his Lord, knowing he has reached the limit of his control. He turns to the Divine with a humble plea, saying 'My Lord, indeed I do not possess except myself and my brother, so part us from the defiantly disobedient people.' Moses recognizes that human guidance cannot force an unwilling heart to choose light. He separates his path and his beloved brother Aaron from those who stubbornly rejected God's commands, accepting that accountability is deeply individual."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The transition in this passage moves from the collective punishment of the wandering Israelites to the timeless moral foundations of human life, specifically the story of Adam's sons. Classical Tafsir scholars like Ibn Kathir explain that these verses serve as a bridge, reminding the early Muslim community in Medina of the ancient roots of human jealousy, aggression, and the sanctity of life. By recounting the very first crime committed on earth, the Quran establishes absolute moral laws that transcend nations and eras, showing that the choice between peace and corruption has challenged humanity since the dawn of creation."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:25",
+          "text": "My Lord, indeed I do not possess except myself and my brother, so part us from the defiantly disobedient people.",
+          "note": "A powerful reminder that we can only guide our own intentions and stand firmly by the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "The divine response to the rebellious community was clear and solemn. God declared, 'It is forbidden to them for forty years; they will wander throughout the land.' That entire generation of hesitancy had to pass away in the desert sands before a new, resilient community could arise to inherit the promise. But do not grieve over them, the Almighty comforted Moses. Following this historical lesson, the Quran pivots sharply to a deeply personal and universal moral trial: the story of Adam's two sons, Cain and Abel. When they both offered a sacrifice to God, it was accepted from one whose heart possessed {{term:taqwa}}, but rejected from the other whose heart harbored arrogance. Consumed by destructive envy, the rejected brother threatened murder, to which the righteous brother replied with remarkable {{term:sabr}} and steadfast peace."
+        },
+        {
+          "type": "narrative",
+          "text": "The dialogue between the two brothers in verses 5:28 and 5:29 reveals the staggering height of spiritual maturity. The innocent brother declares that even if an arm is raised to take his life, he will not strike back, because he fears God, the Lord of the worlds. He warns his brother that taking an innocent life carries a devastating spiritual burden, preferring to bear the sin rather than commit the crime. Yet, human ego and unchecked passion won the tragic race inside the killer's soul. He committed the murder, becoming among the absolute losers. Blinded by grief and guilt, he had no idea what to do with the lifeless body until God sent a humble crow digging into the earth to show him how to cover his brother's disgrace. Struck by sudden, crushing remorse, the killer cried out, 'Woe to me! Have I failed to be like this crow and hide the body of my brother?' and he became deeply regretful."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:36",
+          "text": "Indeed, those who disbelieve - if they should have all that is in the earth and the like of it with it by which to ransom themselves from the punishment of the Day of Resurrection, it will not be accepted from them.",
+          "note": "Material wealth holds zero value on Judgment Day; only a sincere, purified heart matters."
+        },
+        {
+          "type": "narrative",
+          "text": "Because of that tragic first bloodshed, God established an eternal, sacred law for humanity, originally decreed for the Children of Israel in verse 5:32: whoever kills an innocent soul—unless it is for murder or spreading {{term:fasad}} on earth—it is as though they have killed all of mankind entirely. Conversely, whoever saves a single human life, it is as though they have saved all of mankind entirely. This breathtaking verse elevates the sanctity of human dignity to the highest possible pedestal. Yet, despite these clear proofs brought by divine messengers, many people throughout history have continued to cross boundaries and commit excesses, proving how easily human beings forget mercy when blinded by greed or tribalism."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses immediately following address the severe legal consequences for those who wage war against God and His Messenger and strive to spread terror and corruption in society. The prescribed penalties—ranging from execution, crucifixion, amputation of opposite limbs, to exile—are designed to uproot violent {{term:fasad}} and protect the safety of the community, serving as an ultimate deterrent of disgrace in this worldly life alongside a severe punishment in the Hereafter. However, the legislation immediately opens a wide, beautiful door of divine mercy in verse 5:34: except for those who repent and return to righteousness before authorities apprehend them. This divine exception proves that God's overarching attribute is always mercy, inviting even the most lost souls to turn back before it is too late."
+        },
+        {
+          "type": "narrative",
+          "text": "As our journey through this dense and transformative passage draws to a close, verse 5:35 addresses the believers directly with a warm, urgent call: 'O you who have believed, fear God and seek the means of nearness to Him and strive in His cause that you may succeed.' True success does not come from worldly accumulation or power; it comes from actively seeking closeness to the Creator through righteous deeds, prayer, and moral integrity. Finally, verse 5:36 serves as a sobering reality check. It warns that those who reject truth and justice will find that even if they owned all the gold and treasures of the earth—and an equal amount beside it—to ransom themselves from the torment of the Day of Judgment, it will never be accepted. A painful punishment awaits those who traded eternal grace for temporary desires."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When anger or envy stirs inside your heart, how do you pause to protect your character and choose peace?",
+          "encouragement": "May your heart always find its refuge in seeking nearness to the Most Merciful."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "Justice, Revelation, and the Test of Truth",
+      "verseRange": "5:37 – 5:48",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "hudha": {
+          "term": "Hudha",
+          "arabic": "هُدًى",
+          "meaning": "Divine guidance that lights the human heart and straightens the path of life."
+        },
+        "nur": {
+          "term": "Nur",
+          "arabic": "نُور",
+          "meaning": "Spiritual illumination that separates absolute truth from blinding darkness."
+        },
+        "qist": {
+          "term": "Qist",
+          "arabic": "قِسْط",
+          "meaning": "Absolute, unshakeable justice and equity in all human judgments and actions."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of reflection, my dear friend. As we gently turn the pages of Surah Al-Maaida, we step into a powerful passage that deals with the core of human accountability, divine law, and the timeless struggle between personal desires and eternal truth. Picture a traveler standing at a difficult crossroads, looking back at the consequences of poor choices, yet realizing that true mercy is always waiting for those who turn back. Our journey begins with a stark reminder of the ultimate destiny of those who reject reform, moving swiftly into the profound wisdom of legal boundaries, societal protection, and the true meaning of {{term:hudha}}."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the historical context of Medina, the Muslim community was navigating complex legal and social relations with neighboring Jewish tribes and hypocritical elements within society. Certain individuals would come to Prophet Muhammad (peace be upon him) seeking rulings not out of respect for divine law, but trying to see if the verdict would favor their personal interests. If a ruling matched their desires, they accepted it; if not, they rejected it. Furthermore, debates arose regarding scriptural integrity, past laws given to Moses and Jesus, and the absolute authority of the final revelation. Allah revealed these verses to establish justice once and for all, validating previous divine books while confirming the Quran as the supreme criterion and ultimate protection over them."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:37",
+          "text": "They will wish to get out of the Fire, but never are they to emerge therefrom, and for them is an enduring punishment.",
+          "note": "A sobering reminder of the eternal reality awaiting those who stubbornly refuse repentance."
+        },
+        {
+          "type": "narrative",
+          "text": "Following this intense awakening, the Quran outlines clear societal safeguards. As for the thief, whether male or female, a severe earthly penalty is legislated as a deterrent decreed by Allah, who is Exalted in Might and Wise. Yet, Islam is a faith of redemption, not despair. Immediately following this ruling, the door of mercy swings wide open: whoever repents after their wrongdoing and actively reforms their life will find that Allah turns to them in forgiveness, for He is indeed Forgiving and Merciful. Do you not know that to Allah belongs the absolute dominion of the heavens and the earth? He punishes whom He wills and forgives whom He wills, and His capacity covers all things. No human soul is ever beyond the reach of sincere repentance and grace."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses then address the Prophet directly, offering solace against those who hasten to disbelief—people whose mouths claim belief while their hearts remain empty, alongside those who constantly listen to falsehoods and distort sacred words from their proper contexts. They would ask one another, 'If you are given this ruling, accept it; if not, beware!' Allah comforts His Messenger, reminding him that whoever Allah leaves to stray cannot be helped by anyone else. These are individuals whose hearts Allah does not intend to purify, earning disgrace in this world and a severe punishment in the Hereafter. They are chronic devourers of unlawful earnings who might come to the Prophet for judgment out of mere convenience. The instruction given is clear: judge between them equitably with absolute {{term:qist}}, or simply turn away, for they cannot harm you in the least."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:48",
+          "text": "To each of you We prescribed a law and a method. Had Allah willed, He would have made you one nation, but He intended to test you in what He has given you; so race to all that is good.",
+          "note": "A magnificent reminder that diversity in religious communities is a divine test of our character and deeds."
+        },
+        {
+          "type": "narrative",
+          "text": "The text then raises a profound question: how can they come to the Prophet for judgment when they possess the Torah, which contains God's own law, only to turn away afterward? These are not true believers. Indeed, Allah reminds us that He sent down the Torah containing divine {{term:nur}}, a source of immense guidance and light. The prophets who submitted to Allah, along with faithful rabbis and scholars, judged the followers of Moses by it, acting as witnesses and guardians of God's scripture. They were commanded not to fear people, but to fear Allah alone, and never to trade His divine revelations for a cheap worldly price. Whoever fails to judge by what Allah has revealed crosses into grave spiritual error."
+        },
+        {
+          "type": "narrative",
+          "text": "Within the Torah, Allah ordained a balanced framework of justice: a life for a life, an eye for an eye, a nose for a nose, an ear for an ear, a tooth for a tooth, and equal retribution for wounds. Yet, in His boundless mercy, Allah adds that whoever willingly gives up their right as an act of charity, it serves as an expiation and purification for their own sins. Following the path of these earlier prophets, Allah sent Jesus, the son of Mary, confirming the Torah that came before him, and blessed him with the Gospel, containing its own profound guidance, light, and instruction for the righteous. The followers of the Gospel were instructed to judge by what Allah revealed therein, maintaining faithfulness to His command."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the Surah reaches its majestic climax with the revelation of the Quran to Prophet Muhammad—a Book brought with absolute truth, confirming all previous scriptures and serving as a supreme guardian and criterion over them. We are commanded to judge according to what Allah has revealed and never to follow human desires away from the truth. Every religious community was given its distinct path and law, not to cause endless division, but to serve as a divine test. Instead of arguing over differences, we are given a timeless call: 'So race to all that is good.' To Allah is the return of all humanity, and He will make clear every single matter over which we used to differ."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When faced with difficult choices between personal desire and doing what is right, how often do I seek true justice rather than a convenient outcome?",
+          "encouragement": "May your heart always find peace in choosing the path of integrity, knowing that every good deed is a step toward divine mercy."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "The True Alliance of Faith",
+      "verseRange": "5:49 – 5:60",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "hukm": {
+          "term": "Hukm",
+          "arabic": "حُكْم",
+          "meaning": "Divine judgment and legislation revealed by Allah for human guidance."
+        },
+        "awliya": {
+          "term": "Awliya",
+          "arabic": "أَوْلِيَاء",
+          "meaning": "Protective allies, close friends, or trusted guardians."
+        },
+        "hizb": {
+          "term": "Hizb",
+          "arabic": "حِزْب",
+          "meaning": "An organized party, group, or community aligned under a common banner."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our journey through Surah Al-Maaida, my dear friend. As the sun dips below the horizon, casting warm amber shadows across the desert sand, we find ourselves standing before a crucial turning point in Madinah. The community of believers is growing, but it is also facing complex social pressures from surrounding tribes and groups. Allah steps in with direct, loving instruction, guiding His Messenger to anchor all decisions firmly in divine revelation rather than human impulses, social pressure, or fleeting desires. This passage addresses the delicate web of loyalties, alliances, and social anxieties that threaten to dilute the purity of faith."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "During the early years in Madinah, some Muslims felt nervous about shifting political tides and maintained deep anxieties regarding neighboring groups. Some wondered if they should lean on external political alliances for safety rather than trusting entirely in Allah and His Messenger. Verses 5:49 to 5:60 descended to address these anxieties head-on, warning against compromising religious values for worldly security and redefining true brotherhood and allegiance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:49",
+          "text": "And judge, O Muhammad, between them by what Allah has revealed and do not follow their inclinations and beware of them, lest they tempt you away from some of what Allah has revealed to you.",
+          "note": "Divine guidance is an absolute anchor that protects us from the shifting winds of human desires."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses begin with a powerful directive regarding {{term:hukm}}. The Prophet is commanded to judge solely by what Allah has revealed, refusing to bend to personal inclinations or societal pressures. Allah warns that worldly factions may try to lure the believers away from the clarity of revelation. If people turn away from this light, it is due to their own internal corruption and rebellious choices. Allah asks a piercing rhetorical question: Is it the judgment of the time of ignorance they desire? For those whose hearts are certain, no system, law, or philosophy is better than the wise judgment of Allah. Faith requires us to lean entirely on divine wisdom rather than human guesswork."
+        },
+        {
+          "type": "narrative",
+          "text": "Next, the Quran addresses the sensitive matter of {{term:awliya}}. Believers are sternly warned not to take disbelieving factions as close protective allies when those groups stand in opposition to the faith. When some individuals within the community felt nervous, whispering that they feared a sudden turnaround of fortune or misfortune, Allah exposed their hidden fears. Those with sickness in their hearts rushed to secure external friendships out of panic. Yet, Allah reminds the believers that true victory comes entirely from Him. When Allah brings about a decisive victory or an event of His own making, those who concealed their doubts will look back with deep regret, watching their worldly calculations crumble into worthlessness while the believers stand firm."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:60",
+          "text": "Say, Shall I inform you of what is worse than that as penalty from Allah? It is that of those whom Allah has cursed and with whom He became angry and made of them apes and pigs and slaves of Taghut.",
+          "note": "Mocking the signs of Allah and rebelling against His light carries the heaviest spiritual consequences."
+        },
+        {
+          "type": "narrative",
+          "text": "In a striking passage of renewal, Allah addresses the temptation of apostasy, promising that if anyone turns away from His path, He will effortlessly replace them with a people He loves and who love Him. These are believers who are humble and gentle with their brothers and sisters, yet strong and resolute against opponents, striving tirelessly in the path of Allah without ever fearing the criticism of skeptics. This is pure divine grace, bestowed upon whom He wills. Your true allies—your primary {{term:awliya}}—are none other than Allah, His Messenger, and those believers who establish regular prayer, give charity, and bow in humble submission. Whoever aligns with them belongs to the victorious {{term:hizb}} of Allah, guaranteed ultimate success."
+        },
+        {
+          "type": "narrative",
+          "text": "The passage concludes by addressing open mockery and hostility. Believers are commanded never to take as allies those who treat the religion as a source of amusement and ridicule, whether they belong to previous scripture-bearing communities or disbelieving tribes. The text highlights a painful human reality: when the call to prayer rings out, calling people to connect with their Creator, these mockers treat it as a joke and a trifle. Why? Because they simply do not use their reason. When the Prophet is instructed to ask why they resent the believers—is it simply because we believe in Allah and in all His revealed books?—it exposes the irrational root of their hostility: most of them are simply defiant sinners."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the Surah issues a sobering reality check to those who mock the believers. Allah asks them if He should inform them of something even worse in terms of divine retribution: those whom Allah has cursed, whose hearts experienced His anger, and whose spiritual blindness caused them to sink so low. Those who mock the faith and rebel against divine guidance are in the worst possible position, straying farthest from the sound, straight path. As we close this episode, let us remember that our loyalties shape our spiritual destiny. When we anchor our hearts in Allah and His Messenger, we join a community built on love, dignity, and eternal success."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When worldly pressures or social anxieties tempt you to compromise your values, where do you seek your primary sense of security and alliance?",
+          "encouragement": "May Allah anchor your heart firmly in His love, making you proud of your faith without fear of any critic."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 6,
+      "title": "Navigating Hypocrisy and Upholding Divine Truth",
+      "verseRange": "5:61 – 5:72",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Nifaq": {
+          "term": "Nifaq",
+          "arabic": "نِفَاق",
+          "meaning": "Hypocrisy, where outward words claim belief while inner hearts reject the truth."
+        },
+        "Riba": {
+          "term": "Riba",
+          "arabic": "رِبًا",
+          "meaning": "Unlawful gain, usury, or consuming forbidden wealth that harms human society."
+        },
+        "Tawhid": {
+          "term": "Tawhid",
+          "arabic": "تَوْحِيد",
+          "meaning": "The pure, uncompromised belief in the absolute oneness of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, my dear friend, to the quiet glow of our study circle inside Deen & Discipline. As we continue exploring Surah Al-Maaida, we arrive at a powerful block of twelve verses, from verse 61 to verse 72. Here, the Quran pulls back the curtain on the human heart, addressing the subtle dangers of {{term:Nifaq}} and the vital duty of speaking truth with courage. Picture a traveler standing at a difficult crossroads, where some voices claim peace while secretly fueling harm. Allah Almighty reminds His beloved Messenger, and all of us, to look past outward masks and focus on genuine righteousness, keeping our hearts firmly anchored in divine guidance."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to the scholars of Tafsir, these verses descended in Madinah during a tense socio-political climate. Certain individuals among the hypocrites and local groups would approach the Prophet Muhammad, peace be upon him, putting on a friendly face and declaring, 'We believe.' Yet they walked away carrying the exact same hostility they brought in. At the same time, religious leaders among other communities were failing in their moral duty to stop corruption, while extreme theological deviations regarding prophets and divinity were taking root. These verses served as a clear mirror, exposing hidden agendas and calling all communities back to moral integrity and pure monotheism."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:61",
+          "text": "And when they come to you, they say, 'We believe.' But they have entered with disbelief, and they have certainly left with it. And Allah is most knowing of what they were concealing.",
+          "note": "Outward words carry no weight when the inner sanctuary of the heart is closed to sincerity."
+        },
+        {
+          "type": "narrative",
+          "text": "The divine critique moves swiftly from false professions of faith to the active spread of social decay. Allah points out how many individuals from among them competed with one another in sin, hostility, and the devouring of {{term:Riba}} and illicit wealth. It was a tragic spectacle of moral decline. Even more alarming, the religious scholars and rabbis who should have been moral guardians remained silent, failing to forbid evil speech and forbidden consumption. Their silence made them partners in the wrongdoing. The Quran warns us that failing to speak up against injustice when we have the power to do so corrupts an entire society from within, turning noble institutions into hollow shells."
+        },
+        {
+          "type": "narrative",
+          "text": "As the verses unfold, we encounter shocking statements made by cynical opponents who claimed that 'God's hand is tied.' In His majestic response, Allah declares that His hands are outstretched in infinite generosity, spending however He wills. Despite this open door of divine mercy, divine revelation often increases rebellious hearts in defiance because they stubbornly choose arrogance over humility. Yet, history shows a persistent pattern: whenever they tried to kindle the fire of war against truth, Allah extinguished it. The passage then offers a profound invitation, reminding the People of the Scripture that had they truly believed, feared Allah, and faithfully upheld the Torah, the Gospel, and subsequent guidance, doors of abundant blessings would have opened for them from above and below."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:72",
+          "text": "They have certainly disbelieved who say, 'Allah is the Messiah, the son of Mary' while the Messiah has said, 'O Children of Israel, worship Allah, my Lord and your Lord.'",
+          "note": "True devotion requires honoring prophets precisely as they taught us: as devoted servants of the One True God."
+        },
+        {
+          "type": "narrative",
+          "text": "Then comes a moment of supreme urgency. Allah commands His Messenger with absolute clarity: 'O Messenger, convey what was revealed to you from your Lord. But if you do not, then you would not have delivered His message. And Allah will protect you from the people.' This verse was a call to fearless authenticity. The Prophet, peace be upon him, stood firm against every social pressure, delivering the message in its pristine purity. The Quran reminds the People of the Scripture that their religious claims lack a true foundation unless they genuinely establish the divine laws given to them. While many turned away in stubborn rebellion, a moderate, sincere community among them remained steadfast."
+        },
+        {
+          "type": "narrative",
+          "text": "Expanding our vision of divine justice, verse 69 offers a universal principle of hope: whoever truly believes in Allah and the Last Day and performs righteous deeds—whether they identify as Muslim, Jewish, Sabian, or Christian—will find that no fear shall come upon them, nor will they grieve. This highlights that true faith is measured by sincere submission to God and moral action. However, looking back at the long history of the Children of Israel, the Quran notes how recurrently they rejected messengers whose teachings clashed with their personal desires. Some prophets they accused of lying, and others they tragically put to death, assuming no punishment would follow."
+        },
+        {
+          "type": "narrative",
+          "text": "This historical blindness reached its peak when some groups fell into extreme theological errors, elevating Jesus, the son of Mary, to divinity. Yet, Jesus himself had clearly commanded the Children of Israel to worship Allah alone, recognizing Him as his Lord and their Lord. The passage concludes with a severe, sobering reminder regarding {{term:Tawhid}}: whoever associates partners with Allah has barred themselves from Paradise, making the Fire their ultimate dwelling, with no helpers to save them. As we close this episode, let us look inward. May Allah protect us from hypocrisy, keep our hands clean from unlawful gain, and anchor our hearts firmly in the unshakeable truth of His oneness."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small area of my daily life can I speak up for truth or correct a harmful habit, ensuring my inner intentions match my outward words?",
+          "encouragement": "Every sincere step toward moral honesty brings your heart closer to divine peace and protection."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 7,
+      "title": "Tears of Truth and the Balance of Faith",
+      "verseRange": "5:73 – 5:84",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "shirk": {
+          "term": "Shirk",
+          "arabic": "شِرْك",
+          "meaning": "Associating partners or equals with the One True God in worship or divine attributes."
+        },
+        "tawbah": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Turning back to Allah in sincere repentance, regret, and a commitment to change."
+        },
+        "kibriya": {
+          "term": "Kibriya",
+          "arabic": "كِبْرِيَاء",
+          "meaning": "Arrogance or pride that blinds the heart from accepting plain truth and guidance."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, my dear friend, to the quiet shade of our journey through Surah Al-Maaida. As we settle in beneath the branches of this olive tree, our hearts turn toward verses that deeply examine the nature of faith, belief, and the boundaries of divine truth. In these passages, the Quran addresses critical theological departures from the pure message of monotheism, gently guiding humanity back to the uncompromised worship of the One Creator. When certain groups strayed into extreme concepts, such as declaring that God is the third of a trinity, the Quran immediately draws a sharp, clear line to protect the majesty of divine unity and prevent human confusion from diluting absolute truth."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Muffasirun note that these verses address theological deviations that had crept into some communities over centuries of cultural and political shifts. They highlight the pure status of Isa (Jesus) and his mother Maryam, reminding believers of their human reality and prophetic mission. Furthermore, the descriptions of neighboring Christian delegations and sincere seekers reflect historical interactions in early Islamic history, where humble monks and scholars listened to the Quran, recognized the voice of divine truth, and shed tears of profound realization upon hearing the message brought by Prophet Muhammad."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:73",
+          "text": "They have certainly disbelieved who say, 'Allah is the third of three.' And there is no god except one God.",
+          "note": "A direct, uncompromised reminder that the Creator of the universe is singular, unique, and absolute."
+        },
+        {
+          "type": "narrative",
+          "text": "The danger of {{term:shirk}} is not merely a technical error in definition; it strikes at the core of human purpose and spiritual peace. When we imagine partners or share our ultimate devotion with anything created, we weigh down our souls with illusions. Yet, the very next verse extends an open door of infinite mercy. Allah asks why they do not turn back in {{term:tawbah}} and ask for His forgiveness, reminding us that no matter how far someone has drifted into theological confusion, the door of divine mercy remains wide open for anyone willing to return to the truth with a sincere heart."
+        },
+        {
+          "type": "narrative",
+          "text": "To clear away any remaining doubt, the Quran paints a vivid, down-to-earth picture of Isa, the son of Mary, and his noble mother Maryam. They were not divine beings soaring above human needs; rather, they were remarkable human messengers and supporters of truth who used to eat food, feel hunger, and walk upon the earth. The Quran challenges the intellect: look at how clearly these signs are explained, yet look at how deeply people are deluded by cultural habits and ancestral blind spots. When people ask you to worship things that hold no power to harm or benefit you, your anchor is the Hearing, the Knowing Lord who alone controls all affairs."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:84",
+          "text": "And why should we not believe in Allah and what has come to us of the truth? And we aspire that our Lord will admit us with the righteous people.",
+          "note": "The heartfelt declaration of humble seekers whose souls instantly recognized the authentic voice of revelation."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving forward, the text cautions the People of the Scripture not to exceed proper limits in their religion beyond the truth, nor to follow the blind inclinations of those who went astray before. History bears witness to tragic cycles; the Quran reminds us that past generations among the Children of Israel fell into spiritual ruin because they disobeyed and habitually transgressed. Even worse, a society rots from within when its members stop correcting one another. The verse highlights a wretched trait of past communities: they used to watch wrongdoing happen among themselves without preventing one another from it, allowing small compromises to snowball into collective ruin and divine displeasure."
+        },
+        {
+          "type": "narrative",
+          "text": "You will observe a painful pattern where some people abandon their spiritual loyalty and befriend those who disbelieve, trading lasting divine pleasure for temporary worldly alliances. Had their hearts truly anchored in Allah, the Prophet, and the final revelation, they would never have taken enemies of faith as trusted protectors. Yet, human pride and {{term:kibriya}} often pull people away from loyalty to truth. Interestingly, the Quran offers a nuanced, deeply moving observation about human hearts: while some groups display intense animosity toward the believers, you will find that those who identify as sincere Christians are often nearest in affection. Why? Because among them are humble priests and monks who possess true spiritual depth and are entirely free from arrogance."
+        },
+        {
+          "type": "narrative",
+          "text": "This leads to one of the most breathtaking scenes in the entire Quran. When these humble seekers hear what has been revealed to the Messenger, you see their eyes overflowing with tears because their pure hearts instantly recognize the truth beating inside every word. They do not respond with defensive arguments or arrogant pride; instead, they lift their hands in prayer, saying, 'Our Lord, we have believed, so register us among the witnesses.' They embrace the guidance with total surrender, longing only for their Lord to admit them into Paradise alongside the righteous people. May our hearts always remain that soft, that honest, and that eager for the truth."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you hear the Quran recited or read its translation, do you allow your heart to soften and recognize its truth without arrogance, or does pride sometimes build a wall around your emotions?",
+          "encouragement": "Keep your heart humble, tearful in reflection, and ever ready to embrace truth wherever you find it."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 8,
+      "title": "Purifying the Heart and Guarding Boundaries",
+      "verseRange": "5:85 – 5:96",
+      "readMinutes": 5,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Kafarah": {
+          "term": "Kafarah",
+          "arabic": "كَفَّارَة",
+          "meaning": "An act of compensation or atonement performed to erase a mistake or break a solemn oath."
+        },
+        "Ihram": {
+          "term": "Ihram",
+          "arabic": "إِحْرَام",
+          "meaning": "The sacred state of spiritual and physical purity entered into for performing Hajj or Umrah."
+        },
+        "Rijs": {
+          "term": "Rijs",
+          "arabic": "رِجْس",
+          "meaning": "An impurity, abomination, or spiritual filth that damages the soul."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our cozy gathering in Deen & Discipline. As we journey deeper into Surah Al-Maaida, we arrive at a powerful turning point where Allah turns our attention from external dialogues with other faith communities straight into the inner sanctuary of our own hearts, homes, and daily habits. In the opening verses of this passage, Allah highlights those sincere souls among the People of the Book—and believers in general—whose hearts melt when they hear the truth. God honors their heartfelt acceptance with gardens beneath which rivers flow, describing this as the ultimate reward for those who strive to do good, while warning against the bitter end of those who stubbornly reject His signs."
+        },
+        {
+          "type": "historical",
+          "text": "When & Why These Verses Came Down: Tafsir scholars note that verses 5:85 and onward address a mix of sincere hearts, such as the delegations from Abyssinia and Najran who wept upon hearing the Quran, as well as emerging social challenges in Madinah. Companions sometimes went to extremes in self-denial, wishing to ban wholesome foods or intimate relations, prompting divine guidance to establish a balanced, sustainable path of faith without harsh monasticism.",
+          "title": "Historical Context"
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:85",
+          "text": "So Allah rewarded them for what they said with gardens beneath which rivers flow, wherein they abide eternally. And that is the reward of doers of good.",
+          "note": "Sincere words rooted in genuine faith unlock eternal gardens of mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "Building on this theme of spiritual balance, Allah lovingly corrects an inclination toward over-strictness that sometimes surfaces in human hearts. He reminds the believers not to declare unlawful the wholesome, good things that He has permitted for them, and not to cross the line into aggression. We are encouraged to eat freely from the lawful provisions provided by our Creator while maintaining conscious awareness of Him. Following this, the Quran addresses human speech and {{term:Kafarah}}, teaching us that unintentional slips of the tongue in casual oaths carry no blame, but intentional, broken oaths require mindful atonement like feeding or clothing ten needy people, or fasting."
+        },
+        {
+          "type": "narrative",
+          "text": "Moving from our speech to our social habits, the verses deliver one of the most definitive medical and spiritual directives in Islamic law regarding {{term:Rijs}}. Intoxicants, gambling, stone altars used for idolatry, and divining arrows are labeled as filthy handiworks of Satan. The wisdom behind this prohibition becomes vividly clear when we look closely at human relationships: Satan uses these vices specifically to brew deep animosity and hatred among neighbors and families, aiming to distract our minds from the remembrance of Allah and from our daily prayers. The rhetorical question echoes gently across the centuries: Will you not finally desist from these destructive traps?"
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:96",
+          "text": "Lawful to you is game from the sea and its food as provision for you and the travelers, but forbidden to you is game from the land as long as you are in the state of ihram. And fear Allah to whom you will be gathered.",
+          "note": "Boundaries in nature teach us self-control and deep reverence for our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "As the passage unfolds, Allah reassures past generations who consumed certain foods before prohibitions were revealed, provided they maintain sincere faith, righteousness, and continuous fear of God. Then, the discourse shifts to a very specific, practical test of faith during sacred travel: the regulations surrounding hunting. Allah explains that He will test the believers by placing land game within easy reach of their hands and spears while they travel. This test serves to distinguish those who truly fear Allah in secret—when no human police or crowd is watching—from those who disregard His boundaries. A severe punishment awaits anyone who commits transgression after this clear warning."
+        },
+        {
+          "type": "narrative",
+          "text": "This brings us directly to the strict laws governing the state of {{term:Ihram}}, the sacred posture of pilgrimage. Believers are commanded not to hunt or kill land game while in this consecrated state. Should anyone violate this rule intentionally, a clear system of compensation is established: a comparable domestic animal must be offered to the Kaaba, determined by two honest judges, or an equivalent expiation through feeding the needy or fasting, so that the person truly tastes the consequences of their action. Allah graciously pardons past mistakes, but warns that anyone who repeatedly violates sacred laws will face His supreme justice and might."
+        },
+        {
+          "type": "narrative",
+          "text": "To ensure ease alongside discipline, Allah immediately provides a comforting exception: the catch of the sea and its food are made completely lawful for you as a blessed provision for both residents and travelers, while land game remains temporarily restricted only during your sacred pilgrimage state. This beautiful balance highlights how Islamic law protects wildlife, preserves sacred spaces, and accommodates human needs without hardship. Ultimately, every rule points back to a single focal point: developing internal God-consciousness because we are all journeying toward the day when we will be gathered back to Him."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what small area of your daily routine can you replace a harmful habit or distraction with the remembrance of Allah, just as these verses teach us to guard our hearts?",
+          "encouragement": "May your daily choices reflect the beautiful balance, peace, and divine mercy of a well-guarded heart."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 9,
+      "title": "Sanctity, Responsibility, and Truthful Oaths",
+      "verseRange": "5:97 – 5:108",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "haram": {
+          "term": "Haram",
+          "arabic": "حَرَام",
+          "meaning": "A sacred sanctuary or boundary established by Allah that must be fiercely respected."
+        },
+        "shubuhas": {
+          "term": "Shubuhas",
+          "arabic": "شُبُهَات",
+          "meaning": "Unnecessary, overly obsessive questions that complicate matters where Allah made things easy."
+        },
+        "nasihah": {
+          "term": "Nasihah",
+          "arabic": "نَصِيحَة",
+          "meaning": "Sincere, heartfelt advice and good counsel offered for the sake of Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, traveler, to the quiet lantern glow of 'Deen & Discipline'. As we journey deeper into Surah Al-Maaida, we reach a powerful passage where Allah establishes the markers of spiritual safety, personal responsibility, and absolute integrity. Imagine standing before the grand {{term:haram}} of Makkah, the ancient sanctuary standing tall for humanity. Allah begins by reminding us that He appointed the Ka'bah, the sacred months, the sacrificial animals, and the garlanded offerings not merely as ancient traditions, but as divine touchstones. These sacred rites serve to remind every believing heart that Allah knows everything hidden in the vast heavens and stretched across the earth. He is fully Cognizant of all things, watching our outer actions and our inner intentions with infinite wisdom and care."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the early days of Islam, some believers would ask excessive or hypothetical questions about religious rulings, sometimes trying to find loopholes or placing unnecessary burdens on themselves. Others clung stubbornly to the blind ancestral superstitions of pre-Islamic Arabia, such as dedicating certain cattle to false idols under names like Bahirah or Saibah. These verses were revealed to guide the community away from superstitious innovations, to discourage burdensome questioning, and to establish clear, honorable legal frameworks—such as fair bequest witness procedures—ensuring justice prevailed even during unexpected travels."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:97",
+          "text": "Allah has made the Ka'bah, the Sacred House, standing for the people and [has sanctified] the sacred months and the sacrificial animals and the garlands... That is so you may know that Allah knows what is in the heavens and what is in the earth.",
+          "note": "Physical sanctuaries protect our bodies, while spiritual awareness protects our souls."
+        },
+        {
+          "type": "narrative",
+          "text": "Knowing that Allah is severe in retribution, yet infinitely Forgiving and Merciful, keeps our hearts balanced between healthy awe and profound hope. The noble Messenger, peace be upon him, carries a singular and clear duty: to convey the divine message purely and faithfully. Allah knows whatever you reveal openly in your gatherings and whatever you conceal secretly in your chests. Furthermore, the Quran confronts a deep human temptation: the illusion that numbers or popularity equal truth. Allah declares that the bad and the good are never equal, even though the sheer abundance of evil or wrong ways might temporarily impress or overwhelm you. Therefore, true people of intelligence cultivate inner consciousness of God so that they may truly succeed in both worlds."
+        },
+        {
+          "type": "narrative",
+          "text": "Have you ever fallen into the trap of asking excessive questions out of idle curiosity, risking the revelation of rules that might actually make things harder? The Quran gently cautions the believers: 'Do not ask about things that, if disclosed to you, would distress you.' If people asked such minute or burdensome questions while the revelation was descending, strict rulings might come down that would weigh heavily upon them. Previous nations before us asked similar hyper-technical questions, and when answers came, they rejected them or failed to bear their weight. Similarly, Allah completely dismantled the baseless pagan superstitions surrounding animals like the Bahirah or Saibah. Those who disbelieve invent persistent falsehoods about God, largely because they refuse to use sound reason and instead blindly follow whatever customs they found their forefathers practicing, even when those ancestors were completely devoid of guidance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:108",
+          "text": "That makes it more likely that they will give true testimony, fearing that their oaths might be contradicted by subsequent oaths. So fear God, and listen. God does not guide the disobedient people.",
+          "note": "Integrity in our testimony and promises reflects the true depth of our faith."
+        },
+        {
+          "type": "narrative",
+          "text": "As individual believers navigating a messy world, we might sometimes look around and feel overwhelmed by widespread misguidance. To comfort our souls, verse 105 offers an anchor of personal accountability: 'O you who believe! You are responsible for your own souls. He who has strayed cannot harm you if you are guided.' While giving sincere {{term:nasihah}} is part of our faith, we are not ultimately held accountable for the stubborn choices of those who turn away, provided we ourselves remain firmly anchored to the guidance of Allah. To Him is our collective return, and on that Day, He will inform every single one of us precisely what we used to do."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verses of this episode shift to a very practical earthly matter: securing justice when making a will during travel or near the end of life. If death approaches someone while away from home, reliable witnesses—even if they are from outside the immediate community—must be appointed to verify bequests. If any doubt arises regarding their honesty, they are detained after prayer to take a solemn oath before Allah that they will never sell their testimony for a price, nor conceal the truth. If it is later discovered that those witnesses committed perjury, two rightful heirs step forward to swear an even stronger oath that their claim is truer and more just. This careful legal safeguard ensures truth prevails, protecting rights and keeping dishonesty at bay."
+        },
+        {
+          "type": "narrative",
+          "text": "Dearest traveler, as we close this chapter of Surah Al-Maaida, let these verses settle gently into your heart. Let go of obsessive {{term:shubuhas}} and unnecessary complications. Honor the sacred boundaries Allah has placed in your life, focus on keeping your own soul anchored in sincere guidance, and let absolute honesty guide your words and testimonies. You are returning to the One who knows every concealed thought, and His mercy is vast for those who strive with pure intent."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what area of your life do you need to let go of unnecessary worry or over-complication, and instead focus on sincere obedience and personal integrity?",
+          "encouragement": "Keep your intentions pure, trust in Allah's wisdom, and let His light guide your every step today."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 10,
+      "title": "The Final Table and Truth",
+      "verseRange": "5:109 – 5:120",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "YawmAlHashr": {
+          "term": "Yawm al-Hashr",
+          "arabic": "يَوْمَ الْحَشْرِ",
+          "meaning": "The Day of Assembly when all humanity and messengers stand before God."
+        },
+        "AlSadiqoon": {
+          "term": "As-Sadiqoon",
+          "arabic": "الصَّادِقُونَ",
+          "meaning": "The truthful ones whose honesty and integrity benefit them on Judgment Day."
+        },
+        "AlMulk": {
+          "term": "Al-Mulk",
+          "arabic": "الْمُلْكُ",
+          "meaning": "The absolute dominion and sovereignty over the heavens and earth."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our final cozy gathering in Deen & Discipline, sitting close beside the warm light as we complete our journey through Surah Al-Maaida. We arrive now at the breathtaking conclusion of the surah, a passage that looks ahead to {{term:YawmAlHashr}}—the ultimate Day when all messengers of God will be gathered to testify and be asked about the responses they received from their nations. This majestic final section reminds us of accountability, the miracles given to Prophet Jesus, the profound respect due to divine truth, and the absolute sovereignty of the Creator over everything that exists."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "This concluding passage of Surah Al-Maaida summarizes major theological truths regarding Prophet Jesus son of Mary, correcting false claims while honoring his true prophetic mission. It answers the requests of the disciples for a heavenly feast and records the profound dialogue between Allah and Jesus on the Day of Judgment, establishing once and for all that Jesus never claimed divinity for himself or his mother, but only called people to worship the One true God."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:109",
+          "text": "On the Day when God will gather the messengers, then say, 'What response were you given?' They will say, 'We have no knowledge; it is you who are the Knower of the unseen.'",
+          "note": "Even the noble messengers will defer all ultimate knowledge to God, acknowledging His absolute awareness."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran then turns our attention to the specific history and blessings of Jesus son of Mary. Allah reminds Jesus of His favors: how He supported him with the Holy Spirit, enabled him to speak from the crib and in maturity, and taught him scripture, wisdom, the Torah, and the Gospel. By God's leave, Jesus molded clay into the shape of a bird and breathed life into it, healed the blind and the leper, and raised the dead. When the disbelieving among the Children of Israel accused him of obvious sorcery, God protected him and restrained them from harming him. Later, when Allah inspired the disciples to believe in Him and His messenger, they readily declared their submission, saying, 'We have believed, so bear witness that we have submitted.' Yet, even among these close companions, human nature sought reassurance, leading them to ask Jesus if his Lord could send down a feast from heaven."
+        },
+        {
+          "type": "narrative",
+          "text": "Jesus initially cautioned them, urging them to fear God if they were truly believers. But they explained their heartfelt desire: 'We wish to eat from it, so that our hearts may be reassured, and know that you have told us the truth, and be among those who witness it.' Hearing this sincere plea, Jesus turned to his Lord in prayer, asking for a table spread with food from heaven to be a festival for the first and last of them, and a sign of divine provision. God answered that He would indeed send it down, but added a solemn warning: whoever disbelieved thereafter would face a punishment like no other in the worlds."
+        },
+        {
+          "type": "quote",
+          "verseRef": "5:120",
+          "text": "To God belongs the sovereignty of the heavens and the earth and what lies in them, and He has power over everything.",
+          "note": "A magnificent closing declaration that anchors our hearts firmly in the supreme power and ownership of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "The surah moves forward in time to a scene of profound questioning on the Day of Judgment. Allah will ask Jesus, 'O Jesus son of Mary, did you say to the people, 'Take me and my mother as gods rather than God?'' Jesus will respond with absolute reverence and awe: 'Glory be to You! It is not for me to say what I have no right to. Had I said it, You would have known it. You know what is in my soul, and I do not know what is in your soul. You are the Knower of the hidden.' He will declare that he only told them what he was commanded: to worship Allah, his Lord and their Lord. He explains that he was a witness over them while he lived among them, but once God took him up, God alone became the Watcher over them."
+        },
+        {
+          "type": "narrative",
+          "text": "With breathtaking humility, Jesus leaves the final judgment entirely to his Creator, saying, 'If You punish them, they are Your servants; but if You forgive them, You are the Mighty and Wise.' Following this profound dialogue, the divine voice declares a wonderful reality: this is the Day when {{term:AlSadiqoon}}—{{term:AlSadiqoon}} who remained honest, faithful, and true to their covenant—will benefit from their truthfulness. For them await gardens beneath which rivers flow, where they will abide forever, with God well-pleased with them and they well-pleased with Him. That is the great attainment."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this final episode of Surah Al-Maaida, we are reminded that {{term:AlMulk}}—the entire dominion of the heavens, the earth, and everything within them—belongs solely to Allah, and He has power over all things. Every rule, every story, and every boundary we explored in this surah is designed to guide our hearts toward integrity, justice, and sincere devotion. Take these lessons with you into your daily life, knowing that truthfulness and steadfast faith are your greatest treasures on the road back to your Lord."
+        },
+        {
+          "type": "reflection",
+          "prompt": "How can you cultivate greater honesty and sincerity (sidq) in your daily speech and actions, knowing that the truthful will find immense success before Allah?",
+          "encouragement": "May your heart remain steadfast upon truth, sincerity, and love for your Creator today and always."
+        }
+      ]
+    }
+  ]
+}

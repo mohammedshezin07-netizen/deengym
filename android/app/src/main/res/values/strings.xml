@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Deen &amp; Discipline</string>
+    <string name="title_activity_main">Deen &amp; Discipline</string>
+    <string name="package_name">com.deendiscipline.app</string>
+    <string name="custom_url_scheme">com.deendiscipline.app</string>
+</resources>

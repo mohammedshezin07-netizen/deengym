@@ -1,0 +1,1609 @@
+{
+  "updatedAt": "2026-12-30",
+  "completedCount": 114,
+  "surahs": [
+    {
+      "surahNumber": 1,
+      "englishName": "Al-Faatiha",
+      "meaning": "The Opening",
+      "revelation": "Meccan",
+      "totalVerses": 7,
+      "headline": "The Doorway to a Quiet Heart",
+      "tags": [
+        "short"
+      ],
+      "scene": "open_book",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    },
+    {
+      "surahNumber": 2,
+      "englishName": "Al-Baqara",
+      "meaning": "The Cow",
+      "revelation": "Medinan",
+      "totalVerses": 286,
+      "headline": "Opening the Grand Book of Guidance",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 24,
+      "totalMinutes": 136
+    },
+    {
+      "surahNumber": 3,
+      "englishName": "Aal-i-Imraan",
+      "meaning": "The Family of Imraan",
+      "revelation": "Medinan",
+      "totalVerses": 200,
+      "headline": "The Living Light of Divine Guidance",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 17,
+      "totalMinutes": 102
+    },
+    {
+      "surahNumber": 4,
+      "englishName": "An-Nisaa",
+      "meaning": "The Women",
+      "revelation": "Medinan",
+      "totalVerses": 176,
+      "headline": "Weaving the Fabric of Justice and Mercy",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 15,
+      "totalMinutes": 83
+    },
+    {
+      "surahNumber": 5,
+      "englishName": "Al-Maaida",
+      "meaning": "The Table",
+      "revelation": "Medinan",
+      "totalVerses": 120,
+      "headline": "The Grand Covenant of Divine Guidance",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 10,
+      "totalMinutes": 57
+    },
+    {
+      "surahNumber": 6,
+      "englishName": "Al-An'aam",
+      "meaning": "The Cattle",
+      "revelation": "Meccan",
+      "totalVerses": 165,
+      "headline": "The Dawn of Divine Truth",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 14,
+      "totalMinutes": 82
+    },
+    {
+      "surahNumber": 7,
+      "englishName": "Al-A'raaf",
+      "meaning": "The Heights",
+      "revelation": "Meccan",
+      "totalVerses": 206,
+      "headline": "The Opening Call of Al-A'raaf",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 17,
+      "totalMinutes": 95
+    },
+    {
+      "surahNumber": 8,
+      "englishName": "Al-Anfaal",
+      "meaning": "The Spoils of War",
+      "revelation": "Medinan",
+      "totalVerses": 75,
+      "headline": "Shadows of Badr and Divine Mercy",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 6,
+      "totalMinutes": 32
+    },
+    {
+      "surahNumber": 9,
+      "englishName": "At-Tawba",
+      "meaning": "The Repentance",
+      "revelation": "Medinan",
+      "totalVerses": 129,
+      "headline": "A Clean Break and Clear Truth",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 11,
+      "totalMinutes": 62
+    },
+    {
+      "surahNumber": 10,
+      "englishName": "Yunus",
+      "meaning": "Jonas",
+      "revelation": "Meccan",
+      "totalVerses": 109,
+      "headline": "Signs in the Turning Sky",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "moon_stars",
+      "episodeCount": 9,
+      "totalMinutes": 60
+    },
+    {
+      "surahNumber": 11,
+      "englishName": "Hud",
+      "meaning": "Hud",
+      "revelation": "Meccan",
+      "totalVerses": 123,
+      "headline": "A Guide of Infinite Mercy",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 10,
+      "totalMinutes": 63
+    },
+    {
+      "surahNumber": 12,
+      "englishName": "Yusuf",
+      "meaning": "Joseph",
+      "revelation": "Meccan",
+      "totalVerses": 111,
+      "headline": "The Most Beautiful Story Ever Told",
+      "tags": [
+        "prophets",
+        "comfort"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 9,
+      "totalMinutes": 54
+    },
+    {
+      "surahNumber": 13,
+      "englishName": "Ar-Ra'd",
+      "meaning": "The Thunder",
+      "revelation": "Medinan",
+      "totalVerses": 43,
+      "headline": "The Thunder and the Truth",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "open_book",
+      "episodeCount": 4,
+      "totalMinutes": 24
+    },
+    {
+      "surahNumber": 14,
+      "englishName": "Ibrahim",
+      "meaning": "Abraham",
+      "revelation": "Meccan",
+      "totalVerses": 52,
+      "headline": "From Deep Darkness to Radiant Light",
+      "tags": [
+        "prophets",
+        "gratitude"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 4,
+      "totalMinutes": 26
+    },
+    {
+      "surahNumber": 15,
+      "englishName": "Al-Hijr",
+      "meaning": "The Rock",
+      "revelation": "Meccan",
+      "totalVerses": 99,
+      "headline": "The Light That Never Fades",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 8,
+      "totalMinutes": 50
+    },
+    {
+      "surahNumber": 16,
+      "englishName": "An-Nahl",
+      "meaning": "The Bee",
+      "revelation": "Meccan",
+      "totalVerses": 128,
+      "headline": "The Signs Beneath Our Feet",
+      "tags": [
+        "gratitude"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 11,
+      "totalMinutes": 71
+    },
+    {
+      "surahNumber": 17,
+      "englishName": "Al-Israa",
+      "meaning": "The Night Journey",
+      "revelation": "Meccan",
+      "totalVerses": 111,
+      "headline": "The Night Journey and Lessons",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 9,
+      "totalMinutes": 54
+    },
+    {
+      "surahNumber": 18,
+      "englishName": "Al-Kahf",
+      "meaning": "The Cave",
+      "revelation": "Meccan",
+      "totalVerses": 110,
+      "headline": "The Shelter of Divine Truth",
+      "tags": [
+        "comfort"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 9,
+      "totalMinutes": 57
+    },
+    {
+      "surahNumber": 19,
+      "englishName": "Maryam",
+      "meaning": "Mary",
+      "revelation": "Meccan",
+      "totalVerses": 98,
+      "headline": "The Mercy of a Gifted Heir",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 8,
+      "totalMinutes": 49
+    },
+    {
+      "surahNumber": 20,
+      "englishName": "Taa-Haa",
+      "meaning": "Taa-Haa",
+      "revelation": "Meccan",
+      "totalVerses": 135,
+      "headline": "The Light in the Valley",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "open_book",
+      "episodeCount": 11,
+      "totalMinutes": 71
+    },
+    {
+      "surahNumber": 21,
+      "englishName": "Al-Anbiyaa",
+      "meaning": "The Prophets",
+      "revelation": "Meccan",
+      "totalVerses": 112,
+      "headline": "The Hour Draws Ever Near",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "moon_stars",
+      "episodeCount": 9,
+      "totalMinutes": 55
+    },
+    {
+      "surahNumber": 22,
+      "englishName": "Al-Hajj",
+      "meaning": "The Pilgrimage",
+      "revelation": "Medinan",
+      "totalVerses": 78,
+      "headline": "The Trembling Earth and Truth",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "ark_waves",
+      "episodeCount": 7,
+      "totalMinutes": 43
+    },
+    {
+      "surahNumber": 23,
+      "englishName": "Al-Muminoon",
+      "meaning": "The Believers",
+      "revelation": "Meccan",
+      "totalVerses": 118,
+      "headline": "The Blueprint of Ultimate Success",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 10,
+      "totalMinutes": 54
+    },
+    {
+      "surahNumber": 24,
+      "englishName": "An-Noor",
+      "meaning": "The Light",
+      "revelation": "Medinan",
+      "totalVerses": 64,
+      "headline": "The Light of Purity and Trust",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 5,
+      "totalMinutes": 28
+    },
+    {
+      "surahNumber": 25,
+      "englishName": "Al-Furqaan",
+      "meaning": "The Criterion",
+      "revelation": "Meccan",
+      "totalVerses": 77,
+      "headline": "The Criterion of Truth and Light",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 7,
+      "totalMinutes": 40
+    },
+    {
+      "surahNumber": 26,
+      "englishName": "Ash-Shu'araa",
+      "meaning": "The Poets",
+      "revelation": "Meccan",
+      "totalVerses": 227,
+      "headline": "The Weight of Love and Mercy",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 19,
+      "totalMinutes": 99
+    },
+    {
+      "surahNumber": 27,
+      "englishName": "An-Naml",
+      "meaning": "The Ant",
+      "revelation": "Meccan",
+      "totalVerses": 93,
+      "headline": "Light on the Horizon",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "open_book",
+      "episodeCount": 8,
+      "totalMinutes": 46
+    },
+    {
+      "surahNumber": 28,
+      "englishName": "Al-Qasas",
+      "meaning": "The Stories",
+      "revelation": "Meccan",
+      "totalVerses": 88,
+      "headline": "The River That Returned a Child",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 7,
+      "totalMinutes": 40
+    },
+    {
+      "surahNumber": 29,
+      "englishName": "Al-Ankaboot",
+      "meaning": "The Spider",
+      "revelation": "Meccan",
+      "totalVerses": 69,
+      "headline": "The Sincerity Test of the Heart",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 6,
+      "totalMinutes": 33
+    },
+    {
+      "surahNumber": 30,
+      "englishName": "Ar-Room",
+      "meaning": "The Romans",
+      "revelation": "Meccan",
+      "totalVerses": 60,
+      "headline": "The Promise That Restored Believing Hearts",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 5,
+      "totalMinutes": 30
+    },
+    {
+      "surahNumber": 31,
+      "englishName": "Luqman",
+      "meaning": "Luqman",
+      "revelation": "Meccan",
+      "totalVerses": 34,
+      "headline": "The Wise Book and Luqman",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 3,
+      "totalMinutes": 17
+    },
+    {
+      "surahNumber": 32,
+      "englishName": "As-Sajda",
+      "meaning": "The Prostration",
+      "revelation": "Meccan",
+      "totalVerses": 30,
+      "headline": "The Master Architect of the Universe",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 3,
+      "totalMinutes": 16
+    },
+    {
+      "surahNumber": 33,
+      "englishName": "Al-Ahzaab",
+      "meaning": "The Clans",
+      "revelation": "Medinan",
+      "totalVerses": 73,
+      "headline": "The Hour of Trembling and Trust",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 6,
+      "totalMinutes": 34
+    },
+    {
+      "surahNumber": 34,
+      "englishName": "Saba",
+      "meaning": "Sheba",
+      "revelation": "Meccan",
+      "totalVerses": 54,
+      "headline": "Praise, Power, and the Iron Hand",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 5,
+      "totalMinutes": 31
+    },
+    {
+      "surahNumber": 35,
+      "englishName": "Faatir",
+      "meaning": "The Originator",
+      "revelation": "Meccan",
+      "totalVerses": 45,
+      "headline": "The Originator of Every Breath",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "moon_stars",
+      "episodeCount": 4,
+      "totalMinutes": 26
+    },
+    {
+      "surahNumber": 36,
+      "englishName": "Yaseen",
+      "meaning": "Yaseen",
+      "revelation": "Meccan",
+      "totalVerses": 83,
+      "headline": "The Heart of the Quran",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 7,
+      "totalMinutes": 44
+    },
+    {
+      "surahNumber": 37,
+      "englishName": "As-Saaffaat",
+      "meaning": "Those drawn up in Ranks",
+      "revelation": "Meccan",
+      "totalVerses": 182,
+      "headline": "The Ranks of Celestial Beauty",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 15,
+      "totalMinutes": 93
+    },
+    {
+      "surahNumber": 38,
+      "englishName": "Saad",
+      "meaning": "The letter Saad",
+      "revelation": "Meccan",
+      "totalVerses": 88,
+      "headline": "The Weight of Truth",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 7,
+      "totalMinutes": 45
+    },
+    {
+      "surahNumber": 39,
+      "englishName": "Az-Zumar",
+      "meaning": "The Groups",
+      "revelation": "Meccan",
+      "totalVerses": 75,
+      "headline": "The Sincerity of the Heart",
+      "tags": [
+        "comfort"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 6,
+      "totalMinutes": 39
+    },
+    {
+      "surahNumber": 40,
+      "englishName": "Ghafir",
+      "meaning": "The Forgiver",
+      "revelation": "Meccan",
+      "totalVerses": 85,
+      "headline": "The Mercy of the Forgiver",
+      "tags": [
+        "comfort"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 7,
+      "totalMinutes": 44
+    },
+    {
+      "surahNumber": 41,
+      "englishName": "Fussilat",
+      "meaning": "Explained in detail",
+      "revelation": "Meccan",
+      "totalVerses": 54,
+      "headline": "The Light of Detailed Guidance",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "open_book",
+      "episodeCount": 5,
+      "totalMinutes": 33
+    },
+    {
+      "surahNumber": 42,
+      "englishName": "Ash-Shura",
+      "meaning": "Consultation",
+      "revelation": "Meccan",
+      "totalVerses": 53,
+      "headline": "The Light of Divine Consultation",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "moon_stars",
+      "episodeCount": 5,
+      "totalMinutes": 31
+    },
+    {
+      "surahNumber": 43,
+      "englishName": "Az-Zukhruf",
+      "meaning": "Ornaments of gold",
+      "revelation": "Meccan",
+      "totalVerses": 89,
+      "headline": "Light From the Source Book",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "ark_waves",
+      "episodeCount": 8,
+      "totalMinutes": 52
+    },
+    {
+      "surahNumber": 44,
+      "englishName": "Ad-Dukhaan",
+      "meaning": "The Smoke",
+      "revelation": "Meccan",
+      "totalVerses": 59,
+      "headline": "The Night of Wise Decrees",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 5,
+      "totalMinutes": 31
+    },
+    {
+      "surahNumber": 45,
+      "englishName": "Al-Jaathiya",
+      "meaning": "Crouching",
+      "revelation": "Meccan",
+      "totalVerses": 37,
+      "headline": "Signs Within and All Around",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 3,
+      "totalMinutes": 19
+    },
+    {
+      "surahNumber": 46,
+      "englishName": "Al-Ahqaf",
+      "meaning": "The Dunes",
+      "revelation": "Meccan",
+      "totalVerses": 35,
+      "headline": "Echoes in the Rolling Dunes",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 3,
+      "totalMinutes": 18
+    },
+    {
+      "surahNumber": 47,
+      "englishName": "Muhammad",
+      "meaning": "Muhammad",
+      "revelation": "Medinan",
+      "totalVerses": 38,
+      "headline": "The Path of Truth and Light",
+      "tags": [
+        "prophets"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 3,
+      "totalMinutes": 17
+    },
+    {
+      "surahNumber": 48,
+      "englishName": "Al-Fath",
+      "meaning": "The Victory",
+      "revelation": "Medinan",
+      "totalVerses": 29,
+      "headline": "The Peace That Opened Doors",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 3,
+      "totalMinutes": 16
+    },
+    {
+      "surahNumber": 49,
+      "englishName": "Al-Hujuraat",
+      "meaning": "The Inner Apartments",
+      "revelation": "Medinan",
+      "totalVerses": 18,
+      "headline": "The Etiquette of Divine Love",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 2,
+      "totalMinutes": 11
+    },
+    {
+      "surahNumber": 50,
+      "englishName": "Qaaf",
+      "meaning": "The letter Qaaf",
+      "revelation": "Meccan",
+      "totalVerses": 45,
+      "headline": "Echoes of Dust and Stars",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 4,
+      "totalMinutes": 22
+    },
+    {
+      "surahNumber": 51,
+      "englishName": "Adh-Dhaariyat",
+      "meaning": "The Winnowing Winds",
+      "revelation": "Meccan",
+      "totalVerses": 60,
+      "headline": "The Woven Sky And Scattering Winds",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 5,
+      "totalMinutes": 26
+    },
+    {
+      "surahNumber": 52,
+      "englishName": "At-Tur",
+      "meaning": "The Mount",
+      "revelation": "Meccan",
+      "totalVerses": 49,
+      "headline": "Oaths of Truth and Certainty",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 4,
+      "totalMinutes": 22
+    },
+    {
+      "surahNumber": 53,
+      "englishName": "An-Najm",
+      "meaning": "The Star",
+      "revelation": "Meccan",
+      "totalVerses": 62,
+      "headline": "The Star That Never Goes Astray",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 5,
+      "totalMinutes": 26
+    },
+    {
+      "surahNumber": 54,
+      "englishName": "Al-Qamar",
+      "meaning": "The Moon",
+      "revelation": "Meccan",
+      "totalVerses": 55,
+      "headline": "The Moon Splits in Two",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 5,
+      "totalMinutes": 29
+    },
+    {
+      "surahNumber": 55,
+      "englishName": "Ar-Rahmaan",
+      "meaning": "The Beneficent",
+      "revelation": "Medinan",
+      "totalVerses": 78,
+      "headline": "The Symphony of Divine Mercy",
+      "tags": [
+        "comfort"
+      ],
+      "scene": "open_book",
+      "episodeCount": 7,
+      "totalMinutes": 37
+    },
+    {
+      "surahNumber": 56,
+      "englishName": "Al-Waaqia",
+      "meaning": "The Inevitable",
+      "revelation": "Meccan",
+      "totalVerses": 96,
+      "headline": "The Hour That Shifts Everything",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "moon_stars",
+      "episodeCount": 8,
+      "totalMinutes": 42
+    },
+    {
+      "surahNumber": 57,
+      "englishName": "Al-Hadid",
+      "meaning": "The Iron",
+      "revelation": "Medinan",
+      "totalVerses": 29,
+      "headline": "The Light of the Iron",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 3,
+      "totalMinutes": 20
+    },
+    {
+      "surahNumber": 58,
+      "englishName": "Al-Mujaadila",
+      "meaning": "The Pleading Woman",
+      "revelation": "Medinan",
+      "totalVerses": 22,
+      "headline": "The Pleadings Heard Above the Heavens",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 2,
+      "totalMinutes": 11
+    },
+    {
+      "surahNumber": 59,
+      "englishName": "Al-Hashr",
+      "meaning": "The Exile",
+      "revelation": "Medinan",
+      "totalVerses": 24,
+      "headline": "The Lessons of the Exile",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 2,
+      "totalMinutes": 12
+    },
+    {
+      "surahNumber": 60,
+      "englishName": "Al-Mumtahana",
+      "meaning": "She that is to be examined",
+      "revelation": "Medinan",
+      "totalVerses": 13,
+      "headline": "Hearts Tested Under the Olive Trees",
+      "tags": [
+        "short",
+        "prophets"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 61,
+      "englishName": "As-Saff",
+      "meaning": "The Ranks",
+      "revelation": "Medinan",
+      "totalVerses": 14,
+      "headline": "The Strength of Standing in Ranks",
+      "tags": [
+        "short"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 1,
+      "totalMinutes": 5
+    },
+    {
+      "surahNumber": 62,
+      "englishName": "Al-Jumu'a",
+      "meaning": "Friday",
+      "revelation": "Medinan",
+      "totalVerses": 11,
+      "headline": "The Call of Surah Al-Jumu'a",
+      "tags": [
+        "short"
+      ],
+      "scene": "open_book",
+      "episodeCount": 1,
+      "totalMinutes": 5
+    },
+    {
+      "surahNumber": 63,
+      "englishName": "Al-Munaafiqoon",
+      "meaning": "The Hypocrites",
+      "revelation": "Medinan",
+      "totalVerses": 11,
+      "headline": "The Masks We Wear Inside",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 64,
+      "englishName": "At-Taghaabun",
+      "meaning": "Mutual Disillusion",
+      "revelation": "Medinan",
+      "totalVerses": 18,
+      "headline": "The Day of Mutual Disillusion",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 2,
+      "totalMinutes": 12
+    },
+    {
+      "surahNumber": 65,
+      "englishName": "At-Talaaq",
+      "meaning": "Divorce",
+      "revelation": "Medinan",
+      "totalVerses": 12,
+      "headline": "Light After Hardship in Surah At-Talaaq",
+      "tags": [
+        "short"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 1,
+      "totalMinutes": 5
+    },
+    {
+      "surahNumber": 66,
+      "englishName": "At-Tahrim",
+      "meaning": "The Prohibition",
+      "revelation": "Medinan",
+      "totalVerses": 12,
+      "headline": "Guardians of the Heart Within",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 67,
+      "englishName": "Al-Mulk",
+      "meaning": "The Sovereignty",
+      "revelation": "Meccan",
+      "totalVerses": 30,
+      "headline": "The King of the Heavens",
+      "tags": [
+        "comfort"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 3,
+      "totalMinutes": 16
+    },
+    {
+      "surahNumber": 68,
+      "englishName": "Al-Qalam",
+      "meaning": "The Pen",
+      "revelation": "Meccan",
+      "totalVerses": 52,
+      "headline": "The Oath of the Pen",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 4,
+      "totalMinutes": 23
+    },
+    {
+      "surahNumber": 69,
+      "englishName": "Al-Haaqqa",
+      "meaning": "The Reality",
+      "revelation": "Meccan",
+      "totalVerses": 52,
+      "headline": "The Inevitable Reality Unfolds",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 4,
+      "totalMinutes": 23
+    },
+    {
+      "surahNumber": 70,
+      "englishName": "Al-Ma'aarij",
+      "meaning": "The Ascending Stairways",
+      "revelation": "Meccan",
+      "totalVerses": 44,
+      "headline": "When the Sky Melts and Hearts Awaken",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 4,
+      "totalMinutes": 25
+    },
+    {
+      "surahNumber": 71,
+      "englishName": "Nooh",
+      "meaning": "Noah",
+      "revelation": "Meccan",
+      "totalVerses": 28,
+      "headline": "The Prophet Noah’s Patient Call",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "ark_waves",
+      "episodeCount": 2,
+      "totalMinutes": 12
+    },
+    {
+      "surahNumber": 72,
+      "englishName": "Al-Jinn",
+      "meaning": "The Jinn",
+      "revelation": "Meccan",
+      "totalVerses": 28,
+      "headline": "The Hidden Ones Listen Closely",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 2,
+      "totalMinutes": 14
+    },
+    {
+      "surahNumber": 73,
+      "englishName": "Al-Muzzammil",
+      "meaning": "The Enshrouded One",
+      "revelation": "Meccan",
+      "totalVerses": 20,
+      "headline": "The Light in the Night",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 2,
+      "totalMinutes": 12
+    },
+    {
+      "surahNumber": 74,
+      "englishName": "Al-Muddaththir",
+      "meaning": "The Cloaked One",
+      "revelation": "Meccan",
+      "totalVerses": 56,
+      "headline": "The Call to Arise and Warn",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 5,
+      "totalMinutes": 32
+    },
+    {
+      "surahNumber": 75,
+      "englishName": "Al-Qiyaama",
+      "meaning": "The Resurrection",
+      "revelation": "Meccan",
+      "totalVerses": 40,
+      "headline": "The Promise of the Final Day",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 3,
+      "totalMinutes": 19
+    },
+    {
+      "surahNumber": 76,
+      "englishName": "Al-Insaan",
+      "meaning": "Man",
+      "revelation": "Medinan",
+      "totalVerses": 31,
+      "headline": "The Journey of the Soul",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "open_book",
+      "episodeCount": 3,
+      "totalMinutes": 18
+    },
+    {
+      "surahNumber": 77,
+      "englishName": "Al-Mursalaat",
+      "meaning": "The Emissaries",
+      "revelation": "Meccan",
+      "totalVerses": 50,
+      "headline": "The Emissaries of Truth and Light",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "moon_stars",
+      "episodeCount": 4,
+      "totalMinutes": 24
+    },
+    {
+      "surahNumber": 78,
+      "englishName": "An-Naba",
+      "meaning": "The Announcement",
+      "revelation": "Meccan",
+      "totalVerses": 40,
+      "headline": "The Great Announcement of Truth",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "ark_waves",
+      "episodeCount": 3,
+      "totalMinutes": 20
+    },
+    {
+      "surahNumber": 79,
+      "englishName": "An-Naazi'aat",
+      "meaning": "Those who drag forth",
+      "revelation": "Meccan",
+      "totalVerses": 46,
+      "headline": "The Angels and the Coming Hour",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 4,
+      "totalMinutes": 25
+    },
+    {
+      "surahNumber": 80,
+      "englishName": "Abasa",
+      "meaning": "He frowned",
+      "revelation": "Meccan",
+      "totalVerses": 42,
+      "headline": "The Weight of One Soul",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 4,
+      "totalMinutes": 24
+    },
+    {
+      "surahNumber": 81,
+      "englishName": "At-Takwir",
+      "meaning": "The Overthrowing",
+      "revelation": "Meccan",
+      "totalVerses": 29,
+      "headline": "The World Before the Final Dawn",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 3,
+      "totalMinutes": 19
+    },
+    {
+      "surahNumber": 82,
+      "englishName": "Al-Infitaar",
+      "meaning": "The Cleaving",
+      "revelation": "Meccan",
+      "totalVerses": 19,
+      "headline": "The Sky Breaks and Truth Emerges",
+      "tags": [
+        "short"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 2,
+      "totalMinutes": 13
+    },
+    {
+      "surahNumber": 83,
+      "englishName": "Al-Mutaffifin",
+      "meaning": "Defrauding",
+      "revelation": "Meccan",
+      "totalVerses": 36,
+      "headline": "The Weight of Our Actions",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "open_book",
+      "episodeCount": 3,
+      "totalMinutes": 21
+    },
+    {
+      "surahNumber": 84,
+      "englishName": "Al-Inshiqaaq",
+      "meaning": "The Splitting Open",
+      "revelation": "Meccan",
+      "totalVerses": 25,
+      "headline": "The Sky Splits for Reckoning",
+      "tags": [
+        "gratitude"
+      ],
+      "scene": "moon_stars",
+      "episodeCount": 2,
+      "totalMinutes": 13
+    },
+    {
+      "surahNumber": 85,
+      "englishName": "Al-Burooj",
+      "meaning": "The Constellations",
+      "revelation": "Meccan",
+      "totalVerses": 22,
+      "headline": "The Light of Steadfast Hearts",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "moon_stars",
+      "episodeCount": 2,
+      "totalMinutes": 13
+    },
+    {
+      "surahNumber": 86,
+      "englishName": "At-Taariq",
+      "meaning": "The Morning Star",
+      "revelation": "Meccan",
+      "totalVerses": 17,
+      "headline": "The Piercing Star Above Us",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 2,
+      "totalMinutes": 13
+    },
+    {
+      "surahNumber": 87,
+      "englishName": "Al-A'laa",
+      "meaning": "The Most High",
+      "revelation": "Meccan",
+      "totalVerses": 19,
+      "headline": "The Most High Guides Our Steps",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 2,
+      "totalMinutes": 14
+    },
+    {
+      "surahNumber": 88,
+      "englishName": "Al-Ghaashiya",
+      "meaning": "The Overwhelming",
+      "revelation": "Meccan",
+      "totalVerses": 26,
+      "headline": "The Overwhelming Day of Reality",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 2,
+      "totalMinutes": 12
+    },
+    {
+      "surahNumber": 89,
+      "englishName": "Al-Fajr",
+      "meaning": "The Dawn",
+      "revelation": "Meccan",
+      "totalVerses": 30,
+      "headline": "The Dawn and Ancient Lessons",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 3,
+      "totalMinutes": 18
+    },
+    {
+      "surahNumber": 90,
+      "englishName": "Al-Balad",
+      "meaning": "The City",
+      "revelation": "Meccan",
+      "totalVerses": 20,
+      "headline": "The City and The Climb",
+      "tags": [
+        "short"
+      ],
+      "scene": "open_book",
+      "episodeCount": 2,
+      "totalMinutes": 13
+    },
+    {
+      "surahNumber": 91,
+      "englishName": "Ash-Shams",
+      "meaning": "The Sun",
+      "revelation": "Meccan",
+      "totalVerses": 15,
+      "headline": "The Light Within Your Soul",
+      "tags": [
+        "short",
+        "gratitude"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    },
+    {
+      "surahNumber": 92,
+      "englishName": "Al-Lail",
+      "meaning": "The Night",
+      "revelation": "Meccan",
+      "totalVerses": 21,
+      "headline": "The Night and the Path Chosen",
+      "tags": [
+        "guidance"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 2,
+      "totalMinutes": 13
+    },
+    {
+      "surahNumber": 93,
+      "englishName": "Ad-Dhuhaa",
+      "meaning": "The Morning Hours",
+      "revelation": "Meccan",
+      "totalVerses": 11,
+      "headline": "The Morning Light of God’s Mercy",
+      "tags": [
+        "short"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    },
+    {
+      "surahNumber": 94,
+      "englishName": "Ash-Sharh",
+      "meaning": "The Consolation",
+      "revelation": "Meccan",
+      "totalVerses": 8,
+      "headline": "A Breath of Divine Comfort",
+      "tags": [
+        "short",
+        "comfort"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 95,
+      "englishName": "At-Tin",
+      "meaning": "The Fig",
+      "revelation": "Meccan",
+      "totalVerses": 8,
+      "headline": "The Beauty of Human Worth",
+      "tags": [
+        "short",
+        "gratitude"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 96,
+      "englishName": "Al-Alaq",
+      "meaning": "The Clot",
+      "revelation": "Meccan",
+      "totalVerses": 19,
+      "headline": "The First Light in the Cave",
+      "tags": [
+        "short"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 2,
+      "totalMinutes": 12
+    },
+    {
+      "surahNumber": 97,
+      "englishName": "Al-Qadr",
+      "meaning": "The Power, Fate",
+      "revelation": "Meccan",
+      "totalVerses": 5,
+      "headline": "The Night of Power’s Hidden Gift",
+      "tags": [
+        "short"
+      ],
+      "scene": "open_book",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    },
+    {
+      "surahNumber": 98,
+      "englishName": "Al-Bayyina",
+      "meaning": "The Evidence",
+      "revelation": "Medinan",
+      "totalVerses": 8,
+      "headline": "The Clear Evidence of Truth",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 5
+    },
+    {
+      "surahNumber": 99,
+      "englishName": "Az-Zalzala",
+      "meaning": "The Earthquake",
+      "revelation": "Medinan",
+      "totalVerses": 8,
+      "headline": "The Earth Will Tell Its Story",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 100,
+      "englishName": "Al-Aadiyaat",
+      "meaning": "The Chargers",
+      "revelation": "Meccan",
+      "totalVerses": 11,
+      "headline": "The Chargers and the Hidden Heart",
+      "tags": [
+        "short"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 101,
+      "englishName": "Al-Qaari'a",
+      "meaning": "The Calamity",
+      "revelation": "Meccan",
+      "totalVerses": 11,
+      "headline": "The Day of the Shocker",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 102,
+      "englishName": "At-Takaathur",
+      "meaning": "Competition",
+      "revelation": "Meccan",
+      "totalVerses": 8,
+      "headline": "The Race That Ends In Stillness",
+      "tags": [
+        "short"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    },
+    {
+      "surahNumber": 103,
+      "englishName": "Al-Asr",
+      "meaning": "The Declining Day, Epoch",
+      "revelation": "Meccan",
+      "totalVerses": 3,
+      "headline": "The Profitable Life in Time",
+      "tags": [
+        "short"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 104,
+      "englishName": "Al-Humaza",
+      "meaning": "The Traducer",
+      "revelation": "Meccan",
+      "totalVerses": 9,
+      "headline": "The Weight of Our Words",
+      "tags": [
+        "short"
+      ],
+      "scene": "open_book",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 105,
+      "englishName": "Al-Fil",
+      "meaning": "The Elephant",
+      "revelation": "Meccan",
+      "totalVerses": 5,
+      "headline": "The Year of the Mighty Elephant",
+      "tags": [
+        "short"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 106,
+      "englishName": "Quraish",
+      "meaning": "Quraysh",
+      "revelation": "Meccan",
+      "totalVerses": 4,
+      "headline": "The Covenant of Safety and Provision",
+      "tags": [
+        "short"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    },
+    {
+      "surahNumber": 107,
+      "englishName": "Al-Maa'un",
+      "meaning": "Almsgiving",
+      "revelation": "Meccan",
+      "totalVerses": 7,
+      "headline": "The True Meaning of Faith",
+      "tags": [
+        "short"
+      ],
+      "scene": "desert_sunset",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 108,
+      "englishName": "Al-Kawthar",
+      "meaning": "Abundance",
+      "revelation": "Meccan",
+      "totalVerses": 3,
+      "headline": "The River of Abundant Mercy",
+      "tags": [
+        "short",
+        "gratitude"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 109,
+      "englishName": "Al-Kaafiroon",
+      "meaning": "The Disbelievers",
+      "revelation": "Meccan",
+      "totalVerses": 6,
+      "headline": "The Strength of Staying True",
+      "tags": [
+        "short"
+      ],
+      "scene": "olive_tree",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 110,
+      "englishName": "An-Nasr",
+      "meaning": "Divine Support",
+      "revelation": "Medinan",
+      "totalVerses": 3,
+      "headline": "The Promise of Divine Victory",
+      "tags": [
+        "short"
+      ],
+      "scene": "makkah_hills",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    },
+    {
+      "surahNumber": 111,
+      "englishName": "Al-Masad",
+      "meaning": "The Palm Fibre",
+      "revelation": "Meccan",
+      "totalVerses": 5,
+      "headline": "The Consequences of Bitter Pride",
+      "tags": [
+        "short"
+      ],
+      "scene": "open_book",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 112,
+      "englishName": "Al-Ikhlaas",
+      "meaning": "Sincerity",
+      "revelation": "Meccan",
+      "totalVerses": 4,
+      "headline": "The Light of Pure Sincerity",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    },
+    {
+      "surahNumber": 113,
+      "englishName": "Al-Falaq",
+      "meaning": "The Dawn",
+      "revelation": "Meccan",
+      "totalVerses": 5,
+      "headline": "Finding Refuge in the Dawn",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 6
+    },
+    {
+      "surahNumber": 114,
+      "englishName": "An-Naas",
+      "meaning": "Mankind",
+      "revelation": "Meccan",
+      "totalVerses": 6,
+      "headline": "Finding Refuge in Allah’s Protection",
+      "tags": [
+        "short"
+      ],
+      "scene": "lantern_cave",
+      "episodeCount": 1,
+      "totalMinutes": 7
+    }
+  ]
+}

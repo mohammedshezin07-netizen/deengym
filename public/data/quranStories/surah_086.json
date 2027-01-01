@@ -1,0 +1,160 @@
+{
+  "surahNumber": 86,
+  "name": "سُورَةُ الطَّارِقِ",
+  "englishName": "At-Taariq",
+  "meaning": "The Morning Star",
+  "revelation": "Meccan",
+  "totalVerses": 17,
+  "headline": "The Piercing Star Above Us",
+  "summary": "Full zero-truncation storybook covering all 17 verses of Surah At-Taariq (The Morning Star) across 2 rich episodes.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Piercing Star Above Us",
+      "verseRange": "86:1 – 86:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "At-Tariq": {
+          "term": "At-Tariq",
+          "arabic": "الطَّارِق",
+          "meaning": "A nightly visitor or something that knocks, referring here to a star of piercing brightness."
+        },
+        "Hafiz": {
+          "term": "Hafiz",
+          "arabic": "حَافِظ",
+          "meaning": "A guardian or protector appointed by Allah to look over every human soul."
+        },
+        "Nutfah": {
+          "term": "Nutfah",
+          "arabic": "نُطْفَة",
+          "meaning": "The small drop of fluid from which human life is miraculously formed."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to our quiet corner of reflection. As the world grows silent outside our lantern light, we turn our hearts toward the magnificent sky. Allah begins this Surah by swearing by the vast heavens and the {{term:At-Tariq}}. Imagine a dark, velvet night where suddenly a light appears—not just any light, but one that pierces through the shadows of uncertainty. This star is a reminder that even in our darkest moments of confusion or loneliness, Allah is watching over the entire universe with precision. Just as we look up to find comfort in the beauty of the cosmos, we must remember that the Creator of these lights is the same Creator who holds our own destinies in His gentle, all-encompassing hands."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the Makkan period, a time when the early Muslims faced intense opposition and ridicule. The disbelievers questioned the possibility of the afterlife, claiming that when the body decays into dust, it is impossible for it to be restored to life. In response, these verses were revealed to shift their perspective. By pointing to the miraculous, delicate, and complex nature of human creation, Allah demonstrated that the One who brought life into existence from nothing is surely capable of bringing it back again. It serves as a powerful historical proof that the message of the Quran is rooted in both spiritual truth and logical reflection, challenging the intellect of humanity."
+        },
+        {
+          "type": "quote",
+          "verseRef": "86:1",
+          "text": "By the sky and the night comer -",
+          "note": "Allah draws our attention to the vastness of the heavens to remind us of His majesty."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the comfort in verse four: 'There is no soul without a Protector over it.' It is a beautiful thought to carry through your day. Each one of us is assigned a {{term:Hafiz}}, a guardian who records our deeds and watches over us by the command of the Almighty. We are never truly abandoned, never truly alone, and never drifting through life without a witness to our struggles. Even when you feel invisible to the world, you are seen by the One who loves you more than seventy mothers. This realization transforms our perspective on solitude; it turns a moment of loneliness into a private appointment with the Creator. We are under His constant, tender supervision, shielded by His infinite mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, the Quran asks us to look inward at the miracle of our own biology. We were created from a {{term:Nutfah}}, a tiny, gushing liquid that carries the blueprint of life itself. The verses describe this fluid issuing from between the backbone and the breastbones—a profound biological detail that highlights the intricacy of how we came to be. When we observe our own existence, we realize we are not accidents of nature. We are intentional masterpieces crafted by a Divine Artist. If Allah can shape us from such a humble, microscopic beginning into a living, breathing human being, how could we ever doubt His ability to recreate us after we return to the earth?"
+        },
+        {
+          "type": "quote",
+          "verseRef": "86:12",
+          "text": "And the earth that cracks open.",
+          "note": "Just as the earth cracks to allow new growth, so too shall the graves open for the final meeting."
+        },
+        {
+          "type": "narrative",
+          "text": "The message here is one of absolute power and profound certainty. Allah confirms that He is fully able to return us to life, just as He caused the spring flowers to bloom from the dormant soil. We are moving toward a Day when all secrets will be laid bare and put on trial. On that day, the masks we wear, the hidden intentions of our hearts, and the private deeds we thought were buried will be exposed for all to see. It is a sobering thought, but one that encourages us to live with sincerity today. If we know that every secret will one day meet the light of truth, we are naturally inclined to purify our hearts right now."
+        },
+        {
+          "type": "narrative",
+          "text": "On that Day, the Quran tells us that man will have no power and no supporter to lean upon. We cannot call upon our wealth, our status, or our worldly connections to save us. The only strength we will possess is the light of our own deeds and the mercy of Allah. This isn't meant to cause despair, but to awaken our focus on what truly matters. It is a call to build a reserve of good deeds while we still have the breath and the time. It is a gentle nudge to rely on the only One who will be there for us when every other support system falls away into nothingness."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the Surah swears by the sky that returns the rain and the earth that cracks open to welcome new life. These are recurring cycles that signify Allah's persistent care for His creation. The sky does not abandon the earth; it keeps returning with water, and the earth does not abandon the seed; it keeps opening to allow the growth. In the same way, your heart should always return to Allah, and your life should always be ready to crack open, grow, and renew itself. As we close this part of our journey, remember that you are a part of a beautiful, divine cycle of life, renewal, and eternal purpose held firmly within the hands of the Almighty."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew that your secret struggles were already being watched by your Protector with love instead of judgment, how would your approach to prayer change today?",
+          "encouragement": "You are held by the Most Merciful in every moment."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Weight of Truth’s Light",
+      "verseRange": "86:13 – 86:17",
+      "readMinutes": 7,
+      "scene": "moon_stars",
+      "vocab": {
+        "Fasl": {
+          "term": "Fasl",
+          "arabic": "فَصْلٌ",
+          "meaning": "A decisive, clear separation between truth and falsehood."
+        },
+        "Kayd": {
+          "term": "Kayd",
+          "arabic": "كَيْدٌ",
+          "meaning": "A strategic plot or a hidden scheme crafted with intent."
+        },
+        "Mahal": {
+          "term": "Mahal",
+          "arabic": "مَهْلٌ",
+          "meaning": "To grant a brief period of time or respite before an inevitable outcome."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine standing under the vast, quiet night sky, feeling the weight of the stars as they watch over the earth. Just as the morning star arrives with an absolute promise of light, the Quran arrives with an absolute promise of truth. In this closing passage of Surah At-Taariq, Allah reminds us that the words we hold in our hands are not merely suggestions or lighthearted conversation. They represent a {{term:Fasl}}, a definitive and sharp boundary that separates what is real from what is merely a shadow. When life feels chaotic and the world seems to pull us in every direction, it is this unwavering clarity of the Quran that provides the stable ground beneath our feet. We are meant to anchor our hearts in this reality, knowing that every letter is heavy with purpose and designed to guide us home to our Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the early days of the Prophet’s mission in Makkah, the leaders of Quraish were deeply unsettled. They viewed the message of Islam as an intrusion upon their ancestral traditions and social standing. Consequently, they gathered in secret, whispering among themselves to devise ways to silence the Prophet, deny the resurrection, and bury the truth. These final verses of At-Taariq were revealed as a divine reassurance to the Messenger. They served as a firm reminder that while the opposition was busy plotting and scheming against the cause of guidance, their efforts were ultimately fragile. Allah comforted the Prophet by confirming that His divine decree would always transcend human cunning, and that the ultimate victory belonged to the message, not the messengers of hatred."
+        },
+        {
+          "type": "quote",
+          "verseRef": "86:13",
+          "text": "Indeed, the Qur’an is a decisive statement, and it is not amusement.",
+          "note": "The Quran is not a book of stories to pass the time; it is the absolute standard of existence."
+        },
+        {
+          "type": "narrative",
+          "text": "It is fascinating to observe how people sometimes treat the message of the Divine as if it were a simple folk tale or a temporary distraction. But the Quran is anything but that. It is the weight of truth itself. When you read these verses, you feel the gravity of their message. The enemies of faith often engage in intense {{term:Kayd}}, weaving complex nets of deception and planning strategies to dampen the light of faith. They think that by organizing their forces or spreading doubts, they can somehow extinguish the fire of conviction in the hearts of the believers. Yet, their efforts are likened to a child building a sandcastle against the rising tide. The tide does not get angry; it simply moves forward according to the laws of its Master, and the sandcastle simply returns to the earth."
+        },
+        {
+          "type": "narrative",
+          "text": "The contrast presented in these verses is profound. On one side, we have human beings—limited, temporary, and often blinded by their own ego—trying to scheme their way to security or influence. On the other side, we have the Creator of the heavens, the One who fashioned the morning star, overseeing every flicker of their intent. While the deniers might feel powerful in their hidden chambers, Allah is simultaneously unfolding a far superior plan. His plan is not a reaction to theirs; it is the ultimate reality into which all other plans must eventually dissolve. When we align ourselves with the truth, we don’t need to fear the schemes of the world, because we have already aligned our destiny with the One who holds the keys to every outcome."
+        },
+        {
+          "type": "quote",
+          "verseRef": "86:17",
+          "text": "So allow time for the disbelievers. Leave them awhile.",
+          "note": "Patience is a weapon of the believer, for time itself belongs to Allah, not to those who oppose Him."
+        },
+        {
+          "type": "narrative",
+          "text": "There is a beautiful, calming patience in the command to allow them a brief {{term:Mahal}}. This is not a sign of indifference from the Divine, but rather a testament to His complete control. When you are confident in the final outcome, you do not feel the need to rush or panic. You can afford to be patient. For those who choose to live in defiance of the truth, this respite is a period of reflection—a window of opportunity to turn back, to repent, and to align with the light before the curtain falls. It reminds us that we, too, should practice this kind of elevated patience in our own lives, refusing to let the negativity of others disturb our inner peace or pull us into petty battles that have no lasting value."
+        },
+        {
+          "type": "narrative",
+          "text": "As we sit here, let us reflect on the immense safety found in being on the side of the truth. When you know that Allah is the ultimate Planner, your stress levels drop and your clarity of mind increases. You no longer see the world through the lens of competition or anxiety. Instead, you see it as a testing ground where the truth is being manifested daily. Every verse of this Surah serves as a beacon, shining through the darkness of our fears. We are invited to move through our days with the quiet confidence of someone who knows how the story ends. The morning star doesn’t fight the night; it simply rises, and in its rising, the darkness is conquered. Your faith should do exactly the same in your life."
+        },
+        {
+          "type": "narrative",
+          "text": "Let this be your takeaway from the closing of this chapter: The Quran is a firm, decisive, and serious reality meant to ground you. If people around you are caught in the web of plotting or short-sighted schemes, do not be shaken. Their plans are thin, but the word of Allah is the bedrock of the universe. Keep your heart attached to the guidance, and let your actions reflect the wisdom of someone who is not in a rush to prove anything to anyone but Allah. You have been given the light of certainty in a world that often prefers the comfort of shadows. Cherish that light, walk firmly in its glow, and know that you are being watched over by the One who holds every star in its perfect, appointed place."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you feel like someone is plotting against you or the truth you hold, can you find the strength to pause and trust that Allah’s plan for you is already in motion?",
+          "encouragement": "Breathe deeply, for you are under the care of the Master of the stars."
+        }
+      ]
+    }
+  ]
+}

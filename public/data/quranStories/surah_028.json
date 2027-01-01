@@ -1,0 +1,524 @@
+{
+  "surahNumber": 28,
+  "name": "سُورَةُ القَصَصِ",
+  "englishName": "Al-Qasas",
+  "meaning": "The Stories",
+  "revelation": "Meccan",
+  "totalVerses": 88,
+  "headline": "The River That Returned a Child",
+  "summary": "Full zero-truncation storybook covering all 88 verses of Surah Al-Qasas (The Stories) across 7 rich episodes.",
+  "tags": [
+    "prophets"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The River That Returned a Child",
+      "verseRange": "28:1 – 28:12",
+      "readMinutes": 5,
+      "scene": "lantern_cave",
+      "vocab": {
+        "firaun": {
+          "term": "Pharaoh",
+          "arabic": "فِرْعَوْن",
+          "meaning": "The tyrannical ruler of Egypt who divided society and oppressed the Children of Israel."
+        },
+        "wahi": {
+          "term": "Divine Inspiration",
+          "arabic": "وَحْي",
+          "meaning": "God-given guidance and reassurance cast directly into the heart of a believer."
+        },
+        "amanah": {
+          "term": "Trust",
+          "arabic": "أَمَانَة",
+          "meaning": "A sacred responsibility placed by Allah in the care of a human heart."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Peace be upon you, dear traveler, as you step into the quiet sanctuary of our offline app. Tonight, beneath the gentle glow of our virtual lantern, we open the pages of Surah Al-Qasas, the Surah of Stories. We begin with mysterious disconnected letters that draw our complete attention to the majesty of the Divine speech. These letters tell us that what follows is not fiction or folklore, but a profound reality. Allah begins by reminding us of the foundational nature of His book, setting a stage where historical truths are woven with deep spiritual lessons for every believing heart seeking comfort."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Qasas was revealed to Prophet Muhammad in Makkah during a time when the early Muslims were a small, vulnerable, and heavily persecuted minority facing intense pressure from the ruling Quraysh elites. By recounting the detailed history of Moses and Pharaoh, Allah provided immediate emotional solace, assuring the believers that tyrants, no matter how powerful, cannot override the ultimate decree of the Creator. It served as a divine reminder that divine help often grows right out of the soil of extreme oppression."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:3",
+          "text": "We narrate to you from the history of Moses and Pharaoh—in truth—for people who believe.",
+          "note": "Every historical account in the Quran is a living mirror for our own daily struggles."
+        },
+        {
+          "type": "narrative",
+          "text": "We are immediately introduced to {{term:firaun}}, a ruler who allowed absolute power to corrupt his soul. He arrogantly divided the people of Egypt into fractured groups, turning them against one another while cruelly persecuting the Children of Israel. To secure his political dominance, he committed the horrific crime of slaughtering their newborn sons while sparing their daughters alive. He became the ultimate archetype of a corrupter on earth, believing his throne was completely untouchable. Yet, human tyranny is always fragile when it stands directly against the deliberate will of the Lord of the Worlds."
+        },
+        {
+          "type": "narrative",
+          "text": "Despite the darkness of state-sponsored oppression, divine justice was already quietly setting its magnificent wheels into motion. Allah desired to show favor to those who had been weak and downtrodden in the land, lifting them up to become leaders and inheritors of a better legacy. The plan was breathtaking in its scope: to establish the oppressed firmly and to show Pharaoh, his minister Haman, and their mighty troops the very outcome they feared the most. Power does not rest with armies or crowns; it rests entirely in the hands of the One who turns every plot upside down."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:7",
+          "text": "We inspired the mother of Moses: ‘Nurse him; then, when you fear for him, cast him into the river, and do not fear, nor grieve; We will return him to you, and make him one of the messengers.’",
+          "note": "True courage means following divine guidance even when it feels completely counterintuitive."
+        },
+        {
+          "type": "narrative",
+          "text": "Imagine the immense emotional weight carried by the mother of Moses, who received this profound {{term:wahi}}. Nursing her precious infant in secret, she knew discovery meant certain death for him. Yet, when the danger grew too high, she followed a command that defied every maternal instinct: she placed her baby in a waterproof basket and set him adrift upon the rushing river Nile. She trusted the promise of Allah over her own immediate fears. The royal household of Pharaoh soon picked up the floating basket, completely unaware that they were rescuing their future downfall, fulfilling a divine destiny with their own hands."
+        },
+        {
+          "type": "narrative",
+          "text": "When Pharaoh's wife looked down into the basket, her heart softened instantly. She looked at the infant and told her husband not to kill him, calling him a delight of the eye for them both, hoping he might be useful or adopted as a son. Meanwhile, back on the riverbank, the heart of the mother of Moses became completely vacant of everything except thoughts of her child. Overwhelmed by grief, she was on the verge of crying out and exposing the secret, had Allah not firmly steadied her heart so she would remain a steadfast believer in His unfailing promise."
+        },
+        {
+          "type": "narrative",
+          "text": "Demonstrating incredible composure, the mother instructed her young daughter to trail behind the basket and watch from a distance. The baby boy refused every single wet nurse brought before him in the palace, crying out with hunger while the royal family searched frantically for a solution. Stepping forward with remarkable poise, the sister offered a brilliant suggestion: she knew of a household that would raise him with sincerity and care. In this beautiful way, Allah began fulfilling His promise to return the child safely to his mother, turning an apparent tragedy into a masterclass of divine protection."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life feels overwhelming or out of your control, can you trust Allah's hidden plan just as the mother of Moses did?",
+          "encouragement": "Let your heart rest; the One who protected Moses in a river is watching over your affairs today."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "From Palace Halls to Desert Solitude",
+      "verseRange": "28:13 – 28:24",
+      "readMinutes": 6,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Hikmah": {
+          "term": "Hikmah",
+          "arabic": "حِكْمَة",
+          "meaning": "Divine wisdom and sound judgment bestowed upon prophets and the righteous."
+        },
+        "Istighfar": {
+          "term": "Istighfar",
+          "arabic": "اِسْتِغْفَار",
+          "meaning": "Seeking sincere forgiveness and protection from Allah."
+        },
+        "Hijrah": {
+          "term": "Hijrah",
+          "arabic": "هِجْرَة",
+          "meaning": "Leaving a place of danger and hardship in search of safety and obedience to Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear seeker, to the quiet corners of 'Deen & Discipline'. As the infant Moses returned to his mother's loving embrace, our story unfolds into moments of profound reassurance. Thus Allah returned him to his mother, that she might be comforted, and not grieve, and know that His divine promise is true. Yet, as the Quran gently notes, most people do not realize how meticulously the Almighty orchestrates every detail of our lives. This reunion was not merely a family restoration; it was a living proof that whatever Allah promises will surely come to pass, dismantling every obstacle that Pharaoh and his guards could ever construct."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the early years of Islam in Makkah, the believers faced immense pressure, marginalization, and threats from the ruling Quraysh aristocracy. Surah Al-Qasas was revealed to comfort the heart of Prophet Muhammad and his companions by recounting the early struggles, growth, and eventual triumph of Moses. It served as a powerful reminder that current oppression is temporary, and that divine training prepares individuals for monumental responsibilities through patience, tests, and unexpected journeys."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:13",
+          "text": "So We restored him to his mother that she might be content and not grieve and that she would know that the promise of Allah is true.",
+          "note": "A mother's tearful relief stands as a permanent testimony that Allah's promises never fail."
+        },
+        {
+          "type": "narrative",
+          "text": "Years rushed by like the desert wind, and the baby nurtured in Pharaoh's palace grew into a man. When he reached his full strength and became mentally mature, Allah bestowed upon him {{term:Hikmah}} and knowledge. Such is the beautiful reward for those who strive to do good and live with integrity. One day, while entering the city during a quiet time when its inhabitants were distracted, Moses found two men fighting: one from his own Israelite faction, and the other from his enemy. The Israelite called out for help against the Egyptian adversary. Driven by a sense of justice and solidarity, Moses struck the Egyptian with a punch, unintentionally causing his death."
+        },
+        {
+          "type": "narrative",
+          "text": "Immediately, the gravity of the situation weighed heavily on Moses's conscience. He recognized this impulsive action not as righteous guidance, but as a trap of human weakness. He said, 'This is from the work of Satan. Indeed, he is a manifest, misleading enemy.' Without making excuses or deflecting blame, Moses turned directly to his Maker in profound remorse. He prayed, saying, 'My Lord, indeed I have wronged myself, so forgive me.' And because of his sincere {{term:Istighfar}}, Allah forgave him, for He is indeed the Forgiving, the Merciful. Moses then made a resolute pledge: 'My Lord, in as much as You have favored me, I will never be an assistant to the criminals.'"
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:24",
+          "text": "My Lord, indeed I am, for whatever good You would send down to me, in need.",
+          "note": "A timeless supplication of humility, uttered by a tired traveler asking Allah for sustenance and shelter."
+        },
+        {
+          "type": "narrative",
+          "text": "The next morning, Moses walked through the city streets, feeling fearful and anticipating exposure. Suddenly, the very same Israelite man who had sought his help the day before cried out to him once again, entangled in another quarrel. Moses turned to him and rebuked him gently yet firmly, saying, 'Indeed, you are an evident, persistent deviator.' As Moses moved to intervene and stop the troublemaker, the man panicked, thinking Moses meant to strike him as he had struck the Egyptian the day before. The man blurted out, 'O Moses, do you intend to kill me as you killed someone yesterday? You only want to be a tyrant in the land and do not want to be of the amenders!'"
+        },
+        {
+          "type": "narrative",
+          "text": "Word of the incident spread quickly through the palace corridors, and soon the authorities began plotting his assassination. Suddenly, a man came running from the farthest end of the city with urgent news. He warned, 'O Moses, indeed the eminent ones are conferring over you, intending to kill you, so leave the city; indeed, I am to you of the sincere advisors.' Acting on this timely warning, Moses packed light and embarked on a perilous {{term:Hijrah}}. He left the city fearful and vigilant, raising his hands in heartfelt supplication: 'My Lord, save me from the wrongdoing people.' Directing his steps toward Madyan without a map or provisions, he whispered, 'Perhaps my Lord will guide me to the sound way.'"
+        },
+        {
+          "type": "narrative",
+          "text": "Arriving exhausted at the wells of Madyan, Moses found a bustling crowd of shepherds watering their flocks, while two women stood back, holding their animals away from the crush. Moving closer with characteristic chivalry, he asked, 'What is your circumstance?' They answered, 'We do not water until the shepherds dispatch their flocks; and our father is a very old man.' Without hesitation, Moses stepped forward, drew water for their flock from the deep well, and then retreated to the shade. Utterly exhausted, hungry, and far from home, he lifted his heart to the heavens and uttered those immortal words of utter dependence: 'My Lord, indeed I am, for whatever good You would send down to me, in need.'"
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life forces you to start over in an unfamiliar place, how do you turn to Allah and admit your deep need for His guidance?",
+          "encouragement": "Never underestimate how a single moment of sincere vulnerability can open the floodgates of divine mercy."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "From Shepherd to Prophet of Light",
+      "verseRange": "28:25 – 28:36",
+      "readMinutes": 5,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Amanah": {
+          "term": "Amanah",
+          "arabic": "أَمَانَة",
+          "meaning": "Absolute trustworthiness and moral integrity in all duties."
+        },
+        "Musa": {
+          "term": "Musa",
+          "arabic": "مُوسَى",
+          "meaning": "The noble prophet of Allah whose life unfolded through divine mercy."
+        },
+        "Wahy": {
+          "term": "Wahy",
+          "arabic": "وَحْي",
+          "meaning": "Divine revelation sent down from the heavens to guide humanity."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet circle inside Deen & Discipline, where the lantern light flickers softly against the cool evening walls. In our last gathering, we left {{term:Musa}} standing exhausted by the desert well in Midian, having just helped two daughters of a righteous elder water their thirsty flocks without asking for a single coin in return. Now, as the dust settles, one of those two women approaches him once more, walking with modesty and gentle shyness, carrying an invitation from her wise father who wishes to honor this stranger for his noble kindness. When {{term:Musa}} arrives at the elder's tent and recounts his harrowing escape from the tyranny of Egypt, the old man offers profound comfort, reassuring him that he has finally stepped beyond the reach of those unjust and oppressive people."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Tafsir scholars note that these verses highlight the timeless value of noble character, honesty, and modesty. The righteous elder of Midian recognized the extraordinary virtue in Musa instantly—not just his physical strength in moving the heavy stone at the well, but his pristine character and Amanah. This interaction laid the foundation for a blessed partnership, showing how Allah prepares His prophets through real-life trials of honest labor, patience, and family responsibility before elevating them to monumental leadership."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:26",
+          "text": "One of the women said, 'Father, hire him; the best employee for you is the strong and trustworthy.'",
+          "note": "True professional and moral excellence is always built upon physical competence paired with unshakeable integrity."
+        },
+        {
+          "type": "narrative",
+          "text": "Following this keen observation by his daughter, the wise elder proposes a marriage arrangement, offering one of his daughters to {{term:Musa}} in exchange for eight years of honest service as a shepherd, with the option to complete ten years out of his own generosity. The prophet readily agrees, establishing a clear and honorable contract built upon mutual respect and divine witness. Years pass by peacefully in the wide, open plains of Midian under the starlit desert sky, where {{term:Musa}} tends sheep, learns humility, and purifies his heart, completely unaware that his life is about to shift toward a cosmic destiny."
+        },
+        {
+          "type": "narrative",
+          "text": "When the agreed term is finally fulfilled, {{term:Musa}} packs his belongings and travels across the dark desert night with his family. Suddenly, in the distance near the side of Mount Sinai, he perceives a flickering flame cutting through the chill. Thinking it might offer warmth or directions, he tells his family to stay put while he investigates. But as he steps closer to that blessed spot, an immense wonder unfolds. From the midst of a green bush, a voice breaks the silence—not of fire or earth, but the direct speech of the Creator of the universe calling out to him by name, commanding him to remove his shoes on sacred ground."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:30",
+          "text": "When he reached it, he was called from the right side of the valley, at the Blessed Spot, from the bush: 'O Moses, it is I, God, the Lord of the Worlds.'",
+          "note": "When a servant seeks worldly warmth or guidance, Allah grants them eternal light and direct spiritual closeness."
+        },
+        {
+          "type": "narrative",
+          "text": "There, in the presence of the Majestic, {{term:Musa}} receives his first direct {{term:Wahy}}. To anchor his heart against sudden fear, Allah commands him to cast down his simple wooden staff. Instantly, the dead wood transforms into a writhing, living serpent. Seized by sudden terror, the prophet turns and flees without looking back, until the Divine reassurance calls him back, telling him he is completely safe. Next, he is told to press his hand against his side into his garment pocket, and it emerges radiantly white, glowing with miraculous health and light without any blemish. These two staggering miracles are given to him as unmistakable proofs to take back to Pharaoh and his arrogant dignitaries."
+        },
+        {
+          "type": "narrative",
+          "text": "Feeling the human weight of his past mistake in Egypt—where he accidentally struck a Coptic man—{{term:Musa}} admits his fear of being executed by Pharaoh's court. With deep humility, he asks for his eloquent brother Aaron to be sent alongside him as a supportive helper and spokesperson, knowing his own tongue sometimes struggled under pressure. Allah readily accepts this sincere prayer, promising to strengthen their arms together and grant them ultimate supremacy through His clear signs, assuring them that no enemy will ever harm them or those who follow their path of truth."
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, when {{term:Musa}} and Aaron finally stand before Pharaoh and his chiefs bearing these magnificent, undeniable miracles, the arrogant rulers refuse to bow. Blinded by their love for power and stubborn pride, they dismiss the divine signs, claiming that this is nothing more than clever, fabricated magic passed down by no ancestors of theirs. As the stage is set for a historic clash between divine truth and earthly tyranny, our episode closes, reminding us how the human heart can look right at the light of God and yet choose to remain in the shadows."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life places you in unexpected waiting periods or quiet hardships, do you trust that Allah is quietly training you for a greater purpose ahead?",
+          "encouragement": "Every moment of honest patience in your daily life is preparing your heart for the victories Allah has already written for you."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "The Tower of Arrogance and Truth",
+      "verseRange": "28:37 – 28:48",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "hamaan": {
+          "term": "Haman",
+          "arabic": "هامان",
+          "meaning": "Pharaoh's chief minister and master builder who engineered his grand architectural symbols of defiance."
+        },
+        "asbab": {
+          "term": "Asbab al-Nuzul",
+          "arabic": "أسباب النزول",
+          "meaning": "The historical context and occasions surrounding the revelation of specific Quranic verses."
+        },
+        "dhulm": {
+          "term": "Dhulm",
+          "arabic": "ظلم",
+          "meaning": "Wrongdoing, oppression, or placing things where they do not belong, ultimately leading to ruin."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, my friend, to the quiet warmth of our lantern-lit space inside 'Deen & Discipline'. As we turn the pages of Surah Al-Qasas, we find Moses standing firm against the grand illusions of Egypt's king. Pharaoh tries to rattle him with doubt, but Moses calmly responds with unshakeable certainty. He declares that his Lord is far more knowing of who brings true guidance and who will ultimately inherit the best end in the eternal abode. For history has proven time and again that those who commit immense {{term:dhulm}} will never truly succeed. Their power is temporary, but the promise of Allah stands forever."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:37",
+          "text": "My Lord is more knowing [than we or you] of who has come with guidance from Him and to whom will be succession in the home. Indeed, wrongdoers do not succeed.",
+          "note": "A powerful reminder that ultimate victory belongs to truth, not worldly might."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Tafsir scholars explain that these verses address both the stubborn denial of Pharaoh in ancient times and the psychological resistance of the Quraysh leaders in Makkah. When Prophet Muhammad came to them with divine guidance, they echoed the same arrogant doubts, demanding signs that suited their own transient desires while refusing to yield to clear truth."
+        },
+        {
+          "type": "narrative",
+          "text": "Blinded by immense pride, Pharaoh turns to his royal court and issues a foolish command to his minister, {{term:hamaan}}. He tells his nobles that he knows of no other god for them, and orders a towering construction of baked bricks to ascend into the sky, claiming he wants to inspect the God of Moses while hypocritically calling Moses a liar. This theatrical display of arrogance was designed to distract his people from the undeniable power of Allah's signs. Yet, Pharaoh and his soldiers continued their arrogant march across the land without any right, falsely believing that they would never be brought back to account for their actions before their Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "The response of justice was swift and overwhelming. Allah seized Pharaoh and his armed hosts, casting them all into the churning waves of the sea. It serves as a stark warning to observe the final end of those who oppress others. Far from being noble guides, Allah made them leaders who actively invited people toward the Fire of destruction, and on the Day of Resurrection, they will find no helpers to save them. A persistent curse chased them through the pages of worldly history, and on the Day of Judgment, they will stand among the deeply despised."
+        },
+        {
+          "type": "narrative",
+          "text": "Following the destruction of those earlier arrogant generations, Allah bestowed the clear Scripture upon Moses. It was sent as an illumination for humanity, a source of guidance, and a profound mercy so that people might reflect and remember. Then, the Quran shifts its gaze directly to the Prophet Muhammad, reminding him of vital historical realities. You, O Muhammad, were not present on the western side of the mount when We decreed the command to Moses, nor were you among the direct witnesses of that sacred moment. Nor were you a resident among the people of Madyan reciting our verses to them; rather, it was Allah who continuously sent messengers with divine truth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:48",
+          "text": "But when the truth came to them from Us, they said, 'Why was he not given like that which was given to Moses?' Did they not disbelieve in that which was given to Moses before? They said, '[They are but] two works of magic supporting each other...'",
+          "note": "Exposing the shifting excuses of those who simply wish to avoid submitting to truth."
+        },
+        {
+          "type": "narrative",
+          "text": "You were not standing by the side of the Mount when We called out to Moses, O Muhammad. Instead, your presence and message are sent purely as a mercy from your Lord. You are here to warn a people who had not received any warner before you, so that perhaps they might take heed and return to their Creator. This is a vital mercy, for had Allah not sent you, a devastating calamity might have struck them for the sins of their own hands. If that had happened without a warner, they would have made the excuse of saying, 'Our Lord, why did You not send us a messenger so we could follow Your verses and be among the believers?'"
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, when the clear truth finally arrived from Us, the disbelievers brushed it aside with stubborn resistance. They objected, saying, 'Why was he not given miracles like those given to Moses?' But the Quran immediately unmasks their hypocrisy by asking: Did they not also reject and disbelieve in what was given to Moses in the past? They had previously dismissed both revelations, calling them two works of magic backing one another, declaring flatly that they disbelieved in both. Their objection was never about the nature of the proof; it was simply an unwillingness to surrender their egos to the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "As we fold up this episode inside 'Deen & Discipline', let us check our own hearts against the dangers of intellectual arrogance. It is easy to look at Pharaoh or the skeptics of Makkah and shake our heads, but true wisdom lies in examining how we respond when the truth challenges our comfort. May Allah keep our hearts soft, humble, and deeply receptive to His guidance whenever it touches our lives."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When faced with inconvenient truths or advice, do I find myself making excuses or demanding unreasonable conditions just to avoid changing?",
+          "encouragement": "May Allah grant us humble hearts that embrace truth the very moment it becomes clear."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 5,
+      "title": "Chasing Fancies Beneath Makkah Stars",
+      "verseRange": "28:49 – 28:60",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Hawa": {
+          "term": "Hawa",
+          "arabic": "هَوَى",
+          "meaning": "Human desires and caprices that override divine guidance when left unchecked."
+        },
+        "Haram": {
+          "term": "Haram",
+          "arabic": "حَرَم",
+          "meaning": "The sacred sanctuary of Makkah provided by Allah as a secure zone of peace and provision."
+        },
+        "Meta": {
+          "term": "Meta",
+          "arabic": "مَتَاع",
+          "meaning": "The temporary and brief enjoyment of worldly life compared to the eternal afterlife."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet circle under the branches, my friend. In our last gathering, we watched the dramatic clash between stubborn pride and divine truth. Today, as we step into Surah Al-Qasas from verse forty-nine onward, we listen to the ongoing dialogue between the Prophet Muhammad and the skeptical leaders of Makkah. They kept demanding alternative miracles, questioning the authenticity of the Quran, and acting as if human logic could dictate the terms of revelation. Allah instructs His Messenger to challenge their arrogance directly, asking them to produce a scripture that offers better guidance than both the Torah and the Quran if they are truly speaking the truth. But truth is never what they are genuinely searching for."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "According to classical commentators like Ibn Kathir, the leaders of Quraysh continually attempted to bargain with the Prophet, claiming his message disrupted their ancestral traditions and economic standing. When Allah revealed these verses, He exposed the root of their stubborn resistance: they were not following objective evidence, but rather their own cultural biases, fears, and personal desires. Allah systematically dismantles their excuses, reminding them of the previous scriptures, the safety of their city, and the historical fate of past civilizations who grew ungrateful for divine blessings."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:49",
+          "text": "Say, 'Then bring a scripture from Allah which is more guiding than either of them that I may follow it, if you should be truthful.'",
+          "note": "A powerful challenge exposing the empty claims of those who reject divine light."
+        },
+        {
+          "type": "narrative",
+          "text": "When those stubborn deniers inevitably fail to produce any such divine scripture, Allah diagnoses their true condition with razor-sharp clarity. They follow nothing more than their own {{term:Hawa}}, their passing fancies and emotional impulses. The Quran asks a profound rhetorical question that cuts straight to the human heart: who could possibly be more lost than someone who abandons clear celestial guidance to follow the winding paths of their own desires? Allah simply does not guide people who choose injustice over truth. He has continuously delivered His reminder through the Quran so that hearts might wake up before it is too late, just as He gave previous scriptures to earlier nations who recognized and embraced the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of the sincere believers from previous traditions who heard the final message and immediately embraced it, saying it is the undeniable truth from their Lord and that they had already submitted to Him in spirit beforehand. For their patience, humility, and steadfast endurance, these sincere souls receive a double reward. They actively counter evil with good, spending generously from what Allah has provided for them. When ignorant people hurl foolish, vain speech at them, they do not stoop to insults or bitter arguments. Instead, they walk away with quiet dignity, saying, 'For us are our deeds, and for you are your deeds. Peace be upon you; we do not desire the company of the ignorant.'"
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:60",
+          "text": "Whatever thing you have been given is but the material of this world, and its glitter. But what is with God is better, and longer lasting. Do you not comprehend?",
+          "note": "A gentle yet urgent reminder to weigh temporary worldly gains against eternal success."
+        },
+        {
+          "type": "narrative",
+          "text": "Then, addressing the Prophet directly, Allah consoles his empathetic heart, reminding him of a profound reality of faith and human will: you cannot force guidance upon the people you love most, no matter how deeply you desire their salvation. True guidance belongs entirely to Allah, and He alone knows who is truly receptive to His light. Despite this gentle comfort, the disbelievers continued to invent nervous excuses for their inaction. They whispered to one another, 'If we follow this guidance with you, we will be snatched away and swept from our land by our enemies.' How ironic and ungrateful! Had Allah not already established for them a secure {{term:Haram}}, a sacred sanctuary where fruits of all kinds are brought safely to them as provision from His grace? Yet, in their spiritual blindness, most of them remain entirely unaware."
+        },
+        {
+          "type": "narrative",
+          "text": "To shake them out of their complacency, the Quran points across the whispering trade routes to the ruined homes of past generations. How many arrogant cities did Allah destroy because their inhabitants turned unappreciative of their peaceful livelihoods? Today, travelers pass by those very dwellings, finding them utterly desolate and uninhabited except for a passing moment. Allah is the true inheritor of all lands. He never destroys a civilization without first sending a clear messenger in their midst to recite His warnings, and He only decrees destruction when a people persist in deep wrongdoing against themselves and others."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this passage, Allah brings our wandering eyes back to the ultimate scale of reality. Everything glittering and attractive that humanity has been given in this life is merely {{term:Meta}}, a fleeting enjoyment and adornment of a passing hour. The real treasure, the eternal reward residing with Allah, is infinitely better and infinitely more lasting. The verse ends with a resonant question that echoes down the corridors of time: will you not use your reason? Let us carry this timeless wisdom into our daily lives, choosing eternal substance over temporary illusion."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When facing difficult cultural pressures or personal desires, do you prioritize temporary comfort or lasting spiritual truth?",
+          "encouragement": "May Allah anchor your heart in His guidance and protect you from chasing empty fancies."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 6,
+      "title": "The True Balance and Divine Mercy",
+      "verseRange": "28:61 – 28:72",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "YawmAlQiyamah": {
+          "term": "Yawm al-Qiyamah",
+          "arabic": "يَوْمُ الْقِيَامَةِ",
+          "meaning": "The Day of Resurrection when all human beings are brought before Allah to account for their deeds."
+        },
+        "Shuraka": {
+          "term": "Shuraka'",
+          "arabic": "شُرَكَاءُ",
+          "meaning": "Partners or false deities that people foolishly associate with Allah in worship or obedience."
+        },
+        "Rahmah": {
+          "term": "Rahmah",
+          "arabic": "رَحْمَة",
+          "meaning": "All-encompassing divine mercy, warmth, and grace that sustains human existence and grants ultimate peace."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, my dear friend, to the quiet hills of Makkah where our hearts find steady shelter inside 'Deen & Discipline'. As the evening shadows lengthen across the stony paths, we turn our attention to Surah Al-Qasas, stepping into a deeply moving passage that contrasts fleeting earthly wealth with eternal truth. Imagine standing at a great crossroad where two vastly different destinies meet. Allah brings before our minds a sobering picture: Can a person whom the Creator has promised a magnificent, unending reward in the hereafter ever be treated like someone who received temporary worldly pleasures only to be dragged forward on {{term:YawmAlQiyamah}} to face humiliation and punishment? The answer echoes softly through the silence of the night, reminding us that earthly luxury means nothing if the soul is empty of divine light and genuine guidance."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "In the bustling markets of Makkah, the arrogant pagan leaders often pointed at the struggling, humble believers and mocked their lack of worldly possessions. They boasted that their own wealth, status, and worldly security were proof that they were favored by the divine. In response to this proud illusion, Allah revealed these powerful verses to comfort the Prophet Muhammad and his companions. These passages pull back the curtain on the Day of Judgment, exposing how hollow false pride becomes when human beings stand utterly alone before their Lord, stripped of all worldly props and false alliances."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:61",
+          "text": "Can someone to whom We have made a fine promise—which he will attain—be equal to someone to whom We have given enjoyments in this world, but who will be, on Resurrection Day, among the arraigned?",
+          "note": "A timeless reminder that temporary worldly comfort can never replace the eternal promise of Allah's pleasure."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses then draw us forward into the terrifying yet clarifying reality of the final gathering. Picture the scene when the Lord calls out to those who spent their lives chasing illusions, asking them where His supposed {{term:Shuraka}} are—those false idols, partners, and systems they worshipped or obeyed instead of the One True God. Those leaders who misled others will suddenly find themselves stripped of arrogance. They will turn to their followers and declare the stark truth: they never forced anyone; they were merely lost themselves, and they beg Allah to distance them from the very people who followed them blindly. The followers will call upon their false partners for rescue, but absolute silence will meet their cries. They will gaze upon the punishment, wishing deeply that they had listened to the prophets while there was still time to follow the path of light."
+        },
+        {
+          "type": "narrative",
+          "text": "Then, the questioning turns directly to the major theme of human accountability. Allah will call out to all of humanity and ask how they responded to the messengers who came with clear signs. On that staggering day, people will be utterly overwhelmed, their memories and arguments blinded by the undeniable facts before them, unable even to question one another. Yet, the door of hope remains wide open for anyone living right now. The Quran immediately shifts to comfort every seeking heart: whoever repents sincerely, believes with true conviction, and performs righteous deeds is promised a place among the successful winners. Our Lord creates whatever He wills and chooses the best paths for us; human beings do not dictate divine wisdom. Allah is far above all the false associations and partners people attribute to Him in their ignorance."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:72",
+          "text": "Say, 'Have you considered? Had God made the day perpetual over you until the Day of Resurrection, which god other than God will bring you night to rest in? Do you not see?'",
+          "note": "A breathtaking appeal to human observation, urging us to look at the rhythm of day and night as proof of supreme mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "Your Lord knows everything that human hearts conceal and everything they openly declare. He is Allah, and there is no deity worthy of worship except Him. To Him belongs all praise in this fleeting worldly life and in the eternal hereafter. His is the ultimate decision, and to Him every single soul will eventually return. To help us appreciate this immense sovereignty, Allah poses two breathtaking questions about the fabric of our daily existence. First, He asks us to imagine if He made the night continuous and unending until the Day of Resurrection—which deity other than Allah could possibly bring us light to see and work? Will we not listen? Then, He asks us to consider the opposite: if He made the day perpetual and blazing without end, which deity could bring us the soothing gift of night to find rest?"
+        },
+        {
+          "type": "narrative",
+          "text": "These brilliant transitions between light and darkness, exertion and rest, are woven into our lives as profound acts of divine {{term:Rahmah}}. They prove that the universe is managed by a compassionate Creator who meticulously tailors our environment for our physical, mental, and spiritual well-being. When we pause to watch the sun dip below the horizon, painting the Makkah hills in amber and purple, we are witnessing a living verse of the Quran. It is an invitation to open our eyes, quiet our rushing thoughts, and drop our worldly arrogance before the One who grants us both breath and stillness."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter of our journey today, let us carry this tranquil awareness into our evening hours. Let us thank Allah for the gentle gift of the night, for the quiet corners where we can catch our breath, and for the guidance that keeps our feet steady on the straight path. Rest your heart, my dear friend; your Lord is watchful, merciful, and entirely in control of tomorrow."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look at the daily rhythms of light and rest in your own life, how often do you pause to thank the Creator for these quiet mercies?",
+          "encouragement": "Let tonight's stillness be a moment of deep gratitude for the peace your Lord provides."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 7,
+      "title": "The Fall of Qarun and the Eternal Promise",
+      "verseRange": "28:73 – 28:88",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "rahmah": {
+          "term": "Rahmah",
+          "arabic": "رَحْمَة",
+          "meaning": "All-encompassing divine mercy that nurtures and sustains humanity."
+        },
+        "rizq": {
+          "term": "Rizq",
+          "arabic": "رِزْق",
+          "meaning": "Provision and sustenance distributed wisely by Allah to every soul."
+        },
+        "akhirah": {
+          "term": "Akhirah",
+          "arabic": "آخِرَة",
+          "meaning": "The eternal life of the Hereafter which is far better than this fleeting world."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to the cozy corners of 'Deen & Discipline', my dear friend. As we gently turn the final pages of Surah Al-Qasas, our journey brings us to the profound realization of how Allah governs His universe. Out of His infinite {{term:rahmah}}, He designed the rhythm of existence for our comfort and survival. He crafted the night as a sanctuary of rest and stillness for our weary bodies and minds, and He opened the doors of the day so that we might walk forth and seek His generous {{term:rizq}}. Every breath we take within this alternating cycle is an invitation to pause, reflect, and cultivate a deep, living gratitude in our hearts, knowing that every single blessing flows directly from His loving hands."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "As the final verses of Surah Al-Qasas were revealed near Makkah and during the historic migration journey to Medina, they served as a divine anchor for the Prophet Muhammad and the early believers. They addressed the psychological pressure of seeing arrogant worldly power—typified by the tragic figure of Qarun—and reminded the believers that worldly wealth is fleeting. Furthermore, verses like 28:85 were revealed to comfort the Prophet when he looked back with longing toward his beloved hometown of Makkah, assuring him that the One who gave him the Quran would surely bring him back home victorious."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:73",
+          "text": "It is out of His mercy that He made for you the night and the day, that you may rest in it, and seek some of His bounty; and that you may give thanks.",
+          "note": "A gentle reminder that time itself is a divine gift designed for our well-being."
+        },
+        {
+          "type": "narrative",
+          "text": "The narrative then turns to a sobering historical lesson from the people of Moses: the story of Qarun. Though he belonged to the community of believers, Qarun let arrogance poison his soul after Allah blessed him with immense material wealth. His treasures were so vast that the keys alone weighed down a group of strong, muscular men. Wise members of his community approached him with sincere counsel, warning him not to exult in arrogance because Allah does not love those who boast. They urged him to use what Allah gave him to invest in the eternal {{term:akhirah}} while still enjoying his lawful portion of this world, to be charitable just as Allah had been generous to him, and to never spread corruption on earth."
+        },
+        {
+          "type": "narrative",
+          "text": "Tragically, Qarun turned a blind eye to all wise advice. Filled with conceit, he looked down at his immense fortune and attributed it entirely to his own cleverness and personal knowledge, forgetting that countless stronger and wealthier generations before him had been swept away by divine justice. One day, Qarun stepped out before his people in dazzling splendor, adorned in breathtaking luxury. Those whose hearts were dazzled by worldly glamour sighed with deep envy, wishing out loud that they possessed the exact same fortune, calling him deeply fortunate. Yet, those gifted with true spiritual insight warned them sternly, crying out that Allah's reward in the next life is infinitely superior for those who believe and do righteous deeds."
+        },
+        {
+          "type": "quote",
+          "verseRef": "28:88",
+          "text": "And do not invoke with God any other god. There is no god but He. All things perish, except His presence. His is the judgment, and to Him you will be returned.",
+          "note": "The ultimate declaration of absolute monotheism and eternal divine sovereignty."
+        },
+        {
+          "type": "narrative",
+          "text": "The divine response to Qarun's supreme arrogance was swift and absolute. Allah caused the earth to open up and swallow him whole, along with his magnificent mansion and all his hoarded treasures. In that terrifying moment, not a single ally could rush to his defense, nor could he lift a finger to save himself. By the very next morning, the people who had envied him just hours before trembled with awe and profound relief, realizing that Allah expands or restricts provision according to His perfect wisdom. They praised Allah for His grace, acknowledging that ungrateful transgresses never truly succeed, and that the ultimate home of peace belongs exclusively to those who seek no earthly pride or corruption."
+        },
+        {
+          "type": "narrative",
+          "text": "As this magnificent surah draws to a close, Allah directs comforting words straight to the heart of His beloved Prophet Muhammad. He reassures him that the One who ordained the noble Quran upon his shoulders will most certainly return him home in triumph. The Prophet is instructed to stand firm in truth, proclaiming that his Lord knows best who walks in guidance and who dwells in manifest error. He is reminded that receiving this divine scripture was an unexpected, mercy-filled gift from his Lord, and he is warned never to compromise, never to let opponents divert him from Allah's revelations, and never to associate partners with the One True God."
+        },
+        {
+          "type": "narrative",
+          "text": "We close Surah Al-Qasas with the ultimate truth that anchors every searching heart: everything in this vast universe is fragile, temporary, and destined to fade away, except for the majestic presence of Allah. His is the absolute judgment that oversees every injustice, and to Him alone shall every single one of us return. Let this quiet realization fill your heart with peace tonight. Whatever burdens you carry, whatever fleeting trials surround you, anchor your hope not in the shifting sands of worldly validation, but in the eternal face of your Creator, who holds every tomorrow in His merciful hands."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look at the blessings in your life, do you view them as a test of gratitude like Qarun did, or as a trust to share with others?",
+          "encouragement": "May Allah keep your heart humble, generous, and firmly attached to the eternal home of the Hereafter."
+        }
+      ]
+    }
+  ]
+}

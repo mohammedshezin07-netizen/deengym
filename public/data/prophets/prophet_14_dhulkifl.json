@@ -1,0 +1,291 @@
+{
+  "number": 14,
+  "id": "dhulkifl",
+  "slug": "dhulkifl",
+  "filename": "prophet_14_dhulkifl.json",
+  "name": "Dhul-Kifl (AS)",
+  "arabicName": "ذُو الْكِفْلِ",
+  "title": "Keeper of Sacred Promises",
+  "era": "Ancient Levant",
+  "isUluAlAzm": false,
+  "summary": "Honored alongside Ismail and Idris among the steadfast righteous who ruled by fairness and kept their word.",
+  "coverScene": "open_book",
+  "episodeCount": 2,
+  "totalWords": 2619,
+  "totalMinutes": 16,
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Steadfastness, Keeping Promises & Controlling Anger",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "21:85-86",
+        "38:48"
+      ],
+      "illustrationId": "open_book",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "Beautiful patience and steadfastness in the face of trials."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s complete trust in Allah while taking action."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "The act of turning back to Allah with sincere repentance."
+        },
+        "Key4": {
+          "term": "Fitnah",
+          "arabic": "فِتْنَة",
+          "meaning": "A trial or test that challenges a person's faith or patience."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "In the vast, golden expanse of ancient lands, there lived a man of extraordinary character whose name echoed through the annals of righteousness: Dhul-Kifl. His name, literally meaning 'the possessor of the portion' or 'the one who took on a heavy responsibility,' was not merely a title; it was a testament to his life mission. He emerged during a time when his people were in dire need of a leader who could balance justice with unwavering mercy. Imagine him standing at the threshold of dawn, the cool desert air brushing against his skin as he prepared for a day dedicated solely to the service of the Creator. He understood that his Sabr was not just a passive trait, but a dynamic, active force that propelled him forward."
+        },
+        {
+          "type": "narrative",
+          "text": "Dhul-Kifl was known for a routine that seemed impossible to the ordinary soul. During the brightness of the day, when the sun beat down and the needs of his people demanded his full attention, he fasted, seeking closeness to Allah through self-restraint. By night, when the rest of the world sought the comfort of deep sleep, he stood in quiet, rhythmic prayer, his heart a sanctuary of peace. He did not ask for ease; he asked for the strength to uphold the heavy burden he had accepted. His life was a deliberate cultivation of discipline, a way to show that a believer can handle the pressures of governance without losing the softness of their heart or the focus of their spirit."
+        },
+        {
+          "type": "narrative",
+          "text": "Being a judge in those times was a difficult task, for emotions often ran high and disputes were complex. People came to him with their grievances, their hearts heavy with frustration and their minds clouded by anger. Yet, Dhul-Kifl sat with a calm, inviting presence that silenced the noise of conflict. He believed that to govern others, one must first govern oneself. He practiced a profound mastery over his emotions, ensuring that no decision was ever made from a place of irritation. When a man approached him with a shouting voice, demanding an unfair outcome, Dhul-Kifl would simply listen, breathe, and wait, transforming the volatile atmosphere into one of cooling justice and, ultimately, calm reflection and reconciliation."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Anbiya 21:85-86",
+          "text": "And Ishmael, and Idrees, and Dhul-Kifl; all were of the patient. And We admitted them into Our mercy; indeed, they were of the righteous.",
+          "note": "Allah specifically commemorates his patience as a path to His eternal mercy."
+        },
+        {
+          "type": "narrative",
+          "text": "One afternoon, under the shade of a sturdy tree, a weary traveler arrived, seeking a resolution to a long-standing property dispute. The traveler was agitated, his face flushed with the heat of the day and the internal burn of injustice. He had faced many setbacks, and he viewed this meeting as a final Fitnah that would define his future. Dhul-Kifl listened intently, his eyes reflecting a deep empathy that made the man feel truly heard for the first time. The Prophet did not react to the man’s harsh tone; instead, he offered water and kind words. Through this quiet strength, he showed that the greatest power does not lie in shouting, but in the gentle persistence of a peaceful soul."
+        },
+        {
+          "type": "narrative",
+          "text": "The secret to his endurance was his unwavering connection to the Divine. He viewed every responsibility as a sacred covenant, a promise made to Allah that he could not break. When his people asked him how he managed to remain so fair and steady, he would remind them that his strength came from nowhere but the Source of all power. He demonstrated that faith is not a cloak we wear, but the very marrow in our bones. Whether he was fasting or mediating, his actions were consistent. He was like a mountain—immovable in his principles, yet welcoming to those who sought shelter from the storms of life. His reputation as a 'Keeper of Promises' grew rapidly among the tribes."
+        },
+        {
+          "type": "narrative",
+          "text": "As the sun dipped behind the dunes, casting long, purple shadows across the landscape, Dhul-Kifl would often reflect on his own imperfections. Despite his piety, he never grew arrogant. He understood that his position was a test, and he remained vigilant against the creeping pride that can harden a heart. He was a man who embraced Tawakkul, fully trusting that Allah would provide the outcomes if he remained steadfast in the process. He didn’t worry about the results of his judgments; he worried only about the purity of his intent and the fairness of his actions. This detachment from the outcome allowed him to remain perfectly balanced, no matter how heavy the pressure of leadership became for him."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Sad 38:48",
+          "text": "And remember Ishmael, Elisha, and Dhul-Kifl, and all of them are among the chosen.",
+          "note": "He is counted among the chosen ones, highlighting the nobility of his service."
+        },
+        {
+          "type": "narrative",
+          "text": "His days were defined by a series of choices: to be kind when others were cruel, to be generous when he had little, and to be a listener when others wanted only to speak. He often reminded his companions that the tongue is a dangerous tool if not held in check by the heart. When someone provoked him, he would pause, reciting silent prayers for patience, turning his internal chaos into a reflection of the stillness of the desert night. He taught those around him that controlling one’s anger is a greater display of strength than winning a battle, as it is a victory over the most difficult of enemies: the unruly self that demands immediate gratification."
+        },
+        {
+          "type": "narrative",
+          "text": "Even when the heat of summer tested his resolve, Dhul-Kifl found his stamina renewed by the promise of Allah’s reward. He knew that the temporary discomfort of fasting was nothing compared to the eternal comfort of Paradise. His life was an ongoing process of spiritual refinement, a constant state of Tawbah where he would examine his day at its conclusion. If he felt he had been anything less than perfect in his temperament, he would immediately seek Allah’s pardon, not because he had committed a sin, but because he held himself to the high standards required of those chosen by the Creator to lead others toward the light of truth."
+        },
+        {
+          "type": "narrative",
+          "text": "The people he served began to change as well. Witnessing his discipline, they began to regulate their own speech, moderate their own tempers, and fulfill their own promises. It was as if his character was a mirror, reflecting their potential back to them. They saw that justice was not an abstract concept but a practice of integrity. Dhul-Kifl showed them that by keeping their small promises, they were preparing their hearts to keep the great promise of their faith. He was a living curriculum, a prophet who taught not just with his words, but with the consistent, steady rhythm of his daily walk, a path of peace carved through the shifting sands."
+        },
+        {
+          "type": "narrative",
+          "text": "As the final evening prayer drew near, Dhul-Kifl stood upon a high dune, overlooking the community he had served so faithfully. He felt a profound sense of gratitude. The responsibility he had taken on was heavy indeed, but with Allah as his support, it felt as light as a breeze. He had promised to lead, and he had kept that promise with every fiber of his being. As he entered the mosque to pray, he felt the cool, quiet embrace of the night. He was content, for he knew that in serving his people with justice and patience, he was, in the most complete way possible, serving the One who had created the stars above."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "How can you practice the strength of 'keeping your promise' in a small, daily interaction today?",
+          "lesson": "True strength lies in our ability to remain consistent and kind when we are tested by others. Remember that every small promise you keep is a brick in the foundation of your character."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "What is the primary meaning of the name Dhul-Kifl?",
+          "options": [
+            "The one who dwells in the desert",
+            "The one who took on a heavy responsibility",
+            "The one who speaks the truth",
+            "The one who prays in the night"
+          ],
+          "correctIndex": 1,
+          "explanation": "His name refers to his noble acceptance of a great and heavy responsibility."
+        },
+        {
+          "question": "How did Dhul-Kifl typically handle people who were angry and shouting?",
+          "options": [
+            "He would shout back louder",
+            "He would walk away",
+            "He would listen, breathe, and remain calm",
+            "He would fine them immediately"
+          ],
+          "correctIndex": 2,
+          "explanation": "He mastered his emotions to ensure justice was served with a calm and clear heart."
+        },
+        {
+          "question": "What was a key part of Dhul-Kifl’s daily routine to maintain spiritual discipline?",
+          "options": [
+            "Fasting by day and praying by night",
+            "Traveling to distant lands",
+            "Writing books for the people",
+            "Trading in the market"
+          ],
+          "correctIndex": 0,
+          "explanation": "He dedicated his days to fasting and his nights to prayer, balancing his public and private devotion."
+        },
+        {
+          "question": "Why did Dhul-Kifl practice constant self-reflection and repentance?",
+          "options": [
+            "Because he was a sinner",
+            "To ensure his actions always met his high standards of integrity",
+            "To impress his followers",
+            "Because he was afraid of his people"
+          ],
+          "correctIndex": 1,
+          "explanation": "He held himself to the highest standard of character, always ensuring his internal state matched his external deeds."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "His Station Among the Patient & Lessons from Authentic Tafsir",
+      "estimatedReadMinutes": 8,
+      "keyQuranRefs": [
+        "21:85-86",
+        "38:48"
+      ],
+      "illustrationId": "olive_tree",
+      "vocab": {
+        "Key1": {
+          "term": "Sabr",
+          "arabic": "صَبْر",
+          "meaning": "The spiritual strength to remain steadfast and patient through every trial."
+        },
+        "Key2": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Placing one’s full, unwavering trust in Allah after doing one’s best."
+        },
+        "Key3": {
+          "term": "Tawbah",
+          "arabic": "تَوْبَة",
+          "meaning": "Turning back to Allah with a sincere heart after making a mistake."
+        }
+      },
+      "storyBlocks": [
+        {
+          "type": "narrative",
+          "text": "As we walk through the pages of history, the figure of Dhul-Kifl emerges as a beacon of unwavering integrity. While some legends surround his life, as students of the Quran, we anchor our understanding in the divine text itself. Allah mentions him alongside the greatest of messengers, describing him as one who fulfills his obligations with meticulous care. He stands as a silent guardian of promises, a man whose character was defined by his ability to maintain his composure when the world demanded otherwise. In a busy society, Dhul-Kifl teaches us that the highest form of worship is often the quiet, consistent act of keeping our word to Allah and to our fellow human beings, regardless of the difficulty involved."
+        },
+        {
+          "type": "narrative",
+          "text": "The name ‘Dhul-Kifl’—literally the possessor of a share or a commitment—serves as a reminder of his unique station. Scholars of Tafsir, such as Ibn Kathir, note that his excellence was rooted in his devotion and his role as a just leader among his people. Imagine a man who did not seek the spotlight but focused entirely on his responsibilities, whether he was guiding his community through spiritual hardship or resolving their worldly disputes. He was not distracted by the fleeting noise of popularity or the burden of criticism. Instead, he cultivated a heart that was perpetually connected to the Creator, ensuring that every ‘pledge’ he took was treated with the gravity it deserved in the sight of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "His inclusion among the chosen prophets is a profound testimony to the value of internal character over outward spectacle. When Allah honors him in the Quran, He elevates those who quietly do the right thing when no one is watching. In our lives, we often rush to complete tasks, sometimes losing the spirit of our intentions. Dhul-Kifl serves as the antithesis to this haste. He moves with a deliberate, calm grace, showing us that when we anchor our promises in the remembrance of Allah, we become capable of enduring heavy burdens. It is this specific quality—the ability to hold onto one’s faith and commitments under pressure—that earned him his honorable rank among the ranks of the truly righteous."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Al-Anbiya 21:85",
+          "text": "And Ismail and Idris and Dhul-Kifl; all were among the patient.",
+          "note": "Patience is not just waiting; it is the quality that holds a soul together through every hardship."
+        },
+        {
+          "type": "narrative",
+          "text": "To be labeled among the patient requires deep Sabr, a virtue that Dhul-Kifl embodied in its purest form. It is the capacity to endure the heat of the day, the cold of isolation, and the weight of responsibility without complaining to anyone but Allah. In our modern world, we are conditioned to want immediate results, yet this Prophet shows us that spiritual growth happens in the space between the promise and its fulfillment. When he looked upon the needs of his people, he did not see obstacles; he saw opportunities to demonstrate his loyalty to the divine mandate he carried. Every trial he faced was simply a step further into the closeness of his Lord, proving his sincerity to the world."
+        },
+        {
+          "type": "narrative",
+          "text": "We must be cautious not to weave stories around his life that lack evidence, for the Quranic mention is sufficient to establish his greatness. While some suggest he fasted all day and prayed all night, the most grounded lesson is found in his consistency. His life was a testament to the fact that greatness is built upon the foundation of small, repeated actions done for the sake of Allah. Whether he was advising an individual or managing affairs for a community, his heart remained focused on the ‘Kifl’—the share of responsibility he was entrusted with. He treated his time, his speech, and his promises as trusts, understanding that one day he would return to the One who granted them."
+        },
+        {
+          "type": "narrative",
+          "text": "Think of a time you were overwhelmed by life’s demands, feeling as though your promises were slipping away. Dhul-Kifl invites us to pause in those moments and recalibrate our intentions. He demonstrates that when we commit ourselves to a path, we should not look for exits or excuses but rather for the strength provided by the One who created us. By maintaining our promises to our families, our work, and our faith, we mirror the persistence of this noble Prophet. He shows us that the status of the righteous is not reserved for those who never face struggle, but for those who, despite their struggles, never break their covenant with the truth and the Creator."
+        },
+        {
+          "type": "quoteBox",
+          "source": "Surah Sad 38:48",
+          "text": "And remember Ishmael, Elisha, and Dhul-Kifl—all were among the outstanding.",
+          "note": "To be outstanding in the sight of Allah is to possess a heart that remains constant in its goodness."
+        },
+        {
+          "type": "narrative",
+          "text": "True progress in our Deen requires Tawakkul, an essential companion to his patience. Dhul-Kifl understood that once he set his intention to fulfill a task, the outcome belonged to Allah alone. He worked with diligence, yet his peace of mind was not tied to his own strength, but to the promise of Allah’s support. When we worry about the future of our commitments, we often forget that we are not the primary architects of our lives. By shifting our focus from our own performance to Allah’s guidance, we can experience the same tranquility that this Prophet held. It is the realization that we are merely servants, and as long as we keep our promises, Allah handles the weight of the result."
+        },
+        {
+          "type": "narrative",
+          "text": "His story also gently corrects our tendency to define success by human applause. If we are doing the right thing, keeping our word, and being patient, we do not need the world’s validation. Dhul-Kifl was chosen by Allah because his inner state was sound, not because he was the most famous leader of his time. This is a vital lesson for us today: our ‘station’ is determined by our relationship with the Quran and our adherence to the Sunnah. When we find ourselves feeling weary or unheard, we can reflect on the quiet, steady work of this Prophet, remembering that Allah is the witness to every sincere effort we make in our daily routines and obligations."
+        },
+        {
+          "type": "narrative",
+          "text": "Let us reflect on the nature of our own promises. In a culture of casual commitments, where ‘I will’ is often followed by ‘maybe’ or ‘if it is easy,’ we have a chance to revive the spirit of Dhul-Kifl. Every promise—to be a patient parent, a dedicated student, or a truthful friend—is a reflection of our character. When we treat these small things with high stakes, we are walking the path of those who were truly ‘chosen’ by Allah. Let your life be a testament to your word. Let your presence bring peace to those who rely on you, and let your silence be filled with the remembrance of the One who holds the heavens and the earth together."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, when we stumble or fail to keep our promises perfectly, we must remember the door to Tawbah is always open. Dhul-Kifl was a human being, a prophet, and a servant. If he relied entirely on Allah to maintain his station, how much more do we need that divine connection? As we conclude our journey with his legacy, hold onto the resolve to be people of our word. May we be counted among the patient, those who handle their worldly trusts with care, and who, in the end, are met with the mercy of the Most Compassionate. The life of Dhul-Kifl is not a distant memory, but a blueprint for a life lived in service to the ultimate truth."
+        },
+        {
+          "type": "reflection",
+          "title": "Reflection & Life Lesson",
+          "prompt": "Which of your daily promises—to Allah, yourself, or your family—do you need to approach with the renewed integrity and patience of Dhul-Kifl?",
+          "lesson": "Integrity is not just a trait; it is a spiritual practice that connects our daily actions to our ultimate purpose with Allah. Even our smallest commitments become acts of worship when they are upheld with the patience and trust of the righteous."
+        }
+      ],
+      "duaOfTheProphet": null,
+      "quiz": [
+        {
+          "question": "What is the primary spiritual quality for which Dhul-Kifl is praised in the Quran?",
+          "options": [
+            "His incredible physical strength",
+            "His ability to perform miracles for the masses",
+            "His unwavering patience and commitment",
+            "His wealth and worldly influence"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Quran explicitly describes Dhul-Kifl as being among the patient and those who fulfill their sacred commitments."
+        },
+        {
+          "question": "What does the name ‘Dhul-Kifl’ essentially signify?",
+          "options": [
+            "The possessor of a share or a commitment",
+            "The one who travels to the east",
+            "The son of a noble line",
+            "The leader of the mountain people"
+          ],
+          "correctIndex": 0,
+          "explanation": "The name refers to one who takes on a portion of responsibility or a significant pledge."
+        },
+        {
+          "question": "How should a believer approach the 'promises' they make, according to the lesson?",
+          "options": [
+            "Only keep them if they are convenient",
+            "Treat them as small and insignificant",
+            "Treat them as trusts and keep them with care",
+            "Focus only on promises made to Allah"
+          ],
+          "correctIndex": 2,
+          "explanation": "Dhul-Kifl teaches us that keeping our word to people is a reflection of our integrity and commitment to Allah."
+        },
+        {
+          "question": "What is the benefit of practicing Tawakkul while fulfilling one's responsibilities?",
+          "options": [
+            "It guarantees that others will praise your work",
+            "It removes the need to work hard",
+            "It allows you to focus on the effort while trusting Allah with the result",
+            "It ensures that you will never face any trials"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tawakkul gives us peace because it reminds us that while we perform the action, the outcome is in Allah's hands."
+        }
+      ]
+    }
+  ]
+}

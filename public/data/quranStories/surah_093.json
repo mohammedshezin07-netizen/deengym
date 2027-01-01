@@ -1,0 +1,88 @@
+{
+  "surahNumber": 93,
+  "name": "سُورَةُ الضُّحَىٰ",
+  "englishName": "Ad-Dhuhaa",
+  "meaning": "The Morning Hours",
+  "revelation": "Meccan",
+  "totalVerses": 11,
+  "headline": "The Morning Light of God’s Mercy",
+  "summary": "Full zero-truncation storybook covering all 11 verses of Surah Ad-Dhuhaa (The Morning Hours) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "desert_sunset",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Morning Light of God’s Mercy",
+      "verseRange": "93:1 – 93:11",
+      "readMinutes": 7,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Wahy": {
+          "term": "Wahy",
+          "arabic": "وَحْي",
+          "meaning": "The divine revelation sent from Allah to His prophets."
+        },
+        "Yatim": {
+          "term": "Yatim",
+          "arabic": "يَتِيم",
+          "meaning": "A child who has lost their father, often used to describe vulnerability."
+        },
+        "Dhuhaa": {
+          "term": "Dhuhaa",
+          "arabic": "ضُحَى",
+          "meaning": "The bright, mid-morning hours when the sun is high and clear."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to a quiet space where we settle our hearts beneath the warmth of the Quran. Today, we sit with Surah Ad-Dhuhaa, a chapter that feels like a soothing balm on a tired spirit. Imagine the vast desert sky as it transitions from the deep, quiet shadow of the night into the brilliant, life-giving glow of the morning. Allah begins this surah by drawing our attention to these two states: the {{term:Dhuhaa}}, or the bright morning, and the night when it settles into complete stillness. This imagery is not merely about the rotation of the sun and moon; it is a profound lesson about the nature of our lives. Just as the morning inevitably follows the night, your moments of difficulty are not permanent. They are simply part of the rhythm of a life held securely in the hands of the Creator, who never loses sight of His creation."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The Prophet Muhammad, peace be upon him, had been waiting for the arrival of new revelation. During a period of intense spiritual expectation, the sequence of the Wahy paused for a short time. Some of the harsh people of Makkah began to mock him, claiming that his Lord had abandoned him or that He was displeased with him. The Prophet, who carried the heaviest mission in human history, felt the weight of this silence deeply. Surah Ad-Dhuhaa was revealed to break that silence, acting as a divine embrace to reassure the Prophet that he was not forgotten, that he was loved, and that the best was yet to come. It serves as a timeless reminder for every believer that silence from above does not mean absence; it is often a preparation for a greater manifestation of mercy."
+        },
+        {
+          "type": "quote",
+          "verseRef": "93:1–93:3",
+          "text": "By the morning brightness and the night when it settles, your Lord did not abandon you, nor did He forget.",
+          "note": "Even when the world feels dark, remember that your Lord is watching over you with perfect, unceasing care."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses that follow transition from comfort to a promise of eternal beauty. Allah reminds the Prophet that the Hereafter is far better for him than this fleeting life. It is a promise that every hardship endured for the sake of truth will be rewarded with a joy that never fades. And then, there is that beautiful, sweeping promise: your Lord will give to you, and you will be satisfied. This is a personal message of hope. It suggests that the future holds blessings that will not only meet your needs but will fill your heart to the point of complete contentment. When you feel that your current circumstances are limiting or small, remember that your Master has reserved a vast treasury of grace that will eventually leave you feeling entirely whole, peaceful, and deeply, truly satisfied."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, the surah shifts into a gentle reflection on history. Allah asks a series of intimate questions to the Prophet to jog his memory of how he has been cared for since the very beginning. ‘Did He not find you an orphaned {{term:Yatim}} and shelter you? Did He not find you wandering and guide you? Did He not find you in need and enrich you?’ By looking back at how he had been guided through the instability of his youth, the Prophet was reminded that the same Hand that had lifted him from poverty and solitude would continue to sustain him in his adulthood. We should all practice this habit: looking back at our own lives. When we count the moments where we were guided, sheltered, or provided for, it builds a foundation of gratitude that makes facing the future much easier."
+        },
+        {
+          "type": "quote",
+          "verseRef": "93:11",
+          "text": "But proclaim the blessings of your Lord.",
+          "note": "Gratitude is the vessel that carries the light of your blessings into the lives of others."
+        },
+        {
+          "type": "narrative",
+          "text": "Having established this deep connection of mercy, the final verses give us a direct command on how to treat others. Because Allah has been so merciful and kind to us, we are called to pass that same mercy down. We are told not to oppress the orphan, nor to rebuff the one who comes asking for help. This is a vital part of our deen. Our faith is not just what we feel inside; it is how we treat the vulnerable in our midst. When we see someone in need, we are essentially being given an opportunity to reflect the kindness we have received from our Lord. By being gentle with those who are struggling, we act as vessels of His grace, proving that the light He has shown us is meant to be shared with everyone around us."
+        },
+        {
+          "type": "narrative",
+          "text": "The final instruction is to speak about the favors of your Lord. This doesn't mean we should be arrogant or boastful. Instead, it is an invitation to recognize and articulate the good things that have come our way. When you talk about the help you received, the guidance that reached you in your confusion, or the comfort that found you in your grief, you are testifying to the presence of Allah in your daily life. Sharing these stories of gratitude keeps our hearts soft and our eyes focused on the source of all our blessings. It transforms our internal recognition of grace into an external act of worship, making the world a little brighter for anyone who hears your testimony. Let your speech be a reflection of the light you have found in the morning."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, carry the memory of the morning light with you throughout your day. You have been seen, you have been guided, and you have been enriched in ways you might not even realize. Every time the sun rises, take it as a sign of your Lord’s constant, unchanging commitment to you. The darkness of the night is only the prelude to the brightness that follows. Whenever you feel forgotten, look back at your own story and see the fingerprints of grace on every challenge you have overcome. You are held by a Lord who never tires of giving, and who intends for you to be deeply, beautifully satisfied. Walk forward with that confidence, knowing that your best days are not just behind you—they are constantly unfolding in the presence of your Creator."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Look back at your own 'morning'—what is one specific favor, guidance, or shelter that Allah has provided you in the past that you can proclaim today?",
+          "encouragement": "Your gratitude is the key that unlocks even more peace for your heart today."
+        }
+      ]
+    }
+  ]
+}

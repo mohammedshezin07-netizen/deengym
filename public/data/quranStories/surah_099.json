@@ -1,0 +1,88 @@
+{
+  "surahNumber": 99,
+  "name": "سُورَةُ الزَّلۡزَلَةِ",
+  "englishName": "Az-Zalzala",
+  "meaning": "The Earthquake",
+  "revelation": "Medinan",
+  "totalVerses": 8,
+  "headline": "The Earth Will Tell Its Story",
+  "summary": "Full zero-truncation storybook covering all 8 verses of Surah Az-Zalzala (The Earthquake) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Earth Will Tell Its Story",
+      "verseRange": "99:1 – 99:8",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Zalzala": {
+          "term": "Zalzala",
+          "arabic": "زَلْزَلَة",
+          "meaning": "A violent, repeated shaking that causes things to turn upside down and emerge from within."
+        },
+        "Yawm": {
+          "term": "Yawm",
+          "arabic": "يَوْم",
+          "meaning": "A reference to the Day of Resurrection, a moment in time when all realities become transparent."
+        },
+        "Dharra": {
+          "term": "Dharra",
+          "arabic": "ذَرَّة",
+          "meaning": "An atom or the smallest speck of dust, used to represent the absolute precision of divine justice."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to our quiet corner of the app. Imagine sitting with me as the lantern light flickers against the stone walls of this cave. Tonight, we open our hearts to Surah Az-Zalzala, a powerful revelation that shifts our perspective from the fleeting nature of this world to the weight of our eternal existence. We start with the earth itself, our silent witness, as it prepares for the ultimate {{term:Zalzala}}. This is not merely a natural disaster, but a divine command that transforms the very ground beneath our feet. The earth, which has held our secrets and our steps for generations, is suddenly transformed into a vessel of truth, ready to disclose every hidden detail of our lives to the Creator of all things."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "This Madani Surah was revealed to remind the believers of the reality of the Final Hour. While the Meccan Surahs often focused on the oneness of Allah and the foundations of faith, this Surah serves as a stern, yet loving, call to accountability. It underscores that no action, no matter how small or hidden in the shadows, escapes the sight of the All-Knowing. It was revealed to instill a sense of vigilant consciousness, ensuring that believers do not become distracted by the superficial comforts of the dunya, knowing that the earth is merely waiting for the command of its Lord to stand as a witness against or for every human soul."
+        },
+        {
+          "type": "quote",
+          "verseRef": "99:1",
+          "text": "When the earth is shaken with its final earthquake.",
+          "note": "Imagine the ground—the most stable thing we know—suddenly bowing to its Maker."
+        },
+        {
+          "type": "narrative",
+          "text": "As the earth undergoes this transformation, it begins to discharge its burdens. Everything it has carried—the buried treasures, the hidden secrets, and the remains of all who walked upon it—is brought forth in a terrifying and awe-inspiring display. In this {{term:Yawm}}, humanity will look around in total bewilderment. Man will cry out, ‘What is the matter with it?’ because the earth, which has always been a reliable, firm foundation, is suddenly behaving with an intelligence of its own. It is no longer a silent stage for our drama, but an active participant in the courtroom of the Divine. It is the day when the silent soil finds its voice, and every stone, tree, and patch of dust speaks out to reveal what was done upon it."
+        },
+        {
+          "type": "narrative",
+          "text": "The earth does not act on its own accord. It speaks and reports its news because your Lord has commanded it to do so. Think about the profundity of this: the physical environment, which we often treat as disposable or unimportant, is actually recording our deeds. When we walk on the grass, when we sit in the park, or when we are alone in our rooms, the space around us is a silent observer. It is being inspired by Allah to bear witness. On that inevitable day, the people will emerge in separate groups. No one will be hidden, and no one will be lost in the crowd. Every soul will be directed toward its destination, brought together to see the undeniable record of their own works, clearly laid out before their eyes."
+        },
+        {
+          "type": "quote",
+          "verseRef": "99:8",
+          "text": "And whoever does an atom's weight of evil will see it.",
+          "note": "Even the smallest regret or the secret unkindness we thought was forgotten will be there waiting."
+        },
+        {
+          "type": "narrative",
+          "text": "This brings us to the profound message of accountability that defines our purpose. The Surah concludes by confirming the precision of divine justice, where not even the smallest speck—an {{term:Dharra}}—is overlooked. Whatever good you have done, no matter how quiet or hidden, you will surely see it as a source of light and reward. Conversely, whatever evil you have done, even if it feels as light as a speck of dust, it will be unveiled. This is not to make you despair, but to awaken your heart to the potential of every single moment. Your choices are accumulating weight, building a legacy that you will meet when you stand before the One who created the heavens and the earth."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider how this changes the way you live your morning. If you knew that the chair you are sitting on, the door you walk through, and the road you drive upon were all destined to tell the story of your day, would you change your behavior? This is the core teaching of Az-Zalzala. It asks us to live with the awareness that we are constantly being watched by the very elements of the earth. When we choose to offer a kind word, or when we hold back from a harsh remark, we are planting seeds that will rise to greet us. The earth is not just a place we inhabit; it is a witness that is being prepared to testify on our behalf or against us on that final day."
+        },
+        {
+          "type": "narrative",
+          "text": "So, as we bring our time together to a close, reflect on the finality of this message. We often think that our deeds vanish the moment they are completed, but in the sight of Allah, nothing is ever truly gone. Everything is preserved, and everything will be revealed. Let this be a source of deep, abiding comfort for those who strive to do good. When you feel that your struggles are unseen, remember that the earth itself is holding your deeds in trust for the day they will be returned to you in the form of mercy and success. Carry this peace with you as you walk through your day, knowing that your every step is a witness that will testify for you."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If the ground beneath your feet could speak of one specific act of kindness you performed today, what story would it tell?",
+          "encouragement": "Let your next small action be one that you would be proud to have the earth testify about."
+        }
+      ]
+    }
+  ]
+}

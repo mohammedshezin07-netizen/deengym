@@ -1,0 +1,93 @@
+{
+  "surahNumber": 60,
+  "name": "سُورَةُ المُمۡتَحنَةِ",
+  "englishName": "Al-Mumtahana",
+  "meaning": "She that is to be examined",
+  "revelation": "Medinan",
+  "totalVerses": 13,
+  "headline": "Hearts Tested Under the Olive Trees",
+  "summary": "Full zero-truncation storybook covering all 13 verses of Surah Al-Mumtahana (She that is to be examined) across 1 rich episode.",
+  "tags": [
+    "short",
+    "prophets"
+  ],
+  "scene": "olive_tree",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Hearts Tested Under the Olive Trees",
+      "verseRange": "60:1 – 60:13",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Mawaddah": {
+          "term": "Mawaddah",
+          "arabic": "مَوَدَّة",
+          "meaning": "A deep, affectionate bond of love and emotional closeness shared between hearts."
+        },
+        "Imtihan": {
+          "term": "Imtihan",
+          "arabic": "امْتِحَان",
+          "meaning": "A profound test or examination designed to purify and prove the sincerity of faith."
+        },
+        "Adl": {
+          "term": "Adl",
+          "arabic": "عَدْل",
+          "meaning": "Unyielding justice and fair dealing, even toward those who do not share your beliefs."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to Deen and Discipline, my dear friend. Sit comfortably beneath the shade, breathe in the calm, and let us open our hearts to Surah Al-Mumtahana, the Surah of the Examined Woman. Life is full of delicate crossroads where our loyalties, affections, and deepest attachments are gently tested by circumstances. Imagine living in a time when families were fractured by faith, when a mother sat on one side of a profound divide and her son on the other, each wondering how to balance human warmth with divine truth. This Surah arrives like a cooling breeze to guide our {{term:Imtihan}} through turbulent waters, teaching us how to protect our spiritual integrity while maintaining our humanity, compassion, and moral clarity in a complicated world."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The backdrop of Surah Al-Mumtahana dates back to the tense period just before the Conquest of Makkah. Hatib ibn Abi Balta'ah, a devoted companion who had even fought at Badr, made a deeply human mistake under intense anxiety for his vulnerable family still trapped in Makkah. Fearing for their safety, he secretly dispatched a letter to the Quraysh leaders warning them of an impending movement by the Prophet Muhammad. Allah, in His infinite awareness, informed His Messenger through divine revelation. When confronted, Hatib wept and explained his human fear, and the community forgave him. Yet, this event served as the divine occasion to establish timeless boundaries regarding national security, secret alliances, and the protection of the burgeoning Muslim community."
+        },
+        {
+          "type": "quote",
+          "verseRef": "60:1",
+          "text": "O you who have believed, do not take My enemies and your enemies as allies, extending to them affection while they have disbelieved in what came to you of the truth...",
+          "note": "Allah reminds us that true allegiance belongs first to our faith and our shared values."
+        },
+        {
+          "type": "narrative",
+          "text": "The opening verses directly address the danger of compromising one's core principles for the sake of worldly comfort or family ties. Allah cautions the believers not to offer secret {{term:Mawaddah}} to those who actively expelled the Prophet and the community simply because of their faith. If you genuinely mobilize in Allah's cause seeking His divine approval, how can you secretly confide in those who wish to see your faith undone? Verse two reminds us that if these opponents gained dominance, their true animosity would surface through hands and tongues eager to harm you and push you back into disbelief. Verse three adds a sobering reality check: on the Day of Resurrection, neither relatives nor children will avail you; only your sincerity before Allah will matter."
+        },
+        {
+          "type": "narrative",
+          "text": "To ground our hearts, Allah points us to a magnificent historical archetype in verses four through six. We are given an excellent pattern in Prophet Abraham and those with him when they clearly dissociated themselves from falsehood, declaring their permanent boundary from idolatry while maintaining noble character. Notice the tender exception of Abraham praying for his father out of a promise he made, combined with his ultimate reliance on his Lord. This teaches us that while we can harbor gentle hopes for the guidance of our loved ones, our ultimate trust must remain anchored in Allah alone. We pray not to become a trial for those who disbelieve, seeking always His forgiveness, might, and wisdom."
+        },
+        {
+          "type": "quote",
+          "verseRef": "60:13",
+          "text": "O you who have believed, do not make allies of a people with whom Allah has become angry. They have despaired of the Hereafter just as the disbelievers have despaired of the occupants of the graves.",
+          "note": "A powerful call to anchor our hopes eternally rather than attaching our hearts to fleeting worldly power."
+        },
+        {
+          "type": "narrative",
+          "text": "As the Surah progresses into its middle and latter sections, it provides remarkable practical rulings regarding social relations, diplomacy, and family law during times of transition. Verse seven offers a glimmer of profound hope, stating that Allah may yet plant affection between you and those you currently consider enemies, for He is capable, forgiving, and merciful. Moving to verses eight and nine, we find one of the most foundational ethics of Islamic social coexistence: Allah does not forbid you from being kind, righteous, and equitable toward non-Muslims who have not fought you over religion or driven you from your homes. In fact, Allah loves those who practice absolute {{term:Adl}}. He only forbids friendship with those who actively wage war against your faith and expel you from your sanctuaries."
+        },
+        {
+          "type": "narrative",
+          "text": "The Surah then turns to the specific situation of believing women who emigrated from Makkah to Madinah under the terms of the Treaty of Hudaybiyyah. Verses ten and eleven instruct the believers to examine these women regarding their faith. If they are genuine believers, they are not to be returned to disbelieving spouses, provided their previous marriage dower is compensated fairly, and Muslim men are permitted to marry them lawfully. Similarly, believing men whose wives remained behind in Makkah are compensated from pooled resources to ensure justice and financial fairness on all sides. This meticulous attention to women's rights and personal dignity demonstrates Islam's deep commitment to fairness in every domestic transition."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, verse twelve outlines the formal pledge of allegiance, known as the Bay'ah, specifically tailored for believing women who came to the Prophet. They pledged not to associate partners with Allah, not to steal, not to commit unlawful acts, not to harm their children, not to fabricate slander, and not to disobey the Prophet in anything righteous. The Prophet was instructed to accept their pledge and pray for their forgiveness. The Surah concludes in verse thirteen with a final warning against allying with those who have incurred divine displeasure and lost all hope in the Hereafter, bringing the entire spiritual lesson full circle."
+        },
+        {
+          "type": "narrative",
+          "text": "My dear listener, as we close this peaceful session under the olive branches, let us carry the lessons of Al-Mumtahana into our daily routines. Being a person of faith does not mean closing your heart to kindness; rather, it means cultivating a balanced soul that upholds justice, protects personal integrity, and keeps its ultimate allegiance tied securely to the Creator of the heavens and the earth."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what area of your life do you need to balance maintaining kind human relationships while staying true to your core spiritual values?",
+          "encouragement": "May Allah grant you the wisdom to navigate every relationship with grace, justice, and unwavering sincerity."
+        }
+      ]
+    }
+  ]
+}

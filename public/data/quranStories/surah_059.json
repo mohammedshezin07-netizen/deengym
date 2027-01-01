@@ -1,0 +1,160 @@
+{
+  "surahNumber": 59,
+  "name": "سُورَةُ الحَشۡرِ",
+  "englishName": "Al-Hashr",
+  "meaning": "The Exile",
+  "revelation": "Medinan",
+  "totalVerses": 24,
+  "headline": "The Lessons of the Exile",
+  "summary": "Full zero-truncation storybook covering all 24 verses of Surah Al-Hashr (The Exile) across 2 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Lessons of the Exile",
+      "verseRange": "59:1 – 59:12",
+      "readMinutes": 6,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Sabbah": {
+          "term": "Sabbah",
+          "arabic": "سَبَّحَ",
+          "meaning": "To declare the absolute perfection of Allah and exalt His majesty above all flaws."
+        },
+        "Ghanimah": {
+          "term": "Ghanimah",
+          "arabic": "غَنِيمَة",
+          "meaning": "Wealth or property gained peacefully without active armed conflict."
+        },
+        "Shuhh": {
+          "term": "Shuhh",
+          "arabic": "شُحّ",
+          "meaning": "An extreme, consuming stinginess or miserliness of the human soul."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker, to a quiet corner of the 'Deen & Discipline' app. Imagine sitting beside a soft lantern in a calm, sheltered space, breathing deeply as we open the noble Book. Today we step into Surah Al-Hashr, a magnificent surah that reveals how unseen forces shape human history. Every single particle in existence, from the highest rotating galaxies to the quietest grain of sand, continuously {{term:Sabbah}} and declares the absolute perfection of Allah. He is the Exalted in Might, holding ultimate power, and He is the Wise, orchestrating every single event with precise, beautiful purpose."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The background of Surah Al-Hashr takes us back to Madinah during the early years after the migration. The Jewish tribe of Banu an-Nadir had broken their formal peace treaty with the Muslim community and even plotted to assassinate the Prophet Muhammad (peace be upon him). Allah sent Angel Jibril to warn the Prophet of this treachery. The Muslims mobilized and besieged their fortified settlements. Believing their stone walls and deep trenches would make them invincible against any force, they felt secure. Yet, Allah's decree arrived from an entirely unexpected direction, striking sudden terror into their hearts. Stripped of their false sense of security, they dismantled their own homes with their own hands while the believers watched. This remarkable historical event serves as a powerful awakening for anyone endowed with true spiritual insight."
+        },
+        {
+          "type": "quote",
+          "verseRef": "59:2",
+          "text": "It is He who expelled the ones who disbelieved among the People of the Scripture from their homes at the first gathering... And He cast terror into their hearts [so] they destroyed their houses by their [own] hands and the hands of the believers.",
+          "note": "When human beings rely on cold stone walls instead of the Creator, those very walls crumble from within."
+        },
+        {
+          "type": "narrative",
+          "text": "The verses immediately following explain the profound wisdom behind this exile. Had Allah not decreed this specific displacement for them, He would have subjected them to an even harsher worldly chastisement, and yet a burning punishment awaits them in the Hereafter for actively opposing Allah and His Messenger. When the believers cut down a few of their date palm trees or left them standing on their trunks, it was done entirely by divine permission to humiliate the rebellious transgressors. Furthermore, the property and wealth that Allah restored to His Messenger from these people did not require exhausting expeditions with galloping horses or rushing camels. Rather, Allah simply grants His messengers absolute authority over whomever He wills, because His power encompasses everything in existence."
+        },
+        {
+          "type": "narrative",
+          "text": "This newly acquired wealth, known as {{term:Ghanimah}}, was not meant to form a cycle of endless luxury exclusively among the rich. Instead, Allah outlines a precise, compassionate distribution system: it belongs to Allah, His Messenger, the close relatives, the orphans, the poor, and the stranded travelers. This ensures that resources circulate justly through society rather than pooling endlessly at the top. The text then establishes a golden rule for the believing community: whatever the Messenger gives you, accept it gladly, and whatever he forbids you, refrain from it completely. True faith means trusting the guidance of the Prophet in both public duties and private choices, maintaining a deep awareness of Allah's severe retribution against those who rebel."
+        },
+        {
+          "type": "quote",
+          "verseRef": "59:7",
+          "text": "Whatever the Messenger has given you, take it; and what he has forbidden you, refrain from. And fear Allah; indeed, Allah is severe in penalty.",
+          "note": "Obedience to the Prophet is the true barometer of our love and submission to Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "The surah then shifts its tender gaze toward the remarkable human souls who made up the early community. A specific share of these resources is designated for the poor emigrants who were driven out of their homes and stripped of all possessions while seeking Allah's grace and striving to support His cause. They are the truly sincere. Alongside them stand the Ansar, the residents of Madinah who welcomed their brothers with open arms and unshakeable faith. These incredible hosts loved those who migrated to them, feeling no envy or hesitation in their hearts regarding what the Muhajirun were given. In fact, they consistently chose to give them priority over their own comfort, even when they themselves were struggling through severe poverty and hardship."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah praises these generous hearts and reveals a timeless formula for spiritual success. Whoever manages to protect their heart from the corrosive grip of {{term:Shuhh}}, which is consuming greed and stinginess, those are the ones who attain ultimate success. This beautiful chain of brotherhood extends even further to those who came after them, generations of believers who pray with pure hearts: 'Our Lord, forgive us and our brothers who preceded us in faith, and put not in our hearts any resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful.' This prayer binds every believer across time into a single, loving family defined by mutual forgiveness and spiritual kinship."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, the verses turn to examine the hypocrites who whispered false promises to the disbelieving People of the Scripture. They swore deceitfully, saying that if the Banu an-Nadir were expelled, the hypocrites would leave right beside them and never obey anyone against them, and if fighting broke out, they would certainly rush to their aid. Yet Allah explicitly testifies that these hypocrites are utter liars. If the expulsion actually happens, they will not leave; if fighting occurs, they will not support them; and even if they somehow showed up to help, they would instantly turn their backs and flee in panic, receiving no help whatsoever. Their empty words crumble under the harsh light of reality."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When life forces you out of your comfort zone or strips away a false sense of security, do you turn inward in panic, or do you seek refuge in the wise decree of Allah?",
+          "encouragement": "May Allah cleanse our hearts from greed and fill them with generous love for our brothers and sisters."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Trembling Mountain of Divine Names",
+      "verseRange": "59:13 – 59:24",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَى",
+          "meaning": "God-consciousness and mindful protection of the heart against wrong."
+        },
+        "Ghaflah": {
+          "term": "Ghaflah",
+          "arabic": "غَفْلَة",
+          "meaning": "Spiritual heedlessness or forgetfulness of our ultimate purpose."
+        },
+        "AsmaulHusna": {
+          "term": "Asmaul Husna",
+          "arabic": "أَسْمَاءُ اللَّهِ الْحُسْنَى",
+          "meaning": "The most beautiful names of Allah that reflect His supreme majesty and mercy."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet circle under the olive tree, my dear friend. In our previous gathering, we witnessed how unity and trust in Allah dismantled the fortress of Banu an-Nadir without a single clash of swords. But as Surah Al-Hashr continues into its second half, the lens shifts from external politics to the hidden landscapes of the human chest. The Quran exposes a profound spiritual reality: true courage does not come from physical armor, but from the spiritual strength of {{term:Taqwa}}. When the hypocrites looked at the believers, their hearts filled with terror. Allah tells us that their fear of you, believers, was far more intense in their breasts than their fear of Allah. This strange inversion happens because they are a people who simply do not understand the true nature of power."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "During the standoff in Medina, the hypocrites led by Abdullah ibn Ubayy had secretly promised the Jewish tribe of Banu an-Nadir that they would send armed support and stand shoulder-to-shoulder with them against the Prophet Muhammad and the believers. Yet, when the moment of trial arrived, those empty promises evaporated. The hypocrites completely abandoned their allies, leaving them isolated inside their fortified stone towers. Verses 59:13 through 59:17 were revealed to unmask this psychological fragility, exposing how false alliances built on cowardice and deceit always collapse when faced with genuine conviction."
+        },
+        {
+          "type": "quote",
+          "verseRef": "59:14",
+          "text": "They will not fight you all except within fortified cities or from behind walls. Their violence among themselves is severe. You think they are together, but their hearts are diverse.",
+          "note": "A striking portrait of outward unity masking profound internal division."
+        },
+        {
+          "type": "narrative",
+          "text": "Look closely at how the Quran paints this inner portrait. Allah points out that you might look at these disbelievers and hypocrites and think they are tightly united as a solid wall. Yet, their hearts are deeply diverse, fractured by selfish desires, mutual suspicion, and fear. They only dare to confront the believers from behind massive stone walls or fortified cities, never in open fairness. Their hostility toward one another is actually more severe than their hostility toward you! Then, Allah draws a timeless parable: their situation is just like those who tasted the bitter consequences of their rebellious choices moments before them, facing a deeply painful punishment. They mirror the very trick of Satan, who whispers to a human being, 'Disbelieve!' but the moment that person falls into disbelief and ruins their own hereafter, the devil coldly turns away, whispering, 'Indeed, I am completely disassociated from you; indeed, I fear Allah, the Lord of all the worlds.' The ultimate end for both the tempter and the deceived is the roaring fire of Hell, where they will abide forever."
+        },
+        {
+          "type": "narrative",
+          "text": "Having exposed the hollow foundations of hypocrisy, the Divine Voice pivots with intense tenderness and urgency toward the believers. Allah calls out, 'O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow—and fear Allah.' This is one of the most transformative verses in the entire Quran, inviting us to pause our frantic daily routines and ask ourselves a vital question: What are we packing in our spiritual luggage for tomorrow, which is the Day of Judgment? We are gently warned not to fall into {{term:Ghaflah}}, imitating those who completely forgot Allah, causing Him to make them forget their own souls and true identities. Those are the ones who cross all spiritual boundaries."
+        },
+        {
+          "type": "quote",
+          "verseRef": "59:21",
+          "text": "Had We sent this Quran down on a mountain, you would have seen it humbled and coming apart from fear of Allah.",
+          "note": "An invitation to let the weighty beauty of the Quran soften our hearts."
+        },
+        {
+          "type": "narrative",
+          "text": "To emphasize the immense weight of His message, Allah presents a breathtaking visual parable. He tells us that if this glorious Quran had been sent down upon a rigid mountain, you would have witnessed that massive peak trembling, humbling itself, and shattering into dust out of absolute awe and reverence for Allah! Yet, human hearts—often harder and more stubborn than stone—can listen to these verses and remain totally unmoved. These parables are given to us so that we might finally pause, reflect, and awaken our dormant spiritual senses. After all, the companions of the blazing fire and the honored companions of Paradise are never equal. Only those blessed inhabitants of Paradise are the true attainers of ultimate success."
+        },
+        {
+          "type": "narrative",
+          "text": "The Surah reaches its majestic, luminous climax in the final three verses, where Allah introduces Himself through His magnificent {{term:AsmaulHusna}}. He is Allah, besides whom there is no other deity—the Knower of every unseen secret and every witnessed declaration, the Entirely Merciful, the Especially Merciful. He is the Sovereign, the Pure and Holy, the Source of absolute Peace, the Giver of security and faith, the Guardian and Overseer over all creation, the Exalted in Might, the Compeller who mends every broken heart, and the Supreme Superior. Glory be to Allah, far above any partners they associate with Him! He is the Creator out of nothing, the Inventor, the Fashioner of forms; to Him belong the most beautiful names imaginable. Everything in the vast heavens and the magnificent earth is constantly exalting His praises, and He alone is the Exalted in Might, the Wise."
+        },
+        {
+          "type": "narrative",
+          "text": "As we fold our digital storybook for today, let these divine names linger like a soothing balm across your spirit. Whenever life feels overwhelming, remember the Creator who fashioned the stars, who holds the mountains in awe, and who knows every single secret hidden within your chest. He invites you to walk through your day with mindfulness, preparing beautiful deeds for tomorrow, secure in His infinite mercy."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look ahead at your spiritual 'tomorrow,' what is one concrete action you can put forward today to draw closer to your Lord?",
+          "encouragement": "May your heart remain soft, awake, and deeply anchored in His beautiful remembrance."
+        }
+      ]
+    }
+  ]
+}

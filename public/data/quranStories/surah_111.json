@@ -1,0 +1,88 @@
+{
+  "surahNumber": 111,
+  "name": "سُورَةُ المَسَدِ",
+  "englishName": "Al-Masad",
+  "meaning": "The Palm Fibre",
+  "revelation": "Meccan",
+  "totalVerses": 5,
+  "headline": "The Consequences of Bitter Pride",
+  "summary": "Full zero-truncation storybook covering all 5 verses of Surah Al-Masad (The Palm Fibre) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "open_book",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Consequences of Bitter Pride",
+      "verseRange": "111:1 – 111:5",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Tabbat": {
+          "term": "Tabbat",
+          "arabic": "تَبَّتْ",
+          "meaning": "This word signifies a state of ruin, loss, and the cutting off of hope."
+        },
+        "Kasab": {
+          "term": "Kasab",
+          "arabic": "كَسَبَ",
+          "meaning": "This refers to everything a person acquires, such as wealth, children, or status."
+        },
+        "Masad": {
+          "term": "Masad",
+          "arabic": "مَسَد",
+          "meaning": "This refers to a rough, twisted rope made of palm fibers."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of knowledge, to this quiet space. As we settle in under the soft glow of our digital lantern, let us open our hearts to the wisdom of the Quran. Today, we turn to a short but powerful chapter, Surah Al-Masad. It is a reminder that in the eyes of Allah, true greatness is not found in family lines, influence, or the abundance of gold and silver. Instead, it is found in the sincerity of the heart and the submission of the soul. Before we begin, we must recognize that the verses we are about to explore, starting with the heavy declaration of “{{term:Tabbat}}”, serve as a stark warning about the path of arrogance. When a person turns their back on the light of guidance, they may feel powerful for a moment, but this story shows us where that path truly leads."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The Prophet Muhammad, peace be upon him, stood on the mount of Safa in Makkah to call his people to the oneness of Allah. Among the crowd was his own uncle, Abu Lahab. When the Prophet warned them of a painful punishment for those who denied the truth, Abu Lahab retorted with a hateful remark, saying, ‘May you perish for the rest of the day! Is this why you have gathered us?’ This incident highlights the deep-seated pride of Abu Lahab, who prioritized his social standing over the eternal truth. In response to his hostility, Allah revealed this Surah, sealing the fate of Abu Lahab and his wife, Umm Jamil, for their relentless campaign of mockery and harm against the message of Islam."
+        },
+        {
+          "type": "quote",
+          "verseRef": "111:1",
+          "text": "May the hands of Abu Lahab be ruined, and ruined is he.",
+          "note": "When we build our identity on opposition to truth, we only succeed in destroying our own legacy."
+        },
+        {
+          "type": "narrative",
+          "text": "The second verse brings us to a sobering truth about our worldly pursuits. Abu Lahab was a man of status; he believed his wealth would protect him from any disaster. Yet, Allah tells us that his wealth and all that he “{{term:Kasab}}” would be of no value when he stood before his Creator. We often fall into the trap of thinking our savings, our possessions, or our professional titles act as a shield against the realities of life and death. But this verse strips away the illusion of material security. It asks us to consider what we are truly acquiring in this life—are we hoarding temporary things, or are we investing in our eternal home? The wealth of this world is merely a test, and without faith, it becomes a weight that drags the heart down rather than a bridge to goodness."
+        },
+        {
+          "type": "narrative",
+          "text": "As we move into the third verse, the tone shifts to a vivid description of the consequences of disbelief. We are told that he will burn in a fire of blazing flames. This is not meant to fill us with fear for the sake of fear, but to awaken our hearts to the seriousness of our choices. Imagine the intensity of a fire that burns with such purpose. Abu Lahab used his tongue and his influence to spread fire—a fire of hatred and division—among the people of Makkah. It is only fitting that the result of his actions mirrors the nature of his own life. Our deeds often return to us in the next life, amplified in their nature. We must be very careful with the fires we ignite in our own lives, whether through gossip, anger, or injustice."
+        },
+        {
+          "type": "quote",
+          "verseRef": "111:5",
+          "text": "Around her neck is a rope of twisted fiber.",
+          "note": "There is a deep irony here; she who sought to harm the Prophet now bears the physical marks of her own cruelty."
+        },
+        {
+          "type": "narrative",
+          "text": "The final verses bring a haunting image of Abu Lahab’s wife, described as the carrier of firewood. In the harsh environment of the desert, she would actively gather thorns and prickly branches, spreading them in the path of the Prophet to cause him harm. The imagery of the “{{term:Masad}}” or the rope of twisted fiber around her neck serves as a grim reflection of her life's work. Just as she spent her energy finding ways to torment the righteous, she will be bound by that very labor. It is a powerful reminder of the dignity of our actions. What we put out into the world—whether it is kindness or malice—becomes the chain or the comfort we carry into the hereafter. We are the architects of our own destinies."
+        },
+        {
+          "type": "narrative",
+          "text": "Why do we read these verses today? It is easy to look at Abu Lahab and his wife and think of them as figures in a distant history. Yet, the lesson remains fresh. Any time we use our strength, our money, or our social reach to hinder goodness, we fall into the pattern of the people mentioned in this Surah. Every small act of kindness we perform, every word of truth we speak, and every moment we stand by the oppressed is a way of building a different legacy—one that is light, free, and beautiful. Do not let your pride or your possessions become a barrier between you and the mercy of Allah. Seek instead to use your resources to clear the path for others, just as the Prophet did."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, let us hold onto the calm assurance that Allah is the ultimate judge. We do not need to seek revenge or despair when faced with hostility. The truth will always carry the weight of its own reality. Today, take a moment to reflect on your own “firewood.” What are you collecting each day? Is it bitterness, criticism, or judgment? Or are you collecting prayers, patience, and efforts toward peace? The choices we make today, no matter how small, are the threads that weave the story of our eternity. May Allah protect us from the path of arrogance and guide us toward the path of those who carry light in their hearts and spread warmth to everyone they meet along the way."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you could trade your current worldly status for a stronger sense of humility and closeness to Allah, would you do it today?",
+          "encouragement": "Trust that whatever you sacrifice for Allah's sake will be replaced with something far more lasting."
+        }
+      ]
+    }
+  ]
+}

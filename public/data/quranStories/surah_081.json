@@ -1,0 +1,236 @@
+{
+  "surahNumber": 81,
+  "name": "سُورَةُ التَّكۡوِيرِ",
+  "englishName": "At-Takwir",
+  "meaning": "The Overthrowing",
+  "revelation": "Meccan",
+  "totalVerses": 29,
+  "headline": "The World Before the Final Dawn",
+  "summary": "Full zero-truncation storybook covering all 29 verses of Surah At-Takwir (The Overthrowing) across 3 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "olive_tree",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The World Before the Final Dawn",
+      "verseRange": "81:1 – 81:12",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Takwir": {
+          "term": "At-Takwir",
+          "arabic": "التكوير",
+          "meaning": "This refers to the wrapping up or folding of the sun, signaling the sudden end of our world as we know it."
+        },
+        "Qiyamah": {
+          "term": "Yawm al-Qiyamah",
+          "arabic": "يوم القيامة",
+          "meaning": "The Day of Resurrection is the ultimate time when all people will stand before their Creator to account for their lives."
+        },
+        "Maw'udah": {
+          "term": "Al-Maw'udah",
+          "arabic": "الموءودة",
+          "meaning": "This term refers to the young girl who was buried alive during the dark practices of pre-Islamic ignorance."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to a space of quiet reflection under the shade of this ancient olive tree. Today, we begin a journey through one of the most powerful and vivid Surahs in the Quran. As we open the pages of our digital storybook, feel the stillness around you. Surah At-Takwir opens not with a gentle breeze, but with the sudden, awe-inspiring transition of the universe itself. Imagine standing on a horizon that has remained constant your entire life—the sun, the mountains, the stars—and realizing that their permanence is merely a test of our faith. We are witnessing the arrival of {{term:Takwir}}, where the familiar architecture of the heavens and earth begins to fold away, preparing us for the inevitable return to our Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed in Makkah during a period when the believers faced immense pressure and ridicule. The disbelievers mocked the idea of an afterlife, viewing the final hour as a mere myth. Allah revealed these verses to shake the hearts of those who had become arrogant and to provide solace to the believers who longed for justice. By describing the literal transformation of the cosmos, Allah confirms that the Day of Resurrection is a historical reality that will occur with absolute precision, stripping away the illusions of worldly power and pride."
+        },
+        {
+          "type": "quote",
+          "verseRef": "81:1",
+          "text": "When the sun is wrapped up in darkness.",
+          "note": "A reminder that even the most brilliant lights in our life depend entirely on the command of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "The imagery unfolds with terrifying majesty. When the sun is folded, its radiance vanishes. When the stars, which act as lanterns in our night sky, begin to fall and scatter like pearls from a broken necklace, the entire balance of the universe shifts. The solid, immovable mountains—symbols of strength and stability—are set in motion, rendered weightless as the world undergoes its final transformation. In this state of {{term:Qiyamah}}, even the most precious possessions, those things we hold onto with such greed, lose all meaning. The camel, which was the most prized wealth of the ancient Arab, is left neglected and forgotten. The creatures of the wild, usually afraid of one another, are gathered in a state of bewilderment, for the instincts of the world have been silenced by the arrival of the unseen truth."
+        },
+        {
+          "type": "narrative",
+          "text": "As the oceans boil and turn to flame, the focus narrows from the cosmic to the deeply personal. We are told that souls will be paired, a reunion of like-minded individuals or a matching of deeds to their performers. Then, the imagery touches the very heart of human tragedy. The Quran shifts to the most vulnerable—the girl who was buried alive. In those dark days of ignorance, a father might bury his daughter out of fear of poverty or shame. But on that day, she is given a voice. She is asked why she was silenced, a question that demands justice from the One who gave her life. This scene is a profound reminder that no injustice, no matter how hidden, remains unknown to the All-Seeing, for the records are finally made public for all to witness."
+        },
+        {
+          "type": "quote",
+          "verseRef": "81:12",
+          "text": "And when the Fire is set ablaze.",
+          "note": "A heavy, sobering verse that highlights the serious consequences of our choices in this fleeting life."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the gravity of the sky itself being peeled away like a veil. The barriers that keep our atmosphere and our comfort in place are removed, exposing the raw, undeniable reality of the next life. It is not just a scene of destruction, but a scene of total disclosure. Everything that was hidden in the hearts of men, every secret cruelty like that inflicted upon the {{term:Maw'udah}}, and every hidden act of righteousness will be pulled into the light. When the Fire is set ablaze, it marks the end of the time for excuses. This sequence of events teaches us that our current life is a fragile trust, and we should be mindful of the weight our actions carry, for the universe will one day witness them all."
+        },
+        {
+          "type": "narrative",
+          "text": "Think about the transition from the cosmic to the individual. The same power that handles the folding of the sun is the One who cares about the silent tears of the oppressed. We often feel small in the face of such grand descriptions, but there is a strange comfort here. It means that the universe is not chaotic or abandoned; it is moving toward a specific, destined conclusion. When we see the beauty of the stars tonight, or the strength of a mountain, we are seeing the temporary signs of a masterpiece that is being prepared for a grand final unveiling. Our job, as we navigate this fleeting middle ground, is to live in a way that makes us ready for that day."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this episode, carry these thoughts with you throughout your day. When you look at the sunset, remember the sun being wrapped up. When you hear about or witness injustice in the world, remember that the girl who was buried alive will have her day of justice, and every record will be opened. This knowledge is not meant to fill us with despair, but with a deep, rooted purpose. We are building our record right now, word by word, deed by deed. May your records be filled with light and mercy, and may your heart find peace in the promise of the One who controls the stars and the destiny of every soul."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If your life were a record being made public today, what act of kindness would you want to be the most visible entry in your book?",
+          "encouragement": "Whatever you do today, no matter how small, remember it is being written down in a record that will never fade."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Light Across the Horizon",
+      "verseRange": "81:13 – 81:24",
+      "readMinutes": 7,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Jannah": {
+          "term": "Paradise",
+          "arabic": "الجَنَّة",
+          "meaning": "The ultimate home of eternal peace and reward promised to the believers."
+        },
+        "Jibril": {
+          "term": "Gabriel",
+          "arabic": "جِبْرِيل",
+          "meaning": "The noble angel tasked with delivering divine messages from Allah to His prophets."
+        },
+        "Ghayb": {
+          "term": "Unseen",
+          "arabic": "الغَيْب",
+          "meaning": "Everything that lies beyond human perception, known fully only to Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Imagine the scene unfolding before your eyes, a moment of profound stillness amidst the cosmic upheaval described in the previous verses. The earth has settled, the skies have folded away, and suddenly, the ultimate destination comes into view. When {{term:Jannah}} is brought near, the heart experiences a weight like never before. Every person will face the reality of what they have prepared for this meeting. It is not a day for excuses or hiding behind worldly distractions. Each soul will know with absolute certainty what it has brought forward, whether it be seeds of kindness and faith or a hollow void of neglect. The air feels thin yet expectant, as if the entire universe is holding its breath in anticipation of the final accounting. It is a moment of deep, personal clarity where the masks we wear in this world finally slip away entirely."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The people of Makkah often accused the Prophet Muhammad (peace be upon him) of being a poet, a soothsayer, or someone possessed by spirits. These verses were revealed to defend the purity of his message and the integrity of his character. By swearing by the galaxies, the retreating stars, and the rhythmic cycle of the night and day, Allah establishes that this Quran is not the work of human imagination or jinn. It is a divine transmission brought by the most noble of messengers. These verses were a firm rebuttal to those who claimed the Prophet was mad or that the Quran was merely a collection of stories. They shift the focus from the human critics to the divine source, reminding the believers that the message is protected, authentic, and undeniably true."
+        },
+        {
+          "type": "quote",
+          "verseRef": "81:13",
+          "text": "And when Paradise is brought near,",
+          "note": "Think of this as the final homecoming where every righteous action finally meets its reward."
+        },
+        {
+          "type": "narrative",
+          "text": "Allah then invites us to look up at the heavens to contemplate the majesty of His creation, swearing by the retreating stars that run their courses with precision before disappearing from view. He swears by the night as it recedes and the dawn as it breathes, a beautiful image of light breaking through the darkness. These are not merely celestial movements; they are cosmic signs of the immense order Allah has placed within the universe. Just as these stars follow a path they cannot deviate from, the truth of the Quran follows a perfect path to the heart. When we observe the morning light, we are witnessing a daily miracle, a soft, steady rhythm that testifies to the existence of a Creator who governs all affairs with absolute wisdom, ensuring that nothing is left to chance."
+        },
+        {
+          "type": "narrative",
+          "text": "The narrative shifts to the authenticity of the message itself. This Quran is no small matter; it is the speech of a noble messenger, referring to {{term:Jibril}}, who carries this message with the weight of authority. He is endowed with immense power and holds a high, secure position with the Lord of the Throne. In the heavens, he is obeyed and trusted above all others. This serves to elevate the status of the Quran, proving that it is not something fabricated in the heart of a man, but a treasure sent from the highest realms. When we recite these words, we are not just reading lines on a page; we are engaging with a message that has traveled through the greatest of beings, preserved perfectly from the Divine presence down to our own fragile hands."
+        },
+        {
+          "type": "narrative",
+          "text": "The focus turns back to the Prophet Muhammad (peace be upon him), addressing those who whispered hurtful lies about his sanity. Allah declares that your companion is not at all mad, but rather a man of unparalleled clarity and integrity. He is a person you have known for a lifetime—a man of truth and steady character before he ever received the call. To confirm this, he has seen {{term:Jibril}} on the luminous, clear horizon, a sight beyond the capacity of ordinary men. This encounter was not a hallucination or a trick of the mind; it was a profound meeting with an angel of light. It signifies that the Prophet was a witness to the divine, his heart anchored firmly in the truth of what he was sent to deliver."
+        },
+        {
+          "type": "quote",
+          "verseRef": "81:24",
+          "text": "And Muhammad is not a withholder of knowledge of the Unseen.",
+          "note": "The Prophet shares everything Allah commands him to share, keeping nothing back for personal gain."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, we are reminded that the Prophet Muhammad (peace be upon him) is not one who keeps the knowledge of the {{term:Ghayb}} hidden or selfishly guards it. He does not withhold the guidance that is meant for all humanity. Everything he witnessed of the celestial realms and every piece of wisdom he received, he delivered with complete honesty and transparency. He was a beacon meant to shine for everyone, not a collector of secrets. If he had hidden the truth or manipulated it, he would not have been the noble messenger we honor today. His role was to be the bridge between the Divine reality and the human experience, ensuring that every word reached those who were meant to hear it for their own guidance and salvation."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this segment, reflect on the immense responsibility of these verses. They tell us that our lives are part of a massive, divine plan that extends far beyond our small worries or immediate surroundings. The stars in the sky and the light of the morning are silent witnesses to the truth that the Prophet spoke. You are not walking through this life alone or guided by myths; you are following a path confirmed by the heavens. When you feel lost or overwhelmed, remember that the same Creator who moves the stars and commands the dawn is the one who sent this Quran to guide your steps. Let this realization ground you, bringing peace to your heart as you navigate the complexities of your own personal journey."
+        },
+        {
+          "type": "narrative",
+          "text": "In our daily lives, let us strive to be like the dawn that breathes—gentle, consistent, and full of life-giving hope for those around us. Just as the Quran was revealed with absolute integrity, let us seek to live with integrity in our own dealings. We may not see the angels on the horizon, but we see the fruits of the message they delivered every time we practice patience, honesty, or kindness. May our preparations for the day we meet our Lord be as bright as the morning light, and may our hearts remain steadfast in the truth that has been shared with us. Hold onto these verses tightly, for they are the keys to understanding both who we are and where we are heading in this beautiful, temporary world."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew for certain that you would meet your Lord today, what is the one habit or action you would be most proud to have prepared?",
+          "encouragement": "Whatever you choose, start cultivating that seed today with love and sincerity."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "The Light That Guides Us Home",
+      "verseRange": "81:25 – 81:29",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Shaytan": {
+          "term": "Shaytan",
+          "arabic": "شَيْطَان",
+          "meaning": "A rebel or outcast force that seeks to whisper doubt and lead people away from the light of truth."
+        },
+        "Dhikr": {
+          "term": "Dhikr",
+          "arabic": "ذِكْر",
+          "meaning": "A divine reminder that serves to keep the heart and mind focused on the purpose of existence."
+        },
+        "Mashiyyah": {
+          "term": "Mashiyyah",
+          "arabic": "مَشِيئَة",
+          "meaning": "The ultimate divine will of Allah which encompasses and transcends the limited desires of human beings."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet space, dear seeker. As we reach the final part of Surah At-Takwir, we find the verses shifting from the terrifying cosmic events of the Day of Judgment toward a very personal, intimate conversation between the Creator and your heart. Imagine the Prophet Muhammad, peace be upon him, standing in the bustling yet harsh streets of Makkah. He has just shared these haunting, beautiful descriptions of the heavens unfolding, yet those who rejected his message tried to dismiss it as the whispers of a {{term:Shaytan}}. This claim was a heavy burden, for they knew the integrity of the Prophet better than anyone, yet they chose to mock the divine source of his speech. These final verses act as a gentle clearing of the air, inviting us to stop, breathe, and really consider where we are putting our trust in this life."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "When the Prophet Muhammad (peace be upon him) began to recite the Quran, the leaders of Quraish were deeply unsettled. Because the message spoke of unseen realities that challenged their tribal traditions, they resorted to accusations. They claimed that the revelation was not from Allah, but that it was inspired by the jinn or that the Prophet was influenced by an accursed devil. These verses were revealed in Makkah to defend the purity of the Quran. Allah assures the believers that the message is entirely separate from the influence of spirits or darkness. It is a direct transmission from the Divine, meant to anchor the hearts of those who were wavering during the difficult years of early persecution."
+        },
+        {
+          "type": "quote",
+          "verseRef": "81:25",
+          "text": "And the Qur'an is not the word of a devil, expelled from the heavens.",
+          "note": "Think of this as a firm shield protecting the absolute truth of our guidance from the confusion of whispers."
+        },
+        {
+          "type": "narrative",
+          "text": "After establishing the divine origin of the message, the Quran asks a piercing question: 'So where are you heading?' This is not merely a rhetorical inquiry for the people of old; it is a question for us, here, in our modern world of endless distractions. We often find ourselves drifting, running from one obligation to the next, seeking validation in our devices or the approval of others. Allah asks us to pause our frantic movement and observe our own direction. Are we moving toward the light, or are we just following the momentum of the crowd? This is a {{term:Dhikr}} meant to wake the soul from a deep slumber, asking us to be intentional about the path we choose to walk every single morning as we step out of our homes."
+        },
+        {
+          "type": "narrative",
+          "text": "The Quran does not force us; it does not drag us by the collar. Instead, it positions itself as a universal reminder to all of mankind. It acts like a lighthouse on a rocky shore, its beam cutting through the fog of doubt and cultural noise. The beauty of this guidance is that it is tailored to the human heart, capable of piercing through the hardest of shells. It is a constant invitation back to our true home, back to the awareness of the Creator. Whether we are facing grief, ambition, or simple confusion, these verses are a mirror showing us the path forward. By holding onto this reminder, we ensure that our feet remain steady even when the ground of our personal lives feels like it is shaking."
+        },
+        {
+          "type": "quote",
+          "verseRef": "81:29",
+          "text": "And you do not will except that Allah wills - Lord of the worlds.",
+          "note": "Let this humble you, knowing that your highest intentions are actually gifts granted by the grace of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "This leads us to the heart of our own agency and the concept of {{term:Mashiyyah}}. We often pride ourselves on our plans, our schedules, and our determined efforts. We say, I will achieve this, or I will change that. While ambition is good, these verses remind us that our ability to choose the right path is a bounty from Allah. If we decide to walk toward goodness, it is because He enabled that choice within us. This is not meant to take away our free will, but rather to give us peace. When we strive to go straight, we are not walking alone; we are being supported by the very One who created the heavens and the earth. Our success is never independent; it is always tied to His boundless mercy and His permission."
+        },
+        {
+          "type": "narrative",
+          "text": "Reflecting on these last five verses, we find a perfect balance between accountability and reliance. We are held responsible for where we are heading, yet we are encouraged to lean entirely on the Lord of the worlds for the strength to actually get there. The path might be steep, and the distractions of the world may call out to us like echoes in a cave, but the Quran remains a clear, unwavering standard. It is the only light that does not flicker, the only map that does not become outdated. As you close this chapter, remember that you have the choice to take the right course, and that choice is the most precious thing you possess in this fleeting life."
+        },
+        {
+          "type": "narrative",
+          "text": "So, as we conclude our time with Surah At-Takwir, let us carry this lesson with us. When you feel lost or overwhelmed, return to the Quran. When the world demands you run in a direction that feels wrong for your soul, remember the question: Where are you heading? Align your will with the will of Allah, and find comfort in the fact that He, the Lord of all the worlds, is the One who guides the sincere seekers. You are not a random spark in the dark; you are a soul with a purpose, being guided home by the most compassionate of guides. Take a deep breath, trust the path of uprightness, and know that every small step you take toward goodness is witnessed and cherished by Him."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you feel like you are heading in a direction that is pulling you away from your inner peace, what is one small way you can pause today to re-center yourself with the Quran?",
+          "encouragement": "You are never too far off the path to turn back toward the light."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "surahNumber": 65,
+  "name": "سُورَةُ الطَّلَاقِ",
+  "englishName": "At-Talaaq",
+  "meaning": "Divorce",
+  "revelation": "Medinan",
+  "totalVerses": 12,
+  "headline": "Light After Hardship in Surah At-Talaaq",
+  "summary": "Full zero-truncation storybook covering all 12 verses of Surah At-Talaaq (Divorce) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "desert_sunset",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Light After Hardship in Surah At-Talaaq",
+      "verseRange": "65:1 – 65:12",
+      "readMinutes": 5,
+      "scene": "desert_sunset",
+      "vocab": {
+        "Iddah": {
+          "term": "Iddah",
+          "arabic": "عِدَّة",
+          "meaning": "A prescribed waiting period after divorce or the death of a spouse before a woman can remarry."
+        },
+        "Taqwa": {
+          "term": "Taqwa",
+          "arabic": "تَقْوَى",
+          "meaning": "Mindfulness and awe of Allah that guides a person to do good and avoid wrong."
+        },
+        "Tawakkul": {
+          "term": "Tawakkul",
+          "arabic": "تَوَكُّل",
+          "meaning": "Complete reliance and trust in Allah after making one's best effort."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to 'Deen & Discipline', my dear friend. As the sun dips low over the horizon and casts a gentle amber glow across the quiet desert sands, let us sit together near the warmth of the lantern and open our hearts to Surah At-Talaaq. Human relationships are fragile, and sometimes paths diverge. When a family faces the heavy reality of separation, emotions run high and fairness can easily be forgotten. But our Creator does not leave us to navigate our deepest pains in confusion. Instead, He descends with divine guidance to protect human dignity, establish justice, and teach us how to part ways with grace, patience, and profound {{term:Taqwa}}."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The early Muslim community was learning how to transition from pre-Islamic customs to the sublime ethics of the Quran. Narrations in classic commentaries like Tafsir Ibn Kathir note that questions arose regarding the correct procedures for divorce, especially concerning when and how to initiate a separation without harming the wife's rights. Allah revealed these verses in Madinah to establish clear, humane boundaries. He instructed believers to initiate the Iddah during a period of purity, ensuring that the door to reconciliation remains open, and prohibiting any harsh eviction of women from their homes during this vulnerable transitional time."
+        },
+        {
+          "type": "quote",
+          "verseRef": "65:1",
+          "text": "O Prophet, when you divorce women, divorce them for their waiting period and keep count of the waiting period, and fear Allah, your Lord.",
+          "note": "Allah commands us to maintain precise awareness, fairness, and mindfulness even when a marriage comes to an end."
+        },
+        {
+          "type": "narrative",
+          "text": "The guidance continues step by step through the opening verses, teaching us that when the waiting period is nearly complete, a husband must make a noble choice: either retain his wife honorably or release her with kindness, calling upon upright witnesses to ensure everything is done transparently before Allah. Then comes one of the most comforting promises in the entire Quran. Allah tells us that whoever fears Him and maintains consciousness of His commands will find a way out of every impossible corner. He provides for His servant from unexpected sources, reminding us that true success lies in sincere {{term:Tawakkul}} because Allah always accomplishes His divine purpose and has set a precise measure for everything."
+        },
+        {
+          "type": "narrative",
+          "text": "The chapter then accounts for every unique life circumstance. For women who have reached menopause and those who have not yet menstruated, the waiting term is three months, while for pregnant women, their term lasts until they give birth. To anyone who fears Allah in these delicate rulings, He promises absolute ease. This divine law is not meant to burden human beings; rather, it is a mercy that removes misdeeds and multiplies ultimate rewards. Husbands are instructed to lodge their divorcing wives according to their means, never harassing them to make things difficult. If a wife is pregnant, her expenses must be covered until delivery, and if she nurses their child, she must receive fair financial compensation, all conducted through mutual consultation and respectful amity."
+        },
+        {
+          "type": "quote",
+          "verseRef": "65:7",
+          "text": "The wealthy shall spend according to his means; and he whose resources are restricted shall spend according to what God has given him. God never burdens a soul beyond what He has given it. God will bring ease after hardship.",
+          "note": "A timeless reminder that Allah looks at our sincere effort, and relief always follows every period of difficulty."
+        },
+        {
+          "type": "narrative",
+          "text": "History serves as a stern teacher in the middle verses of this Surah. Allah reminds us of past towns and civilizations that insolently defied the commands of their Lord and His messengers. They tasted the bitter consequences and perdition of their rebellious choices. For those who possess intellect and faith, this is a clear warning to respect divine boundaries. Allah has sent down a noble reminder and a glorious messenger who recites clear verses, guiding humanity out of the dark shadows of ignorance and injustice directly into the radiant light of faith, righteousness, and eternal gardens beneath which rivers flow."
+        },
+        {
+          "type": "narrative",
+          "text": "In the magnificent concluding verse, the focus expands from human households to the entire cosmic order. Allah is the One who created seven magnificent heavens and a matching earth. His divine command descends continuously across all realms so that we may recognize His absolute capability and realize that His infinite knowledge encompasses every single thing in existence. The same Lord who holds the vast cosmos in perfect balance is fully aware of the private tears shed in a quiet room, the fairness practiced in a difficult divorce, and the quiet patience of a believer waiting for relief."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first episode of Surah At-Talaaq inside our quiet sanctuary, let us carry these lessons into our daily lives. Whether you are facing a turbulent relationship, a sudden financial bottleneck, or an emotional trial, remember that divine ease is promised to those who remain conscious of Allah. Treat others with honor even when things fall apart, trust in the Provider who opens doors from unexpected directions, and rest assured that after every dark night of hardship, the dawn of divine relief is surely waiting."
+        },
+        {
+          "type": "reflection",
+          "prompt": "In what area of your life right now are you desperately needing a 'way out' and unexpected provision from Allah?",
+          "encouragement": "Hand your worry over to the One who manages the seven heavens, and watch how He crafts ease after your hardship."
+        }
+      ]
+    }
+  ]
+}

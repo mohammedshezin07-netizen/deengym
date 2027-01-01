@@ -1,0 +1,160 @@
+{
+  "surahNumber": 84,
+  "name": "سُورَةُ الانشِقَاقِ",
+  "englishName": "Al-Inshiqaaq",
+  "meaning": "The Splitting Open",
+  "revelation": "Meccan",
+  "totalVerses": 25,
+  "headline": "The Sky Splits for Reckoning",
+  "summary": "Full zero-truncation storybook covering all 25 verses of Surah Al-Inshiqaaq (The Splitting Open) across 2 rich episodes.",
+  "tags": [
+    "gratitude"
+  ],
+  "scene": "moon_stars",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Sky Splits for Reckoning",
+      "verseRange": "84:1 – 84:12",
+      "readMinutes": 6,
+      "scene": "moon_stars",
+      "vocab": {
+        "Inshiqaaq": {
+          "term": "Inshiqaaq",
+          "arabic": "الإنشقاق",
+          "meaning": "This term describes the violent and awe-inspiring splitting or rupturing of the heavens on the Day of Judgment."
+        },
+        "Haqqat": {
+          "term": "Haqqat",
+          "arabic": "حُقَّت",
+          "meaning": "This refers to the state of being rightfully obligated or duty-bound to obey the command of Allah without hesitation."
+        },
+        "Kadh": {
+          "term": "Kadh",
+          "arabic": "كَدْحًا",
+          "meaning": "This signifies the intense, persistent labor and exertion that every human puts into their life journey toward Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to a quiet space where we reflect on the grandeur of our existence. Tonight, we open the book of our hearts to Surah Al-Inshiqaaq. Imagine the world as you know it—the blue dome above and the solid earth beneath your feet. Allah begins by describing a moment when the familiar laws of nature will simply dissolve. ‘When the sky has split open,’ it tells us, that vast canopy will tear apart like a veil. This is not a chaotic accident; it is the ultimate {{term:Inshiqaaq}} of the cosmic order. The heavens will stand in total submission, and because they are not beings of free will like us, they will respond to their Lord, doing exactly what they were created to do, as they are fully {{term:Haqqat}} to obey."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "Surah Al-Inshiqaaq is a Meccan surah, revealed during a time when the early Muslims faced immense pressure and disbelief from those around them. These verses were sent to shift the perspective of the believers and the skeptics alike—moving the focus from the temporary struggles of worldly life to the eternal reality of the afterlife. Scholars like Ibn Kathir explain that this surah serves as a wake-up call, reminding humanity that the world is a temporary bridge. It was revealed to instill certainty (yaqin) in the hearts of the Prophet Muhammad (peace be upon him) and his followers, confirming that every atom of effort they spent in the path of truth would be accounted for by the Creator, who sees all."
+        },
+        {
+          "type": "quote",
+          "verseRef": "84:1",
+          "text": "When the sky has split open.",
+          "note": "Imagine the very boundaries of our universe bowing down in complete and utter surrender to their Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "The imagery continues as the earth itself is transformed. It will not be the same land we walk upon today, for it will be stretched and leveled out until there are no mountains to hide behind and no valleys to conceal our deeds. It will cast out everything buried within its depths, emptying itself completely, and just like the heavens, it will respond to its Lord because it is {{term:Haqqat}} in its duty. We often think of the earth as merely a platform for our daily tasks, but it is actually a witness. It is recording our footsteps, our prostrations, and our moments of kindness. On that day, the earth will be commanded to reveal its secrets, leaving nowhere for anyone to retreat or hide, as it prepares to stand before its Master."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, the focus shifts to you, the one who is currently reading these words. Allah speaks directly to the human soul: ‘O mankind, indeed you are laboring toward your Lord with great exertion and will meet Him.’ We spend our lives in constant {{term:Kadh}}, struggling through work, building homes, raising families, and chasing dreams. Whether we realize it or not, every step we take is a step toward our final encounter. We are like travelers on a long road, working hard every single day. Some days we are tired, and some days we feel strong, but the destination remains the same. You are moving toward your Lord, and eventually, you will meet Him to show Him the fruits of all that labor you have poured into the soil of this life."
+        },
+        {
+          "type": "quote",
+          "verseRef": "84:12",
+          "text": "And will enter the Blaze.",
+          "note": "May Allah protect our hearts from the fire and grant us the peace of being among those who are welcomed home."
+        },
+        {
+          "type": "narrative",
+          "text": "When that meeting finally happens, the results will diverge into two paths based on the records we kept. Imagine standing before the Judge of Judges. Those who spent their lives striving for goodness will have their records placed in their right hands. This is a sign of honor and success. They will undergo an easy settlement, a moment where their deeds are evaluated with grace and mercy rather than harshness. They will not walk away in fear, but will return to their people, their families, and their loved ones in a state of true, lasting happiness. It is the reward for the one who kept their connection with Allah alive, even when the rest of the world felt cold or disconnected from the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "In stark contrast, the Quran paints a chilling picture of those who neglected this meeting. For the one who lived as if there were no tomorrow, the record will be given behind his back. This physical posture reflects the shame and the turning away that defined his life. He will call out for destruction, wishing for death to end the reality he now faces, but death will no longer be an escape. He will enter the Blaze, the ultimate consequence of choosing the fleeting over the eternal. It is a sobering thought, but one that is meant to nudge us toward the right path while we still have the breath of life in our lungs to change our trajectory and seek His forgiveness."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first half of our study, let the silence of the night remind you of the scale of these verses. We are all moving toward that inevitable meeting, and the effort we put in today matters more than we can fathom. It is not about being perfect, but about being aware that we are moving toward our Lord. Whether you are facing a difficult test or a moment of ease, remember that you are laboring toward Him. Keep your focus, be kind, and hold tight to the rope of faith. Every honest struggle you face, every prayer you whisper in the dark, and every act of patience is part of your journey toward a meeting that will ultimately define your eternal happiness."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you were to meet your Lord today, what is the one deed you would be most grateful to have in your record?",
+          "encouragement": "Take a deep breath and know that your Creator is the Most Merciful, always ready to turn your struggles into rewards."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "The Journey Toward The Light",
+      "verseRange": "84:13 – 84:25",
+      "readMinutes": 7,
+      "scene": "moon_stars",
+      "vocab": {
+        "Shafaq": {
+          "term": "Shafaq",
+          "arabic": "الشفق",
+          "meaning": "The beautiful red twilight glow that lingers in the horizon after the sun has set."
+        },
+        "Tabaq": {
+          "term": "Tabaq",
+          "arabic": "طَبَق",
+          "meaning": "A state, stage, or layer of experience that a soul must pass through during its existence."
+        },
+        "Sujud": {
+          "term": "Sujud",
+          "arabic": "سُجود",
+          "meaning": "The act of prostration where one places the forehead on the ground in total submission to Allah."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back to our quiet corner of the app, dear friend. As we settle in under the soft glow of the digital stars, let us look at the mirror Allah holds up to the human heart. In the previous verses, we spoke of the meeting with our Creator. Now, we examine why some choose to ignore that meeting. Think of a person who spends their life wrapped in the warmth of family, laughter, and worldly comfort. This person lived in total {{term:Shafaq}}—not of the sky, but of their own temporary happiness—believing that their wealth and companionship were all they needed. They became so consumed by the 'now' that they completely forgot the 'next'. They lived under the illusion that they would never have to return to their Master, forgetting that every heartbeat is a gift being tracked by the One who created them."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, such as Ibn Kathir, explain that these verses were revealed to warn those who were arrogant in their prosperity. During the time of the Prophet Muhammad (peace be upon him), there were figures who lived lives of luxury and comfort in Makkah, convinced that their status and clan connections would protect them from any consequence. They walked with pride, laughing at the message of the afterlife. Allah revealed these verses to strip away the facade of their temporary stability, reminding them that their actions were being observed by an All-Seeing Lord who does not miss the smallest detail of a person's pride or secret denial."
+        },
+        {
+          "type": "quote",
+          "verseRef": "84:13",
+          "text": "Indeed, he had once been among his people in happiness; Indeed, he had thought he would never return to Allah. But yes! Indeed, his Lord was ever of him, Seeing.",
+          "note": "We are never truly alone, and our actions are always witnessed by the One who loves us most."
+        },
+        {
+          "type": "narrative",
+          "text": "To remind us of the truth, Allah invites us to look at the signs in the cosmos. He swears by the sunset, the night as it covers the world, and the moon as it grows from a thin crescent into a radiant, full circle. Why these specific signs? Because everything in the universe is in constant motion, moving from one {{term:Tabaq}} to the next. The sun transitions to twilight, the night transitions to day, and the moon changes its shape. Just like these cosmic stages, your soul is moving through different phases of life—from the womb, to the cradle, to adulthood, and finally to the meeting with your Lord. It is a natural, ordained progression that no one can escape, yet many choose to close their eyes to the reality of this transition."
+        },
+        {
+          "type": "narrative",
+          "text": "It is truly heartbreaking to consider the state of those who hear the Quran, the very word of their Creator, and remain unmoved. When the verses of Allah are recited, the hearts of the believers soften, their skins tremble, and they fall into {{term:Sujud}} in humble adoration. But those who deny are different. Their hearts have grown thick, creating a barrier that prevents them from bowing before their King. They think they are hiding their inner skepticism, keeping their doubts tucked away behind polite social behaviors. However, Allah is the Knower of the hidden secrets of the heart. He knows what they whisper to themselves in the dark, and He knows the pride that prevents them from placing their foreheads upon the earth in beautiful, liberating submission."
+        },
+        {
+          "type": "narrative",
+          "text": "Because they stubbornly persist in their denial, the Quran warns them of a painful consequence. This is not because Allah wishes for them to suffer, but because they have chosen a path that leads away from the only source of true peace. Imagine walking away from a lighthouse when you are lost at sea; the result is a natural consequence of the direction you chose. They have rejected the light of guidance, and therefore, they are left to face the weight of their own choices. The warning is clear and sincere, meant to wake up the sleeper before the time for action passes forever. It is an invitation to turn around, to rethink their path, and to find the safety that only comes from recognizing the truth of our purpose in this temporary world."
+        },
+        {
+          "type": "quote",
+          "verseRef": "84:25",
+          "text": "Except for those who believe and do righteous deeds. For them is a reward uninterrupted.",
+          "note": "Faith and kindness are the bridge to a life that never ends, filled with gifts that never cease."
+        },
+        {
+          "type": "narrative",
+          "text": "Yet, notice the beauty of the exception! The door is never closed to those who are willing to return. The final verse of this Surah is like a warm embrace for the traveler. For those who choose to believe and translate that faith into small, consistent, good deeds, there is a promise of a reward that will never be cut off. Unlike the worldly joys of the deniers—which are temporary and prone to vanishing—the reward for the righteous is constant, pure, and unending. It is a fountain of grace that keeps flowing. When you strive for Allah, you are not losing anything; you are investing in a future that is secure, beautiful, and completely free from the exhaustion of this world. Your patience in faith is truly an investment that pays eternal dividends."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this chapter, think about your own life, my dear friend. We are all moving through these stages, day by day, breath by breath. Do not let the comfort of your current 'happiness' distract you from the bigger picture. You have a Lord who is always watching, not to punish, but to guide you back to Him. Each time you hear the Quran, let it be a moment where your heart bows. Whether it is in the quiet of your room or the busy pace of your day, keep your connection with Him strong. You are part of a grand design, and your righteous deeds are the steps you are taking toward a horizon that is brighter than any sunset you have ever seen. Keep going, keep believing, and keep shining."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If you knew that every good deed you do today is a brick in the foundation of an eternal home, which small act of kindness will you prioritize right now?",
+          "encouragement": "Your small, sincere actions are seen and cherished by the One who holds the keys to Paradise."
+        }
+      ]
+    }
+  ]
+}

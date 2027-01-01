@@ -1,0 +1,88 @@
+{
+  "surahNumber": 104,
+  "name": "سُورَةُ الهُمَزَةِ",
+  "englishName": "Al-Humaza",
+  "meaning": "The Traducer",
+  "revelation": "Meccan",
+  "totalVerses": 9,
+  "headline": "The Weight of Our Words",
+  "summary": "Full zero-truncation storybook covering all 9 verses of Surah Al-Humaza (The Traducer) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "open_book",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Weight of Our Words",
+      "verseRange": "104:1 – 104:9",
+      "readMinutes": 6,
+      "scene": "open_book",
+      "vocab": {
+        "Humaza": {
+          "term": "Al-Humaza",
+          "arabic": "الهمزة",
+          "meaning": "A person who slanders others behind their back through malicious whispers or body language."
+        },
+        "Lumaaza": {
+          "term": "Al-Lumaza",
+          "arabic": "اللمزة",
+          "meaning": "Someone who openly insults or mocks people directly to their face."
+        },
+        "Hutamah": {
+          "term": "Al-Hutamah",
+          "arabic": "الحطمة",
+          "meaning": "The intense Crusher or destroyer that grinds everything it encounters into dust."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome to our cozy circle, dear seeker. As we open the pages of the Quran tonight, we find a powerful warning that echoes through time. Surah Al-Humaza is a reminder about how we treat those around us and what we truly value in our hearts. It addresses those who dedicate their lives to belittling others, thinking that their status and gold can protect them from the ultimate reality. This {{term:Humaza}} is someone who tears at the dignity of neighbors and friends, while the {{term:Lumaaza}} stands ready to mock anyone who does not meet their selfish standards. Allah reminds us that these behaviors are not merely bad habits; they are reflections of a hollow heart that has forgotten its Creator in favor of temporary, material gain."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, including Ibn Kathir, note that these verses were revealed in Makkah when the Prophet Muhammad was being aggressively opposed by wealthy elites. Figures like Al-Walid ibn al-Mughirah were notorious for slandering the Prophet and mocking the message of Islam, believing that their vast wealth and numerous children made them invincible. They lived in arrogance, confident that their worldly resources would exempt them from any consequences. Surah Al-Humaza arrived as a sharp, corrective thunderbolt, revealing the true end of those who build their legacy on the humiliation of others. It strips away the illusion of their security, exposing that wealth gained through cruelty provides no shelter from the truth of the afterlife."
+        },
+        {
+          "type": "quote",
+          "verseRef": "104:1",
+          "text": "Woe to every slanderer backbiter.",
+          "note": "A heavy warning for those whose tongues tear down the honor of their fellow human beings."
+        },
+        {
+          "type": "narrative",
+          "text": "Consider the person who gathers wealth and counts it over, verse after verse. It is not wrong to have wealth, but it is a spiritual sickness to find security in it. This person is obsessed with their gold, counting it constantly as if it could bribe death or purchase eternity. They view themselves as immortal because their bank accounts are full, failing to realize that every coin they guard is merely borrowed time. By hoarding and mocking, they are blinded to the fragility of life. This {{term:Hutamah}} is coming for them, and it will be the final answer to their arrogance. When the true scales are set, the silver and gold will vanish, leaving only the weight of the words they spoke against others and the hardness they carried in their chests."
+        },
+        {
+          "type": "narrative",
+          "text": "We must pause and ask ourselves: what do we truly trust in? Is it the balance of our savings or the balance of our character? The verses describing the Crusher are meant to wake our sleeping hearts. It is not just a fire; it is a manifestation of divine justice that penetrates to the very center of a person. It is not satisfied with surface appearances; it reaches the hidden spaces where secrets are kept and where pride resides. The imagery of it closing in on them in extended columns suggests a total enclosure, a trap for the one who thought they were free to do as they pleased. There is no escape from a reality one has spent a lifetime denying, and these verses serve as a compassionate warning to change course before the doors are locked."
+        },
+        {
+          "type": "quote",
+          "verseRef": "104:9",
+          "text": "In extended columns.",
+          "note": "This signifies the total, inescapable nature of the judgment for those who rejected the truth."
+        },
+        {
+          "type": "narrative",
+          "text": "The intensity of these verses is meant to shake us out of our comfort zones. When we see the fire that laps at the hearts, it reminds us that our intentions are the first thing judged. If we use our tongues to cut others down or our wealth to look down on those with less, we are walking a dangerous path. The Quran asks rhetorically what could possibly let us know the nature of this Crusher, a terrifying reminder that our human imagination cannot fathom the intensity of divine accountability. Yet, the doors of mercy remain open while we breathe. We can choose to be builders of people rather than destroyers of honor, ensuring our hearts are light, humble, and ready for the meeting with our Lord."
+        },
+        {
+          "type": "narrative",
+          "text": "As we sit here in the quiet glow of our app, let us reflect on our speech. Every time we avoid a backbiting comment or choose to speak well of a brother or sister, we are distancing ourselves from the description of the one who mocks. The path of faith is simple but requires constant effort. It requires us to value the human soul above the material coin. Wealth is meant to be a tool for good, not a fortress against humility. When we understand that Allah is the only source of true life, our obsession with counting our possessions fades away. We stop looking for immortality in the things we touch and start looking for it in the legacy of kindness we leave behind in the lives of those we have touched."
+        },
+        {
+          "type": "narrative",
+          "text": "In this final reflection, remember that every verse of this Surah is an invitation to integrity. The Crusher is not a threat to those who live with sincerity and truth; it is a warning meant to guide us back to the right path. Do not be like those who count their pennies while ignoring the weight of their words. Instead, invest in patience, kindness, and gratitude. Let your tongue be a garden that grows flowers rather than a weapon that leaves scars. When the day comes that our wealth is left behind, the only things that will remain with us are our deeds. May we be of those who used their time to build goodness, ensuring that when we meet our Creator, our hearts are full of peace rather than the weight of injustice."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Is there one person I have been unfair to in my speech, and can I make amends or pray for them today?",
+          "encouragement": "Small acts of kindness are the best remedy for the arrogance of the heart."
+        }
+      ]
+    }
+  ]
+}

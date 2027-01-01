@@ -1,0 +1,160 @@
+{
+  "surahNumber": 88,
+  "name": "سُورَةُ الغَاشِيَةِ",
+  "englishName": "Al-Ghaashiya",
+  "meaning": "The Overwhelming",
+  "revelation": "Meccan",
+  "totalVerses": 26,
+  "headline": "The Overwhelming Day of Reality",
+  "summary": "Full zero-truncation storybook covering all 26 verses of Surah Al-Ghaashiya (The Overwhelming) across 2 rich episodes.",
+  "tags": [
+    "guidance"
+  ],
+  "scene": "olive_tree",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Overwhelming Day of Reality",
+      "verseRange": "88:1 – 88:12",
+      "readMinutes": 6,
+      "scene": "olive_tree",
+      "vocab": {
+        "Al-Ghaashiyah": {
+          "term": "Al-Ghaashiyah",
+          "arabic": "الْغَاشِيَةِ",
+          "meaning": "A name for the Day of Judgment, meaning the overwhelming event that covers everything with its terror."
+        },
+        "Nasibah": {
+          "term": "Nasibah",
+          "arabic": "نَاصِبَةٌ",
+          "meaning": "Exhausted or worn out from the futile efforts made in this world without faith."
+        },
+        "Jannatin 'Aliyah": {
+          "term": "Jannatin 'Aliyah",
+          "arabic": "جَنَّةٍ عَالِيَةٍ",
+          "meaning": "A garden that is elevated in status, beauty, and physical position."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear seeker of wisdom. Find a comfortable spot beneath the shade of these branches, and let your heart settle into the quiet rhythm of the Quran. Today, we open the pages to Surah Al-Ghaashiyah, a chapter that begins with a powerful, soul-shaking question. It asks us, has the news of the overwhelming event reached you? This refers to the Day of Judgment—a day that will arrive with such immense, awe-inspiring power that it will cover every soul in its embrace. Imagine standing before a horizon where the sky shifts and the secrets of the earth are poured out; this is the reality of {{term:Al-Ghaashiyah}}. It is not meant to frighten us into despair, but to awaken our hearts to the true purpose of our brief lives here on this earth."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, such as Ibn Kathir, note that this Surah was revealed during the Makkan period when the message of the Prophet Muhammad was being met with fierce resistance. The people of Makkah often debated the reality of the afterlife, finding it hard to believe that they would be brought to account after turning to dust. These verses were revealed to shift the focus from the transient pleasures of the world to the inevitable meeting with the Creator. It serves as a stern warning to those who lived in arrogant denial and a beautiful, soothing promise to the believers who persevered despite their struggles."
+        },
+        {
+          "type": "quote",
+          "verseRef": "88:1",
+          "text": "Has there reached you the report of the Overwhelming event?",
+          "note": "A gentle reminder that the biggest news of our existence is yet to come."
+        },
+        {
+          "type": "narrative",
+          "text": "As the scene of that day unfolds, the Quran paints a stark contrast between two groups of people. First, we see those whose faces on that day will be humbled, cast down in shame and regret. They are described as being deeply {{term:Nasibah}}—exhausted. These are the ones who spent their entire lives working hard, perhaps building monuments or pursuing status in this world, but their efforts were disconnected from the pleasure of Allah. Their toil has left them weary, yet it brings them no reward. They will be pushed into a scorching fire, a heat that burns with intensity. Instead of cool water, they are given a drink from a boiling spring, a chilling end for those who lived without the cooling shade of faith in their hearts."
+        },
+        {
+          "type": "narrative",
+          "text": "The misery for this group continues in the most gut-wrenching way. Their sustenance will not be the nourishing food they once enjoyed, but rather a poisonous, thorny plant. This description is profound because it highlights the emptiness of their worldly life. Just as their pride in this world provided no true nourishment for their souls, this food will neither build their strength nor satisfy the gnawing hunger of their torment. It is a reminder that whatever we prioritize over our relationship with Allah is like a hollow thorn—sharp, unhelpful, and incapable of sustaining us when we need it most. It is a sobering reflection on the futility of chasing a life that neglects the final destination of our spirit."
+        },
+        {
+          "type": "narrative",
+          "text": "But pause, take a deep breath, and let the light of the next verses wash over you. The scene shifts entirely. We transition from the burning heat of regret to the radiant light of satisfaction. Faces, on that day, will be bright, joyful, and glowing. These are the believers who recognized the value of their brief journey. They are satisfied with the efforts they made, knowing that their small acts of obedience were accepted by their Lord. Their work in this world—the late-night prayers, the quiet charities, the struggle to be patient—was not in vain. They find themselves in a {{term:Jannatin 'Aliyah}}, a garden so lofty and magnificent that its beauty cannot be captured by human words or imagination."
+        },
+        {
+          "type": "quote",
+          "verseRef": "88:12",
+          "text": "In it is a flowing spring.",
+          "note": "A refreshing promise that the thirst of our souls will be eternally quenched."
+        },
+        {
+          "type": "narrative",
+          "text": "In this elevated garden, the atmosphere is one of absolute peace. You will hear no nonsense, no harsh speech, no gossip, and no confusion. Every word spoken is pure, kind, and honorable. It is a place where the heart finally finds rest, completely detached from the noise and vanity of the world. Within this garden, there is a flowing spring—a constant source of life and refreshment. Think of this as the final comfort for the weary traveler. The struggles we face today, the tiredness we feel in our limbs, and the mental exhaustion of trying to do good in a difficult world—all of it finds its compensation here in the flowing, cool waters of the garden."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this first part of our journey through Surah Al-Ghaashiyah, hold onto this beautiful contrast. The life we live now is the soil in which we plant our seeds. If we work with sincerity, if we seek the truth, and if we live with a heart turned toward our Creator, we are preparing for a garden of rest. If we spend our days lost in the thorns of ego and pride, we risk exhaustion that never ends. Let this be your quiet reflection as you go about your day. You are the architect of your own afterlife, and Allah is the most generous rewarder of even the smallest step taken in His direction."
+        },
+        {
+          "type": "reflection",
+          "prompt": "When you look at your daily efforts, are you seeking the temporary approval of people, or are you satisfied with the work you are doing for the sake of your eternal home?",
+          "encouragement": "May your heart find peace in knowing that every sincere struggle is seen and recorded by Him."
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Signs of Beauty and Truth",
+      "verseRange": "88:13 – 88:26",
+      "readMinutes": 6,
+      "scene": "makkah_hills",
+      "vocab": {
+        "Tafakkur": {
+          "term": "Tafakkur",
+          "arabic": "تَفَكُّر",
+          "meaning": "The act of deep, purposeful reflection upon the creation of Allah to strengthen one’s faith."
+        },
+        "Jannah": {
+          "term": "Jannah",
+          "arabic": "جَنَّة",
+          "meaning": "The eternal paradise promised to those who believe and do good deeds."
+        },
+        "Hisab": {
+          "term": "Hisab",
+          "arabic": "حِسَاب",
+          "meaning": "The final reckoning or accounting of our actions before Allah on the Day of Judgment."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome back, dear friend, to our quiet corner of the app. In the last episode, we looked at the awe-inspiring reality of the Day of Judgment. Now, Allah pulls back the veil to show us what awaits the believers in {{term:Jannah}}. Imagine a place where every burden is lifted. Allah describes that there are couches raised high, inviting us to rest after the long journey of life. Beside them, cups are set in place, perfectly arranged for refreshment. Imagine fine cushions lined up in rows, offering comfort beyond anything we know in this world, while soft carpets are spread around to welcome the dwellers of paradise. It is a home built with Divine Mercy, where the struggle is over and peace becomes the eternal state of being."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "These verses were revealed during the early Makkan period, a time when the Prophet Muhammad (peace be upon him) and his followers faced immense opposition and mockery from the Quraish. When the disbelievers heard descriptions of the afterlife, they would dismiss them as fairy tales. In response, Allah redirected their attention to the world around them. Instead of debating abstract concepts, the Quran invited the skeptics to use their own senses to observe the creation. This was a pedagogical shift—reminding the believers of their reward while urging the deniers to engage in intellectual honesty by looking at the natural world as evidence of a Creator."
+        },
+        {
+          "type": "quote",
+          "verseRef": "88:13",
+          "text": "Within it are couches raised high",
+          "note": "A beautiful reminder that our ultimate rest is a gift from our Creator."
+        },
+        {
+          "type": "narrative",
+          "text": "After describing the delights of the hereafter, Allah shifts our perspective back to the world we inhabit right now through {{term:Tafakkur}}. He asks the people of Makkah—and by extension, all of us—to look at the camel. In the desert, the camel is a miracle of engineering: it survives heat, carries heavy loads, and sustains its master. How is it created? Then, look at the sky, held up without visible pillars. Look at the mountains, firmly installed like anchors for the earth. Finally, look at the earth itself, spread out beneath our feet, perfectly flattened for our livelihood. Every detail of this world is a deliberate sign, carefully placed to remind a thinking heart that there is a Power behind the scenery."
+        },
+        {
+          "type": "narrative",
+          "text": "The message here is simple yet profound: if the Creator can form a camel, raise a sky, and root a mountain, is it not logical that He can also resurrect humanity? These verses teach us that disbelief often stems from refusing to look at the obvious. When Allah tells the Prophet to 'remind', He is defining the mission of the believer. Our duty is not to force faith into hearts, for we are not controllers over them. We are merely messengers of truth. We share the beauty of the faith, we share the warnings, and we model goodness, but the guidance itself remains entirely in the hands of the One who created the heavens and the earth."
+        },
+        {
+          "type": "quote",
+          "verseRef": "88:26",
+          "text": "Then indeed, upon Us is their reckoning.",
+          "note": "A sobering reminder that everything ultimately returns to the justice of Allah."
+        },
+        {
+          "type": "narrative",
+          "text": "The tone becomes serious as we approach the final verses of this Surah. Allah addresses those who turn away and choose to deny the obvious signs in front of them. It is a gentle but firm warning that those who persist in rejection will face the greatest punishment. This is not out of cruelty, but because the truth was made so clear through the natural world and the messages sent to them. Allah reminds us that their return is not to anyone else—it is to Him. This is the moment of {{term:Hisab}}, where every secret intention and every hidden action is brought to light. It brings a sense of deep relief to the oppressed and a necessary reality check to those who act as if this world is their final destination."
+        },
+        {
+          "type": "narrative",
+          "text": "As we conclude this chapter, remember that your life is a series of moments meant for reflection. Whether you are walking through a busy city, standing in the quiet of your room, or looking out at the vastness of the horizon, you are surrounded by the signs of Allah. The mountains, the sky, the very ground you walk on—they are all witnesses. You do not need to be a scholar to find the truth; you only need to be an observer. Let the chaos of the world settle as you think about how these verses apply to your own path. You are not a controller, you are a traveler, and your return to the Lord of the Worlds is certain."
+        },
+        {
+          "type": "narrative",
+          "text": "Finally, dear friend, as you close this app and go about your day, carry these thoughts with you. When you see something beautiful or complex in nature, pause for a second. Say 'SubhanAllah' and let that small moment of gratitude anchor your heart. We are all moving toward that final appointment, that moment of account. By focusing on the signs Allah has provided, we prepare our hearts for that meeting. May your path be easy, may your reflection be deep, and may you find yourself among those who sit on those raised couches in the beauty of paradise. You have been a wonderful companion in this study; keep reading, keep thinking, and keep seeking the light of the Quran in everything you do."
+        },
+        {
+          "type": "reflection",
+          "prompt": "Which part of the natural world—the mountains, the sky, or the animals—most reminds you of Allah's power when you feel overwhelmed?",
+          "encouragement": "Take a moment today to look at the sky and remember who holds it up for you."
+        }
+      ]
+    }
+  ]
+}

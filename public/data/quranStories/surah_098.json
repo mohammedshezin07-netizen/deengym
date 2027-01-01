@@ -1,0 +1,88 @@
+{
+  "surahNumber": 98,
+  "name": "سُورَةُ البَيِّنَةِ",
+  "englishName": "Al-Bayyina",
+  "meaning": "The Evidence",
+  "revelation": "Medinan",
+  "totalVerses": 8,
+  "headline": "The Clear Evidence of Truth",
+  "summary": "Full zero-truncation storybook covering all 8 verses of Surah Al-Bayyina (The Evidence) across 1 rich episode.",
+  "tags": [
+    "short"
+  ],
+  "scene": "lantern_cave",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "The Clear Evidence of Truth",
+      "verseRange": "98:1 – 98:8",
+      "readMinutes": 5,
+      "scene": "lantern_cave",
+      "vocab": {
+        "Bayyinah": {
+          "term": "Bayyinah",
+          "arabic": "بَيِّنَة",
+          "meaning": "A definitive, unmistakable proof or evidence that leaves no room for doubt."
+        },
+        "Ikhlas": {
+          "term": "Ikhlas",
+          "arabic": "إِخْلَاص",
+          "meaning": "The act of purifying one's intentions so that every action is done solely for the sake of God."
+        },
+        "Zakah": {
+          "term": "Zakah",
+          "arabic": "زَكَاة",
+          "meaning": "The mandatory charitable giving that purifies one's wealth and supports those in need."
+        }
+      },
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Welcome, dear traveler, to a quiet moment of reflection under the soft glow of our lantern. Today, we open the pages of Surah Al-Bayyina, a chapter that acts like a bright light in the middle of a dark, confused world. The opening verse describes the state of the world before the arrival of the final message. Many people, whether they followed previous scriptures or were polytheists, were stuck in their ways, waiting for something to cut through the noise of their misbeliefs. They were not going to leave their path until a {{term:Bayyinah}}, or clear evidence, arrived to shake their hearts awake and show them the way back to their Creator."
+        },
+        {
+          "type": "historical",
+          "title": "When & Why These Verses Came Down",
+          "text": "The scholars of Tafsir, such as Ibn Kathir, explain that this Surah was revealed in Madinah. It addresses the skepticism of the People of the Scripture—the Jews and Christians—and the polytheists of Makkah. They had long claimed they were waiting for a final messenger to clarify the truth. However, when the Prophet Muhammad (peace be upon him) arrived with the Quran, many of them turned away because the truth was more difficult to accept than their established traditions. This Surah reveals that the Prophet is that long-awaited evidence, bearing scriptures that are as pure and clean as parchment untouched by corruption."
+        },
+        {
+          "type": "quote",
+          "verseRef": "98:1",
+          "text": "Those who disbelieved among the People of the Scripture, and the Polytheists, were not apart, until the Clear Evidence came to them.",
+          "note": "Even when we wait for guidance, we must be prepared to accept it when it finally arrives."
+        },
+        {
+          "type": "narrative",
+          "text": "The evidence mentioned is not a vague sign, but a messenger reciting purified scriptures, containing valuable, timeless writings. Think of these verses as a mirror. If you look into them with an honest heart, you see the reality of your soul. The tragedy, as described in verse four, is that even those who had already been given holy books in the past did not splinter or divide into different sects until after this final, clear evidence was presented to them. The truth came, and instead of uniting them, it became a moment of testing their internal sincerity and their willingness to let go of old arguments and pride."
+        },
+        {
+          "type": "narrative",
+          "text": "The requirement for salvation is actually quite simple, yet it requires great strength of character. They were commanded only to worship God, practicing sincere {{term:Ikhlas}} in every thought and action, turning away from the distractions of the world toward the singular truth. This also involved the practical pillars of life: establishing regular prayer to keep the soul connected to the heavens, and giving {{term:Zakah}} to ensure that our wealth serves the community rather than just our own desires. This is the upright, balanced religion—a path that creates harmony between our private worship and our public responsibilities to others."
+        },
+        {
+          "type": "narrative",
+          "text": "Now, we must speak of the gravity of this choice. The Quran describes those who rejected this evidence after it was made clear as falling into the worst of states. Because they chose the temporary over the eternal and arrogance over humble truth, their outcome in the afterlife is described as a place of endless sorrow. Yet, the story does not end in gloom. It turns immediately to those who chose the path of light, those who believed and performed righteous deeds. The Quran calls these individuals the best of creatures, and their reward is a peaceful existence in gardens where the soul finds eternal rest."
+        },
+        {
+          "type": "quote",
+          "verseRef": "98:8",
+          "text": "Their reward is with their Lord: Gardens of Eternity beneath which rivers flow, where they will abide forever. God is pleased with them, and they are pleased with Him.",
+          "note": "The greatest reward of faith is not just the garden, but the absolute contentment of God's pleasure."
+        },
+        {
+          "type": "narrative",
+          "text": "Look closely at that promise: God is pleased with them, and they are pleased with Him. This is the ultimate peak of human existence. When you act with integrity and fear your Lord, you are building a bridge to this ultimate satisfaction. This is not just a promise for the distant future; it is a reality that changes how you breathe today. When you know that your Creator is satisfied with your effort, your heart finds a stillness that the world cannot disturb. You stop seeking validation from people and start seeking the quiet approval of the One who knows your every secret."
+        },
+        {
+          "type": "narrative",
+          "text": "As we close this episode, reflect on the simplicity of the command. You do not need to be perfect; you only need to be sincere and consistent. The evidence of truth is with you every time you open the Quran, every time you pray, and every time you reach into your pocket to help someone else. You are walking a path that is illuminated, clear, and guided. Carry this awareness with you as you step back into your day, knowing that your life of faith is a form of worship that is noticed and deeply cherished by the One who loves you more than you love yourself."
+        },
+        {
+          "type": "reflection",
+          "prompt": "If God is watching my heart right now, would He see me living with sincerity, or am I just going through the motions to please the people around me?",
+          "encouragement": "Take one quiet breath and set your intention to do your next task purely for His sake."
+        }
+      ]
+    }
+  ]
+}
