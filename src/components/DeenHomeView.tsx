@@ -4,6 +4,7 @@ import {
   AlertTriangle,
   ArrowRight,
   BookOpen,
+  Check,
   ChevronDown,
   ChevronUp,
   Clock,
@@ -11,11 +12,13 @@ import {
   Database,
   MapPin,
   Moon,
+  Plus,
   Search,
   Sparkles,
   Sun,
   TrendingDown,
 } from 'lucide-react';
+import { triggerLightHaptic, triggerSuccessHaptic } from '../utils/haptics';
 import { ISLAMIC_QUOTES } from '../data/islamicQuotes';
 import type { DeenTab } from '../types/navigation';
 import { GlobalSearchModal } from './GlobalSearchModal';
@@ -111,6 +114,9 @@ export function DeenHomeView({
   const [searchOpen, setSearchOpen] = useState(false);
   const [qiblaOpen, setQiblaOpen] = useState(false);
   const [jumuahOpen, setJumuahOpen] = useState(false);
+  const [jumuahExpanded, setJumuahExpanded] = useState(false);
+  const [previewJumuahChecks, setPreviewJumuahChecks] = useState<string[]>([]);
+  const [previewSalawat, setPreviewSalawat] = useState(0);
   const [ramadanOpen, setRamadanOpen] = useState(false);
   const [morningTargetTotal, setMorningTargetTotal] = useState(15);
   const [eveningTargetTotal, setEveningTargetTotal] = useState(15);
@@ -186,6 +192,89 @@ export function DeenHomeView({
     () => getJumuahWindowStatus(settings, now),
     [settings, now],
   );
+  const jumuahLog = useLiveQuery(
+    () => (jumuahStatus.cycleKey ? db.jumuahLogs.get(jumuahStatus.cycleKey) : undefined),
+    [jumuahStatus.cycleKey],
+  );
+  const JUMUAH_CHECKLIST_ITEMS: { id: string; label: string; sub?: string }[] = [
+    { id: 'kahf', label: 'Recite Surah Al-Kahf (Surah 18)', sub: 'Light from this Friday to the next' },
+    { id: 'ghusl', label: 'Ghusl', sub: 'Friday bath' },
+    { id: 'grooming', label: 'Clean clothes, Miswak & Perfume (Attar)' },
+    { id: 'salawat', label: 'Abundant Salawat (Durood)' },
+    { id: 'early', label: 'Early arrival & Khutbah focus' },
+    { id: 'dua_hour', label: "Du'a in the Last Hour before Maghrib" },
+  ];
+  const activeJumuahChecks = new Set<string>(
+    jumuahStatus.isPreview ? previewJumuahChecks : jumuahLog?.sunnahChecks ?? [],
+  );
+  const activeSalawatCount = jumuahStatus.isPreview
+    ? previewSalawat
+    : jumuahLog?.salawatTotal ?? 0;
+  const jumuahDoneCount = JUMUAH_CHECKLIST_ITEMS.filter((it) =>
+    activeJumuahChecks.has(it.id),
+  ).length;
+  const jumuahPct = Math.round((jumuahDoneCount / JUMUAH_CHECKLIST_ITEMS.length) * 100);
+
+  const toggleHomeJumuahCheck = async (itemId: string) => {
+    triggerLightHaptic();
+    if (jumuahStatus.isPreview) {
+      setPreviewJumuahChecks((prev) =>
+        prev.includes(itemId) ? prev.filter((x) => x !== itemId) : [...prev, itemId],
+      );
+      return;
+    }
+    const cycleKey = jumuahStatus.cycleKey;
+    const existing = await db.jumuahLogs.get(cycleKey);
+    const prevChecks = existing?.sunnahChecks ?? [];
+    const nextChecks = prevChecks.includes(itemId)
+      ? prevChecks.filter((x) => x !== itemId)
+      : [...prevChecks, itemId];
+    const nextSalawat = existing?.salawatTotal ?? 0;
+    const honored =
+      Boolean(existing?.honored) ||
+      nextChecks.length >= 2 ||
+      (existing?.kahfSegments?.length ?? 0) > 0 ||
+      nextSalawat >= 10;
+    await db.jumuahLogs.put({
+      weekKey: cycleKey,
+      kahfSegments: existing?.kahfSegments ?? [],
+      salawatTotal: nextSalawat,
+      salawatMode: existing?.salawatMode ?? 'short',
+      sunnahChecks: nextChecks,
+      honored,
+      updatedAt: getLocalDateKey(),
+    });
+    if (nextChecks.length === JUMUAH_CHECKLIST_ITEMS.length) {
+      triggerSuccessHaptic();
+    }
+  };
+
+  const bumpHomeSalawat = async () => {
+    triggerLightHaptic();
+    if (jumuahStatus.isPreview) {
+      setPreviewSalawat((c) => c + 1);
+      if (!previewJumuahChecks.includes('salawat')) {
+        setPreviewJumuahChecks((prev) => [...prev, 'salawat']);
+      }
+      return;
+    }
+    const cycleKey = jumuahStatus.cycleKey;
+    const existing = await db.jumuahLogs.get(cycleKey);
+    const nextSalawat = (existing?.salawatTotal ?? 0) + 1;
+    const prevChecks = existing?.sunnahChecks ?? [];
+    const nextChecks = prevChecks.includes('salawat')
+      ? prevChecks
+      : [...prevChecks, 'salawat'];
+    await db.jumuahLogs.put({
+      weekKey: cycleKey,
+      kahfSegments: existing?.kahfSegments ?? [],
+      salawatTotal: nextSalawat,
+      salawatMode: existing?.salawatMode ?? 'short',
+      sunnahChecks: nextChecks,
+      honored: Boolean(existing?.honored) || nextSalawat >= 10 || nextChecks.length >= 2,
+      updatedAt: getLocalDateKey(),
+    });
+  };
   const ramadanStatus = useMemo(
     () => getRamadanWindowStatus(settings, now),
     [settings, now],
@@ -338,11 +427,9 @@ export function DeenHomeView({
 
   const cardNodes: Record<HomeCardId, ReactNode> = {
     jumuah: jumuahStatus.active ? (
-      <button
+      <section
         key="jumuah"
-        type="button"
-        onClick={() => setJumuahOpen(true)}
-        className="tap-press w-full rounded-3xl p-4 text-left"
+        className="w-full overflow-hidden rounded-3xl transition-all"
         style={{
           background:
             jumuahStatus.phase === 'golden'
@@ -354,39 +441,177 @@ export function DeenHomeView({
               : '1px solid rgba(212,175,55,0.4)',
         }}
       >
-        <div className="flex items-center justify-between gap-2">
-          <span
-            className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider"
-            style={{
-              backgroundColor:
-                jumuahStatus.phase === 'golden'
-                  ? 'rgba(245,158,11,0.25)'
-                  : 'rgba(212,175,55,0.22)',
-              color: jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37',
-            }}
+        <button
+          type="button"
+          aria-expanded={jumuahExpanded}
+          onClick={() => setJumuahExpanded((v) => !v)}
+          className="tap-press w-full p-4 text-left"
+        >
+          <div className="flex items-center justify-between gap-2">
+            <span
+              className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider"
+              style={{
+                backgroundColor:
+                  jumuahStatus.phase === 'golden'
+                    ? 'rgba(245,158,11,0.25)'
+                    : 'rgba(212,175,55,0.22)',
+                color: jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37',
+              }}
+            >
+              <Sparkles className="h-3 w-3" />
+              {jumuahStatus.phase === 'eve'
+                ? "Eve of Jumu'ah"
+                : jumuahStatus.phase === 'morning'
+                  ? "Jumu'ah Mubarak"
+                  : 'Golden Hour'}
+              {jumuahStatus.isPreview ? ' · Preview' : ''}
+            </span>
+            <div className="flex items-center gap-1.5">
+              <span
+                className="text-[11px] font-bold tabular-nums"
+                style={{ color: jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37' }}
+              >
+                {jumuahDoneCount} / {JUMUAH_CHECKLIST_ITEMS.length}
+              </span>
+              {jumuahExpanded ? (
+                <ChevronUp
+                  className="h-4 w-4"
+                  style={{ color: jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37' }}
+                />
+              ) : (
+                <ChevronDown
+                  className="h-4 w-4"
+                  style={{ color: jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37' }}
+                />
+              )}
+            </div>
+          </div>
+          <p className="mt-2 text-sm font-bold">Jumu&apos;ah Mode</p>
+          <p className="mt-0.5 text-[11px]" style={{ color: 'var(--muted)' }}>
+            {jumuahDoneCount} / {JUMUAH_CHECKLIST_ITEMS.length} completed ·{' '}
+            {jumuahExpanded ? 'Tap to collapse checklist' : 'Tap to open Friday Sunnah checklist'}
+          </p>
+          <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: 'rgba(255,255,255,0.12)' }}>
+            <div
+              className="h-full rounded-full transition-all duration-300"
+              style={{
+                width: `${jumuahPct}%`,
+                backgroundColor: jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37',
+              }}
+            />
+          </div>
+        </button>
+
+        {jumuahExpanded && (
+          <div
+            className="space-y-2 border-t px-4 pb-4 pt-3"
+            style={{ borderColor: 'rgba(212,175,55,0.22)' }}
           >
-            <Sparkles className="h-3 w-3" />
-            {jumuahStatus.phase === 'eve'
-              ? "Eve of Jumu'ah"
-              : jumuahStatus.phase === 'morning'
-                ? "Jumu'ah Mubarak"
-                : 'Golden Hour'}
-            {jumuahStatus.isPreview ? ' · Preview' : ''}
-          </span>
-          <ArrowRight
-            className="h-4 w-4"
-            style={{ color: jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37' }}
-          />
-        </div>
-        <p className="mt-2 text-sm font-bold">Open Jumu&apos;ah Sanctuary</p>
-        <p className="mt-0.5 text-[11px]" style={{ color: 'var(--muted)' }}>
-          {jumuahStatus.phase === 'eve'
-            ? 'Surah Al-Kahf head start & evening Salawat'
-            : jumuahStatus.phase === 'morning'
-              ? "Sunnah Prep, Surah Al-Kahf & Jumu'ah countdown"
-              : "Sa'at al-Istijabah — countdown to Maghrib & Dua Notebook"}
-        </p>
-      </button>
+            {jumuahStatus.isPreview && (
+              <p
+                className="rounded-xl px-2.5 py-1.5 text-center text-[10px] font-semibold"
+                style={{ backgroundColor: 'var(--warn-soft)', color: 'var(--warn)' }}
+              >
+                Preview Mode — changes are not saved
+              </p>
+            )}
+
+            {JUMUAH_CHECKLIST_ITEMS.map((item) => {
+              const checked = activeJumuahChecks.has(item.id);
+              const accent = jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37';
+              return (
+                <div
+                  key={item.id}
+                  className="flex flex-col gap-2 rounded-2xl px-3 py-2.5"
+                  style={{
+                    backgroundColor: checked ? 'rgba(16,185,129,0.12)' : 'var(--surface)',
+                    border: `1px solid ${checked ? 'var(--accent)' : 'var(--hairline, var(--border))'}`,
+                  }}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <button
+                      type="button"
+                      onClick={() => void toggleHomeJumuahCheck(item.id)}
+                      aria-pressed={checked}
+                      className="flex min-w-0 flex-1 items-center gap-2.5 text-left"
+                    >
+                      <span
+                        className="flex h-5 w-5 shrink-0 items-center justify-center rounded-md transition-colors"
+                        style={{
+                          backgroundColor: checked ? 'var(--accent)' : 'var(--elevated)',
+                          border: `1px solid ${checked ? 'var(--accent)' : 'var(--border)'}`,
+                          color: 'var(--bg)',
+                        }}
+                      >
+                        {checked && <Check className="h-3.5 w-3.5" strokeWidth={3} />}
+                      </span>
+                      <div className="min-w-0">
+                        <p
+                          className="text-xs font-semibold leading-snug"
+                          style={{
+                            color: checked ? 'var(--accent)' : 'var(--text)',
+                            textDecoration: checked ? 'line-through' : 'none',
+                            opacity: checked ? 0.88 : 1,
+                          }}
+                        >
+                          {item.label}
+                        </p>
+                        {item.sub && (
+                          <p className="text-[10px]" style={{ color: 'var(--muted)' }}>
+                            {item.sub}
+                          </p>
+                        )}
+                      </div>
+                    </button>
+
+                    {item.id === 'salawat' && (
+                      <button
+                        type="button"
+                        onClick={() => void bumpHomeSalawat()}
+                        className="tap-press inline-flex min-h-[30px] shrink-0 items-center gap-1 rounded-lg px-2 text-[11px] font-bold tabular-nums"
+                        style={{ backgroundColor: 'rgba(212,175,55,0.18)', color: accent }}
+                        aria-label="Increment Salawat count"
+                      >
+                        <Plus className="h-3 w-3" />
+                        <span>{activeSalawatCount}</span>
+                      </button>
+                    )}
+                  </div>
+
+                  {item.id === 'kahf' && (
+                    <button
+                      type="button"
+                      onClick={() => onOpenSurahKahf(1)}
+                      className="tap-press inline-flex min-h-[34px] w-full items-center justify-between rounded-xl px-3 text-[11px] font-bold"
+                      style={{
+                        backgroundColor: 'var(--accent-soft)',
+                        color: 'var(--accent)',
+                      }}
+                    >
+                      <span>Read Al-Kahf (Surah 18)</span>
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </button>
+                  )}
+                </div>
+              );
+            })}
+
+            <button
+              type="button"
+              onClick={() => setJumuahOpen(true)}
+              className="tap-press flex min-h-[36px] w-full items-center justify-center gap-1 rounded-xl text-[11px] font-semibold"
+              style={{
+                backgroundColor: 'var(--surface)',
+                color: jumuahStatus.phase === 'golden' ? '#F59E0B' : '#D4AF37',
+                border: '1px solid var(--hairline, var(--border))',
+              }}
+            >
+              <span>Open Full Jumu&apos;ah Sanctuary</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        )}
+      </section>
     ) : null,
 
     countdown: (

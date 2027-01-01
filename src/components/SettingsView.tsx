@@ -69,6 +69,7 @@ import {
   CURRENT_APP_VERSION,
   checkForAppUpdate,
   openUpdateDownload,
+  parseReleaseNotesBullets,
 } from '../utils/appUpdater';
 import { OfflineDownloadsPanel } from './OfflineDownloadsPanel';
 import {
@@ -83,6 +84,12 @@ import { getSubtitleCacheUsage } from '../utils/quranSubtitles';
 interface SettingsViewProps {
   settings: AppSettings;
   onClose: () => void;
+  openUpdateTrigger?: number;
+  initialUpdate?: {
+    latestVersion: string;
+    downloadUrl: string;
+    releaseNotes: string;
+  } | null;
 }
 
 type AccordionKey =
@@ -123,7 +130,12 @@ const HOME_CARD_LABELS: Record<HomeCardId, string> = {
   continueReading: 'Continue Reading',
 };
 
-export function SettingsView({ settings, onClose }: SettingsViewProps) {
+export function SettingsView({
+  settings,
+  onClose,
+  openUpdateTrigger = 0,
+  initialUpdate = null,
+}: SettingsViewProps) {
   // Single-open accordion: all sections collapsed by default!
   const [openKey, setOpenKey] = useState<AccordionKey | null>(null);
   const [hijriExpanded, setHijriExpanded] = useState(false);
@@ -198,8 +210,27 @@ export function SettingsView({ settings, onClose }: SettingsViewProps) {
   const [updateMsg, setUpdateMsg] = useState<{
     text: string;
     downloadUrl?: string;
+    bullets?: string[];
     tone: 'neutral' | 'success' | 'warn';
   } | null>(null);
+  const updateCardRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (openUpdateTrigger <= 0) return;
+    setOpenKey('backup');
+    if (initialUpdate) {
+      setUpdateMsg({
+        text: `Update v${initialUpdate.latestVersion} available → Download`,
+        downloadUrl: initialUpdate.downloadUrl,
+        bullets: parseReleaseNotesBullets(initialUpdate.releaseNotes),
+        tone: 'success',
+      });
+    }
+    const timer = window.setTimeout(() => {
+      updateCardRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 120);
+    return () => window.clearTimeout(timer);
+  }, [openUpdateTrigger, initialUpdate]);
 
   useEffect(() => {
     setAudioUsage(getAudioCacheUsage(selectedReciterId));
@@ -1173,6 +1204,7 @@ export function SettingsView({ settings, onClose }: SettingsViewProps) {
 
           {/* Compact 1-line Manual Update Check */}
           <div
+            ref={updateCardRef}
             className="border-t pt-2.5"
             style={{ borderColor: 'var(--hairline, var(--border))' }}
           >
@@ -1188,6 +1220,7 @@ export function SettingsView({ settings, onClose }: SettingsViewProps) {
                   setUpdateMsg({
                     text: `Update v${res.latestVersion} available → Download`,
                     downloadUrl: res.downloadUrl,
+                    bullets: parseReleaseNotesBullets(res.releaseNotes),
                     tone: 'success',
                   });
                 } else if (res.status === 'up-to-date') {
@@ -1212,15 +1245,35 @@ export function SettingsView({ settings, onClose }: SettingsViewProps) {
             </button>
             {updateMsg && (
               updateMsg.downloadUrl ? (
-                <button
-                  type="button"
-                  onClick={() => openUpdateDownload(updateMsg.downloadUrl!)}
-                  className="mt-1.5 flex w-full items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-[11px] font-bold"
-                  style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }}
-                >
-                  <Download className="h-3.5 w-3.5" />
-                  <span>{updateMsg.text}</span>
-                </button>
+                <div className="mt-1.5 space-y-1.5">
+                  {updateMsg.bullets && updateMsg.bullets.length > 0 && (
+                    <div
+                      className="rounded-xl px-3 py-2 text-[11px]"
+                      style={{
+                        backgroundColor: 'var(--elevated)',
+                        border: '1px solid var(--hairline, var(--border))',
+                      }}
+                    >
+                      <p className="mb-1 text-[10px] font-bold uppercase tracking-wide" style={{ color: 'var(--accent)' }}>
+                        What&apos;s New
+                      </p>
+                      <ul className="space-y-0.5 pl-3.5 list-disc" style={{ color: 'var(--text)' }}>
+                        {updateMsg.bullets.map((line, i) => (
+                          <li key={i} className="leading-snug">{line}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => openUpdateDownload(updateMsg.downloadUrl!)}
+                    className="flex w-full items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-[11px] font-bold"
+                    style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }}
+                  >
+                    <Download className="h-3.5 w-3.5" />
+                    <span>{updateMsg.text}</span>
+                  </button>
+                </div>
               ) : (
                 <p
                   className="mt-1.5 text-center text-[11px] font-medium"

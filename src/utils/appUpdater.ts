@@ -1,8 +1,11 @@
+import { getLocalDateKey } from './dates';
+
 export const GITHUB_REPO = 'mohammedshezin07-netizen/deengym';
-export const CURRENT_APP_VERSION = '1.7.12';
+export const CURRENT_APP_VERSION = '1.7.13';
 
 const LAST_CHECK_KEY = 'deengym_last_update_check_at';
 const DISMISSED_VERSION_KEY = 'deengym_dismissed_update_version';
+const LAST_PROMPT_DATE_KEY = 'deengym_last_update_prompt_date';
 const CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
 const FETCH_TIMEOUT_MS = 5000;
 
@@ -67,6 +70,64 @@ export function dismissUpdateVersion(version: string): void {
   } catch {
     // Ignore storage errors in restricted webviews
   }
+}
+
+export function hasShownUpdatePromptToday(): boolean {
+  try {
+    return window.localStorage.getItem(LAST_PROMPT_DATE_KEY) === getLocalDateKey();
+  } catch {
+    return false;
+  }
+}
+
+export function markUpdatePromptShownToday(): void {
+  try {
+    window.localStorage.setItem(LAST_PROMPT_DATE_KEY, getLocalDateKey());
+  } catch {
+    // Ignore storage errors in restricted webviews
+  }
+}
+
+/**
+ * Strips raw markdown clutter from GitHub Release notes and returns 2-4 concise bullet lines.
+ */
+export function parseReleaseNotesBullets(rawBody: string, maxItems = 4): string[] {
+  if (!rawBody || !rawBody.trim()) return [];
+
+  const cleanLine = (line: string): string =>
+    line
+      .replace(/^\s*(?:[-*•+]|\d+\.)\s+/, '')
+      .replace(/^\s*#+\s+/, '')
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+      .replace(/[*_`~]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+  const lines = rawBody
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter((l) => l.length > 0 && !/^[-_=]{3,}$/.test(l))
+    .map(cleanLine)
+    .filter((l) => l.length >= 4);
+
+  const items: string[] = [];
+  if (lines.length === 1 && lines[0].length > 95 && /[.!;]/.test(lines[0])) {
+    const parts = lines[0]
+      .split(/(?<=[.!;])\s+/)
+      .map((s) => s.trim())
+      .filter((s) => s.length >= 4);
+    for (const p of parts) {
+      if (items.length >= maxItems) break;
+      items.push(p.length > 110 ? `${p.slice(0, 107).trimEnd()}…` : p);
+    }
+    return items;
+  }
+
+  for (const l of lines) {
+    if (items.length >= maxItems) break;
+    items.push(l.length > 110 ? `${l.slice(0, 107).trimEnd()}…` : l);
+  }
+  return items;
 }
 
 export function openUpdateDownload(url: string): void {

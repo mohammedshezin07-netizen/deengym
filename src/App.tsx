@@ -12,8 +12,9 @@ import { syncNativeStatusBar } from './utils/statusBar';
 import {
   checkForAppUpdate,
   dismissUpdateVersion,
+  hasShownUpdatePromptToday,
   isDismissedUpdateVersion,
-  openUpdateDownload,
+  markUpdatePromptShownToday,
 } from './utils/appUpdater';
 import { Download, X } from 'lucide-react';
 import { TopBar } from './components/TopBar';
@@ -54,25 +55,38 @@ export default function App() {
   const [availableUpdate, setAvailableUpdate] = useState<{
     latestVersion: string;
     downloadUrl: string;
+    releaseNotes: string;
   } | null>(null);
+  const [updateBannerVisible, setUpdateBannerVisible] = useState(false);
+  const [openUpdateTrigger, setOpenUpdateTrigger] = useState(0);
+  const updateToastTimerRef = useRef<number | null>(null);
 
-  // Silent, offline-safe, 24h rate-limited update check on startup
+  // Silent, offline-safe, once-a-day update toast on startup
   useEffect(() => {
     let active = true;
     void checkForAppUpdate(false).then((res) => {
       if (!active) return;
       if (
         res.status === 'update-available' &&
-        !isDismissedUpdateVersion(res.latestVersion)
+        !isDismissedUpdateVersion(res.latestVersion) &&
+        !hasShownUpdatePromptToday()
       ) {
+        markUpdatePromptShownToday();
         setAvailableUpdate({
           latestVersion: res.latestVersion,
           downloadUrl: res.downloadUrl,
+          releaseNotes: res.releaseNotes,
         });
+        setUpdateBannerVisible(true);
+        if (updateToastTimerRef.current) window.clearTimeout(updateToastTimerRef.current);
+        updateToastTimerRef.current = window.setTimeout(() => {
+          setUpdateBannerVisible(false);
+        }, 6000);
       }
     });
     return () => {
       active = false;
+      if (updateToastTimerRef.current) window.clearTimeout(updateToastTimerRef.current);
     };
   }, []);
   const lastBackPressRef = useRef<number>(0);
@@ -285,6 +299,8 @@ export default function App() {
         <SettingsView
           settings={settings}
           onClose={() => setSettingsOpen(false)}
+          openUpdateTrigger={openUpdateTrigger}
+          initialUpdate={availableUpdate}
         />
       );
     }
@@ -384,42 +400,42 @@ export default function App() {
       />
 
       <main key={`${space}-${settingsOpen ? 'settings' : space === 'deen' ? activeDeenTab : activeDunyaTab}`} className="scroll-area space-fade">
-        {availableUpdate && (
+        {updateBannerVisible && availableUpdate && (
           <div className="mx-auto w-full max-w-md px-4 pt-3">
             <div
               role="status"
-              className="flex items-center justify-between gap-2 rounded-2xl px-3.5 py-2.5 text-xs"
+              onClick={() => {
+                if (updateToastTimerRef.current) window.clearTimeout(updateToastTimerRef.current);
+                setUpdateBannerVisible(false);
+                setSettingsOpen(true);
+                setOpenUpdateTrigger((n) => n + 1);
+              }}
+              className="tap-press flex cursor-pointer items-center justify-between gap-2 rounded-2xl px-3.5 py-2.5 text-xs shadow-sm"
               style={{
                 backgroundColor: 'var(--accent-soft)',
                 border: '1px solid var(--accent)',
               }}
             >
-              <span className="min-w-0 truncate font-semibold" style={{ color: 'var(--text)' }}>
-                Update available (v{availableUpdate.latestVersion})
+              <span className="inline-flex min-w-0 items-center gap-1.5 font-semibold" style={{ color: 'var(--text)' }}>
+                <Download className="h-3.5 w-3.5 shrink-0" style={{ color: 'var(--accent)' }} />
+                <span className="truncate">
+                  DeenGym v{availableUpdate.latestVersion} is available — Tap to update
+                </span>
               </span>
-              <div className="flex shrink-0 items-center gap-1.5">
-                <button
-                  type="button"
-                  onClick={() => openUpdateDownload(availableUpdate.downloadUrl)}
-                  className="tap-press inline-flex min-h-[30px] items-center gap-1 rounded-xl px-2.5 text-[11px] font-bold"
-                  style={{ backgroundColor: 'var(--accent)', color: 'var(--bg)' }}
-                >
-                  <Download className="h-3 w-3" />
-                  <span>Download</span>
-                </button>
-                <button
-                  type="button"
-                  aria-label="Dismiss update banner"
-                  onClick={() => {
-                    dismissUpdateVersion(availableUpdate.latestVersion);
-                    setAvailableUpdate(null);
-                  }}
-                  className="flex h-7 w-7 items-center justify-center rounded-lg"
-                  style={{ color: 'var(--muted)' }}
-                >
-                  <X className="h-3.5 w-3.5" />
-                </button>
-              </div>
+              <button
+                type="button"
+                aria-label="Dismiss update banner"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  if (updateToastTimerRef.current) window.clearTimeout(updateToastTimerRef.current);
+                  dismissUpdateVersion(availableUpdate.latestVersion);
+                  setUpdateBannerVisible(false);
+                }}
+                className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg"
+                style={{ color: 'var(--muted)' }}
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
             </div>
           </div>
         )}
